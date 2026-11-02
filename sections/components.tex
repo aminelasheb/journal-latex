@@ -1,0 +1,76 @@
+\subsection{Extraction: from PDF evidence to a structured exercise}
+\label{sec:components}
+\subsubsection{Inputs and complementary processing branches}
+
+The DB\&IS method processes a page through two complementary branches \cite[Sec.~3; PDF pp.~8--12]{lasheb2026hybrid}. Native text is extracted with typographic information, including font family, size, color, dominant style and local overrides. The visual branch detects exercise-related illustrations with YOLOv11x, produces crops, and annotates the page with bounding boxes and identifiers. A VLM receives the annotated page and, when available, the text--style map, and generates structured exercises.
+
+An exercise representation includes an identifier, an exercise number, pedagogically labeled text fields, visual references and recovered style information. The reported text fields include instruction, labels, statement, hint, example and references. Crop references are checked against the available files. The consistency condition can be written as
+\begin{equation}
+\forall k\in\Gamma(Y),\quad \pi(k)\in\mathcal F,
+\label{eq:crop}
+\end{equation}
+where $Y$ is the structured output, $\Gamma(Y)$ its referenced crop identifiers, and $\mathcal F$ the set of extracted image files. Equation~\ref{eq:crop} restates the source's crop-existence constraint; it does not establish that a referenced crop belongs to the correct exercise.
+
+The source presents a consistency-penalized decoding formulation but operationalizes it through output validation and regular-expression corrections. It should therefore not be described here as jointly trained constrained decoding. A later alignment step uses regular expressions and sequence matching to restore style metadata from the original text--style map. This separation helps identify distinct responsibilities, but style reconstruction should not be interpreted as a mathematical guarantee of textual fidelity. Token substitutions, repeated phrases and ambiguous alignments still require assessment.
+
+When native text is unavailable, the reported route uses the visual model for recognition and structuring. This is a different input condition whose fidelity should be reported separately. The paper evaluates four VLM configurations over 100 pages and 791 exercises from five publishers. Those results demonstrate connected extraction and structuring under the reported conditions. They do not isolate the contribution of each branch without corresponding ablations.
+
+
+\begin{figure}[htbp]\centering\input{figures/hybrid_extraction.tikz}
+\caption{Original technical reconstruction of the latest published extraction method \cite[Secs.~3--4]{lasheb2026hybrid}. Native text and styles anchor content; the rendered page and identified crops support visual organization. Crop validation establishes file existence, not correct pedagogical ownership. The no-native-text route has a distinct fidelity condition.}
+\label{fig:hybridarchitecture}\end{figure}
+
+\subsubsection{What the next stage needs from extraction}
+The output is useful downstream because its fields have operational meanings. The instruction describes the action; the statement contains the items on which to act; an example demonstrates the expected transformation; hints and labels supply auxiliary information. Their separation permits classification and adaptation to consume different views of the same exercise. A crop identifier links a visual asset to the generated structure without embedding an untraceable description in place of the image.
+
+Text and style have different preservation obligations. The source text is protected evidence: blanks, punctuation, accents and deliberately abnormal forms may be the subject of the exercise. Styles help recover grouping and pedagogical emphasis, but should not be treated as sufficient semantic labels. A color can encode a response target in one book and decoration in another. Consequently, well-formed JSON, valid crop paths and plausible typography are necessary checks, but cannot establish complete exercise correctness.
+
+The working platform exposes a versioned extraction schema with English field names, including \texttt{instruction}, \texttt{labels}, \texttt{statement}, \texttt{hint}, \texttt{example} and \texttt{references} \cite{malinplatform}. Its visible prompt requests exact copying from a native text table and uses the page image for boundaries and structure. This corroborates the design principle of source-text anchoring. The displayed schema and prompt are operational observations, not evidence that every production run used the 2026 paper's configuration.
+
+\subsection{Classification: converting exercise content into an adaptation decision}
+\label{sec:classification}
+\subsubsection{Prediction target and published evidence}
+
+The international classification study constructs 2,566 single-label exercises from three French textbooks, retaining 32 adaptation classes \cite{lincker2023classification}. Its data are noisy both because extraction can fail and because educational statements intentionally contain fragments, blanks or abnormal language. A language model that automatically ``corrects'' such content can remove the very feature the exercise teaches the learner to analyze.
+
+The study compares French text encoding with CamemBERT, text--layout--image processing with LayoutLMv2, and French text plus layout with LiLT. Late fusion combines scores or decisions; the best reported configuration uses majority voting among the three classifiers. The initial split is stratified at exercise level, with 70\% training, 10\% validation and 20\% testing. An additional experiment holds out a collection. These protocols answer different questions: performance on examples with familiar collection characteristics versus transfer to a new collection.
+
+The main result, accuracy 0.802 and macro-F1 0.714, must be read with the minority-class subset accuracy of 0.583 \cite[Table~1]{lincker2023classification}. Focal loss and undersampling do not consistently solve the difficulty in this setting. This discourages treating a single imbalance technique as a sufficient methodological fix. At application time, the presence of poorly supported classes motivates review, abstention and explicit handling of atypical or multiple-operation exercises. Such application safeguards are recommendations here, unless their implementation is specifically documented.
+
+The thesis revises the label inventory and also studies a second classification objective: pedagogical operation \cite[PDF pp.~106--118]{lincker2025thesis}. It reports 3,301 retained exercises over 16 operations, with 1,519 examples shared between the two annotation tasks. A text model with two classification heads is studied under simultaneous and sequential learning. The simultaneous target-task accuracy is reported as 0.777, compared with a 0.758 baseline in that implementation. These numbers should not be interpreted as a trend against the 2023 accuracy: labels, samples and implementation differ, and the thesis explicitly identifies such differences.
+
+
+\subsubsection{The interface to adaptation}
+Adaptation categories have a different purpose from subject labels. They describe how the activity can be presented and answered. A word-selection task, a constrained completion and an open written response may require different controls even when they concern the same grammatical concept. Classification therefore provides a routing decision between semantic extraction and generation; it does not itself produce an accessible resource or infer an individual learner's needs.
+
+The platform's separate classification form makes this interface concrete \cite{malinplatform}. It accepts page/exercise identifiers, a combined \texttt{instruction\_hint\_example} field and a \texttt{statement} field, or a TSV containing these fields. It displays a vocabulary of adaptation categories and offers an option to run adaptations after classification. These observations support an explicit transition between stages. They do not identify the exact deployed checkpoint, ensemble configuration or mapping from the 2023/2025 label inventories to the current vocabulary. That mapping must be versioned before published classifier scores can be assigned to the deployed service.
+
+For a reproducible run, extraction fields should be assembled under a documented rule rather than concatenated without separators or provenance. The original fields should remain recoverable after construction of the classification input. A human override must likewise be distinguishable from the model prediction. Confidence calibration and abstention on ambiguous or multiple-operation activities are appropriate research directions, but no validated production threshold is inferred from the available studies.
+
+\subsection{Adaptation: from category to interactive learning resource}
+\label{sec:adaptation}
+\subsubsection{Constrained generation and rendering}
+
+The strongest description of implemented cross-component adaptation appears in the thesis \cite[Sec.~7.2; PDF pp.~165--167]{lincker2025thesis}. A structured and classified exercise selects a category-specific prompt. A language model produces an adapted JSON representation containing text and response controls, including \texttt{freeTextInput}, \texttt{selectableInput} and \texttt{multipleChoiceInput}. The output is converted into interactive HTML. The platform allows users to correct, modify and validate the outputs of extraction, classification and adaptation.
+
+This is documentary evidence for an implemented chain. It does not establish public deployment scale, a frozen reproducible release or completed end-to-end performance. The same source states that evaluation against 918 manually adapted exercises from an unseen CM1 textbook is ongoing. That statement is retained as a planned evaluation resource, not converted into a result.
+
+The 2025 transcription study gives a complementary account of expert work for visually impaired pupils \cite{pacini2025}. Shadowing involves four experts in two organizations, followed by nine interviews. It describes requests, preparation, retrieval, adaptation choices, verification, delivery and feedback. Braille and graphics introduce their own review needs. This qualitative evidence explains why human intervention is methodologically substantive: it handles information not determined by the source document alone. It does not prove that the MALIN platform implements each observed transcription practice.
+
+
+The working adaptation form exposes allowed component types separately for instructions, examples, hints, statements and references \cite{malinplatform}. Visible statement controls include free text, multiple choice, selection, swapping, editable text and word splitting. The prompt explicitly requests adaptation without solving the exercise. The examples page pairs adapted JSON with rendered interactions; an inspected example uses editable swappable units for sentence construction. These observations connect the abstract representation to a concrete browser output, while leaving usability and pedagogical equivalence to be tested.
+
+The exact component names also show why representation versions matter. The thesis uses names such as \texttt{multipleChoiceInput}, whereas the inspected interface exposes \texttt{multipleChoicesInput}. This difference is not resolved by silently rewriting one source. The implemented schema version and conversion rules must be stated for a reproducible experiment.
+
+\subsubsection{Visual information and the limits of automatic adaptation}
+
+The illustration study uses 652 image--text pairs from three French textbooks, including 408 training/validation pairs and 244 pairs from an unseen publisher for testing \cite{yadav2025}. Experts define three roles: essential images are needed to understand or solve an activity; informative images provide supplementary information; decorative images are not needed for the target activity. These are contextual roles, not intrinsic visual categories.
+
+The compared methods include text encoders, image encoders, CLIP-based features and multimodal fusion. Class weighting and augmentation with 150 decorative pairs are investigated. The strongest reported result is obtained with the French text model and both imbalance strategies: 85.25\% accuracy, rounded to 0.853 in the results table. Multimodal fusion does not outperform the text model in that experiment. Similarity between an image and the surrounding words is therefore an insufficient proxy for its instructional necessity.
+
+The predicted role can guide expert attention, but the source does not quantify the downstream cost of mistakenly removing an essential image. A production assessment should distinguish this error from retaining a decorative element. It should also acknowledge that an adaptation can move, describe, simplify or replace an image rather than choosing only between keeping and deleting it. Visual-accessibility guidance must be grounded in the task and the learner's requirements \cite{w3cimages,pacini2025}.
+
+The thesis and preliminary alt-text paper extend this analysis toward generation and evaluation \cite{lincker2025thesis,lincker2025alt}. AD2AT is a relevant supporting dataset, with descriptions derived from films rather than textbooks \cite{ad2at2025}. The thesis distinguishes the 37,266 source pairs in MPII-MD from 3,607 annotated AD2AT-MD pairs and 226 AD2AT-VIW pairs associated with 28 images. This distinction prevents treating the full source collection as validated alt-text annotations. Proposed LoRA/preference-tuning and AltScore studies remain exploratory. The thesis reports a limited preliminary tuning exercise; it does not establish a validated educational alt-text service.
+
+
+Illustration-role prediction addresses a complementary decision within the overall accessibility problem. The inspected evidence does not establish that this classifier or the exploratory alt-text generator is automatically invoked by the working extraction--classification--adaptation chain. They should therefore inform a visual review policy without being drawn as verified production stages. An essential image must remain available in a suitable form; a decorative prediction should not automatically authorize deletion without assessing the cost of error.

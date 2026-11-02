@@ -1,0 +1,12 @@
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[font=\sffamily\small,>=Latex,b/.style={draw=navy,rounded corners,fill=lightblue,text width=3.5cm,align=center,minimum height=1.25cm,inner sep=7pt}]
+\node[b] (pdf) at (0,0) {\textbf{1. Source acquisition}\\Native / scanned PDF};
+\node[b] (ext) at (5,0) {\textbf{2. Extract exercises}\\Semantic fields, text/styles,\\image assets and identifiers};
+\node[b] (cls) at (10,0) {\textbf{3. Classify}\\Adaptation category\\from recovered content};
+\node[b] (gen) at (10,-2.6) {\textbf{4. Adapt}\\Category-specific prompt\\and constrained JSON};
+\node[b] (html) at (5,-2.6) {\textbf{5. Render}\\Interactive HTML\\for the learner};
+\node[b] (check) at (0,-2.6) {\textbf{6. Verify output}\\Content, task preservation\\and usable interaction};
+\draw[->,thick,navy] (pdf)--(ext);\draw[->,thick,navy] (ext)--(cls);\draw[->,thick,navy] (cls)--(gen);\draw[->,thick,navy] (gen)--(html);\draw[->,thick,navy] (html)--(check);
+\node[draw=teal,rounded corners,text width=13.7cm,align=center,inner sep=9pt] (review) at (5,-4.9) {\textbf{Expert supervision: inspect, correct and validate intermediate outputs}\\Platform forms expose follow-up options; examples pair adapted JSON with browser rendering.};
+\node[font=\sffamily\scriptsize,text=amber,align=center,text width=13cm] at (5,-6.1) {Final-output effectiveness requires evaluation; no new full-chain benchmark is reported here.};
+\end{tikzpicture}}

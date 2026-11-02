@@ -1,0 +1,78 @@
+[
+  {
+    "id": "published_original_exercise",
+    "source": "P16",
+    "page": 3,
+    "figure": "Figure 1(a)",
+    "rect": [
+      101,
+      351,
+      320,
+      421
+    ],
+    "description": "Original fill-in-the-blank exercise displayed in the publication",
+    "license": "CC BY 4.0 stated on PDF pp.1–2; no separate exclusion identified for this figure",
+    "source_file": "Lincker_Layout_and_Activity_based_Textbook_Modeling_for_Automatic_PDF_Textbook_Extraction_iTextbooks2023_Tokyo.pdf",
+    "source_sha256": "3d8e5e1a9c3201479dbe0af4ea850206adfe8c51f71aca98a1bcff0b89247d99",
+    "crop_pdf": "C:\\Users\\lasheb\\Documents\\Malin Journal\\journal-latex\\figures\\published_original_exercise.pdf",
+    "preview_png": "C:\\Users\\lasheb\\Documents\\Malin Journal\\journal-latex\\figures\\published_original_exercise.png",
+    "changes": "Cropped to the original panel; no retouching, text rewriting or generative content."
+  },
+  {
+    "id": "published_adapted_exercise",
+    "source": "P16",
+    "page": 3,
+    "figure": "Figure 1(b)",
+    "rect": [
+      324,
+      350,
+      475,
+      421
+    ],
+    "description": "Published screenshot of the adapted multiple-choice interaction",
+    "license": "CC BY 4.0 stated on PDF pp.1–2; no separate exclusion identified for this figure",
+    "source_file": "Lincker_Layout_and_Activity_based_Textbook_Modeling_for_Automatic_PDF_Textbook_Extraction_iTextbooks2023_Tokyo.pdf",
+    "source_sha256": "3d8e5e1a9c3201479dbe0af4ea850206adfe8c51f71aca98a1bcff0b89247d99",
+    "crop_pdf": "C:\\Users\\lasheb\\Documents\\Malin Journal\\journal-latex\\figures\\published_adapted_exercise.pdf",
+    "preview_png": "C:\\Users\\lasheb\\Documents\\Malin Journal\\journal-latex\\figures\\published_adapted_exercise.png",
+    "changes": "Cropped to the original panel; no retouching, text rewriting or generative content."
+  },
+  {
+    "id": "published_annotation_interface",
+    "source": "P10",
+    "page": 11,
+    "figure": "Figure 9",
+    "rect": [
+      126,
+      150,
+      469,
+      354
+    ],
+    "description": "Published screenshot of exercise annotation for classification",
+    "license": "CC BY 4.0 stated on HAL cover, PDF p.1; underlying textbook content retains third-party rights",
+    "source_file": "Lasheb_De_l_image_a_la_representation_structuree_analyse_et_modelisation_des_manuels_scolaires_INFORSID2025_Pau.pdf",
+    "source_sha256": "04956e69fc9ad473e8678a2b7d02ff8f0f4272e1da788779bf1307624fe8240c",
+    "crop_pdf": "C:\\Users\\lasheb\\Documents\\Malin Journal\\journal-latex\\figures\\published_annotation_interface.pdf",
+    "preview_png": "C:\\Users\\lasheb\\Documents\\Malin Journal\\journal-latex\\figures\\published_annotation_interface.png",
+    "changes": "Cropped to the original panel; no retouching, text rewriting or generative content."
+  },
+  {
+    "id": "published_extraction_json",
+    "source": "P10",
+    "page": 10,
+    "figure": "Figure 8",
+    "rect": [
+      126,
+      244,
+      469,
+      326
+    ],
+    "description": "Published screenshot of an extraction/structuring JSON output",
+    "license": "CC BY 4.0 stated on HAL cover, PDF p.1",
+    "source_file": "Lasheb_De_l_image_a_la_representation_structuree_analyse_et_modelisation_des_manuels_scolaires_INFORSID2025_Pau.pdf",
+    "source_sha256": "04956e69fc9ad473e8678a2b7d02ff8f0f4272e1da788779bf1307624fe8240c",
+    "crop_pdf": "C:\\Users\\lasheb\\Documents\\Malin Journal\\journal-latex\\figures\\published_extraction_json.pdf",
+    "preview_png": "C:\\Users\\lasheb\\Documents\\Malin Journal\\journal-latex\\figures\\published_extraction_json.png",
+    "changes": "Cropped to the original panel; no retouching, text rewriting or generative content."
+  }
+]

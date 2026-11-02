@@ -1,0 +1,150 @@
+{
+  "pdf_pages": 24,
+  "pdf_bytes": 1715623,
+  "rendered_pages": 24,
+  "boundary_issues": [],
+  "unresolved_citations": false,
+  "overfull_boxes": [],
+  "source_hashes": [
+    {
+      "id": "P01",
+      "unchanged": true,
+      "sha256": "a7024f5981076086f9a42fa65ae9eec21affe4454390b300159c778be44ac442"
+    },
+    {
+      "id": "P02",
+      "unchanged": true,
+      "sha256": "98ea2fbd4bb05c527c53f9910274f6708d09105b56117807d138a230e2b52253"
+    },
+    {
+      "id": "P03",
+      "unchanged": true,
+      "sha256": "b30409fbc322e38d3515324347d73351f343e48b30f5a5df9a59532f00a23f95"
+    },
+    {
+      "id": "P04",
+      "unchanged": true,
+      "sha256": "baacd7e5bdfe752db6c31005d3142f621e5b5111412b4c22b5b7a271ae55afe3"
+    },
+    {
+      "id": "P05",
+      "unchanged": true,
+      "sha256": "ecb3948a4e994cacf3deca58e6175ca4d90b7cf5264d3a6a3a30459faa6c3ee9"
+    },
+    {
+      "id": "P06",
+      "unchanged": true,
+      "sha256": "f0f8e1e8088c0d0dea14a77e25d8ba61d84073525f15df3d05360e03f8c9ef5a"
+    },
+    {
+      "id": "P07",
+      "unchanged": true,
+      "sha256": "8399011bf5f04570442b4c37e21555bd62aa08cdf840dfc32a626d4600df6b6e"
+    },
+    {
+      "id": "P08",
+      "unchanged": true,
+      "sha256": "b6c56e26414ec5d1b12142f016be9e9a189f50554ce7abe0c232bd4a249f54a0"
+    },
+    {
+      "id": "P09",
+      "unchanged": true,
+      "sha256": "ead00ddf1bcb7cd59fbf3c2db7c06b42243c371aa5500300f0dce16e2a4df849"
+    },
+    {
+      "id": "P10",
+      "unchanged": true,
+      "sha256": "04956e69fc9ad473e8678a2b7d02ff8f0f4272e1da788779bf1307624fe8240c"
+    },
+    {
+      "id": "P11",
+      "unchanged": true,
+      "sha256": "75b12f4f673bfa0df3c214c672900b666a12ed298bf7041861097e64191ae1e3"
+    },
+    {
+      "id": "P12",
+      "unchanged": true,
+      "sha256": "3f1d4031e351eef3d117ef4f50c7219120b250c3ce5276162d185199532684f5"
+    },
+    {
+      "id": "P13",
+      "unchanged": true,
+      "sha256": "d933a22a57d7a062c07d9bc1dda444eed23401399bf7c321f9d9dc6c8b002f53"
+    },
+    {
+      "id": "P14",
+      "unchanged": true,
+      "sha256": "2d6b0a68e078a45866d96814b38855d69d3779ec618144801bdf70fb886f1c4c"
+    },
+    {
+      "id": "P15",
+      "unchanged": true,
+      "sha256": "ec80d58bcc77326d64b8955698220cfd0d6e07cd8b643d2c46772ad64ce857a1"
+    },
+    {
+      "id": "P16",
+      "unchanged": true,
+      "sha256": "3d8e5e1a9c3201479dbe0af4ea850206adfe8c51f71aca98a1bcff0b89247d99"
+    },
+    {
+      "id": "P17",
+      "unchanged": true,
+      "sha256": "a1eb0d9d5672a9b99b1c998c078228a6f734cfb3394859bd4791bde80d6bb03f"
+    },
+    {
+      "id": "P18",
+      "unchanged": true,
+      "sha256": "1ae44b74383b4c48a83aed81f6169d9c448fdb382ae1e1802896f843cb4ac39b"
+    },
+    {
+      "id": "P19",
+      "unchanged": true,
+      "sha256": "1501d29cdc16f2622d4e113fcbd15223f3a53d7f46f98f0e0afa5d6f20cf3d3f"
+    },
+    {
+      "id": "P20",
+      "unchanged": true,
+      "sha256": "784cdd7ae4449be71864aa407d32c1706a4220a6c6b6f9eb90faaae59b8d3ad2"
+    },
+    {
+      "id": "P21",
+      "unchanged": true,
+      "sha256": "da2b53f952a4a9e1b0709f645430c625022e3346be8e522261f1cfd25a5c338d"
+    },
+    {
+      "id": "P22",
+      "unchanged": true,
+      "sha256": "70c1670ba57b63dd864d1e1c89744105a7f1a23450ebe8ca3476b019ede5e52e"
+    },
+    {
+      "id": "P23",
+      "unchanged": true,
+      "sha256": "7a3cc57fc24972b36d397c450b2707f60b0aabb906b563c7a24fc0d32ba94b94"
+    },
+    {
+      "id": "P24",
+      "unchanged": true,
+      "sha256": "eebe4145044c693e3690906928a4216ad44286dd3c8420e2873bbc4e80e4ff4d"
+    },
+    {
+      "id": "P25",
+      "unchanged": true,
+      "sha256": "c5251d3a1f1a69b0a5d223c7d3f405a9494f2668937634620bac6bca22faf029"
+    },
+    {
+      "id": "P26",
+      "unchanged": true,
+      "sha256": "d46728888b4e3d28b175d9db691dfba4b2000a2d21de4f850290d9d5fbaa695a"
+    },
+    {
+      "id": "P27",
+      "unchanged": true,
+      "sha256": "bb966a65735cd15b41a1089cd30fe068fd1383e4a196ec5deac40666d31ab785"
+    },
+    {
+      "id": "P28",
+      "unchanged": true,
+      "sha256": "a847cfadc3afef8845ba2320a79cb42ed82fc7cfc7601cf59088010d699c9d48"
+    }
+  ]
+}

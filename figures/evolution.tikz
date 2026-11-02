@@ -1,0 +1,9 @@
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[font=\sffamily\small,>=Latex,e/.style={draw=navy,rounded corners,fill=lightblue,text width=9.8cm,align=left,inner sep=8pt,minimum height=1.3cm}]
+\draw[very thick,teal,->] (0,.3)--(0,-7.5);
+\foreach \y/\year in {0/2023,-2.2/2025,-4.4/2025,-6.6/2026}{\fill[teal] (0,\y) circle(3pt);\node[anchor=east,text=teal,font=\sffamily\bfseries] at (-.3,\y){\year};}
+\node[e] at (5.8,0) {\textbf{Represent and recover the activity}\\Native PDF words, fonts and coordinates; semantic page model.\\\textcolor{amber}{Limitation: transfer across unfamiliar collections.}};
+\node[e] at (5.8,-2.2) {\textbf{Localize visual structure}\\Exercise/element detection, text association and JSON.\\\textcolor{amber}{Limitation: geometry does not ensure complete content.}};
+\node[e] at (5.8,-4.4) {\textbf{Use visual--language reasoning}\\Flexible interpretation of exercise fields and visual relations.\\\textcolor{amber}{Limitation: generated text can alter source characters.}};
+\node[e] at (5.8,-6.6) {\textbf{Anchor hybrid structuring in source evidence}\\Native text/styles + identified image crops + VLM organization.\\\textcolor{teal}{Current published evaluation: connected extraction task.}};
+\end{tikzpicture}}

@@ -1,0 +1,1066 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(C:/Users/lasheb/Documents/Malin Journal/journal-latex/main.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/base\size11.clo))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\lmodern.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg)
+)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.st
+y
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty)
+
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype-pd
+ftex.def)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.cf
+g))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.
+cfg)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.de
+f)))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty)
+ (C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/tools\tabularx.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/tools\longtable.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+For additional information on amsmath, use the `?' option.
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty)
+)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/frontendlayer\tikz
+.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgf.sty
+
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfrcs.s
+ty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfuti
+l-common.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfuti
+l-latex.def)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfrcs
+.code.tex
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf\pgf.revision.tex
+)))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgfcore
+.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/systemlayer\pgfsys
+.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfs
+ys.code.tex
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkey
+s.code.tex
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkey
+slibraryfiltered.code.tex))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgf.
+cfg)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfs
+ys-pdftex.def
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfs
+ys-common-pdf.def)))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfs
+yssoftpath.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfs
+ysprotocol.code.tex))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
+)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx
+))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+re.code.tex
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.cod
+e.tex
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathutil
+.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathpars
+er.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunc
+tions.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunc
+tions.basic.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunc
+tions.trigonometric.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunc
+tions.random.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunc
+tions.comparison.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunc
+tions.base.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunc
+tions.round.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunc
+tions.misc.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunc
+tions.integerarithmetics.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathcalc
+.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfloa
+t.code.tex))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfint.code
+.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+repoints.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+repathconstruct.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+repathusage.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+rescopes.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+regraphicstate.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+retransformations.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+requick.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+reobjects.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+repathprocessing.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+rearrows.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+reshade.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+reimage.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+reexternal.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+relayers.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+retransparency.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+repatterns.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+rerdf.code.tex)))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodul
+eshapes.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodul
+eplot.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfc
+omp-version-0-65.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfc
+omp-version-1-18.sty))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgffor.s
+ty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfkeys.
+sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkey
+s.code.tex))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/math\pgfmath.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.cod
+e.tex))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgffor
+.code.tex))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/ti
+kz\tikz.code.tex
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflib
+raryplothandlers.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodul
+ematrix.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/ti
+kz/libraries\tikzlibrarytopaths.code.tex)))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflib
+raryarrows.meta.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/ti
+kz/libraries\tikzlibrarypositioning.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/ti
+kz/libraries\tikzlibrarycalc.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/ti
+kz/libraries\tikzlibraryfit.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/ti
+kz/libraries\tikzlibrarybackgrounds.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/natbib\natbib.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/fancyhdr\fancyhdr.sty)
+ (C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.sty
+) (C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/caption\ltcaption.sty)
+)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.st
+y)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefin
+ekeys.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.
+sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty)
+
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmd
+s.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.
+sty)))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty)
+
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\getti
+tlestring.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.st
+y)))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.
+sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcal
+c.sty)))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfi
+lecheck.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\unique
+counter.sty)))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmr.fd)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pd
+ftex.def) (C:\Users\lasheb\Documents\Malin Journal\journal-latex\build\main.aux
+)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.m
+kii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-
+base.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.
+cfg)) (C:\Users\lasheb\Documents\Malin Journal\journal-latex\build\main.out)
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\build\main.out)
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/frontmatter.tex
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\ot1lmr.fd)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\omllmm.fd)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\omslmsy.fd)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\omxlmex.fd)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msa.cfg)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msb.cfg)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\ts1lmr.fd)
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\figures/graphical_abstra
+ct.tikz (C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmss.fd))
+ [1{C:/Users/lasheb/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/
+lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ec.enc}{C:/Users/las
+heb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ts1.enc}])
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/background.tex
+[2])
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/review_design.t
+ex)
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/evolution.tex
+[3]
+
+pdfTeX warning: pdflatex.exe (file C:/Users/lasheb/Documents/Malin Journal/jour
+nal-latex/figures/published_annotation_interface.pdf): PDF inclusion: found PDF
+ version <1.7>, but at most version <1.5> allowed
+
+
+pdfTeX warning: pdflatex.exe (file C:/Users/lasheb/Documents/Malin Journal/jour
+nal-latex/figures/published_extraction_json.pdf): PDF inclusion: found PDF vers
+ion <1.7>, but at most version <1.5> allowed
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\figures/evolution.tikz))
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/literature.tex
+[4] [5 <C:/Users/lasheb/Documents/Malin Journal/journal-latex/figures/published
+_annotation_interface.pdf> <C:/Users/lasheb/Documents/Malin Journal/journal-lat
+ex/figures/published_extraction_json.pdf>] [6])
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/components.tex
+[7]
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\figures/hybrid_extractio
+n.tikz) (C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmtt.fd)
+[8{C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathsy.e
+nc}{C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathit.
+enc}{C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-rm.enc
+}] [9] [10])
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/workflow.tex
+[11]
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\figures/architecture.tik
+z)
+
+pdfTeX warning: pdflatex.exe (file C:/Users/lasheb/Documents/Malin Journal/jour
+nal-latex/figures/published_original_exercise.pdf): PDF inclusion: found PDF ve
+rsion <1.7>, but at most version <1.5> allowed
+
+
+pdfTeX warning: pdflatex.exe (file C:/Users/lasheb/Documents/Malin Journal/jour
+nal-latex/figures/published_adapted_exercise.pdf): PDF inclusion: found PDF ver
+sion <1.7>, but at most version <1.5> allowed
+[12] [13 <C:/Users/lasheb/Documents/Malin Journal/journal-latex/figures/publish
+ed_original_exercise.pdf> <C:/Users/lasheb/Documents/Malin Journal/journal-late
+x/figures/published_adapted_exercise.pdf>])
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/evaluation.tex
+Underfull \hbox (badness 1527) in paragraph at lines 18--18
+\T1/lmr/m/n/9 (+20) classes; strat-i-fied ex-er-cise
+
+Underfull \hbox (badness 1527) in paragraph at lines 18--18
+[]|\T1/lmr/m/n/9 (+20) 2026 hy-brid ex-trac-
+[14] [15] [16{C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/
+lm-mathex.enc}]
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\figures/evaluation.tikz)
+)
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/discussion.tex
+[17] [18])
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/conclusion.tex
+[19])
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/declarations.te
+x [20]) (C:\Users\lasheb\Documents\Malin Journal\journal-latex\build\main.bbl
+[21] [22]
+Underfull \hbox (badness 10000) in paragraph at lines 146--153
+\T1/lmr/m/n/10.95 (+20) URL [][]$https : / / openaccess . thecvf . com / conten
+t / CVPR2023 / papers / Cheng _ M6Doc _
+
+Underfull \hbox (badness 10000) in paragraph at lines 146--153
+\T1/lmr/m/n/10.95 (+20) A _ Large-[]Scale _ Multi-[]Format _ Multi-[]Type _ Mul
+ti-[]Layout _ Multi-[]Language _
+[23]) [24]
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\build\main.aux)
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+ )
+(see the transcript file for additional information)<C:/Users/lasheb/AppData/Lo
+cal/Programs/MiKTeX/fonts/type1/public/lm/lmbx10.pfb><C:/Users/lasheb/AppData/L
+ocal/Programs/MiKTeX/fonts/type1/public/lm/lmbx12.pfb><C:/Users/lasheb/AppData/
+Local/Programs/MiKTeX/fonts/type1/public/lm/lmex10.pfb><C:/Users/lasheb/AppData
+/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi10.pfb><C:/Users/lasheb/AppDat
+a/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi8.pfb><C:/Users/lasheb/AppDat
+a/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Users/lasheb/AppDat
+a/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr8.pfb><C:/Users/lasheb/AppData
+/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr9.pfb><C:/Users/lasheb/AppData/
+Local/Programs/MiKTeX/fonts/type1/public/lm/lmss10.pfb><C:/Users/lasheb/AppData
+/Local/Programs/MiKTeX/fonts/type1/public/lm/lmss8.pfb><C:/Users/lasheb/AppData
+/Local/Programs/MiKTeX/fonts/type1/public/lm/lmss9.pfb><C:/Users/lasheb/AppData
+/Local/Programs/MiKTeX/fonts/type1/public/lm/lmssbx10.pfb><C:/Users/lasheb/AppD
+ata/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy10.pfb><C:/Users/lasheb/App
+Data/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt10.pfb>
+Output written on "C:\Users\lasheb\Documents\Malin Journal\journal-latex\build\
+main.pdf" (24 pages, 1715623 bytes).
+Transcript written on "C:\Users\lasheb\Documents\Malin Journal\journal-latex\bu
+ild\main.log".
+pdflatex: major issue: So far, you have not checked for MiKTeX updates.
+This is BibTeX, Version 0.99e (MiKTeX 25.12)
+The top-level auxiliary file: build/main.aux
+The style file: elsarticle-num.bst
+Database file #1: references.bib
+Warning--empty pages in pacini2025
+Warning--empty pages in lasheb2025inforsid
+Warning--empty pages in pacini2023
+(There were 3 warnings)
+bibtex: major issue: So far, you have not checked for MiKTeX updates.
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(C:/Users/lasheb/Documents/Malin Journal/journal-latex/main.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/base\size11.clo))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\lmodern.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg)
+)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.st
+y
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty)
+
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype-pd
+ftex.def)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.cf
+g))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.
+cfg)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.de
+f)))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty)
+ (C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/tools\tabularx.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/tools\longtable.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+For additional information on amsmath, use the `?' option.
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty)
+)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/frontendlayer\tikz
+.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgf.sty
+
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfrcs.s
+ty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfuti
+l-common.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfuti
+l-latex.def)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfrcs
+.code.tex
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf\pgf.revision.tex
+)))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgfcore
+.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/systemlayer\pgfsys
+.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfs
+ys.code.tex
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkey
+s.code.tex
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkey
+slibraryfiltered.code.tex))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgf.
+cfg)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfs
+ys-pdftex.def
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfs
+ys-common-pdf.def)))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfs
+yssoftpath.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfs
+ysprotocol.code.tex))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
+)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx
+))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+re.code.tex
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.cod
+e.tex
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathutil
+.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathpars
+er.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunc
+tions.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunc
+tions.basic.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunc
+tions.trigonometric.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunc
+tions.random.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunc
+tions.comparison.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunc
+tions.base.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunc
+tions.round.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunc
+tions.misc.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunc
+tions.integerarithmetics.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathcalc
+.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfloa
+t.code.tex))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfint.code
+.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+repoints.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+repathconstruct.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+repathusage.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+rescopes.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+regraphicstate.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+retransformations.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+requick.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+reobjects.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+repathprocessing.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+rearrows.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+reshade.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+reimage.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+reexternal.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+relayers.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+retransparency.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+repatterns.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+rerdf.code.tex)))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodul
+eshapes.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodul
+eplot.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfc
+omp-version-0-65.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfc
+omp-version-1-18.sty))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgffor.s
+ty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfkeys.
+sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkey
+s.code.tex))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/math\pgfmath.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.cod
+e.tex))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgffor
+.code.tex))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/ti
+kz\tikz.code.tex
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflib
+raryplothandlers.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodul
+ematrix.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/ti
+kz/libraries\tikzlibrarytopaths.code.tex)))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflib
+raryarrows.meta.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/ti
+kz/libraries\tikzlibrarypositioning.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/ti
+kz/libraries\tikzlibrarycalc.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/ti
+kz/libraries\tikzlibraryfit.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/ti
+kz/libraries\tikzlibrarybackgrounds.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/natbib\natbib.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/fancyhdr\fancyhdr.sty)
+ (C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.sty
+) (C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/caption\ltcaption.sty)
+)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.st
+y)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefin
+ekeys.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.
+sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty)
+
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmd
+s.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.
+sty)))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty)
+
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\getti
+tlestring.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.st
+y)))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.
+sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcal
+c.sty)))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfi
+lecheck.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\unique
+counter.sty)))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmr.fd)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pd
+ftex.def) (C:\Users\lasheb\Documents\Malin Journal\journal-latex\build\main.aux
+)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.m
+kii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-
+base.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.
+cfg)) (C:\Users\lasheb\Documents\Malin Journal\journal-latex\build\main.out)
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\build\main.out)
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/frontmatter.tex
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\ot1lmr.fd)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\omllmm.fd)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\omslmsy.fd)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\omxlmex.fd)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msa.cfg)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msb.cfg)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\ts1lmr.fd)
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\figures/graphical_abstra
+ct.tikz (C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmss.fd))
+ [1{C:/Users/lasheb/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/
+lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ec.enc}{C:/Users/las
+heb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ts1.enc}])
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/background.tex
+[2])
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/review_design.t
+ex)
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/evolution.tex
+[3]
+
+pdfTeX warning: pdflatex.exe (file C:/Users/lasheb/Documents/Malin Journal/jour
+nal-latex/figures/published_annotation_interface.pdf): PDF inclusion: found PDF
+ version <1.7>, but at most version <1.5> allowed
+
+
+pdfTeX warning: pdflatex.exe (file C:/Users/lasheb/Documents/Malin Journal/jour
+nal-latex/figures/published_extraction_json.pdf): PDF inclusion: found PDF vers
+ion <1.7>, but at most version <1.5> allowed
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\figures/evolution.tikz))
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/literature.tex
+[4] [5 <C:/Users/lasheb/Documents/Malin Journal/journal-latex/figures/published
+_annotation_interface.pdf> <C:/Users/lasheb/Documents/Malin Journal/journal-lat
+ex/figures/published_extraction_json.pdf>] [6])
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/components.tex
+[7]
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\figures/hybrid_extractio
+n.tikz) (C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmtt.fd)
+[8{C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathsy.e
+nc}{C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathit.
+enc}{C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-rm.enc
+}] [9] [10])
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/workflow.tex
+[11]
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\figures/architecture.tik
+z)
+
+pdfTeX warning: pdflatex.exe (file C:/Users/lasheb/Documents/Malin Journal/jour
+nal-latex/figures/published_original_exercise.pdf): PDF inclusion: found PDF ve
+rsion <1.7>, but at most version <1.5> allowed
+
+
+pdfTeX warning: pdflatex.exe (file C:/Users/lasheb/Documents/Malin Journal/jour
+nal-latex/figures/published_adapted_exercise.pdf): PDF inclusion: found PDF ver
+sion <1.7>, but at most version <1.5> allowed
+[12] [13 <C:/Users/lasheb/Documents/Malin Journal/journal-latex/figures/publish
+ed_original_exercise.pdf> <C:/Users/lasheb/Documents/Malin Journal/journal-late
+x/figures/published_adapted_exercise.pdf>])
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/evaluation.tex
+Underfull \hbox (badness 1527) in paragraph at lines 18--18
+\T1/lmr/m/n/9 (+20) classes; strat-i-fied ex-er-cise
+
+Underfull \hbox (badness 1527) in paragraph at lines 18--18
+[]|\T1/lmr/m/n/9 (+20) 2026 hy-brid ex-trac-
+[14] [15] [16{C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/
+lm-mathex.enc}]
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\figures/evaluation.tikz)
+)
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/discussion.tex
+[17] [18])
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/conclusion.tex
+[19])
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/declarations.te
+x [20]) (C:\Users\lasheb\Documents\Malin Journal\journal-latex\build\main.bbl
+[21] [22]
+Underfull \hbox (badness 10000) in paragraph at lines 146--153
+\T1/lmr/m/n/10.95 (+20) URL [][]$https : / / openaccess . thecvf . com / conten
+t / CVPR2023 / papers / Cheng _ M6Doc _
+
+Underfull \hbox (badness 10000) in paragraph at lines 146--153
+\T1/lmr/m/n/10.95 (+20) A _ Large-[]Scale _ Multi-[]Format _ Multi-[]Type _ Mul
+ti-[]Layout _ Multi-[]Language _
+[23]) [24]
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\build\main.aux) )
+(see the transcript file for additional information)<C:/Users/lasheb/AppData/Lo
+cal/Programs/MiKTeX/fonts/type1/public/lm/lmbx10.pfb><C:/Users/lasheb/AppData/L
+ocal/Programs/MiKTeX/fonts/type1/public/lm/lmbx12.pfb><C:/Users/lasheb/AppData/
+Local/Programs/MiKTeX/fonts/type1/public/lm/lmex10.pfb><C:/Users/lasheb/AppData
+/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi10.pfb><C:/Users/lasheb/AppDat
+a/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi8.pfb><C:/Users/lasheb/AppDat
+a/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Users/lasheb/AppDat
+a/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr8.pfb><C:/Users/lasheb/AppData
+/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr9.pfb><C:/Users/lasheb/AppData/
+Local/Programs/MiKTeX/fonts/type1/public/lm/lmss10.pfb><C:/Users/lasheb/AppData
+/Local/Programs/MiKTeX/fonts/type1/public/lm/lmss8.pfb><C:/Users/lasheb/AppData
+/Local/Programs/MiKTeX/fonts/type1/public/lm/lmss9.pfb><C:/Users/lasheb/AppData
+/Local/Programs/MiKTeX/fonts/type1/public/lm/lmssbx10.pfb><C:/Users/lasheb/AppD
+ata/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy10.pfb><C:/Users/lasheb/App
+Data/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt10.pfb>
+Output written on "C:\Users\lasheb\Documents\Malin Journal\journal-latex\build\
+main.pdf" (24 pages, 1715623 bytes).
+Transcript written on "C:\Users\lasheb\Documents\Malin Journal\journal-latex\bu
+ild\main.log".
+pdflatex: major issue: So far, you have not checked for MiKTeX updates.
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(C:/Users/lasheb/Documents/Malin Journal/journal-latex/main.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/base\size11.clo))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\lmodern.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg)
+)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.st
+y
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty)
+
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype-pd
+ftex.def)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.cf
+g))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.
+cfg)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.de
+f)))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty)
+ (C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/tools\tabularx.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/tools\longtable.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+For additional information on amsmath, use the `?' option.
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty)
+)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/frontendlayer\tikz
+.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgf.sty
+
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfrcs.s
+ty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfuti
+l-common.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfuti
+l-latex.def)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfrcs
+.code.tex
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf\pgf.revision.tex
+)))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgfcore
+.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/systemlayer\pgfsys
+.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfs
+ys.code.tex
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkey
+s.code.tex
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkey
+slibraryfiltered.code.tex))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgf.
+cfg)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfs
+ys-pdftex.def
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfs
+ys-common-pdf.def)))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfs
+yssoftpath.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfs
+ysprotocol.code.tex))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
+)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx
+))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+re.code.tex
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.cod
+e.tex
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathutil
+.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathpars
+er.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunc
+tions.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunc
+tions.basic.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunc
+tions.trigonometric.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunc
+tions.random.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunc
+tions.comparison.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunc
+tions.base.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunc
+tions.round.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunc
+tions.misc.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunc
+tions.integerarithmetics.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathcalc
+.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfloa
+t.code.tex))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfint.code
+.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+repoints.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+repathconstruct.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+repathusage.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+rescopes.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+regraphicstate.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+retransformations.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+requick.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+reobjects.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+repathprocessing.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+rearrows.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+reshade.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+reimage.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+reexternal.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+relayers.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+retransparency.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+repatterns.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfco
+rerdf.code.tex)))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodul
+eshapes.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodul
+eplot.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfc
+omp-version-0-65.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfc
+omp-version-1-18.sty))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgffor.s
+ty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfkeys.
+sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkey
+s.code.tex))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/pgf/math\pgfmath.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.cod
+e.tex))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgffor
+.code.tex))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/ti
+kz\tikz.code.tex
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflib
+raryplothandlers.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodul
+ematrix.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/ti
+kz/libraries\tikzlibrarytopaths.code.tex)))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflib
+raryarrows.meta.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/ti
+kz/libraries\tikzlibrarypositioning.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/ti
+kz/libraries\tikzlibrarycalc.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/ti
+kz/libraries\tikzlibraryfit.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/ti
+kz/libraries\tikzlibrarybackgrounds.code.tex)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/natbib\natbib.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/fancyhdr\fancyhdr.sty)
+ (C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.sty
+) (C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/caption\ltcaption.sty)
+)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.st
+y)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefin
+ekeys.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.
+sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty)
+
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmd
+s.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.
+sty)))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty)
+
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\getti
+tlestring.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.st
+y)))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.
+sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcal
+c.sty)))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfi
+lecheck.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\unique
+counter.sty)))
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmr.fd)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pd
+ftex.def) (C:\Users\lasheb\Documents\Malin Journal\journal-latex\build\main.aux
+)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.m
+kii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-
+base.sty
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.
+cfg)) (C:\Users\lasheb\Documents\Malin Journal\journal-latex\build\main.out)
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\build\main.out)
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/frontmatter.tex
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\ot1lmr.fd)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\omllmm.fd)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\omslmsy.fd)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\omxlmex.fd)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msa.cfg)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msb.cfg)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\ts1lmr.fd)
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\figures/graphical_abstra
+ct.tikz (C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmss.fd))
+ [1{C:/Users/lasheb/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/
+lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ec.enc}{C:/Users/las
+heb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ts1.enc}])
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/background.tex
+[2])
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/review_design.t
+ex)
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/evolution.tex
+[3]
+
+pdfTeX warning: pdflatex.exe (file C:/Users/lasheb/Documents/Malin Journal/jour
+nal-latex/figures/published_annotation_interface.pdf): PDF inclusion: found PDF
+ version <1.7>, but at most version <1.5> allowed
+
+
+pdfTeX warning: pdflatex.exe (file C:/Users/lasheb/Documents/Malin Journal/jour
+nal-latex/figures/published_extraction_json.pdf): PDF inclusion: found PDF vers
+ion <1.7>, but at most version <1.5> allowed
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\figures/evolution.tikz))
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/literature.tex
+[4] [5 <C:/Users/lasheb/Documents/Malin Journal/journal-latex/figures/published
+_annotation_interface.pdf> <C:/Users/lasheb/Documents/Malin Journal/journal-lat
+ex/figures/published_extraction_json.pdf>] [6])
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/components.tex
+[7]
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\figures/hybrid_extractio
+n.tikz) (C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmtt.fd)
+[8{C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathsy.e
+nc}{C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathit.
+enc}{C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-rm.enc
+}] [9] [10])
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/workflow.tex
+[11]
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\figures/architecture.tik
+z)
+
+pdfTeX warning: pdflatex.exe (file C:/Users/lasheb/Documents/Malin Journal/jour
+nal-latex/figures/published_original_exercise.pdf): PDF inclusion: found PDF ve
+rsion <1.7>, but at most version <1.5> allowed
+
+
+pdfTeX warning: pdflatex.exe (file C:/Users/lasheb/Documents/Malin Journal/jour
+nal-latex/figures/published_adapted_exercise.pdf): PDF inclusion: found PDF ver
+sion <1.7>, but at most version <1.5> allowed
+[12] [13 <C:/Users/lasheb/Documents/Malin Journal/journal-latex/figures/publish
+ed_original_exercise.pdf> <C:/Users/lasheb/Documents/Malin Journal/journal-late
+x/figures/published_adapted_exercise.pdf>])
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/evaluation.tex
+Underfull \hbox (badness 1527) in paragraph at lines 18--18
+\T1/lmr/m/n/9 (+20) classes; strat-i-fied ex-er-cise
+
+Underfull \hbox (badness 1527) in paragraph at lines 18--18
+[]|\T1/lmr/m/n/9 (+20) 2026 hy-brid ex-trac-
+[14] [15] [16{C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/
+lm-mathex.enc}]
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\figures/evaluation.tikz)
+)
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/discussion.tex
+[17] [18])
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/conclusion.tex
+[19])
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/declarations.te
+x [20]) (C:\Users\lasheb\Documents\Malin Journal\journal-latex\build\main.bbl
+[21] [22]
+Underfull \hbox (badness 10000) in paragraph at lines 146--153
+\T1/lmr/m/n/10.95 (+20) URL [][]$https : / / openaccess . thecvf . com / conten
+t / CVPR2023 / papers / Cheng _ M6Doc _
+
+Underfull \hbox (badness 10000) in paragraph at lines 146--153
+\T1/lmr/m/n/10.95 (+20) A _ Large-[]Scale _ Multi-[]Format _ Multi-[]Type _ Mul
+ti-[]Layout _ Multi-[]Language _
+[23]) [24]
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\build\main.aux) )
+(see the transcript file for additional information)<C:/Users/lasheb/AppData/Lo
+cal/Programs/MiKTeX/fonts/type1/public/lm/lmbx10.pfb><C:/Users/lasheb/AppData/L
+ocal/Programs/MiKTeX/fonts/type1/public/lm/lmbx12.pfb><C:/Users/lasheb/AppData/
+Local/Programs/MiKTeX/fonts/type1/public/lm/lmex10.pfb><C:/Users/lasheb/AppData
+/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi10.pfb><C:/Users/lasheb/AppDat
+a/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi8.pfb><C:/Users/lasheb/AppDat
+a/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Users/lasheb/AppDat
+a/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr8.pfb><C:/Users/lasheb/AppData
+/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr9.pfb><C:/Users/lasheb/AppData/
+Local/Programs/MiKTeX/fonts/type1/public/lm/lmss10.pfb><C:/Users/lasheb/AppData
+/Local/Programs/MiKTeX/fonts/type1/public/lm/lmss8.pfb><C:/Users/lasheb/AppData
+/Local/Programs/MiKTeX/fonts/type1/public/lm/lmss9.pfb><C:/Users/lasheb/AppData
+/Local/Programs/MiKTeX/fonts/type1/public/lm/lmssbx10.pfb><C:/Users/lasheb/AppD
+ata/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy10.pfb><C:/Users/lasheb/App
+Data/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt10.pfb>
+pdflatex: major issue: So far, you have not checked for MiKTeX updates.
+Output written on "C:\Users\lasheb\Documents\Malin Journal\journal-latex\build\
+main.pdf" (24 pages, 1715623 bytes).
+Transcript written on "C:\Users\lasheb\Documents\Malin Journal\journal-latex\bu
+ild\main.log".

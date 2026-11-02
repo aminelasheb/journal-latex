@@ -1,0 +1,46 @@
+\subsection{The connected workflow and the final MALIN platform}
+\label{sec:workflow}
+\subsubsection{Stage transitions supported by the evidence}
+Figure~\ref{fig:architecture} describes the operational chain: recover a structured exercise, assign an adaptation category, generate an adapted representation and render it for use and review. The thesis documents this integration, including correction opportunities at extraction, classification and adaptation \cite[Sec.~7.2; PDF pp.~165--167]{lincker2025thesis}. The latest extraction paper evaluates a detailed hybrid implementation inside the first stage \cite{lasheb2026hybrid}. The two accounts support the same functional decomposition without establishing identical software versions.
+
+Read-only inspection of the working platform adds a more concrete boundary \cite{malinplatform}. Its extraction form accepts a PDF and exposes independent follow-up switches for classification and adaptation. The classification form accepts structured textual inputs and can request subsequent adaptation. The adaptation form exposes model selection, response-schema constraints and permitted interaction components. The examples page displays JSON and rendered interactive resources. These are directly observed interface connections. No new batch was run, so backend completion, automatic field mappings and final quality were not independently tested here.
+
+\begin{figure}[htbp]\centering\input{figures/architecture.tikz}
+\caption{Original overview of the MALIN chain documented in the thesis and corroborated by the platform's visible forms \cite{lincker2025thesis,malinplatform}. The hybrid extractor is detailed in Fig.~\ref{fig:hybridarchitecture}. Solid arrows denote documented functional transitions; they do not certify version equivalence or full-chain performance. Human review is available across stages. Illustration-role and alt-text methods are complementary research, with no verified automatic connection shown.}
+\label{fig:architecture}\end{figure}
+
+\subsubsection{From a response instruction to a usable control}
+
+The adaptation must preserve the distinction between the operation being learned and the motor action used to express a response. Figure~\ref{fig:workedexample} reproduces the real original/adapted pair published by Lincker et al. \cite{lincker2023model}. A fill-in-the-blank exercise asks the learner to choose between the French forms ``on'' and ``ont''. The adapted version exposes a choice control at the response position, avoiding the need to copy and complete the entire sentence by hand. The contrast makes the role of an adaptation category concrete: it determines an interaction pattern, while the grammatical decision remains with the learner.
+
+\begin{figure}[htbp]
+\centering
+\begin{minipage}[t]{.57\linewidth}
+\centering\small\textbf{(a) Published original exercise}\par\medskip
+\includegraphics[width=\linewidth]{figures/published_original_exercise.pdf}
+\end{minipage}\hfill
+\begin{minipage}[t]{.40\linewidth}
+\centering\small\textbf{(b) Published adapted interaction}\par\medskip
+\includegraphics[width=\linewidth]{figures/published_adapted_exercise.pdf}
+\end{minipage}
+\caption{Real exercise/adaptation pair reproduced from Lincker et al. \cite[Fig.~1, p.~38; supplied PDF p.~3]{lincker2023model}, \textcopyright~2023 the authors, under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. The source instruction is ``Complete the sentences using on or ont''. Panels were cropped from the source page and given English panel labels; their contents were not changed. The original/adapted example illustrates the target interaction and is not presented as a newly generated output, a complete-pipeline test or a learner-effect result. Underlying educational content retains its original rights.}
+\label{fig:workedexample}
+\end{figure}
+
+The extraction stage must preserve the response items and available forms; classification must route the exercise to a compatible completion pattern; adaptation must place the controls at the intended response positions. The published screenshot illustrates the output demand that motivates this dependency. It does not show an automatic trace through every current module, so the need for a versioned full-chain example remains.
+
+The learner-facing output is therefore more than an HTML transcription. Instructions may be reformulated to describe the new action; source items and the target reasoning must remain controlled. Selectable units must not already mark the answer. Word boundaries, distractors and necessary examples must survive the transformation. Accessible operation also depends on focus order, keyboard behavior, target sizes, contrast and compatibility with assistive input. A visible browser rendering alone does not establish those properties.
+
+\subsubsection{Representation boundaries and traceability}
+Three published representations must remain distinguishable: the activity/page XML model, extraction JSON and adapted interactive JSON \cite{lincker2023model,lasheb2026hybrid,lincker2025thesis}. Their purposes are related, but a lossless universal schema conversion is not documented. Likewise, the classifier's assembled input is a particular textual view of the structured exercise, not the entire activity model. The working interface confirms several field names and stage options, while a frozen cross-version mapping remains necessary.
+
+A minimal reproducibility record should link the source document/page, extracted fields and regions, image assets, classification vocabulary and decision, adaptation schema, model configuration and expert edits. These are proposed reporting requirements, not a newly implemented MALIN data model. Retaining source and adapted versions separately would make an authorized instruction change distinguishable from an extraction error. Stable exercise identifiers would permit the same item to be followed across stages and scored before and after correction.
+
+Three checks have different scopes. Referenced image files must exist; recovered text and images must belong to the correct source exercise; and the adapted activity must preserve the intended learning demand. The first can be automated mechanically. The second requires content and spatial verification. The third requires pedagogical criteria and, ultimately, evidence from use. Collapsing them into a single schema-validity score would hide the central transformation risk.
+
+\subsubsection{Failures and intervention points}
+Errors propagate through the chain. A missing word-bank item can lead to incomplete choices even after correct classification. A neighboring image can produce a plausible but wrong adapted statement. A correct extraction can still be routed to an incompatible response type, and a correct category can still yield an answer-bearing instruction. Review should consequently preserve the initial outputs and record where corrections occurred. Reporting only final corrected exercises would conceal both automatic failure and expert effort.
+
+The platform and thesis support the existence of human intervention, but not a measured reduction in production work. A standardized edit history, an abstention rule and rejection criteria remain proposed improvements unless confirmed in a versioned implementation. Reproduction additionally requires prompts, decoding settings, API model identifiers and dates, checkpoints, split manifests and scoring code. The repositories linked in the thesis corroborate development, while their existence and the current website do not alone establish a complete reproducible release.
+
+\todo{Integration not yet verified: pin the deployed release, establish extraction-to-classification field assembly and category-to-prompt mappings, and document correspondence with the evaluated 2026 extractor.}

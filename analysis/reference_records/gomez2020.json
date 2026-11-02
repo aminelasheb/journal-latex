@@ -1,0 +1,939 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        30
+      ]
+    ],
+    "date-time": "2026-09-30T20:11:14Z",
+    "timestamp": 1790799074278,
+    "version": "4.1.0"
+  },
+  "reference-count": 64,
+  "publisher": "Elsevier BV",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2020,
+            9,
+            1
+          ]
+        ],
+        "date-time": "2020-09-01T00:00:00Z",
+        "timestamp": 1598918400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2020,
+            9,
+            1
+          ]
+        ],
+        "date-time": "2020-09-01T00:00:00Z",
+        "timestamp": 1598918400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2021,
+            6,
+            23
+          ]
+        ],
+        "date-time": "2021-06-23T00:00:00Z",
+        "timestamp": 1624406400000
+      },
+      "content-version": "am",
+      "delay-in-days": 295,
+      "URL": "http://www.elsevier.com/open-access/userlicense/1.0/"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/501100002915",
+      "name": "Fondation pour la Recherche Médicale",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/501100002915",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [
+    "Research in Developmental Disabilities"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2020,
+        9
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.ridd.2020.103717",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2020,
+        6,
+        23
+      ]
+    ],
+    "date-time": "2020-06-23T02:16:15Z",
+    "timestamp": 1592878575000
+  },
+  "page": "103717",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 14,
+  "special_numbering": "C",
+  "title": [
+    "Subitizing and counting impairments in children with developmental coordination disorder"
+  ],
+  "prefix": "10.1016",
+  "volume": "104",
+  "author": [
+    {
+      "given": "Alice",
+      "family": "Gomez",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Caroline",
+      "family": "Huron",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "key": "10.1016/j.ridd.2020.103717_bib0005",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1002/acp.1284",
+      "article-title": "A comparison of working memory skills and learning in children with developmental coordination disorder and moderate learning difficulties",
+      "author": "Alloway",
+      "year": "2007",
+      "journal-title": "Applied Cognitive Psychology"
+    },
+    {
+      "key": "10.1016/j.ridd.2020.103717_bib0010",
+      "article-title": "Diagnostic and statistical manual of mental disorders",
+      "author": "American Psychiatric Association",
+      "year": "2013",
+      "journal-title": "In American Journal of Psychiatry"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.ridd.2020.103717_bib0015",
+      "doi-asserted-by": "crossref",
+      "first-page": "89",
+      "DOI": "10.1002/dev.20069",
+      "article-title": "What impairs subitizing in cerebral palsied children?",
+      "volume": "47",
+      "author": "Arp",
+      "year": "2005",
+      "journal-title": "Developmental Psychobiology"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.ridd.2020.103717_bib0020",
+      "doi-asserted-by": "crossref",
+      "first-page": "405",
+      "DOI": "10.1080/13803390590935426",
+      "article-title": "Global perception of small numerosities (subitizing) in cerebral-palsied children",
+      "volume": "28",
+      "author": "Arp",
+      "year": "2006",
+      "journal-title": "Journal of Clinical and Experimental Neuropsychology"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.ridd.2020.103717_bib0025",
+      "doi-asserted-by": "crossref",
+      "first-page": "375",
+      "DOI": "10.1016/j.jecp.2012.09.015",
+      "article-title": "The approximate number system and its relation to early math achievement: Evidence from the preschool years",
+      "volume": "114",
+      "author": "Bonny",
+      "year": "2013",
+      "journal-title": "Journal of Experimental Child Psychology"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.ridd.2020.103717_bib0030",
+      "doi-asserted-by": "crossref",
+      "first-page": "288",
+      "DOI": "10.1016/j.neuropsychologia.2003.08.007",
+      "article-title": "A cognitive characterization of dyscalculia in Turner syndrome",
+      "volume": "42",
+      "author": "Bruandet",
+      "year": "2004",
+      "journal-title": "Neuropsychologia"
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.ridd.2020.103717_bib0035",
+      "doi-asserted-by": "crossref",
+      "first-page": "679",
+      "DOI": "10.1111/j.1467-7687.2010.01012.x",
+      "article-title": "Using confirmatory factor analysis to understand executive control in preschool children: Sources of variation in emergent mathematic achievement",
+      "volume": "14",
+      "author": "Bull",
+      "year": "2011",
+      "journal-title": "Developmental Science"
+    },
+    {
+      "key": "10.1016/j.ridd.2020.103717_bib0040",
+      "series-title": "Mathematics and the Brain. Opening Address to the Mathematical",
+      "author": "Butterworth",
+      "year": "2002"
+    },
+    {
+      "key": "10.1016/j.ridd.2020.103717_bib0045",
+      "first-page": "86",
+      "article-title": "Le dénombrement chez des enfants dysphasiques et des enfants dyspraxiques",
+      "volume": "48",
+      "author": "Camos",
+      "year": "1998",
+      "journal-title": "ANAE-Approche Neuropsychologique Des Apprentissages de l’Enfant"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.ridd.2020.103717_bib0050",
+      "doi-asserted-by": "crossref",
+      "first-page": "240",
+      "DOI": "10.1006/jecp.2000.2570",
+      "article-title": "Does the coordination of verbal and motor information explain the development of counting in children?",
+      "volume": "78",
+      "author": "Camos",
+      "year": "2001",
+      "journal-title": "Journal of Experimental Child Psychology"
+    },
+    {
+      "key": "10.1016/j.ridd.2020.103717_bib0055",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1111/desc.12957",
+      "article-title": "Predictors of mathematics in primary school: Magnitude comparison, verbal and spatial working memory measures",
+      "author": "Caviola",
+      "year": "2020",
+      "journal-title": "Developmental Science"
+    },
+    {
+      "key": "10.1016/j.ridd.2020.103717_bib0060",
+      "doi-asserted-by": "crossref",
+      "first-page": "163",
+      "DOI": "10.1016/j.actpsy.2014.01.016",
+      "article-title": "Association between individual differences in non-symbolic number acuity and math performance: A meta-analysis",
+      "volume": "148",
+      "author": "Chen",
+      "year": "2014",
+      "journal-title": "Acta Psychologica"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.ridd.2020.103717_bib0065",
+      "doi-asserted-by": "crossref",
+      "first-page": "687",
+      "DOI": "10.1016/j.ridd.2012.09.012",
+      "article-title": "Everyday memory in children with developmental coordination disorder",
+      "volume": "34",
+      "author": "Chen",
+      "year": "2013",
+      "journal-title": "Research in Developmental Disabilities"
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.ridd.2020.103717_bib0070",
+      "doi-asserted-by": "crossref",
+      "first-page": "164",
+      "DOI": "10.1111/dmcn.12284",
+      "article-title": "Ophthalmic abnormalities in children with developmental coordination disorder",
+      "volume": "56",
+      "author": "Creavin",
+      "year": "2014",
+      "journal-title": "Developmental Medicine and Child Neurology"
+    },
+    {
+      "issue": "November",
+      "key": "10.1016/j.ridd.2020.103717_bib0075",
+      "first-page": "469",
+      "article-title": "Subitizing and visual short-term memory in human and non-human species: a common shared system?",
+      "volume": "3",
+      "author": "Cutini",
+      "year": "2012",
+      "journal-title": "Frontiers in Psychology"
+    },
+    {
+      "key": "10.1016/j.ridd.2020.103717_bib0080",
+      "unstructured": "Dehaene, S. (2011). The Number Sense: How the Mind Creates Mathematics, Revised and Updated Edition. In The number sense How the mind creates mathematics rev and updated ed."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.ridd.2020.103717_bib0085",
+      "doi-asserted-by": "crossref",
+      "first-page": "53",
+      "DOI": "10.1016/j.jecp.2014.01.013",
+      "article-title": "Relations of different types of numerical magnitude representations to each other and to mathematics achievement",
+      "volume": "123",
+      "author": "Fazio",
+      "year": "2014",
+      "journal-title": "Journal of Experimental Child Psychology"
+    },
+    {
+      "key": "10.1016/j.ridd.2020.103717_bib0090",
+      "series-title": "The child’s concept of number",
+      "author": "Gelman",
+      "year": "1978"
+    },
+    {
+      "key": "10.1016/j.ridd.2020.103717_bib0095",
+      "doi-asserted-by": "crossref",
+      "first-page": "167",
+      "DOI": "10.1016/j.ridd.2015.06.011",
+      "article-title": "Mathematical difficulties in developmental coordination disorder: Symbolic and nonsymbolic number processing",
+      "volume": "43–44",
+      "author": "Gomez",
+      "year": "2015",
+      "journal-title": "Research in Developmental Disabilities"
+    },
+    {
+      "key": "10.1016/j.ridd.2020.103717_bib0100",
+      "doi-asserted-by": "crossref",
+      "first-page": "315",
+      "DOI": "10.1016/j.humov.2016.08.008",
+      "article-title": "Numerical abilities of school-age children with Developmental Coordination Disorder (DCD): A behavioral and eye-tracking study",
+      "volume": "55",
+      "author": "Gomez",
+      "year": "2017",
+      "journal-title": "Human Movement Science"
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.ridd.2020.103717_bib0105",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1371/journal.pone.0094428",
+      "article-title": "Preschoolers’ dot enumeration abilities are markers of their arithmetic competence",
+      "volume": "9",
+      "author": "Gray",
+      "year": "2014",
+      "journal-title": "PloS One"
+    },
+    {
+      "key": "10.1016/j.ridd.2020.103717_bib0110",
+      "doi-asserted-by": "crossref",
+      "first-page": "125",
+      "DOI": "10.1016/j.jecp.2016.12.005",
+      "article-title": "Fluid reasoning predicts future mathematical performance among children and adolescents",
+      "volume": "157",
+      "author": "Green",
+      "year": "2017",
+      "journal-title": "Journal of Experimental Child Psychology"
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.ridd.2020.103717_bib0115",
+      "doi-asserted-by": "crossref",
+      "first-page": "1457",
+      "DOI": "10.1037/a0012682",
+      "article-title": "Developmental change in the acuity of the “Number Sense”: The Approximate Number System in 3-, 4-, 5-, and 6-year-olds and adults",
+      "volume": "44",
+      "author": "Halberda",
+      "year": "2008",
+      "journal-title": "Developmental Psychology"
+    },
+    {
+      "issue": "7213",
+      "key": "10.1016/j.ridd.2020.103717_bib0120",
+      "doi-asserted-by": "crossref",
+      "first-page": "665",
+      "DOI": "10.1038/nature07246",
+      "article-title": "Individual differences in non-verbal number acuity correlate with maths achievement",
+      "volume": "455",
+      "author": "Halberda",
+      "year": "2008",
+      "journal-title": "Nature"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.ridd.2020.103717_bib0125",
+      "doi-asserted-by": "crossref",
+      "first-page": "111",
+      "DOI": "10.1111/j.1365-2214.2010.01131.x",
+      "article-title": "Online motor control in children with developmental coordination disorder: Chronometric analysis of double-step reaching performance",
+      "volume": "37",
+      "author": "Hyde",
+      "year": "2011",
+      "journal-title": "Child: Care, Health and Development"
+    },
+    {
+      "issue": "6",
+      "key": "10.1016/j.ridd.2020.103717_bib0130",
+      "doi-asserted-by": "crossref",
+      "first-page": "1222",
+      "DOI": "10.3758/s13423-011-0154-1",
+      "article-title": "Non-verbal number acuity correlates with symbolic mathematics achievement: But only in children",
+      "volume": "18",
+      "author": "Inglis",
+      "year": "2011",
+      "journal-title": "Psychonomic Bulletin & Review"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.ridd.2020.103717_bib0135",
+      "doi-asserted-by": "crossref",
+      "first-page": "1221",
+      "DOI": "10.1016/j.cognition.2007.06.004",
+      "article-title": "Calibrating the mental number line",
+      "volume": "106",
+      "author": "Izard",
+      "year": "2008",
+      "journal-title": "Cognition"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.ridd.2020.103717_bib0140",
+      "doi-asserted-by": "crossref",
+      "first-page": "36",
+      "DOI": "10.1111/j.1540-5826.2007.00229.x",
+      "article-title": "Predicting first‐grade math achievement from developmental number sense trajectories",
+      "volume": "22",
+      "author": "Jordan",
+      "year": "2007",
+      "journal-title": "Learning Disabilities Research and Practice"
+    },
+    {
+      "key": "10.1016/j.ridd.2020.103717_bib0145",
+      "unstructured": "Korkman M. Kirk U. Kemp S.L. (2003) Bilan neuropsychologique de l’enfant (NEPSY). Paris, France: Les Editions du centre de psychologie appliquée."
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.ridd.2020.103717_bib0150",
+      "first-page": "1",
+      "article-title": "Development of numerical processing in children with typical and dyscalculic arithmetic skills—A longitudinal study",
+      "volume": "459",
+      "author": "Landerl",
+      "year": "2013",
+      "journal-title": "Frontiers in Psychology"
+    },
+    {
+      "issue": "12",
+      "key": "10.1016/j.ridd.2020.103717_bib0155",
+      "doi-asserted-by": "crossref",
+      "first-page": "1817",
+      "DOI": "10.1016/S0042-6989(97)00399-4",
+      "article-title": "Eye movements, prematurity and developmental co-ordination disorder",
+      "volume": "38",
+      "author": "Langaas",
+      "year": "1998",
+      "journal-title": "Vision Research"
+    },
+    {
+      "issue": "6",
+      "key": "10.1016/j.ridd.2020.103717_bib0160",
+      "doi-asserted-by": "crossref",
+      "first-page": "1292",
+      "DOI": "10.1111/j.1467-7687.2011.01080.x",
+      "article-title": "Preschool acuity of the approximate number system correlates with school math ability",
+      "volume": "14",
+      "author": "Libertus",
+      "year": "2011",
+      "journal-title": "Developmental Science"
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.ridd.2020.103717_bib0165",
+      "doi-asserted-by": "crossref",
+      "first-page": "e693",
+      "DOI": "10.1542/peds.2008-1770",
+      "article-title": "Prevalence of developmental coordination disorder using the DSM-IV at 7 years of age: A UK population-based study",
+      "volume": "123",
+      "author": "Lingam",
+      "year": "2009",
+      "journal-title": "Pediatrics"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.ridd.2020.103717_bib0170",
+      "doi-asserted-by": "crossref",
+      "first-page": "440",
+      "DOI": "10.1037/dev0000445",
+      "article-title": "Symbolic number skills predict growth in nonsymbolic number skills in kindergarteners",
+      "volume": "54",
+      "author": "Lyons",
+      "year": "2018",
+      "journal-title": "Developmental Psychology"
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.ridd.2020.103717_bib0175",
+      "doi-asserted-by": "crossref",
+      "first-page": "371",
+      "DOI": "10.1016/j.cogdev.2009.09.007",
+      "article-title": "Basic number processing deficits in developmental dyscalculia: Evidence from eye tracking",
+      "volume": "24",
+      "author": "Moeller",
+      "year": "2009",
+      "journal-title": "Cognitive Development"
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.ridd.2020.103717_bib0180",
+      "doi-asserted-by": "crossref",
+      "first-page": "490",
+      "DOI": "10.1016/j.jecp.2009.02.003",
+      "article-title": "Children’s mapping between symbolic and nonsymbolic representations of number",
+      "volume": "103",
+      "author": "Mundy",
+      "year": "2009",
+      "journal-title": "Journal of Experimental Child Psychology"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.ridd.2020.103717_bib0185",
+      "doi-asserted-by": "crossref",
+      "first-page": "229",
+      "DOI": "10.1080/87565640801982320",
+      "article-title": "Cognitive abilities as precursors of the early acquisition of mathematical skills during first through second grades",
+      "volume": "33",
+      "author": "Passolunghi",
+      "year": "2008",
+      "journal-title": "Developmental Neuropsychology"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.ridd.2020.103717_bib0190",
+      "doi-asserted-by": "crossref",
+      "first-page": "147",
+      "DOI": "10.1016/j.cognition.2011.05.007",
+      "article-title": "Subitizing reflects visuo-spatial object individuation capacity",
+      "volume": "121",
+      "author": "Piazza",
+      "year": "2011",
+      "journal-title": "Cognition"
+    },
+    {
+      "issue": "6",
+      "key": "10.1016/j.ridd.2020.103717_bib0195",
+      "doi-asserted-by": "crossref",
+      "first-page": "1037",
+      "DOI": "10.1177/0956797612464057",
+      "article-title": "Education enhances the acuity of the nonverbal approximate number system",
+      "volume": "24",
+      "author": "Piazza",
+      "year": "2013",
+      "journal-title": "Psychological Science"
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.ridd.2020.103717_bib0200",
+      "doi-asserted-by": "crossref",
+      "first-page": "1128",
+      "DOI": "10.1016/j.ridd.2012.02.007",
+      "article-title": "Mathematical problems in children with developmental coordination disorder",
+      "volume": "33",
+      "author": "Pieters",
+      "year": "2012",
+      "journal-title": "Research in Developmental Disabilities"
+    },
+    {
+      "issue": "9",
+      "key": "10.1016/j.ridd.2020.103717_bib0205",
+      "doi-asserted-by": "crossref",
+      "first-page": "2927",
+      "DOI": "10.1016/j.ridd.2013.06.005",
+      "article-title": "Handwriting speed in children with Developmental Coordination Disorder: Are they really slower?",
+      "volume": "34",
+      "author": "Prunty",
+      "year": "2013",
+      "journal-title": "Research in Developmental Disabilities"
+    },
+    {
+      "issue": "11",
+      "key": "10.1016/j.ridd.2020.103717_bib0210",
+      "doi-asserted-by": "crossref",
+      "first-page": "2894",
+      "DOI": "10.1016/j.ridd.2014.07.033",
+      "article-title": "Research in Developmental Disabilities An examination of writing pauses in the handwriting of children with Developmental Coordination Disorder",
+      "volume": "35",
+      "author": "Prunty",
+      "year": "2014",
+      "journal-title": "Research in Developmental Disabilities"
+    },
+    {
+      "issue": "11",
+      "key": "10.1016/j.ridd.2020.103717_bib0215",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1371/journal.pone.0079711",
+      "article-title": "Numerical capacities as domain-specific predictors beyond early mathematics learning: A longitudinal study",
+      "volume": "8",
+      "author": "Reigosa-Crespo",
+      "year": "2013",
+      "journal-title": "PloS One"
+    },
+    {
+      "issue": "6",
+      "key": "10.1016/j.ridd.2020.103717_bib0220",
+      "doi-asserted-by": "crossref",
+      "first-page": "607",
+      "DOI": "10.1111/j.1467-9280.2008.02130.x",
+      "article-title": "Does subitizing reflect numerical estimation?",
+      "volume": "19",
+      "author": "Revkin",
+      "year": "2008",
+      "journal-title": "Psychological Science"
+    },
+    {
+      "key": "10.1016/j.ridd.2020.103717_bib0225",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1111/dmcn.12384",
+      "article-title": "Vertical and horizontal smooth pursuit eye movements in children with developmental coordination disorder",
+      "author": "Robert",
+      "year": "2014",
+      "journal-title": "Developmental Medicine and Child Neurology"
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.ridd.2020.103717_bib0230",
+      "doi-asserted-by": "crossref",
+      "first-page": "200",
+      "DOI": "10.1016/j.humov.2008.02.011",
+      "article-title": "Handwriting process and product characteristics of children diagnosed with developmental coordination disorder",
+      "volume": "27",
+      "author": "Rosenblum",
+      "year": "2008",
+      "journal-title": "Human Movement Science"
+    },
+    {
+      "issue": "Pt. 2",
+      "key": "10.1016/j.ridd.2020.103717_bib0235",
+      "doi-asserted-by": "crossref",
+      "first-page": "344",
+      "DOI": "10.1111/j.2044-835X.2011.02048.x",
+      "article-title": "Association between basic numerical abilities and mathematics achievement",
+      "volume": "30",
+      "author": "Sasanguie",
+      "year": "2012",
+      "journal-title": "The British Journal of Developmental Psychology"
+    },
+    {
+      "issue": "March",
+      "key": "10.1016/j.ridd.2020.103717_bib0240",
+      "doi-asserted-by": "crossref",
+      "first-page": "27",
+      "DOI": "10.1145/968363.968368",
+      "article-title": "Robust clustering of eye movement recordings for quantification of visual interest",
+      "author": "Santella",
+      "year": "2004",
+      "journal-title": "2004 Symposium on Eye Tracking Research & Applications"
+    },
+    {
+      "key": "10.1016/j.ridd.2020.103717_bib0245",
+      "article-title": "Subitizing and counting in typical and atypical development",
+      "volume": "2",
+      "author": "Schleifer",
+      "year": "2010",
+      "journal-title": "Developmental Science"
+    },
+    {
+      "issue": "11",
+      "key": "10.1016/j.ridd.2020.103717_bib0250",
+      "doi-asserted-by": "crossref",
+      "first-page": "3798",
+      "DOI": "10.1016/j.ridd.2013.07.038",
+      "article-title": "Enumeration skills in Down syndrome",
+      "volume": "34",
+      "author": "Sella",
+      "year": "2013",
+      "journal-title": "Research in Developmental Disabilities"
+    },
+    {
+      "issue": "6",
+      "key": "10.1016/j.ridd.2020.103717_bib0255",
+      "doi-asserted-by": "crossref",
+      "first-page": "915",
+      "DOI": "10.3758/BF03205493",
+      "article-title": "Subitizing and counting depend on different attentional mechanisms: Evidence from visual enumeration in afterimages",
+      "volume": "58",
+      "author": "Simon",
+      "year": "1996",
+      "journal-title": "Perception & Psychophysics"
+    },
+    {
+      "key": "10.1016/j.ridd.2020.103717_bib0260",
+      "unstructured": "Soppelsa R. Albaret J. (2004). M-ABC, Batterie d’évaluation du mouvement de l’enfant, Henderson Sudgen, 1992, Adaptation française. Paris, France: Les Editions du centre de psychologie appliquée."
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.ridd.2020.103717_bib0265",
+      "doi-asserted-by": "crossref",
+      "first-page": "250",
+      "DOI": "10.1177/0022219409345011",
+      "article-title": "Detecting children with arithmetic disabilities from kindergarten: Evidence from a 3-year longitudinal study on the role of preparatory arithmetic abilities",
+      "volume": "43",
+      "author": "Stock",
+      "year": "2009",
+      "journal-title": "Journal of Learning Disabilities"
+    },
+    {
+      "key": "10.1016/j.ridd.2020.103717_bib0270",
+      "series-title": "Movement Assessment Battery for Children (Movement ABC)",
+      "author": "Sudgen",
+      "year": "1992"
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.ridd.2020.103717_bib0275",
+      "doi-asserted-by": "crossref",
+      "first-page": "331",
+      "DOI": "10.1037/0096-1523.19.2.331",
+      "article-title": "What enumeration studies can show us about spatial attention: Evidence for limited capacity preattentive processing",
+      "volume": "19",
+      "author": "Trick",
+      "year": "1993",
+      "journal-title": "Journal of Experimental Psychology Human Perception and Performance"
+    },
+    {
+      "issue": "12",
+      "key": "10.1016/j.ridd.2020.103717_bib0280",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1111/j.1469-8749.2012.04408.x",
+      "article-title": "The neurophysiological performance of visuospatial working memory in children with developmental coordination disorder",
+      "volume": "54",
+      "author": "Tsai",
+      "year": "2012",
+      "journal-title": "Developmental Medicine and Child Neurology"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.ridd.2020.103717_bib0285",
+      "doi-asserted-by": "crossref",
+      "first-page": "125",
+      "DOI": "10.1016/j.jadohealth.2005.07.011",
+      "article-title": "A comparison of developmental coordination disorder prevalence rates in Canadian and Greek children",
+      "volume": "39",
+      "author": "Tsiotra",
+      "year": "2006",
+      "journal-title": "Journal of Adolescent Health"
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.ridd.2020.103717_bib0290",
+      "doi-asserted-by": "crossref",
+      "first-page": "614",
+      "DOI": "10.1080/87565641.2011.560696",
+      "article-title": "Subtypes of developmental coordination disorder: research on their nature and etiology",
+      "volume": "36",
+      "author": "Vaivre-Douret",
+      "year": "2011",
+      "journal-title": "Developmental Neuropsychology"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.ridd.2020.103717_bib0295",
+      "doi-asserted-by": "crossref",
+      "first-page": "100",
+      "DOI": "10.1111/j.2044-8279.2011.02035.x",
+      "article-title": "The development of executive functions and early mathematics: A dynamic relationship",
+      "volume": "82",
+      "author": "Van der Ven",
+      "year": "2012",
+      "journal-title": "The British Journal of Educational Psychology"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.ridd.2020.103717_bib0300",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1016/j.ridd.2010.09.006",
+      "article-title": "Can the movement assessment battery for children-test be the “gold standard” for the motor assessment of children with Developmental Coordination Disorder?",
+      "volume": "32",
+      "author": "Venetsanou",
+      "year": "2011",
+      "journal-title": "Research in Developmental Disabilities"
+    },
+    {
+      "issue": "9",
+      "key": "10.1016/j.ridd.2020.103717_bib0305",
+      "doi-asserted-by": "crossref",
+      "first-page": "1493",
+      "DOI": "10.1162/0898929042568497",
+      "article-title": "Representation of number in animals and humans: A neural model",
+      "volume": "16",
+      "author": "Verguts",
+      "year": "2004",
+      "journal-title": "Journal of Cognitive Neuroscience"
+    },
+    {
+      "key": "10.1016/j.ridd.2020.103717_bib0310",
+      "unstructured": "Weschler, D. (2005). WISC-IV, Echelle d’intelligence de Weschler pour enfants et adolescents, Quatrième édition. ECPA, Adapatation française."
+    },
+    {
+      "issue": "6",
+      "key": "10.1016/j.ridd.2020.103717_bib0315",
+      "doi-asserted-by": "crossref",
+      "first-page": "665",
+      "DOI": "10.1111/j.1365-2214.2006.00678.x",
+      "article-title": "Problems in the coupling of eye and hand in the sequential movements of children with Developmental Coordination Disorder",
+      "volume": "32",
+      "author": "Wilmut",
+      "year": "2006",
+      "journal-title": "Child: Care, Health and Development"
+    },
+    {
+      "issue": "12",
+      "key": "10.1016/j.ridd.2020.103717_bib0320",
+      "doi-asserted-by": "crossref",
+      "first-page": "1099",
+      "DOI": "10.1111/j.1469-8749.1996.tb15073.x",
+      "article-title": "A two-step procedure for the identification of children with developmental co-ordination disorder in Singapore",
+      "volume": "38",
+      "author": "Wright",
+      "year": "1996",
+      "journal-title": "Developmental Medicine and Child Neurology"
+    }
+  ],
+  "container-title": [
+    "Research in Developmental Disabilities"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S0891422220301475?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S0891422220301475?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        10,
+        11
+      ]
+    ],
+    "date-time": "2025-10-11T14:57:06Z",
+    "timestamp": 1760194626000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0891422220301475"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2020,
+        9
+      ]
+    ]
+  },
+  "references-count": 64,
+  "alternative-id": [
+    "S0891422220301475"
+  ],
+  "URL": "https://doi.org/10.1016/j.ridd.2020.103717",
+  "relation": {},
+  "ISSN": [
+    "0891-4222"
+  ],
+  "issn-type": [
+    {
+      "value": "0891-4222",
+      "type": "print"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2020,
+        9
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "Subitizing and counting impairments in children with developmental coordination disorder",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "Research in Developmental Disabilities",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1016/j.ridd.2020.103717",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "© 2020 Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ],
+  "article-number": "103717"
+}

@@ -1,0 +1,10 @@
+﻿from,to,evidence,category,boundary
+native PDF,text/style map,P13 pp.8–10,Demonstrated integration,Extraction evaluated; exact deployed version unverified
+rendered page,identified image crops / annotated page,P13 pp.8–11,Demonstrated integration,Crop ownership still requires evaluation
+text/style map + annotated page,semantic exercise JSON,P13 pp.9–12,Demonstrated integration,791-exercise extraction study
+extracted exercise,adaptation classification,P20 pp.165–166; platform extraction/classification forms,Demonstrated integration,Reported implementation and visible follow-up; no new backend run
+classification category,category-specific adaptation prompt,P20 p.165,Demonstrated integration,Current vocabulary/prompt mapping requires version confirmation
+adapted JSON,interactive HTML,"P20 pp.165–166,219; platform examples",Demonstrated integration,Rendered example observed; no compliance or user efficacy test
+illustration-role classifier,automatic core chain,P26; P20 visual-accessibility discussion,Missing evidence,No automatic connection established
+alt-text generator,automatic core chain,P14; P20 chap.6,Proposed but unvalidated,Educational output and integration not validated
+DigiCPA,MALIN chain,User clarification 20 October 2026,Outside scope,"Independent adjacent approach, no edge claimed"

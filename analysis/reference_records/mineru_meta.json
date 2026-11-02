@@ -1,0 +1,113 @@
+{
+  "viewport": [
+    "width=device-width, initial-scale=1"
+  ],
+  "msapplication-TileColor": [
+    "#da532c"
+  ],
+  "theme-color": [
+    "#ffffff"
+  ],
+  "description": [
+    "Abstract page for arXiv paper 2509.22186v1: MinerU2.5: A Decoupled Vision-Language Model for Efficient High-Resolution Document Parsing"
+  ],
+  "twitter:site": [
+    "@arxiv"
+  ],
+  "twitter:card": [
+    "summary"
+  ],
+  "twitter:title": [
+    "MinerU2.5: A Decoupled Vision-Language Model for Efficient..."
+  ],
+  "twitter:description": [
+    "We introduce MinerU2.5, a 1.2B-parameter document parsing vision-language model that achieves state-of-the-art recognition accuracy while maintaining exceptional computational efficiency. Our..."
+  ],
+  "twitter:image": [
+    "https://static.arxiv.org/icons/twitter/arxiv-logo-twitter-square.png"
+  ],
+  "twitter:image:alt": [
+    "arXiv logo"
+  ],
+  "citation_title": [
+    "MinerU2.5: A Decoupled Vision-Language Model for Efficient High-Resolution Document Parsing"
+  ],
+  "citation_author": [
+    "Niu, Junbo",
+    "Liu, Zheng",
+    "Gu, Zhuangcheng",
+    "Wang, Bin",
+    "Ouyang, Linke",
+    "Zhao, Zhiyuan",
+    "Chu, Tao",
+    "He, Tianyao",
+    "Wu, Fan",
+    "Zhang, Qintong",
+    "Jin, Zhenjiang",
+    "Liang, Guang",
+    "Zhang, Rui",
+    "Zhang, Wenzheng",
+    "Qu, Yuan",
+    "Ren, Zhifei",
+    "Sun, Yuefeng",
+    "Zheng, Yuanhong",
+    "Ma, Dongsheng",
+    "Tang, Zirui",
+    "Niu, Boyu",
+    "Miao, Ziyang",
+    "Dong, Hejun",
+    "Qian, Siyi",
+    "Zhang, Junyuan",
+    "Chen, Jingzhou",
+    "Wang, Fangdong",
+    "Zhao, Xiaomeng",
+    "Wei, Liqun",
+    "Li, Wei",
+    "Wang, Shasha",
+    "Xu, Ruiliang",
+    "Cao, Yuanyuan",
+    "Chen, Lu",
+    "Wu, Qianqian",
+    "Gu, Huaiyu",
+    "Lu, Lindong",
+    "Wang, Keming",
+    "Lin, Dechen",
+    "Shen, Guanlin",
+    "Zhou, Xuanhe",
+    "Zhang, Linfeng",
+    "Zang, Yuhang",
+    "Dong, Xiaoyi",
+    "Wang, Jiaqi",
+    "Zhang, Bo",
+    "Bai, Lei",
+    "Chu, Pei",
+    "Li, Weijia",
+    "Wu, Jiang",
+    "Wu, Lijun",
+    "Li, Zhenxiang",
+    "Wang, Guangyu",
+    "Tu, Zhongying",
+    "Xu, Chao",
+    "Chen, Kai",
+    "Qiao, Yu",
+    "Zhou, Bowen",
+    "Lin, Dahua",
+    "Zhang, Wentao",
+    "He, Conghui"
+  ],
+  "citation_date": [
+    "2025/09/26"
+  ],
+  "citation_online_date": [
+    "2025/09/26"
+  ],
+  "citation_pdf_url": [
+    "https://arxiv.org/pdf/2509.22186"
+  ],
+  "citation_arxiv_id": [
+    "2509.22186"
+  ],
+  "citation_abstract": [
+    "We introduce MinerU2.5, a 1.2B-parameter document parsing vision-language model that achieves state-of-the-art recognition accuracy while maintaining exceptional computational efficiency. Our approach employs a coarse-to-fine, two-stage parsing strategy that decouples global layout analysis from local content recognition. In the first stage, the model performs efficient layout analysis on downsampled images to identify structural elements, circumventing the computational overhead of processing high-resolution inputs. In the second stage, guided by the global layout, it performs targeted content recognition on native-resolution crops extracted from the original image, preserving fine-grained details in dense text, complex formulas, and tables. To support this strategy, we developed a comprehensive data engine that generates diverse, large-scale training corpora for both pretraining and fine-tuning. Ultimately, MinerU2.5 demonstrates strong document parsing ability, achieving state-of-the-art performance on multiple benchmarks, surpassing both general-purpose and domain-specific models across various recognition tasks, while maintaining significantly lower computational overhead."
+  ]
+}

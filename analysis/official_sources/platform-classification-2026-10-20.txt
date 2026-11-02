@@ -1,0 +1,46 @@
+Browser tab: 1, Title: "Malin", URL: "https://malin.cahiersfantastiques.fr/new-classification-batch".
+1 AXWebArea Malin, URL: malin.cahiersfantastiques.fr/new-classification-batch
+	2 container app
+		3 container
+			4 link Description: Malin home, Value: malin.cahiersfantastiques.fr/
+			5 text  >  Sandbox  > 
+			6 link Description: New classification batch, Value: malin.cahiersfantastiques.fr/new-classification-batch
+		7 container
+			8 text 👤 Documentary inspection
+			9 container
+				10 text  🌐 
+				11 pop up button (collapsed, settable) 🌐, Value: 🇺🇸 English, Secondary Actions: Expand
+					12 menu
+						13 (selected) 🇺🇸 English
+						14 🇫🇷 Français
+		15 heading Settings, Value: 1
+			16 text Settings
+		17 container
+			18 text Class names produced:  Associe ,  AssocieCoche ,  CM ,  CacheIntrus ,  Classe ,  ClasseCM ,  CliqueEcrire ,  CocheGroupeMots ,  CocheIntrus ,  CocheLettre ,  CocheMot ,  CocheMot* ,  CochePhrase ,  Echange ,  EditPhrase ,  EditTexte ,  ExpressionEcrite ,  GenreNombre ,  Phrases ,  Question ,  RC ,  RCCadre ,  RCDouble ,  RCImage ,  Texte ,  Trait ,  TransformeMot ,  TransformePhrase ,  VraiFaux
+		19 container
+			20 text Run adaptations after classification: 
+			21 pop up button (collapsed, settable) Value: no, Secondary Actions: Expand
+				22 menu
+					23 yes
+					24 (selected) no
+		25 heading Inputs, Value: 1
+			26 text Inputs
+		27 button (disabled) Submit
+		28 container
+			29 text Open a  .tsv  file:
+			30 button Choisir un fichier
+		31 container
+			32 text Format: the file must be a tab-separated file, with fields  page ,  num ,  instruction_hint_example , and statement . If fields  page  and  num  are not both present, the  id  field must be present and must have format  p{page}_ex{num} .
+		33 heading Input 1 (empty, ignored), Value: 2
+			34 text Input 1  (empty, ignored)
+		35 container
+			36 text Page: 
+			37 stepper (settable)
+			38 text , exercise: 
+			39 text field (settable)
+		40 text Instruction, hint and example:
+		41 text entry area (settable)
+		42 text Statement:
+		43 text entry area (settable)
+
+The focused UI element is 1 AXWebArea Malin, URL: malin.cahiersfantastiques.fr/new-classification-batch

@@ -1,0 +1,9 @@
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[font=\sffamily\small,>=Latex,b/.style={draw=navy,rounded corners,fill=lightblue,text width=2.5cm,align=center,minimum height=1.5cm,inner sep=6pt}]
+\node[b] (p) at (0,0) {\textbf{Textbook PDF}\\Text, layout\\and illustrations};
+\node[b] (e) at (3.6,0) {\textbf{Extraction}\\Native text + vision\\Structured exercise};
+\node[b] (c) at (7.2,0) {\textbf{Classification}\\Adaptation category\\for the exercise};
+\node[b] (a) at (10.8,0) {\textbf{Adaptation}\\Interactive JSON\\and HTML resource};
+\draw[->,thick,teal] (p)--(e);\draw[->,thick,teal] (e)--(c);\draw[->,thick,teal] (c)--(a);
+\node[draw=teal,rounded corners,text width=12.3cm,align=center,inner sep=7pt] at (5.4,-2.1) {\textbf{Human review across stages}\\Preserve source content and learning demand; verify accessible interaction.};
+\end{tikzpicture}}

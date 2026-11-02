@@ -1,0 +1,220 @@
+\begin{thebibliography}{10}
+\expandafter\ifx\csname url\endcsname\relax
+  \def\url#1{\texttt{#1}}\fi
+\expandafter\ifx\csname urlprefix\endcsname\relax\def\urlprefix{URL }\fi
+\expandafter\ifx\csname href\endcsname\relax
+  \def\href#1#2{#2} \def\path#1{#1}\fi
+
+\bibitem{lincker2025thesis}
+{\'E}.~Lincker, \href{https://theses.hal.science/tel-05625126}{{Structuration,
+  classification et g{\'e}n{\'e}ration automatiques pour l'accessibilit{\'e}
+  des manuels scolaires}}, Ph.D. thesis, Conservatoire national des arts et
+  m{\'e}tiers, nNT 2025CNAM0066; HAL deposit 18 May 2026; PDF pagination
+  includes HAL cover; Doctoral dissertation (2025).
+\newline\urlprefix\url{https://theses.hal.science/tel-05625126}
+
+\bibitem{lasheb2026hybrid}
+M.~A. Lasheb, O.~Pons, I.~Barbet, C.~Huron, {Hybrid Vision-Language Extraction
+  for Inclusive and Accessible Educational Content}, in: Digital Business and
+  Intelligent Systems (DB\&IS 2026), Vol. 3085 of Communications in Computer
+  and Information Science, Springer Nature Switzerland, 2026, pp. 234--248,
+  publisher conference record verified; HAL: hal-05676837.
+\newblock \href {https://doi.org/10.1007/978-3-032-30863-4_15}
+  {\path{doi:10.1007/978-3-032-30863-4_15}}.
+
+\bibitem{malinplatform}
+{MALIN project}, \href{https://malin.cahiersfantastiques.fr/}{{MALIN: working
+  textbook extraction, classification and adaptation platform}},
+  access-controlled web interface inspected read-only on 20 October 2026; no
+  inference batch submitted. Interface observation, not an experimental
+  publication (2026).
+\newline\urlprefix\url{https://malin.cahiersfantastiques.fr/}
+
+\bibitem{anrmalin}
+{Agence Nationale de la Recherche},
+  \href{https://anr.fr/Projet-ANR-21-CE38-0014}{{MAnuels scoLaires INclusifs
+  (MALIN), ANR-21-CE38-0014}}, project record, accessed 20 October 2026 (2021).
+\newline\urlprefix\url{https://anr.fr/Projet-ANR-21-CE38-0014}
+
+\bibitem{gomez2020}
+A.~Gomez, C.~Huron, Subitizing and counting impairments in children with
+  developmental coordination disorder, Research in Developmental Disabilities
+  104 (2020) 103717.
+\newblock \href {https://doi.org/10.1016/j.ridd.2020.103717}
+  {\path{doi:10.1016/j.ridd.2020.103717}}.
+
+\bibitem{cartable2022}
+{Le Cartable Fantastique}, {Les Fantastiques Exercices de math{\'e}matiques
+  cycles 2 et 3: rapport final}, Tech. Rep. Dossier 00000809, Le Cartable
+  Fantastique, cNSA final report supplied in the documentary corpus, PDF pp.
+  1--28 (January 2022).
+
+\bibitem{pacini2025}
+L.~Pacini, J.~Dupire, I.~Barbet, O.~Pons, C.~Huron,
+  \href{https://hal.science/hal-05042750}{{Modeling transcription process of
+  educational documents for visually impaired students}}, in: AAATE 2025,
+  Nicosia, Cyprus, 2025, hAL author manuscript; body heading uses ``task
+  instead of ``process; final proceedings pagination not established.
+\newline\urlprefix\url{https://hal.science/hal-05042750}
+
+\bibitem{lincker2023model}
+{\'E}.~Lincker, O.~Pons, C.~Guinaudeau, I.~Barbet, J.~Dupire, C.~Hudelot,
+  V.~Mousseau, C.~Huron, \href{https://hal.science/hal-04184895}{{Layout- and
+  Activity-based Textbook Modeling for Automatic PDF Textbook Extraction}}, in:
+  Proceedings of the 5th International Workshop on Intelligent Textbooks
+  (iTextbooks 2023), Vol. 3444 of CEUR Workshop Proceedings, 2023, pp. 37--53,
+  hAL: hal-04184895; supplied PDF pp. 2--18.
+\newline\urlprefix\url{https://hal.science/hal-04184895}
+
+\bibitem{lincker2023classification}
+E.~Lincker, C.~Guinaudeau, O.~Pons, J.~Dupire, C.~Hudelot, V.~Mousseau,
+  I.~Barbet, C.~Huron, Noisy and unbalanced multimodal document classification:
+  Textbook exercises as a use case, in: 20th International Conference on
+  Content-based Multimedia Indexing, ACM, 2023, pp. 71--78.
+\newblock \href {https://doi.org/10.1145/3617233.3617239}
+  {\path{doi:10.1145/3617233.3617239}}.
+
+\bibitem{docling}
+C.~Auer, M.~Lysak, A.~Nassar, M.~Dolfi, N.~Livathinos, P.~Vagenas, C.~B. Ramis,
+  M.~Omenetti, F.~Lindlbauer, K.~Dinkla, V.~Weber, L.~Morin, I.~Meijer,
+  V.~Kuropiatnyk, P.~W.~J. Staar,
+  \href{https://arxiv.org/abs/2408.09869}{{Docling Technical Report}}, arXiv
+  preprint, version 1; not represented here as a peer-reviewed journal article
+  (2024).
+\newblock \href {https://doi.org/10.48550/arXiv.2408.09869}
+  {\path{doi:10.48550/arXiv.2408.09869}}.
+\newline\urlprefix\url{https://arxiv.org/abs/2408.09869}
+
+\bibitem{mineru}
+J.~Niu, Z.~Liu, Z.~Gu, B.~Wang, L.~Ouyang, Z.~Zhao, T.~Chu, T.~He, F.~Wu,
+  Q.~Zhang, Z.~Jin, G.~Liang, R.~Zhang, W.~Zhang, Y.~Qu, Z.~Ren, Y.~Sun,
+  Y.~Zheng, D.~Ma, Z.~Tang, B.~Niu, Z.~Miao, H.~Dong, S.~Qian, J.~Zhang,
+  J.~Chen, F.~Wang, X.~Zhao, L.~Wei, W.~Li, S.~Wang, R.~Xu, Y.~Cao, L.~Chen,
+  Q.~Wu, H.~Gu, L.~Lu, K.~Wang, D.~Lin, G.~Shen, X.~Zhou, L.~Zhang, Y.~Zang,
+  X.~Dong, J.~Wang, B.~Zhang, L.~Bai, P.~Chu, W.~Li, J.~Wu, L.~Wu, Z.~Li,
+  G.~Wang, Z.~Tu, C.~Xu, K.~Chen, Y.~Qiao, B.~Zhou, D.~Lin, W.~Zhang, C.~He,
+  \href{https://arxiv.org/abs/2509.22186}{{MinerU2.5: A Decoupled
+  Vision-Language Model for Efficient High-Resolution Document Parsing}}, arXiv
+  preprint, version 1; not represented here as a peer-reviewed journal article
+  (2025).
+\newblock \href {https://doi.org/10.48550/arXiv.2509.22186}
+  {\path{doi:10.48550/arXiv.2509.22186}}.
+\newline\urlprefix\url{https://arxiv.org/abs/2509.22186}
+
+\bibitem{lasheb2025inforsid}
+M.~A. Lasheb, O.~Pons, M.~Bekkouche, I.~Barbet, C.~Huron,
+  \href{https://hal.science/hal-05106133}{{De l'image {\`a} la
+  repr{\'e}sentation structur{\'e}e: analyse et mod{\'e}lisation des manuels
+  scolaires}}, in: Actes du congr{\`e}s INFORSID 2025, Pau, France, 2025, hAL:
+  hal-05106133; final proceedings pagination not established in supplied copy.
+\newline\urlprefix\url{https://hal.science/hal-05106133}
+
+\bibitem{lasheb2025icalt}
+M.~A. Lasheb, O.~Pons, M.~Bekkouche, {\'E}.~Lincker, I.~Barbet, C.~Huron,
+  Extracting and structuring textbooks for inclusive education: A computer
+  vision approach, in: 2025 IEEE International Conference on Advanced Learning
+  Technologies (ICALT), IEEE, 2025, pp. 199--203.
+\newblock \href {https://doi.org/10.1109/icalt64023.2025.00062}
+  {\path{doi:10.1109/icalt64023.2025.00062}}.
+
+\bibitem{publaynet}
+X.~Zhong, J.~Tang, A.~Jimeno~Yepes,
+  \href{https://arxiv.org/abs/1908.07836}{{PubLayNet: Largest Dataset Ever for
+  Document Layout Analysis}}, in: 2019 International Conference on Document
+  Analysis and Recognition (ICDAR), 2019, pp. 1015--1022.
+\newblock \href {https://doi.org/10.1109/ICDAR.2019.00166}
+  {\path{doi:10.1109/ICDAR.2019.00166}}.
+\newline\urlprefix\url{https://arxiv.org/abs/1908.07836}
+
+\bibitem{docbank}
+M.~Li, Y.~Xu, L.~Cui, S.~Huang, F.~Wei, Z.~Li, M.~Zhou, Docbank: A benchmark
+  dataset for document layout analysis, in: Proceedings of the 28th
+  International Conference on Computational Linguistics, International
+  Committee on Computational Linguistics, 2020, pp. 949--960.
+\newblock \href {https://doi.org/10.18653/v1/2020.coling-main.82}
+  {\path{doi:10.18653/v1/2020.coling-main.82}}.
+
+\bibitem{doclaynet}
+B.~Pfitzmann, C.~Auer, M.~Dolfi, A.~S. Nassar, P.~Staar, Doclaynet: A large
+  human-annotated dataset for document-layout segmentation, in: Proceedings of
+  the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining, ACM,
+  2022, pp. 3743--3751.
+\newblock \href {https://doi.org/10.1145/3534678.3539043}
+  {\path{doi:10.1145/3534678.3539043}}.
+
+\bibitem{m6doc}
+H.~Cheng, P.~Zhang, S.~Wu, J.~Zhang, Q.~Zhu, Z.~Xie, J.~Li, K.~Ding, L.~Jin,
+  \href{https://openaccess.thecvf.com/content/CVPR2023/papers/Cheng_M6Doc_A_Large-Scale_Multi-Format_Multi-Type_Multi-Layout_Multi-Language_Multi-Annotation_Category_Dataset_CVPR_2023_paper.pdf}{{M6Doc:
+  A Large-Scale Multi-Format, Multi-Type, Multi-Layout, Multi-Language,
+  Multi-Annotation Category Dataset for Modern Document Layout Analysis}}, in:
+  Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition, 2023, pp. 15138--15147.
+\newline\urlprefix\url{https://openaccess.thecvf.com/content/CVPR2023/papers/Cheng_M6Doc_A_Large-Scale_Multi-Format_Multi-Type_Multi-Layout_Multi-Language_Multi-Annotation_Category_Dataset_CVPR_2023_paper.pdf}
+
+\bibitem{layoutlmv3}
+Y.~Huang, T.~Lv, L.~Cui, Y.~Lu, F.~Wei, {LayoutLMv3: Pre-training for Document
+  AI with Unified Text and Image Masking}, in: Proceedings of the 30th ACM
+  International Conference on Multimedia, 2022, pp. 4083--4091, conference
+  metadata checked against DBLP and arXiv:2204.08387.
+\newblock \href {https://doi.org/10.1145/3503161.3548112}
+  {\path{doi:10.1145/3503161.3548112}}.
+
+\bibitem{omnidocbench}
+L.~Ouyang, Y.~Qu, H.~Zhou, J.~Zhu, R.~Zhang, Q.~Lin, B.~Wang, Z.~Zhao,
+  M.~Jiang, X.~Zhao, J.~Shi, F.~Wu, P.~Chu, M.~Liu, Z.~Li, C.~Xu, B.~Zhang,
+  B.~Shi, Z.~Tu, C.~He,
+  \href{https://openaccess.thecvf.com/content/CVPR2025/html/Ouyang_OmniDocBench_Benchmarking_Diverse_PDF_Document_Parsing_with_Comprehensive_Annotations_CVPR_2025_paper.html}{{OmniDocBench:
+  Benchmarking Diverse PDF Document Parsing with Comprehensive Annotations}},
+  in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition, 2025, pp. 24838--24848.
+\newline\urlprefix\url{https://openaccess.thecvf.com/content/CVPR2025/html/Ouyang_OmniDocBench_Benchmarking_Diverse_PDF_Document_Parsing_with_Comprehensive_Annotations_CVPR_2025_paper.html}
+
+\bibitem{w3cimages}
+{W3C Web Accessibility Initiative},
+  \href{https://www.w3.org/WAI/tutorials/images/}{{Images Tutorial}}, updated 8
+  April 2026; accessed 20 October 2026 (2026).
+\newline\urlprefix\url{https://www.w3.org/WAI/tutorials/images/}
+
+\bibitem{yadav2025}
+S.~Yadav, {\'E}.~Lincker, C.~Huron, S.~Martin, C.~Guinaudeau, S.~Satoh,
+  J.~Shukla, Towards inclusive education: Multimodal classification of textbook
+  images for accessibility, in: Lecture Notes in Computer Science, Springer
+  Nature Singapore, 2025, pp. 212--225.
+\newblock \href {https://doi.org/10.1007/978-981-96-2071-5_16}
+  {\path{doi:10.1007/978-981-96-2071-5_16}}.
+
+\bibitem{lincker2025alt}
+{\'E}.~Lincker, E.~Olamisan, T.~Pazakou, M.~Gouiff{\`e}s, C.~Guinaudeau,
+  F.~Dufaux,
+  \href{https://ia-edu.lis-lab.fr/doc/Actes_IA_EDU_2025.pdf}{{Accessibilit{\'e}
+  visuelle et {\'e}ducation inclusive: {\'E}tude pr{\'e}liminaire sur la
+  g{\'e}n{\'e}ration de textes alternatifs}}, in: Actes de l'atelier
+  Intelligence Artificielle g{\'e}n{\'e}rative et {\'E}DUcation (IA-{\'E}DU
+  2025), 2025, pp. 1--9.
+\newline\urlprefix\url{https://ia-edu.lis-lab.fr/doc/Actes_IA_EDU_2025.pdf}
+
+\bibitem{ad2at2025}
+E.~Lincker, C.~Guinaudeau, S.~Satoh, Ad2at: Audio description to alternative
+  text, a dataset of alternative text from movies, in: Lecture Notes in
+  Computer Science, Springer Nature Singapore, 2025, pp. 58--71.
+\newblock \href {https://doi.org/10.1007/978-981-96-2054-8_5}
+  {\path{doi:10.1007/978-981-96-2054-8_5}}.
+
+\bibitem{kapur2024}
+R.~Kapur, E.~Kreiss, {Reference-Based Metrics Are Biased Against Blind and
+  Low-Vision Users' Image Description Preferences}, in: Proceedings of the
+  Third Workshop on NLP for Positive Impact, Association for Computational
+  Linguistics, 2024, pp. 308--314.
+\newblock \href {https://doi.org/10.18653/v1/2024.nlp4pi-1.26}
+  {\path{doi:10.18653/v1/2024.nlp4pi-1.26}}.
+
+\bibitem{pacini2023}
+L.~Pacini, J.~Dupire, I.~Barbet, O.~Pons, C.~Guinaudeau, V.~Mousseau,
+  C.~Hudelot, C.~Huron, \href{https://hal.science/hal-04410340}{{Textbook's
+  accessibility for children with dyspraxia and visual disability}}, in: 17th
+  International Conference of the Association for the Advancement of Assistive
+  Technology in Europe (AAATE 2023), 2023, extended abstract; HAL:
+  hal-04410340.
+\newline\urlprefix\url{https://hal.science/hal-04410340}
+
+\end{thebibliography}

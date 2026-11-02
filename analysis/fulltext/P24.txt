@@ -1,0 +1,965 @@
+===== P24 PDF PAGE 1 =====
+Reconsidering conceptual knowledge:
+Heterogeneity of its components
+Sébastien Puma a,⇑, Emmanuel Sander b, Matthieu Saumard c, Isabelle Barbet d,
+Aurélien Latouche e
+a University of Cergy-Pontoise and Paragraphe Laboratory (EA 349), 95000 Cergy, France
+b University of Geneva and IDEA Lab, 1211 Geneva, Switzerland
+c L@bISEN, Vision-AD Team, ISEN Yncrea Ouest, 29200 Brest, France
+d Conservatoire National des Arts et Métiers (CNAM) and CEDRIC-Ilj Team (EA 4629), 75003 Paris, France
+e Institut Curie, Inserm U900 et Conservatoire National des Arts et Métiers, 75003 Paris, France
+article info
+Article history:
+Received 16 July 2021
+Revised 24 October 2022
+26 October 2022
+Available online 10 December 2022
+Keywords:
+Cognitive arithmetic
+Conceptual knowledge
+Procedural knowledge
+Arithmetic strategies
+Mental arithmetic
+Arithmetic principles
+abstract
+Cognitive arithmetic classically distinguishes procedural and con-
+ceptual knowledge as two determinants of the acquisition of ﬂex-
+ible expertise. Whereas procedural knowledge relates to
+algorithmic routines, conceptual knowledge is deﬁned as the
+knowledge of core principles, referred to as fundamental structures
+of arithmetic. To date, there is no consensus regarding their num-
+ber, list, or even their deﬁnition, partly because they are difﬁcult to
+measure. Recent ﬁndings suggest that among the most complex of
+these principles, some might not be ‘‘fundamental structures” but
+rather may articulate several components of conceptual knowl-
+edge, each speciﬁc to the arithmetic operation involved. Here, we
+argue that most of the arithmetic principles similarly may rather
+articulate several core concepts speciﬁc to the operation involved.
+Data were collected during a national mathematics contest based
+on an arithmetic game involving a large sample of 9- to 11-year-
+old students ( N = 11,243; 53.1% boys) over several weeks. The pur-
+pose of the game was to solve complex arithmetic problems using
+ﬁve numbers and the four operations. A principal component anal-
+ysis (PCA) was performed. The results show that both conceptual
+and procedural knowledge were used by children. Moreover, the
+PCA sorted conceptual and procedural knowledge together, with
+dimensions being deﬁned by the operation rather than by the con-
+cept. This implies that ‘‘fundamental structures” rather regroup
+https://doi.org/10.1016/j.jecp.2022.105587
+0022-0965//C2112022 Elsevier Inc. All rights reserved.
+⇑ Corresponding author.
+E-mail address: sebastien.puma@cyu.fr (S. Puma).
+Journal of Experimental Child Psychology 227 (2023) 105587
+Contents lists available at ScienceDirect
+Journal of Experimental Child
+Psychology
+journal homepage: www.elsevier.com/locate/jecp
+
+
+===== P24 PDF PAGE 2 =====
+different concepts that are learned separately. This opens the way
+to reconsider the very nature of conceptual knowledge and has
+direct pedagogical implications.
+/C2112022 Elsevier Inc. All rights reserved.
+Introduction
+Arithmetic skills are a basis for lifelong mathematical achievement ( Dowker, 2008; Fuchs et al.,
+2010a, 2010b; Peng et al., 2016 ). When considering development of arithmetic skills, two types of
+knowledge are classically distinguished: conceptual knowledge (the ability to understand concepts)
+and procedural knowledge (the ability to successfully execute mathematical routines) ( Hiebert &
+LeFevre, 1986). Conceptual knowledge is usually deﬁned as knowledge of the core principles of arith-
+metic, allowing an understanding of ‘‘why and how arithmetic operations and problem-solving algo-
+rithms follow certain rules and produce certain results” ( Edwards, 2013, p. 1 ). Arithmetic principles
+can be deﬁned as fundamental laws or regularities that apply within a problem domain. Principles
+may be inferred from experience in the domain, or they may be explicitly taught. They may be used
+by problem solvers regardless of whether or not they are formally recognized ( Eaves et al., 2021 ). Pro-
+cedural knowledge is considered as the algorithmic routines that allow the efﬁcient performance of
+arithmetic computation ( Rittle-Johnson & Schneider, 2015 ). Procedural knowledge corresponds to
+routine expertise applied to familiar tasks and is relatively inﬂexible. In contrast, conceptual knowl-
+edge is often seen as an adaptive expertise that can be applied to new tasks ( Delazer, 2003;
+Edwards, 2013; Schneider et al., 2011 ). The acquisition of arithmetic principles is considered as essen-
+tial for developing mathematical expertise and ﬂexibility to solve new problems ( Eaves et al., 2021 ).
+Numerous studies on the acquisition and use of arithmetic principles in children, particularly the
+principles of identity, negation, commutativity, inversion, equivalence, and associativity, have been
+conducted. Most of these studies focused on measuring a single principle at a time using tasks specif-
+ically designed for the principle studied, the operations to which it applies, and the age of the partic-
+ipants (Prather & Alibali, 2009; Rittle-Johnson, 2017; Robinson et al., 2017 ). Robinson and colleagues
+(2017) suggested that the aggregation of these studies does not allow for the construction of a theory
+on how children’s conceptual knowledge develops ‘‘by considering it as understanding the underlying
+structure of arithmetic, including knowledge of operations and the relations between different oper-
+ations and between different concepts” (p. 17). Thus, it is essential to examine the simultaneous use of
+different principles in a within-participants design allowing for comparison of concepts.
+In this study, we proposed to look for children’s use of conceptual knowledge (identity, negation,
+commutativity, and inversion) to solve complex arithmetic problems that may involve all four basic
+arithmetic operations. Complex problems were proposed without instruction or explicit guidance
+for the use of conceptual knowledge to children aged 9 to 11 years. If they had previously built con-
+ceptual knowledge, they should be able to apply a conceptually based strategy (i.e., resulting in short-
+cuts) to solve problems. Such a protocol should make it possible to account for children’s arithmetic
+conceptual knowledge ( Gaschler et al., 2013 ) and thus to assess whether each of the arithmetic prin-
+ciples is represented in a general way ( Greer, 1987 ) or separately depending on the operations to
+which it applies ( Prather & Alibali, 2009; Robinson et al., 2018 ).
+Conceptual knowledge: A challenging measurement
+A large variety of tasks have been designed to assess conceptual knowledge in contrast to procedu-
+ral knowledge ( Rittle-Johnson & Schneider, 2015 ). Procedural knowledge seems easier to assess
+because it pertains to knowledge referring to ways to perform operations ( Rittle-Johnson & Siegler,
+1998). Studies bearing on procedural knowledge have focused on strategies used to perform elemen-
+tary calculations with single- or multi-digit numbers, but to the best of our knowledge (except for
+Sébastien Puma, E. Sander, M. Saumard et al. Journal of Experimental Child Psychology 227 (2023) 105587
+2
+
+===== P24 PDF PAGE 3 =====
+Hope & Sherill, 1987 ) they have not looked at ways of performing more complex arithmetic tasks. For
+each calculation considered, after using costly procedures such as counting, the ﬁnal step of expertise
+is considered to be direct memory retrieval ( Ashcraft & Guillaume, 2009; LeFevre et al., 1996; Rittle-
+Johnson & Siegler, 1998; Siegler & Araya, 2005 ; see also Thevenot et al., 2020 , for another perspective).
+This conception has been a landmark for addition (e.g., Groen & Parkman, 1972 ), subtraction (e.g.,
+Woods et al., 1975 ), multiplication (e.g., Siegler, 1988 ), and division ( Robinson et al., 2002 ). Subtrac-
+tion and division appeared less likely to trigger direct retrieval from long-term memory than addition
+and multiplication (Robinson, 2001; Barrouillet et al., 2008; LeFevre et al., 2006; Robinson et al., 2002 ).
+By contrast, operations using the same numbers (i.e., ties) were found to be better and faster per-
+formed for both addition (e.g., n þ n; see Dowker, 2014 ) and multiplication (e.g., n /C2 n; see
+Parkman, 1972 ).
+Regarding conceptual knowledge, previous reviews ( Crooks & Alibali, 2014; Prather & Alibali, 2009;
+Rittle-Johnson, 2017) agreed on the difﬁculty of measuring it because of the lack of a consensual def-
+inition and standardized tasks. These reviews emphasize the need to deﬁne each concept individually
+and to develop standardized tasks that would simultaneously measure different conceptual knowl-
+edge and make cross-study comparisons possible. The difﬁculty of the tasks used for assessment
+should also be considered, and a trade-off must be made between the speciﬁcity of the measure for
+a given concept and the sensitivity of the measure ( Prather & Alibali, 2009; Swets, 2014 ). Easier tasks
+allow for a more accurate measure of conceptual knowledge but also allow for the use of alternative
+strategies. Thus, the more speciﬁc the measure of a concept is, excluding any other means of giving the
+correct answer, the less accurate the knowledge measure should be ( Prather & Alibali, 2009 ).
+Several methods have been used to assess conceptual knowledge depending on the age of the child
+(concrete objects, word problems, symbolic problems, and abstract problems). Tasks can be classiﬁed
+according to Bisanz and LeFevre’s (1992) nomenclature, distinguishing (a) application of procedures,
+(b) evaluation or justiﬁcation of procedures, (c) evaluation of examples, and (d) recognition of con-
+cepts ( Prather & Alibali, 2009 ). Knowledge of general principles and knowledge of the principles
+underlying procedures often involve the combination of explicit and implicit measures ( Eaves et al.,
+2021; Rittle-Johnson & Schneider, 2015 ). For explicit measures, participants must provide deﬁnitions
+or explanations and report their problem-solving strategies whether they have solved the problems
+themselves or have needed to evaluate, justify, or compare the proposed solutions. Explicit measures
+imply awareness of the principles and require verbal skills ( Crooks & Alibali, 2014 ). For implicit mea-
+sures, participants solve problems conducive to the use of a speciﬁc principle, and their responses are
+analyzed to identify whether they used principle-based strategies. In some studies, resolution accu-
+racy and response times are compared for problems conducive and not conducive to the use of a speci-
+ﬁc principle in order to evaluate the use of shortcut strategies with conducive problems ( Eaves et al.,
+2019, 2020, 2021; Edwards, 2013 ). The main principles studied are those of identity, negation, com-
+mutativity, inversion, equivalence, and associativity ( Table 1 ).
+In the current study, we mainly focused on four of these six main principles: identity, negation,
+commutativity, and inversion. The shortcut strategies of these four principles can be easily detected
+in our dataset, whereas the shortcut strategies for the associativity and equivalence principles as
+described in the literature are not operationalizable in a straightforward manner.
+The identity principle concerns all the operations and involves understanding that a number
+remains unchanged when adding or subtracting zero or multiplying or dividing by 1. In identity prob-
+lems (i.e., a /C0 0 ¼ ?), participants are considered to be using identity-based problem solving when
+they have not performed calculations to solve the task. After 5 years of age, most children have a good
+understanding of the identity principle ( Baroody et al., 2009; Bryant et al., 1999; Ramirez Uclés et al.,
+2022; Robinson et al., 2017 ).
+The negation
+principle concerns subtraction and division and involves understanding that subtract-
+ing a number from itself results in zero and that dividing a number by itself results in 1. The negation
+problems used are a /C0 a ¼ ? and a /C4 a ¼ ?. After 5 years of age, most children have a good understand-
+ing of the negation principle ( Baroody et al., 2009; Robinson et al., 2017 ).
+The commutativity principle concerns addition and multiplication; the order in which the numbers
+are added or multiplied does not affect the sum or product. In commutativity problems (e.g.,
+Sébastien Puma, E. Sander, M. Saumard et al. Journal of Experimental Child Psychology 227 (2023) 105587
+3
+
+===== P24 PDF PAGE 4 =====
+a þ b ¼ b þ ?), participants are credited with using commutativity-based problem solving when they
+use the min strategy ( Gaschler et al., 2013 ). Most 7-year-olds and older children understand the com-
+mutativity principle with additions ( Canobi, 2005; Canobi et al., 1998, 2002, 2003 ). Squire et al. (2004)
+showed that most 9-year-olds understand the commutativity principle with multiplications.
+The inversion principle concerns the fact that addition and subtraction, and multiplication and divi-
+sion, are opposite operations ( Baroody & Dowker, 2013 ). In inversion problems ða þ b /C0 b or a /C2 b /C4 b),
+participants are credited with using inversion shortcuts when they respond ‘‘ a” without computation.
+The understanding of the inversion principle emerges gradually; from 13 years of age, about two
+thirds of children understand this principle ( Robinson & Dubé, 2009a, 2012, 2013 ).
+Heterogeneity of conceptual knowledge
+Because most of the research on conceptual knowledge has focused on one concept at a time
+(Crooks & Alibali, 2014; Prather & Alibali, 2009; Robinson et al., 2018 ), Robinson et al. (2017) argued
+Table 1
+Description of arithmetical principles and the problem used for their explicit and implicit measurements.
+Sébastien Puma, E. Sander, M. Saumard et al. Journal of Experimental Child Psychology 227 (2023) 105587
+4
+
+===== P24 PDF PAGE 5 =====
+that it is now crucial to examine understanding of these concepts simultaneously in a within-
+participants design allowing for comparison of concepts.
+A few studies have looked at more than one concept in the same experiment or in a series of exper-
+iments. The understanding of the concepts of identity, negation, and inversion involving the operation
+of subtraction were investigated simultaneously by Baroody et al. (2009) in a group of 3- to 7-year-
+olds using concrete objects and/or word problems. Their results provided information about the order
+in which concepts develop showing that understanding negation and identity at 4 years of age pre-
+cedes the understanding of inversion at 7 years of age.
+The understanding of the principles of commutativity, inversion, and associativity with addition
+and/or subtraction operations has been studied in a series of experiments by Canobi and collaborators
+in children aged 4 to 9 years using objects and/or symbolic problems. These studies showed that
+understanding commutativity precedes and is necessary to understand associativity with addition
+(Canobi et al., 1998, 2002, 2003 ), whereas understanding the concept of inversion seems more difﬁcult
+(Canobi, 2005 ).
+The understanding of the concepts of inversion and associativity in the context of addition and sub-
+traction has been studied by Robinson and colleagues in a series of experiments involving participants
+from 7 years of age to adulthood using principle-based problems. They found that all participants who
+understood associativity also understood inversion but not the reverse, indicating that understanding
+inversion develops ﬁrst and may also be necessary to understand the associativity of addition and sub-
+traction. Furthermore, most adults understand inversion, whereas only two thirds understand associa-
+tivity ( Robinson & Dubé, 2009a, 2012, 2013; Robinson & Ninowski, 2003; Robinson et al., 2006 ).
+In a study of several arithmetic concepts relating to the resolution of problems involving addition
+and subtraction by children aged 8 to 10 years, Robinson et al. (2017) found that the principles of iden-
+tity and negation were well understood, whereas the principles of commutativity and inversion were
+moderately understood and ﬁnally the principles of equivalence and associativity were poorly under-
+stood. They also found that the concepts of commutativity and inversion may be constructed indepen-
+dently of each other considering that two clusters of participants used either commutativity or
+inversion but not both principles jointly. In a subsequent study, Robinson et al. (2018) tested the
+understanding of several concepts by children aged 10 to 12 years using problems involving all four
+arithmetic operations. They found that the understanding of concepts in problems involving multipli-
+cation and division was weaker than that in problems involving addition and subtraction. Analysis of
+individual differences showed that the principles of identity and negation were understood by most
+children. Some children had a good understanding of all concepts, others had a good understanding
+of equivalence or commutativity, and others had a poor understanding of commutativity, equivalence,
+inversion, and associativity ( Robinson et al., 2018 ).
+Some theoretical accounts of conceptual knowledge suggest that once a concept has been learned
+and applied, it belongs to a set of general knowledge that can be applied more broadly ( Baroody &
+Dowker, 2013; Baroody & Lai, 2007; Siegler & Araya, 2005 ). Thus, when concepts are learned and
+applied to one operation, they should be generalizable to other operations ( Dixon et al., 2001 ). Dixon
+and colleagues (2001) tested the relation to operands principle through the four basic arithmetic oper-
+ations with 14-year-old adolescents. They found that adolescents knew this principle with addition
+and multiplication but not with subtraction and division. Their result suggested that a strong under-
+standing of the relation to operands principle with an operation is associated with longer develop-
+mental histories with that operation ( Dixon et al., 2001; Prather & Alibali, 2009 ). These results are
+consistent with construction of the meaning of operations sense, which involves an understanding
+of the properties of each operation, that is, the arithmetic principles that apply to it ( Slavit, 1998 ).
+For the principles of inversion and associativity, Robinson and LeFevre (2012) analyzed existing ﬁnd-
+ings in the literature for solving problems involving multiplication/division compared with addition/-
+subtraction. They found that if participants agreed that strategies of inversion and associativity were
+acceptable, they did not necessarily apply these strategies ( Robinson & Dubé, 2009a, 2009b; Robinson
+& LeFevre, 2012 ). Furthermore, their use of strategies of inversion and associativity in addition and
+subtraction problems did not necessarily lead to their use in multiplication and division problems
+(Robinson et al., 2006 ). Thus, the understanding of inversion and associativity between addition
+and subtraction and that between multiplication and division have partly appeared as different
+Sébastien Puma, E. Sander, M. Saumard et al. Journal of Experimental Child Psychology 227 (2023) 105587
+5
+
+===== P24 PDF PAGE 6 =====
+knowledge constructs (Robinson & LeFevre, 2012). In contrast, Wong et al. (2021) found that addition–
+subtraction inversions and multiplication–division inversions belong to the same underlying
+theoretical construct using conﬁrmatory factor analyses with three different measures of inversion
+understanding: evaluation of examples, explicit recognition, and application of procedures. Therefore,
+further research is needed to understand the differences between these outcomes and whether
+children construct and generalize concepts across the four arithmetic operations ( Dixon & Bangert,
+2005; Dixon et al., 2001 ).
+The current study
+In this study, we proposed to assess children’s use of conceptual knowledge (identity, negation,
+commutativity, and inversion) to solve arithmetic problems that may involve all four basic arithmetic
+operations. Such problems were proposed to a large sample of children aged 9 to 11 years. This age
+range is the earliest at which children have studied the four arithmetic operations at school. Based
+on existing evidence, they should have learned the concepts of identity and negation and, to a lesser
+extent, the concepts of inversion and commutativity. If they have a generalized understanding of con-
+ceptual knowledge, they should be able to recognize the shortcut strategy that can be applied to solve
+these problems (Gaschler et al., 2013). This procedure should make it possible to account for children’s
+conceptual knowledge across all four basic arithmetic operations.
+The current study focused on whether conceptual knowledge is a common structure used across
+arithmetic operations ( Wong et al., 2021 ) or is rather a collection of principles of conceptual knowl-
+edge, one for each arithmetic operation learned independently ( Dixon and Bangert, 2005; Dixon
+et al., 2001; Prather & Alibali, 2009 ). For example, the inversion principle (see Robinson & LeFevre,
+2012, for a review) might be a generic term for two distinct types of conceptual knowledge: inversion
+for additive structures (addition or subtraction) and inversion for multiplicative structures (multipli-
+cation or division) ( Robinson et al., 2018 ). Accordingly, identity might be represented as four different
+principles, one for each arithmetic operation involved. To test this hypothesis, children’s resolutions
+were analyzed. Although one use of a conceptually based procedure is not hard proof of conceptual
+knowledge, nor is the use of an alternative strategy proof of a lack of corresponding knowledge, such
+a cue is often used as an indicator of conceptual knowledge acquisition ( Baroody, 2003; Carpenter,
+1986; Prather & Alibali, 2009; Scheibling-Sève et al., 2020 ).
+If conceptual knowledge were a homogeneous concept with the same underlying construct across
+all four arithmetic operations, a given concept would be used with several operations indiscriminately.
+On the contrary, if the conceptual knowledge were speciﬁc to an operation, the use of a given concept
+along with other procedures should depend on a given operation. Thus, investigating children’s per-
+formance of a complex task will inform whether the children adopt a behavior centered on the con-
+cept with relative indifference to the operation or they adopt a behavior centered on the operation
+with relative disregard for the concept.
+Method
+Participants
+Data were gathered from a mathematical game, ‘‘Mathador” (see below for description of the
+tasks), administered nationally in France where all fourth-, ﬁfth-, and sixth-grade teachers were
+invited to participate with their classes. Only children who completed at least 1 trial over the duration
+of the game were included, resulting in 11,243 participants. Participants’ ages were provided by teach-
+ers when creating the account for the game. After correction for impossible values, mean age at the
+beginning of the experiment was about 10.5 years ( M = 10.64 years, SD = 0.90). Details of sex were
+not provided by teachers and thus were imputed using an algorithm matching gendered ﬁrst names
+to a gender. This procedure allowed attributing gender based on ﬁrst name for 6190 participants of the
+11,243 (2903 or 46.9% girls and 3287 or 53.1% boys).
+Sébastien Puma, E. Sander, M. Saumard et al. Journal of Experimental Child Psychology 227 (2023) 105587
+6
+
+===== P24 PDF PAGE 7 =====
+Protocol
+The Mathador challenge included 17 problem trials of increasing difﬁculty from the Mathador trials
+database. The competition took place across 17 weeks from January 2017 to May 2017. Each week,
+teachers presented a problem trial to the children during classroom time, and children were asked
+to solve it. Using a paper-and-pencil version of the computer Mathador game (available at https://
+www.mathador.fr/index.php), children had 4 min to solve the challenge without the use of a calcula-
+tor. Teachers entered only children’s correct proposed solutions at the end of the week. Due to school
+holidays and school trips, not all the children were able to carry out all 17 trials. Instead, children
+solved an average of 7.5 problems ( SD = 3.2, min = 1, max = 15). In total, our dataset included
+85,704 children’s solutions, with each problem being solved 5041 times on average.
+The task was to combine numbers two by two with any of the four basic operations with the goal of
+reaching the target number. More precisely, a set of ﬁve given numbers and a target result were pro-
+vided to the players (e.g., given the numbers 2, 5, 8, 9, and 18, ﬁnd the result 30 - Fig. 1). The ﬁve given
+numbers were different except in four problems where two of the numbers were the same, and they
+were presented in increasing order. The result could be achieved with only one calculation (for the
+easiest trials) or two in the above example (8 /C0 2 ¼ 6, 6 /C2 5 ¼ 30) and up to four calculations given
+that each number and calculated answer was allowed to be used only once. For example, with the pre-
+vious given numbers, this might involve computing 8 minus 2 to get 6 and then performing 6 times 5
+to reach the target result of 30. Every operation used was awarded with a number of points, and the
+use of all four operations in a single trial resulted in a bonus point (e.g.,
+9 /C0 8 ¼ 1; 2 þ 1 ¼ 3; 18 /C2 5 ¼ 90; and 90 /C4 3 ¼ 30). Points were awarded for correct answers only;
+when children miscalculated an intermediate result, the entire trial was considered incorrect. Each
+Fig. 1. The game Mathador. The game used in the current study proposes a similar structure; ﬁve numbers are presented (here
+2, 5, 8, 9, and 18) and can be combined two by two. The aim is to achieve a combination resulting in the target number (30 in
+this example). During the sessions of the current study, participants used a paper-and-pencil version of the game, with digits
+presented in increasing order. Participants needed to compute the results of each line.
+Sébastien Puma, E. Sander, M. Saumard et al. Journal of Experimental Child Psychology 227 (2023) 105587
+7
+
+===== P24 PDF PAGE 8 =====
+trial accepted multiple possible solutions of various lengths (e.g., the above example admits 120 dif-
+ferent solutions).
+Following educational considerations, points were awarded depending on the arithmetic operation
+used to solve the problem. One point was awarded for each use of addition or multiplication, two
+points for subtraction, and three points for division. A bonus point was awarded each time the four
+operations were used in a single trial, considered the most challenging combination, resulting in a
+score of 13 points for the trial. This scoring favored the use of more complex operations, especially
+division. Yet, by weighting the use of different operations according to the degree of complexity,
+the way children performed the trials might have been affected. Probably not all participants would
+have used division as often as they did if it had attracted fewer points in the game.
+The problems admitted 48 to 723 solutions. All the problems could be solved with the use of all ﬁve
+numbers and all four operations, and the problems set allowed the use of each concept across the dif-
+ferent operations.
+Variables of the study
+Variables used in the study are summarized in Table 2 . Indicators of conceptual knowledge were
+constructed for identity, negation, commutativity, and inversion principles, which were the focus of
+many studies in arithmetic literature (e.g., Kilpatrick et al., 2001; Robinson & Beatch, 2016 ), as detailed
+in the Introduction. An explanation for the operationalization of conceptual knowledge is provided
+below and summarized in Table 2 . For all these measures, we computed the number of uses of the
+principle. This resulted in 10 measures of conceptual knowledge (4 for identity, 2 for negation, 2 for
+commutativity, and 2 for inversion).
+Identity
+The identity concept was operationalized as the use of an operation with a zero operand for addi-
+tion or subtraction and with a 1 operand for multiplication or division, resulting in four distinct indi-
+cators of identity following each operation. Thus, x þ 0 and x /C0 0o r x /C2 1 and x /C4 1 were indicators
+reﬂecting the knowledge of the concept of identity.
+Negation
+The negation concept was operationalized as the subtraction or division of a number by itself,
+resulting in a zero for a subtraction or a 1 for a division. Thus, x /C0 x ¼ 0 and x /C4 x ¼ 1 were considered
+as negation concept use.
+Commutativity
+The operationalization of commutativity for addition is often done by putting the smaller number
+second in order to make the calculation easier via the count-up procedure ( N + n is easier than n + N).
+Thus, for any addition, N þ n would be considered as an indicator of the commutativity concept being
+mobilized.
+The operationalization of commutativity for multiplication is done by putting the smaller number
+of the multiplication ﬁrst ( n /C2 N) because students initially learn multiplication starting with low
+numbers as the ﬁrst operand. Thus, for any multiplication, n /C2 N would be considered as an indicator
+of the commutativity concept being mobilized. The tally for using commutativity (for both multipli-
+cation and addition) excluded the very ﬁrst calculation in each trial that uses two given numbers
+because the ﬁve operands were always presented from smallest to largest.
+Inversion
+The inversion concept was operationalized as the addition and subtraction of the same number to
+and from another number or the multiplication and division by the same number of another number.
+Thus, x þ y /C0 y (or x /C0 y þ y) and y þ x /C0 y (or y /C0 x þ y) were coded as indicating inversion concept use
+with addition and subtraction. Similarly, the forms x /C2 y /C4 y and x /C4 y /C2 y were coded as indicating the
+use of inversion with multiplication and division.
+Sébastien Puma, E. Sander, M. Saumard et al. Journal of Experimental Child Psychology 227 (2023) 105587
+8
+
+===== P24 PDF PAGE 9 =====
+Procedural knowledge indicators were constructed to assess the ease of use of each arithmetic
+operation. Because the provided data included only ﬁnished trials, the strategy used to perform the
+arithmetic operation could not be inferred. Instead, the procedural knowledge indicators included
+the number of uses of all operations (four measures, one for each operation) and the number of dif-
+ferent operations used during the trial. This latter measure was meant to reﬂect the ﬂexibility of
+use of the different operations. They also included the proportion of use of each operation as ﬁrst
+operation of the trial and last operation of the trial (four measures each time), the number of steps
+Table 2
+Variables of the study.
+Note. There were 10 conceptual indicators and 16 procedural indicators.
+Sébastien Puma, E. Sander, M. Saumard et al. Journal of Experimental Child Psychology 227 (2023) 105587
+9
+
+===== P24 PDF PAGE 10 =====
+of the response, and the use of ties with addition and multiplication. This resulted in 16 indicators of
+procedural knowledge (summarized in Table 2 ).
+Operations use
+For each participant, we calculated the proportion of uses of a given operation across all success-
+fully completed trials. This variable varied from zero (the participant solved the trials without using
+this operation) to four (the participant used the same operation four times to complete the trials).
+Operation use as ﬁrst operation
+For each participant, we also calculated the proportion of uses of a given operation at the start of a
+completed trial across all trials successfully completed by the participant. This variable ranged from
+zero (the participant never started a trial with this operation) to one (the participant always started
+with this operation).
+Operation use as last operation
+Furthermore, for each participant, we calculated the average number of times a given operation
+was used to end a trial across all successfully completed trials. This variable ranged from zero (the par-
+ticipant never ended a trial with this operation) to one (the participant always ended with this
+operation).
+Number of steps
+Finally, for each participant, we calculated the average number of calculations used across all suc-
+cessfully completed trials. This variable ranged from one (the participant always solved trials using a
+single calculation) to four (the participant always used four calculations).
+Number of different operations
+The average number of different operations used by each participant in each successfully com-
+pleted trial was established. This variable ranged from one (the participant used only one operation
+per trial regardless of how many times the participant used it in the trial) to four (the participant used
+all four operations).
+Use of ties
+Because using the same operands with addition ( n þ n) or multiplication ( n /C2 n) leads to better and
+faster calculations, we calculated the variable ‘‘ties with additions”—the average number of times a
+participant would use an addition with the same operands. Similarly, we measured a variable titled
+‘‘ties with multiplications,” which provides the average number of times a multiplication was used
+with the same operands.
+The score used in the analyses corresponds to the reward system given to the children according to
+their choice of operations. In this system, not all operations have the same value. This was introduced
+for educational reasons. The choice of using this score was made based on previous experiments
+showing that indicators based on game performance reﬂect knowledge ( Kiili et al., 2018 ).
+Data analysis
+We followed three steps to analyze the data. First, we removed participants who failed to provide a
+correct answer to at least 1 of the 17 trials. Second, the presence or absence of each knowledge indi-
+cator was tagged for each and every calculation correctly performed. Finally, for each indicator, we cal-
+culated an average score ranging from 0 to 1 over the ﬁrst 8 and last 8 weeks except for the number of
+correctly performed calculations, ranging from 1 to 8. Our ﬁnal data were composed of continuous
+variables ranging from 0 to 4 for most of the variables based on procedural knowledge indicators
+and ranging from 0 to 1 for most of the variables based on conceptual knowledge.
+We calculated a linear regression for each time period (the ﬁrst 8 and last 8 weeks) with the aver-
+age score obtained for each child during that time as the dependent variable. A correct prediction of
+the score reﬂects the ability of the indicators to measure effectively the performance of the child. Fur-
+Sébastien Puma, E. Sander, M. Saumard et al. Journal of Experimental Child Psychology 227 (2023) 105587
+10
+
+===== P24 PDF PAGE 11 =====
+thermore, the order of entry of all indicators provides an estimate of the weight of each indicator, and
+of both categories of knowledge, in performing the task. To this end, we used a descending order to
+exclude redundant variables. The descending order ﬁrst introduces variables that explain the greater
+proportion of variance and removes this part from the remaining variance to be explained.
+Finally, principal component analyses (PCAs) were performed for each period to assess which indi-
+cators were aggregated around one given component. If conceptual knowledge were to form unitary
+structures, identity, negation, commutativity, and inversion would be part of one or few components.
+Conversely, if conceptual knowledge were speciﬁc to an operation, components explaining the great-
+est variance of the data should reﬂect operations with different concepts included.
+Results
+Multiple regression analysis
+The ﬁrst part of the analyses consisted of an estimation of the relevance of the indicators con-
+structed. To assess the ability of our built indicators to reﬂect children’s behavior as measured by their
+score, two multiple regression analyses, one for each time period, were conducted. The threshold of p
+value for including indicators in the linear model was ﬁxed to p = .05. The model entered indicators in
+descending order, and indicators remaining constant (see last period) were excluded from the analy-
+ses prior to their execution. To avoid repetition, which would be excluded by the analysis anyway,
+multiple indicators reﬂecting aspects of the same concept were excluded from this analysis. These
+were indicators measuring the use of arithmetic operation (i.e., addition, subtraction, multiplication,
+and division used as either the ﬁrst operation or the last operation). These eight indicators were used
+in the second part of the analyses (see ‘‘Principal component analysis” section below). Thus, the
+selected indicators were used in two regression models, one for each period, with the score obtained
+as a dependent variable. The amount of explained variation of the indicator was quantiﬁed by the R2.
+Multiple regression analyses for the ﬁrst period included 17 of the indicators considered. To be
+included in the regression model, each indicator needed to explain a signiﬁcant part of the total vari-
+ance. This was tested with a t test presented for non-included indicators thereafter. The selection pro-
+cedure rejected indicators of identity for subtraction ( t = 1.201, p = .230), negation for subtraction ( t =
+/C0 1.054, p = .292), and commutativity for multiplication ( t = 1.333, p = .183). The other 14 indicators,
+which contribute signiﬁcantly to the variance, are detailed in Table 3 . Conceptual and procedural
+knowledge indicators entered the regression in a balanced way, suggesting that there was no predom-
+inance of one type of knowledge over the other to account for performance. The full model accounted
+for 85.7% of the variance [ R2
+adjusted = .857, SE = .72, F(14, 11048) = 4749.21, p < .001].
+Table 3
+Estimated effect of selected indicators in the linear multiple regression for the ﬁrst period of the study.
+Predictor BS E b tp
+Intercept /C0 1.042 0.041 /C0 25.47 <.001
+Number of different operations 2.420 0.019 .666 129.49 <.001
+Addition use 0.030 0.003 .046 10.90 <.001
+Subtraction use 0.145 0.004 .175 33.14 <.001
+Multiplication use /C0 0.346 0.007 /C0 .309 /C0 52.86 <.001
+Division use 0.450 0.008 .333 55.78 <.001
+Addition with ties /C0 1.117 0.044 /C0 .095 /C0 25.52 <.001
+Multiplication with ties 1.694 0.095 .066 17.83 <.001
+Negation for division 2.269 0.114 .080 19.98 <.001
+Identity for addition 2.873 0.351 .030 8.18 <.001
+Identity for multiplication 0.713 0.103 .025 6.92 <.001
+Identity for division 0.995 0.043 .117 22.91 <.001
+Commutativity for addition 0.424 0.025 .074 16.91 <.001
+Inversion addition subtraction 0.505 0.114 .016 4.424 <.001
+Inversion multiplication division 0.895 0.260 .013 3.44 .001
+Note. The B coefﬁcients are the raw coefﬁcients of the model and their standard errors. The beta ( b) coefﬁcients are the
+normalized coefﬁcients.
+Sébastien Puma, E. Sander, M. Saumard et al. Journal of Experimental Child Psychology 227 (2023) 105587
+11
+
+===== P24 PDF PAGE 12 =====
+Table 4 shows regression results for the last period. The variables negation for subtraction, identity
+for addition, identity for subtraction, and both inversion variables addition/subtraction and multipli-
+cation/division were constant (never used by any of the 10,645 participants). The identity with divi-
+sion variable was rejected by the procedure ( t = /C0 1.382, p = .167), as was the commutativity with
+addition variable ( t = 1.738, p = .082). The remaining 10 indicators accounted for a signiﬁcant part
+of the variance, and their respective details are given in Table 4 . The full model accounted for 81.4%
+of the variance [ R2
+adjusted = .814, SE = .63, F(10, 10634) = 4645.88, p < .001].
+To sum up, the two linear regressions led to good prediction of the observed performance of the
+tasks completed. During each of the periods, the unexplained variance was low, with the indicators
+included in the analyses accounting for a signiﬁcant part of the variance during these two periods.
+A notable exception is the ﬁve indicators remaining constant that were never used during the last per-
+iod. The conceptual and procedural knowledge-based variables accounted for a different part of the
+total variance because they were not excluded from the analyses. Overall, the indicators constructed
+to describe children’s behavior using their scores were relevant for explaining how children perform
+arithmetic tasks. This shows that none of the constructs of conceptual or procedural knowledge alone
+can describe children’s behavior.
+Principal component analysis
+A PCA was performed on all the indicators calculated for the ﬁrst and last periods. We included
+dimensions with eigenvalues superior or equal to 1, and we ran varimax rotation with a limit of
+100 steps to converge. All variables were included in the model based on the ﬁrst period, and all
+but the ﬁve constant variables were included in the model based on the last period. Tables 5 and 6
+summarize the loading of the factors.
+The best combination of variables for the ﬁrst period indicated a solution with nine dimensions
+accounting for 71.13% of the total variance (see Table 5 ). The ﬁrst dimension explained 17.01% of
+the variance and comprised indicators based on the addition operation, both conceptual (commutativ-
+ity,.697) and procedural (addition used as a ﬁrst operation in the trial,.850, total number of uses,.651,
+and uses as ﬁrst operation,.574). The negative side of the ﬁrst dimension also included multiplication-
+based indicators (use of multiplication as ﬁrst operation of the trial, /C0 .836, and commutativity with
+multiplication, /C0 .556) and a subtraction-based indicator (subtraction used as last operation, /C0 .575).
+The second dimension explained 12.24% of the variance and was centered on division operation
+(number of uses, .625, as last operation, .962, and the identity principle, .937). Both dimensions
+together explained 29.25% of the variance gathered by concept- and procedure-based indicators.
+The third dimension explained 8.26% of the variance (37.51% cumulated). It contradicted the
+previous pattern by gathering two procedure-based indicators related to two different operations:
+subtraction (number of uses, .893) and multiplication (number of uses, .764).
+Table 4
+Estimated effect of selected indicators in the linear multiple regression for the last period of the study.
+Predictor BS E b tp
+Intercept /C0 0.051 0.060 /C0 0.81 .403
+Number of different operations 1.602 0.025 .396 64.57 <.001
+Addition use 0.023 0.005 .030 4.38 <.001
+Subtraction use 0.234 0.005 .357 45.50 <.001
+Multiplication use /C0 0.226 0.008 /C0 .266 /C0 27.90 <.001
+Division use 0.541 0.009 .390 59.47 <.001
+Addition with ties 1.891 0.079 .108 23.87 <.001
+Multiplication with ties /C0 0.126 0.041 /C0 .014 /C0 3.106 .002
+Negation with division 2.629 0.152 .081 17.26 <.001
+Identity multiplication 2.567 0.383 .028 6.71 <.001
+Commutativity multiplication 0.119 0.019 .027 6.33 <.001
+Note. The B coefﬁcients are the raw coefﬁcients of the model and their standard errors. The beta ( b) coefﬁcients are the
+normalized coefﬁcients.
+Sébastien Puma, E. Sander, M. Saumard et al. Journal of Experimental Child Psychology 227 (2023) 105587
+12
+
+===== P24 PDF PAGE 13 =====
+Table 5
+Loadings of principal component analysis for the ﬁrst period.
+Dimension:
+% Explained:
+% Cumulated:
+1
+17.01
+17.01
+2
+12.24
+29.25
+3
+8.26
+37.51
+4
+7.44
+44.94
+5
+7.03
+51.98
+6
+5.96
+57.94
+7
+4.66
+62.60
+8
+4.28
+66.87
+9
+4.25
+71.13
+Addition ﬁrst .850 .021 /C0 .293 /C0 .048 .030 /C0 .201 /C0 .035 .046 .093
+Commutativity addition .697 /C0 .093 /C0 .001 .009 /C0 .239 /C0 .021 /C0 .003 /C0 .039 /C0 .108
+Addition use .651 /C0 .093 .464 /C0 .024 /C0 .254 /C0 .057 .152 .026 .203
+Addition last .574 /C0 .377 /C0 .302 .052 /C0 .314 .152 .325 /C0 .054 /C0 .010
+Commutativity multiplication /C0 .556 .010 .053 .043 /C0 .182 .084 .240 /C0 .136 .001
+Subtraction last /C0 .575 /C0 .280 .237 /C0 .061 /C0 .150 /C0 .277 /C0 .448 .058 .086
+Multiplication ﬁrst /C0 .836 /C0 .060 .103 /C0 .015
+/C0 .362 /C0 .123 .099 .090 .090
+Division last /C0 .041 .962 .070 .005 /C0 .012 .000 .008 .003 /C0 .040
+Identity division /C0 .008 .937 .064 .013 .020 .084 /C0 .029 /C0 .058 /C0 .041
+Division use /C0 .049 .625 .435 .057 .025 .502 .079 .055 .047
+Subtraction use /C0 .096 .161 .893 .013 /C0 .011 .027 /C0 .129 /C0 .013 /C0 .045
+Multiplication use /C0 .325 .104 .764 .008 .093 .182 .211 .130 .079
+Negativity Subtraction /C0 .012 .015 .015 .983 .001 .012 /C0 .017 .124 .001
+Identity addition /C0 .019 .018 .005 .954 /C0 .012 .028 .043 /C0 .038 /C0 .004
+Multiplication last /C0 .031 /C0 .124 .061 /C0 .001 .851 .189 .149 /C0 .001 /C0 .072
+Addition with ties .124 .213 /C0 .145 /C0 .047 .599 /C0 .163 .070 .195 .275
+Subtraction ﬁrst .004 .043 .339 .085 .526 .022 /C0 .083 /C0 .313 /C0 .467
+Division ﬁrst /C0 .049 .046 .058 .054 .180 .809 /C0 .058 .051 .129
+Negation division /C0 .011 .061 .043 /C0 .022 /C0 .078 .728 /C0 .038 .019 /C0 .056
+Inversion multiplication /C0 .077 .070 .068 .025 .021 /C0 .111 .622 /C0 .125 /C0 .004
+Identity multiplication /C0 .013 /C0 .157 /C0 .032 /C0 .030 .141 .004 .476 .296 .010
+Multiplication with ties /C0 .010 .007 .047 /C0 .098 .000 .141 .140 .632 /C0 .176
+Identity subtraction .025 /C0 .015 .041 .239 .027 /C0 .061 /C0 .195 .550 .020
+Inversion addition /C0 .047 /C0 .056 .076 .015 .039 .071 /C0 .027 /C0 .190 .781
+Note. Coefﬁcients for the main dimension loaded by each factor are presented in bold, and other dimensions loaded with a factor
+superior or equal to .30 are in italic.
+Table 6
+Loadings of the principal component analysis for the second period.
+Dimension:
+% Explained:
+% Cumulated:
+1
+21.37
+21.37
+2
+14.21
+35.52
+3
+11.27
+46.79
+4
+9.38
+56.17
+5
+7.02
+63.19
+6
+5.94
+69.13
+7
+5.29
+74.42
+Multiplication last .879 /C0 .088 .018 .168 .057 .026 .112
+Multiplication with ties .742 .131 /C0 .132 .072 .071 .321 .077
+Subtraction ﬁrst .644 .133 .207 /C0 .009 /C0 .019 /C0 .578 .008
+Commutativity multiplication /C0 .425 .006 /C0 .052 .025 .064 .007 .154
+Multiplication ﬁrst /C0 .901 /C0 .032 /C0 .066 /C0 .271 .011 .031 /C0 .011
+Division last .020 .954 .057 .011 .005 /C0 .031 /C0 .013
+Identity division .022 .946 .071 .001 .014 /C0 .032 /C0 .011
+Multiplication use .085 .087 .923 .139 .076 .038 .037
+Addition use /C0 .079 /C0 .103 .713 .088 /C0 .413 .321 /C0 .053
+Subtraction use .054 .296 .692 .150 .449 /C0 .206 .027
+Division ﬁrst .188 /C0 .062 /C0 .052 .787 /C0 .076 /C0 .078 .011
+Division use .042 .397 .335 .748
+/C0 .017 .088 .004
+Negation division /C0 .041 .063 .048 .586 .220 .167 .077
+Addition with ties .111 /C0 .106 .106 .561 .004 /C0 .069 /C0 .094
+Subtraction last /C0 .283 /C0 .135 .015 .004 .888 /C0 .097 /C0 .053
+Addition last /C0 .450 /C0 .154 /C0 .047 /C0 .139 /C0 .822 .075 /C0 .037
+Addition ﬁrst .623 /C0 .052 /C0 .085 /C0 .095 .055 .638 .000
+Commutativity addition .091 /C0 .005 .215 .059 /C0 .224 .569 /C0 .029
+Identity multiplication /C0 .017 /C0 .025 .025 /C0 .028 /C0 .019 /C0 .028 .973
+Note. As with Table 5 , coefﬁcients for the main dimension loaded by each factor are presented in bold, and other dimensions
+loaded with a factor superior or equal to .30 are presented in italic.
+Sébastien Puma, E. Sander, M. Saumard et al. Journal of Experimental Child Psychology 227 (2023) 105587
+13
+
+===== P24 PDF PAGE 14 =====
+The second PCA for the last period indicated a solution with seven dimensions accounting for
+74.42% of the total variance (see Table 6 ).
+The ﬁrst dimension gathered indicators based on multiplication (multiplication used as last oper-
+ation, .879, and multiplication used with ties, .742) and on subtraction (used as ﬁrst operation, .644)
+and two indicators on multiplication on the negative side of this dimension (used as ﬁrst operation,
+/C0 .901, and commutativity with multiplication, /C0 .425). It explained 21.37% of the variance.
+The second dimension comprised indicators on the division operation, both procedural (number of
+uses as last operation of the trial, .954) and conceptual (identity with division, .946). It explained 14.2
+% of the variance (35.52 % of cumulated variance).
+The third dimension contradicted the previous pattern by gathering three procedural indicators
+centered on three different operations (number of uses of multiplication, .923, number of uses of addi-
+tion, .713, and number of uses of subtraction, .692). It explained 11.27% of the variance (46.79%
+cumulated).
+Discussion
+In this study, we analyzed how complex arithmetic problems are solved by 9- to 11-year-old chil-
+dren—without instruction or explicit guidance—involving all four basic arithmetic operations. We
+investigated children’s use of conceptually based procedures. Our main ﬁnding was that conceptual
+knowledge is mostly speciﬁc to arithmetic operations. We hypothesized that if children use conceptual
+knowledge regardless of the operations, this conceptual knowledge would be a homogeneous concept
+with the same underlying construct for all four arithmetic operations. Otherwise, the conceptual
+knowledge would be operation speciﬁc; the use of a given concept along with other procedures would
+depend on a given operation. The data showed a pattern consistent with this hypothesis, with the com-
+ponent analyses being centered on the different operations. To account for time variations during the
+year, the data were split into two time periods. A similar pattern was observed during both the ﬁrst and
+last periods, with dimension reduction being focused on the operation considered.
+The use of conceptual knowledge was assessed by analyzing several indicators. These indicators
+described students’ behavior during the game and allowed their knowledge to be investigated while
+taking into account their learning. Consistent with existing literature ( Crooks & Alibali, 2014; Prather
+& Alibali, 2009 ; see also Kilpatrick et al., 2001; Rittle-Johnson & Siegler, 1998 ), these indicators were
+not redundant, as suggested by the large number included in the regression analyses. They played a sig-
+niﬁcant role in game performance, accounting for more than 80% of the variance in both the ﬁrst and last
+weeks of the study. Moreover, it appeared that both indicators reﬂecting conceptual and procedural
+knowledge accounted for the explained variance, apparently with neither type being more important
+than the other. This result is consistent with previous works on conceptual and procedural knowledge
+(see Rittle-Johnson, 2017; Rittle-Johnson & Schneider, 2015 ) stating that both types of knowledge are
+moderately related. Following these studies, any increase in one should be correlated with increased
+performance in the other. Previous studies left open the issue of the level at which these changes should
+occur at a general level of conceptual knowledge (i.e., the principle of inversion or identity) or at a more
+speciﬁc one (i.e., inversion with addition and subtraction or identity with multiplication).
+Reduction of the dimensions exhibited a pattern based on operations rather than on more ‘‘general”
+conceptual knowledge. Although PCA is not commonly used for such purposes, its results yielded
+insightful understanding of the structure of the data. If conceptual knowledge forms a fundamental
+structure, the analysis should have split data mainly along one dimension per principle. The results
+showed that the ﬁrst two dimensions gathered both conceptual and procedural knowledge. Not all
+dimensions gathered both conceptual and procedural knowledge, yet they were essentially centered
+on speciﬁc operations with only a few exceptions. Among these exceptions, the component formed
+during the ﬁrst period comprising subtraction as ﬁrst operation and multiplication as last operation
+probably reﬂects a strategic choice rather than a conceptual proximity. In another interesting exam-
+ple, the analyses of the ﬁrst period data placed into two different dimensions the use of division; it is
+used as last operation and the identity concept, on the one hand, and as the negation concept and the
+use of division as ﬁrst operation, on the other. This might characterize two groups of participants: one
+Sébastien Puma, E. Sander, M. Saumard et al. Journal of Experimental Child Psychology 227 (2023) 105587
+14
+
+===== P24 PDF PAGE 15 =====
+group would use division at the end of the trial with an identity-based calculation, whereas another
+group would start the trial with the negation concept based on division. Therefore, we argue that the
+different dimensions of the data were centered on the different operations by highlighting operation
+choices rather than a distinction between procedural and conceptual knowledge.
+The identity concepts for the four operations were placed into four different dimensions, each with
+another knowledge type, either conceptual or procedural. This repartition is less pronounced for the
+last time period during which two identity concepts were not used. However, it suggests that learning
+trajectories did not alter the speciﬁcity of conceptual knowledge. What varied over time was the con-
+tent of the dimensions, to some extent, and their order. The fact that the order of dimensions varied
+with time might reﬂect an effect of the learning process, with children being more familiar with the
+task and continuing to learn arithmetic during the 17 sessions of the experiment. Prather and Alibali
+(2009) suggested that children learn conceptual knowledge in a more generic class of knowledge fol-
+lowing a density of experience; the higher this density, the higher the conceptual expertise and there-
+fore the higher the ﬂexible expertise. This study contributes to the idea that the ‘‘density of
+experience” is relevant to learn arithmetic (e.g., Ericsson, 2006) and, as a result, that each type of con-
+ceptual knowledge should be considered independently, with a given concept being the concept
+applied to a speciﬁc operation. This is consistent with previous ﬁndings showing a differential effect
+of conceptual knowledge on operation performance ( Dixon & Bangert, 2005; Dixon et al., 2001;
+Robinson & Beatch, 2016; Robinson & Dubé, 2009b; Lai et al., 2008 ). In contrast, Wong et al. (2021)
+found that the inversion concept is a construct that relies on a single structure. As in most studies
+in this area, Wong et al. used conducive problems speciﬁcally designed to assess knowledge of a single
+concept. This protocol does not allow the assessment of use of procedures based on different concepts
+with novel problems.
+These ﬁndings demonstrate an effect of speciﬁc conceptual knowledge on the operation involved in
+the concept assessed. For example, in Robinson and Beatch’s (2016) experiment, the authors found
+four clusters of participants when investigating the inversion principle in addition/subtraction and
+multiplication/division forms. They found cultural differences in the repartition of participants in dif-
+ferent clusters, using none of the principles, the addition/subtraction inversion principle, the multipli-
+cation/division inversion principle, or both. The fact that two clusters of participants used either one
+or the other form of what was considered a single type of conceptual knowledge might be better
+explained by considering them as two different concepts. This result was later interpreted as being
+an element in favor of the distinction between two different types of conceptual knowledge: inversion
+with addition and subtraction and inversion with multiplication and division ( Robinson, 2017;
+Robinson et al., 2018 ). This interpretation is in line with our ﬁndings and is consistent with existing
+works on the relations between conceptual and procedural knowledge ( Rittle-Johnson, 2017; Rittle-
+Johnson & Schneider, 2015; Rittle-Johnson et al., 2001; Schneider et al., 2011 ).
+Limits of the study
+The current study did not address the questions of intervention or remediation as means of causal-
+ity. It extends the idea expressed in Robinson (2017) that what were considered unique core principles
+of arithmetic could represent distinct types of conceptual knowledge. However, this study did not use
+an intervention design. Future causality studies might use pedagogical interventions to study the
+effect of speciﬁc training (i.e., training on a given type of conceptual knowledge with an operation)
+on other types of conceptual knowledge. In a similar way, the current study had no direct control over
+the strategies used by children when performing the mathematical game. They were asked to provide
+one solution, which probably prevented them from creating additional solutions and thus manifesting
+more knowledge. These limitations are those of a design allowing for tens of thousands of responses
+and could be addressed only in more speciﬁc and controlled experimental settings.
+Conclusion
+Identifying the extent to which a certain concept might be generalized once acquired is both a the-
+oretical and methodological challenge in psychological research with major educational entailments,
+Sébastien Puma, E. Sander, M. Saumard et al. Journal of Experimental Child Psychology 227 (2023) 105587
+15
+
+===== P24 PDF PAGE 16 =====
+notably regarding the transfer of knowledge ( Barnett & Ceci, 2002 ). The acquisition of arithmetic prin-
+ciples remains, to a large extent, an open question that deserves further investigation. The current
+contribution aimed to address that question with a methodology that, to the best of our knowledge,
+has not yet been considered. This methodology relies on the analysis of a large dataset of calculations
+where students can use the main arithmetic principles.
+The rationale of the current study was that if the behavioral pattern expected for an arithmetic
+principle—that is, the operationalization of that principle—in the context of a given arithmetic opera-
+tion is predictive of the behavioral pattern expected for the same arithmetic principle in the context of
+another arithmetic operation, this should result in only a slight beneﬁt in terms of explained variance
+to include both behavioral patterns in a model.
+The analyses were performed for 17 different trials from a mathematical game, resulting in more
+than 85,000 calculations from more than 11,000 students. Each trial offered the possibility to observe
+combinations of the four arithmetic operations in order to reach a target number with a set of ﬁve
+given numbers. The results from all the analyses do not support the claim that an arithmetic principle
+is easily generalized from one operation to another. On the contrary, the data lead to the conclusion
+that the principles appear to be attached to an operation.
+In addition to the fact that the study took place in a natural classroom setting and was a context
+prone to the extraction of a large dataset, this research provides a new way of measuring conceptual
+knowledge without the limitation of having the students focus on one speciﬁc arithmetic operation or
+one arithmetic principle rather than another ( Robinson et al., 2017 ). It makes it possible to build a
+within-participants design allowing for comparison of concept use. In other words, whereas the tasks
+usually used in this ﬁeld are focused on the object of research, the paradigm explored in the current
+study offers the possibility of using a very general task and extracting behavioral regularities that doc-
+ument the research questions. One would expect this paradigm to provide an ecological quality to the
+task, which usually would limit the use of certain strategies that are overly prompted by the speciﬁc
+characteristic of a task but that would not have been spontaneously used by students in a less con-
+strained context such as the current one.
+The speciﬁcity of conceptual knowledge is of primary importance for educational purposes
+(Richland et al., 2012 ). If these core principles may be inferred by learners due to their recurrence,
+their learning is favored by an explicit instruction. Thus, the fact that teaching a concept once with
+a given operation will not be sufﬁcient to allow transfer to other operations might have wide impli-
+cations for pedagogy. Concepts should be explicitly taught to children for every operation, reducing
+the necessity for learners to discover for themselves the fundamentals of arithmetic operations such
+as multiplication and division. This is even more signiﬁcant when considering that expertise with
+these concepts is essential to achieving ﬂexible expertise with the related arithmetic operations,
+which in turn is essential to mastering more elaborate aspects of mathematics.
+Funding information
+This research was supported by an e-Fran grant (education and numeric research) from the
+National Education Ministry, France.
+Acknowledgment
+The authors wish to thank Canopé–Besançon staff, namely Valery Layeux, Mélinée Chanard and
+Georges Nivoix for their deep involvement in the project.
+References
+Ashcraft, M. H., & Guillaume, M. M. (2009). Mathematical cognition and the problem size effect. In B. Ross (Ed.). The psychology
+of learning and motivation (Vol. 51, pp. 121–151). Academic Press .
+Barnett, S. M., & Ceci, S. J. (2002). When and where do we apply what we learn? A taxonomy for far transfer. Psychological
+Bulletin, 128 (4), 612–637 .
+Sébastien Puma, E. Sander, M. Saumard et al. Journal of Experimental Child Psychology 227 (2023) 105587
+16
+
+===== P24 PDF PAGE 17 =====
+Baroody, A. J. (2003). The development of adaptive expertise and ﬂexibility: The integration of conceptual and procedural
+knowledge. In A. J. Baroody & A. Dowker (Eds.), The development of arithmetic concepts and skills: Constructing adaptive
+expertise (pp. 1–33). Lawrence Erlbaum .
+Baroody, A. J., & Dowker, A. (Eds.). (2013). The development of arithmetic concepts and skills: Constructing adaptive expertise .
+Lawrence Erlbaum .
+Baroody, A. J., & Lai, M. (2007). Preschoolers’ understanding of the addition–subtraction inverse principle: A Taiwanese sample.
+Mathematical Thinking and Learning, 9 (2), 131–171 .
+Baroody, A. J., Lai, M., Li, X., & Baroody, A. E. (2009). Preschoolers’ understanding of subtraction-related principles. Mathematical
+Thinking and Learning, 11 (1–2), 41–60 .
+Barrouillet, P., Mignon, M., & Thevenot, C. (2008). Strategies in subtraction problem solving in children. Journal of Experimental
+Child Psychology, 99 , 233–251 .
+Bisanz, J., & LeFevre, J. (1992). Understanding elementary mathematics. In J. Campbell (Ed.), The nature and origins of
+mathematical skills (pp. 113–136). Elsevier Science .
+Bryant, P., Christie, C., & Rendu, A. (1999). Children’s understanding of the relation between addition and subtraction: Inversion,
+identity, and decomposition. Journal of Experimental Child Psychology, 74 (3), 194–212 .
+Canobi, K. H. (2005). Children’s proﬁles of addition and subtraction understanding. Journal of Experimental Child Psychology, 92
+(3), 220–246 .
+Canobi, K. H., Reeve, R. A., & Pattison, P. E. (1998). The role of conceptual understanding in children’s addition problem solving.
+Developmental Psychology, 34 (5), 882–891 .
+Canobi, K. H., Reeve, R. A., & Pattison, P. E. (2002). Young children’s understanding of addition concepts. Educational Psychology,
+22(5), 513–532 .
+Canobi, K. H., Reeve, R. A., & Pattison, P. E. (2003). Patterns of knowledge in children’s addition. Developmental Psychology, 39 (3),
+521–534.
+Carpenter, T. P. (1986). Conceptual knowledge as a foundation for procedural knowledge: Implications from research on the
+initial learning of arithmetic. In J. Hiebert (Ed.), Conceptual procedural knowledge: The case of mathematics (pp. 113–132).
+Lawrence Erlbaum .
+Crooks, N. M., & Alibali, M. W. (2014). Deﬁning and measuring conceptual knowledge in mathematics. Developmental Review, 34,
+344–377.
+Delazer, M. (2003). Neuropsychological ﬁndings on conceptual knowledge of arithmetic. In A. J. Baroody & A. Dowker (Eds.), The
+development of arithmetic concepts and skills: Constructing adaptive expertise (pp. 385–407). Lawrence Erlbaum .
+Dixon, J., & Bangert, A. (2005). From regularities to concepts: The development of children’s understanding of a mathematical
+relation. Cognitive Development, 20 , 65–86 .
+Dixon, J. A., Deets, J. K., & Bangert, A. (2001). The representations of the arithmetic operations include functional relationships.
+Memory & Cognition., 29 (3), 462–477 .
+Dowker, A. (2008). Individual differences in numerical abilities in preschoolers. Developmental Science, 11 (5), 650–654 .
+Dowker, A. (2014). Young children’s use of derived fact strategies for addition and subtraction. Frontiers in Human Neuroscience,
+7. Article 924 .
+Eaves, J., Attridge, N., & Gilmore, C. (2019). Increasing the use of conceptually-derived strategies in arithmetic: Using inversion
+problems to promote the use of associativity shortcuts. Learning and Instruction, 61 , 84–98 .
+Eaves, J., Gilmore, C., & Attridge, N. (2020). Investigating the role of attention in the identiﬁcation of associativity shortcuts using
+a microgenetic measure of implicit shortcut use. Quarterly Journal of Experimental Psychology, 73 (7), 1017–1035 .
+Eaves, J., Gilmore, C., & Attridge, N. (2021). Conceptual knowledge of the associativity principle: A review of the literature and an
+agenda for future research. Trends in Neuroscience and Education, 23 . Article 100152 .
+Edwards, W. (2013). Underlying components and conceptual knowledge in arithmetic. Thesis, University of Regina.
+Ericsson, K. A. (2006). An introduction to Cambridge handbook of expertise and expert performance: Its development,
+organization and content. In K. A. Ericsson, N. Charness, P. Feltovich, & R. R. Hoffman (Eds.), Cambridge handbook of expertise
+and expert performance (pp. 3–19). Cambridge University Press .
+Fuchs, L. S., Geary, D. C., Compton, D. L., Fuchs, D., Hamlett, C. L., & Bryant, J. D. (2010a). The contributions of numerosity and
+domain-general abilities to school readiness. Child Development, 81 , 1520–1533 .
+Fuchs, L. S., Geary, D. C., Compton, D. L., Fuchs, D., Hamlett, C. L., Seethaler, P. M., Bryant, J. D., & Schatschneider, C. (2010b). Do
+different types of school mathematics development depend on different constellations of numerical versus general
+cognitive abilities? Developmental Psychology, 46 , 1731–1746 .
+Gaschler, R., Vaterrodt, B., Frensch, P. A., Eichler, A., & Haider, H. (2013). Spontaneous usage of different shortcuts based on the
+commutativity principle. PLoS One1, 8 (9). Article e74972 .
+Greer, B. (1987). Understanding of arithmetical operations as models of situations. In J. A. Sloboda & D. Rogers (Eds.), Cognitive
+processes in mathematics (pp. 60–80). Clarendon Press .
+Groen, G. J., & Parkman, J. M. (1972). A chronometric analysis of simple addition. Psychological Review, 79 (4), 329–343 .
+Hiebert, J., & LeFevre, P. (1986). Conceptual and procedural knowledge in mathematics: An introductory analysis. In J. Hiebert
+(Ed.), Conceptual and procedural knowledge: The case of mathematics (pp. 1–27). Lawrence Erlbaum .
+Hope, J. A., & Sherill, J. M. (1987). Characteristics of unskilled and skilled mental calculators. Journal for Research in Mathematics
+Education, 18 , 98–111 .
+Kiili, K., Moeller, K., & Ninaus, M. (2018). Evaluating the effectiveness of a game-based rational number training—In-game
+metrics as learning indicators. Computers & Education, 120 , 13–28 .
+Kilpatrick, J., Swafford, J., & Findell, B. (2001). Adding it up: Helping children learn mathematics . Mathematics Learning Study
+Committee, National Research Council. Retrieved from http://www.nap.edu/catalog/9822.html .
+Lai, M., Baroody, A. J., & Johnson, A. R. (2008). Fostering Taiwanese preschoolers’ understanding of the addition–subtraction
+inverse principle. Cognitive Development, 23 , 216–235 .
+LeFevre, J. A., Bisanz, J., Daley, K. E., Buffone, L., Grennham, S. L., & Sadesky, G. S. (1996). Multiple routes to solution of single-digit
+multiplication problems. Journal of Experimental Psychology: General, 125 (3), 284–306 .
+Sébastien Puma, E. Sander, M. Saumard et al. Journal of Experimental Child Psychology 227 (2023) 105587
+17
+
+===== P24 PDF PAGE 18 =====
+LeFevre, J., De Stefano, D., Penner-Wilger, M., & Daley, K. E. (2006). Selection of procedures in mental subtraction. Canadian
+Journal of Experimental Psychology, 60 , 209–220 .
+Parkman, J. M. (1972). Temporal aspects of simple multiplication and comparison. Journal of Experimental Psychology, 95 (2),
+437–444.
+Peng, P., Namkung, J. M., Fuchs, D., Fuchs, L. S., Patton, S., Yen, L., Compton, D. L., Zhang, W., Miller, A., & Hamlett, C. (2016). A
+longitudinal study on predictors of early calculation development among young children at risk for learning difﬁculties.
+Journal of Experimental Child Psychology, 152 , 221–241 .
+Prather, R. W., & Alibali, M. W. (2009). The development of arithmetic principle knowledge: How do we know what learners
+know? Developmental Review, 29 , 221–248 .
+Ramirez Uclés, R., Brizuela, B. M., & Blanton, M. (2022). Kindergarten and ﬁrst-grade students’ understandings and
+representations of arithmetic properties. Early Childhood Education Journal, 50 , 345–356 .
+Richland, L. E., Stigler, J. W., & Holyoak, K. J. (2012). Teaching the conceptual structure of mathematics. Educational Psychologist,
+47(3), 189–203 .
+Rittle-Johnson, B. (2017). Developing mathematics knowledge. Child Development Perspectives, 11 (3), 184–190 .
+Rittle-Johnson, B., & Schneider, M. (2015). Developing conceptual and procedural knowledge of mathematics. In R. C. Kadosh &
+A. Dowker (Eds.), Oxford handbook of numerical cognition (pp. 1118–1134). Oxford University Press .
+Rittle-Johnson, B., & Siegler, R. S. (1998). The relation between conceptual and procedural knowledge in learning mathematics:
+A review. In C. Donlan (Ed.), The development of mathematical skills (pp. 75–110). Psychology Press .
+Rittle-Johnson, B., Siegler, R. S., & Alibali, M. W. (2001). Developing conceptual understanding and procedural skill in
+mathematics: An iterative process. Journal of Educational Psychology, 93 , 346–362 .
+Robinson, K. M. (2001). The validity of verbal reports in children’s subtraction. Journal of Educational Psychology, 93 , 211–222 .
+Robinson, K. M. (2017). The understanding of additive and multiplicative arithmetic concepts. In D. C. Geary, D. B. Berch, R. J.
+Ochsendorf, & K. Mann Koepke (Eds.), Mathematical cognition and learning, acquisition of complex arithmetic skills and higher-
+order mathematics concepts (pp. 21–46). Academic Press .
+Robinson, K. M., Arbuthnott, K. D., & Gibbons, K. A. (2002). Adults’ representations of division facts: A consequence of learning
+history? Canadian Journal of Experimental Psychology, 56 , 302–309 .
+Robinson, K. M., & Beatch, J. A. (2016). Conceptual knowledge of arithmetic for Chinese- and Canadian-educated adults.
+Canadian Journal of Experimental Psychology, 70 (4), 335–342 .
+Robinson, K. M., & Dubé, A. K. (2009a). Children’s understanding of the inverse relation between multiplication and division.
+Cognitive Development, 24 , 310–321 .
+Robinson, K. M., & Dubé, A. K. (2009b). A microgenetic study of the multiplication and division inversion concept. Canadian
+Journal of Experimental Psychology, 63 , 193–200 .
+Robinson, K. M., & Dubé, A. K. (2012). Children’s use of arithmetic shortcuts: The role of attitudes in strategy choice. Child
+Development Research, 2012 , 1–10 .
+Robinson, K. M., & Dubé, A. K. (2013). Children’s additive concepts: Promoting understanding and the role of inhibition. Learning
+and Individual Differences, 23 , 101–107 .
+Robinson, K. M., Dubé, A. K., & Beatch, J. A. (2017). Children’s understanding of additive concepts. Journal of Experimental Child
+Psychology, 156 , 16–28 .
+Robinson, K. M., & LeFevre, J. A. (2012). The inverse relation between multiplication and division: Concepts, procedures, and a
+cognitive framework. Educational Studies in Mathematics, 79 , 409–428 .
+Robinson, K. M., & Ninowski, J. E. (2003). Adults’ understanding of inversion concepts: How does performance on addition and
+subtraction inversion problems compare to performance on multiplication and division inversion problems? Canadian
+Journal of Experimental Psychology/Revue Canadienne de Psychologie Expérimentale, 57 (4), 321–330 .
+Robinson, K. M., Ninowski, J. E., & Gray, M. L. (2006). Children’s understanding of the arithmetic concepts of inversion and
+associativity. Journal of Experimental Child Psychology, 94 (4), 349–362 .
+Robinson, K. M., Price, J. A. B., & Demyen, B. (2018). Understanding arithmetic concepts: Does operation matter? Journal of
+Experimental Child Psychology, 166 , 421–436
+.
+Scheibling-Sève, C., Pasquinelli, E., & Sander, E. (2020). Assessing conceptual knowledge through solving arithmetic word
+problems. Educational Studies in Mathematics, 103 (3), 293–311 .
+Schneider, M., Rittle-Johnson, B., & Star, J. R. (2011). Relations among conceptual knowledge, procedural knowledge, and
+procedural ﬂexibility in two samples differing in prior knowledge. Developmental Psychology, 47 (6), 1525–1538 .
+Siegler, R. S. (1988). Strategy choice procedure and the development of multiplication skill. Journal of Experimental Psychology:
+General, 117 , 258–275 .
+Siegler, R. S., & Araya, R. (2005). A computational model of conscious and unconscious strategy discovery. In R. V. Kail (Ed.).
+Advances in child development and behavior (Vol. 33, pp. 1–42). Elsevier Academic Press .
+Slavit, D. (1998). The role of operation sense in transitions from arithmetic to algebraic thought. Educational Studies in
+Mathematics, 37 (3), 251–274 .
+Squire, S., Davies, C., & Bryant, P. (2004). Does the cue help? Children’s understanding of multiplicative concepts in different
+problem contexts. British Journal of Educational Psychology, 74 (4), 515–532 .
+Swets, J. A. (2014). Signal detection theory and ROC analysis in psychology and diagnostics: Collected papers . Psychology Press .
+Thevenot, C., Dewi, J. D., Bagnoud, J., Uittenhove, K., & Castel, C. (2020). Scrutinizing patterns of solution times in alphabet–
+arithmetic tasks favors counting over retrieval models. Cognition, 200 . Article 104272 .
+Wong, T.-T.-Y., Leung, C.-O.-Y., & Kwan, K.-T. (2021). Multifaceted assessment of children’s inversion understanding. Journal of
+Experimental Child Psychology, 207 . Article 105121 .
+Woods, S. S., Resnick, L. B., & Groen, G. J. (1975). An experimental test of ﬁve process models for subtraction. Journal of
+Educational Psychology, 67 , 17–21 .
+Sébastien Puma, E. Sander, M. Saumard et al. Journal of Experimental Child Psychology 227 (2023) 105587
+18

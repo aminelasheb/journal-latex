@@ -1,0 +1,509 @@
+===== P12 PDF PAGE 1 =====
+HAL Id: hal-05206586
+https://hal.science/hal-05206586v1
+Submitted on 11 Aug 2025
+HAL is a multi-disciplinary open access archive
+for the deposit and dissemination of scientific re-
+search documents, whether they are published or not.
+The documents may come from teaching and research
+institutions in France or abroad, or from public or pri-
+vate research centers.
+L’archive ouverte pluridisciplinaire HAL, est des-
+tinée au dépôt et à la diffusion de documents scien-
+tifiques de niveau recherche, publiés ou non, émanant
+des établissements d’enseignement et de recherche
+français ou étrangers, des laboratoires publics ou
+privés.
+HAL Authorization
+Extracting and Structuring Textbooks for Inclusive
+Education: A Computer Vision Approach
+Mohamed Amine Lasheb, Olivier Pons, Mohammed Bekkouche, Elise Lincker,
+Isabelle Barbet, Caroline Huron
+To cite this version:
+Mohamed Amine Lasheb, Olivier Pons, Mohammed Bekkouche, Elise Lincker, Isabelle Barbet, et al.. Ex-
+tracting and Structuring Textbooks for Inclusive Education: A Computer Vision Approach. ICALT 2025 -
+The 25th IEEE International Conference on Advanced Learning Technologies, IEEE Technical Community
+on Learning Technology (TCLT), Jul 2025, Changhua, Taiwan. pp.199-203, ⟨10.1109/ICALT64023.2025.00062⟩.
+⟨hal-05206586⟩
+
+===== P12 PDF PAGE 2 =====
+Extracting and Structuring Textbooks for Inclusive
+Education: A Computer Vision Approach
+Mohamed Amine Lasheb
+Cedric, CNAM, Paris, France
+mohamed-amine.lasheb@lecnam.net
+Olivier Pons
+Cedric, CNAM, Paris, France
+olivier.pons@lecnam.net
+Mohammed Bekkouche
+LabRI-SBA, Ecole Sup ´erieure en Informatique
+Sidi Bel Abbes, Algeria
+m.bekkouche@esi-sba.dz
+´Elise Lincker
+Cedric, CNAM, Paris, France
+elise.lincker@lecnam.net
+Isabelle Barbet
+Cedric, CNAM, Paris, France
+isabelle.barbet@lecnam.net
+Caroline Huron
+SEED, Inserm,
+University Paris Cit ´e, Paris, France
+caroline.huron@cri-paris.org
+Abstract—Textbooks are essential learning tools for children
+in schools, and ensuring their accessibility is crucial for the
+inclusion of students with disabilities. However, manually adapt-
+ing textbooks is a time-consuming process that fails to meet
+the growing needs. Our long term project aims to automate
+textbook adaptation, with this paper focusing on extraction and
+structuring—the first crucial step in the adaptation pipeline.
+By leveraging deep learning and computer vision, we efficiently
+extract and structure multimodal content, ensuring a well-
+organized representation of textbook elements. This approach
+enhances automation efficiency, supports equitable education,
+and facilitates the development of intelligent tools for inclusive
+learning. Our system achieved 98% accuracy in detecting layout
+formats and 93% accuracy in identifying exercise boxes, and the
+detection of their elements was directly influenced by the amount
+of training data available for each element type.
+Index Terms —Keywords: inclusive education, accessibility,
+textbook adaptation, layout detection, computer vision.
+I. I NTRODUCTION
+Article 24 of the United Nations Convention on the Rights
+of Persons with Disabilities (CRPD) affirms the right to edu-
+cation for individuals with disabilities [1]. It emphasizes the
+obligation of States Parties to establish an inclusive education
+system at all levels, ensuring equal opportunities and non-
+discrimination. The textbook is a fundamental educational
+tool, almost universally used in classrooms. In our research,
+we focused on textbooks commonly used in the French school
+system, covering different subjects such as grammar, literature,
+mathematics, history, and geography. These textbooks are
+structured in different formats, including single and multi
+columns layouts, and often feature multimodal elements like
+text, images, and tables, which add complexity to the adapta-
+tion process.
+The digital adaptation of these textbooks is a growing
+field. However, despite their widespread adoption, these digital
+versions are not necessarily accessible or fully usable by stu-
+dents with disabilities [2]. Despite efforts to make information
+accessible (through large fonts, screen readers, etc.), the acces-
+sibility of interactions necessary for completing exercise tasks
+(e.g., minimizing writing, reducing mouse movements,. . . )
+is consistently neglected. Therefore, the digital textbooks
+currently available require adaptation to meet the specific
+needs of students with disabilities. As textbooks are complex
+documents (Fig. 1), the adaptation processes in place today are
+largely manual and require considerable expertise. This results
+in high financial costs and lengthy processing times, delaying
+the availability of accessible materials for students.
+Fig. 1: Example of a textbook layout structure. 1
+Adapting textbooks involves a series of key steps. Firstly,
+we extract and structure the content systematically, processing
+it page by page and exercise by exercise. Within each exercise,
+we identify and organize its constituent elements, such as
+instructions, statements, numbers, titles, indicators, lessons,
+examples, and tips. Secondly, we classify the exercises, as
+each type of exercise requires a tailored adaptation approach
+based on its specific format and purpose. Finally, the result is
+an interactive web page for each exercise (Fig. 2). Critically,
+the real benefit of structuring the content first is how adaptable
+this page becomes: children can use the interaction method that
+1Source: https://www.magnard.fr/livre/
+9782210505377-outils-pour-le-francais-ce1-2019-manuel-eleve
+
+===== P12 PDF PAGE 3 =====
+works best for them (like touch, keyboard, or eye-tracking),
+while features like text-to-speech, adjustable layouts, or sign
+language support can be more easily integrated. The adapta-
+tions illustrated in this example primarily address dyspraxia
+and are aligned with the expertise of organizations such as Le
+Cartable Fantastique.2
+Fig. 2: Example of an exercise adaptation.
+In this work, we focus on the first step—content extraction
+and structuring—leveraging a computer vision approach to au-
+tomate the process and enhance the accessibility of educational
+resources.
+The paper is organized as follows: Section II presents related
+work, Section III details our approach, Section IV discusses
+experimental results, and Section V explores implications and
+future directions before concluding in Section VI.
+II. R ELATED WORK
+Digital textbooks have evolved from static replicas of
+printed materials to interactive and adaptive environments.
+While frameworks have been proposed to enhance digital
+learning [3], accessibility remains a challenge, as current
+formats often fail to support assistive technologies effectively
+[2].
+Textbook modeling is crucial for structuring educational
+content. Lincker et al. [4] proposed a layout- and activity-based
+modeling approach for educational textbooks, integrating se-
+mantic features and XML representations aligned with TEI and
+DocBook standards [5], [6]. They also explored classification
+techniques for textbook exercises, highlighting the difficulty of
+handling imbalanced datasets and complex document struc-
+tures [7]. However, their work primarily focuses on native
+PDFs.
+2https://www.cartablefantastique.fr/
+Najem-Meyer et al. [8] evaluated textual (RoBERTa [9]),
+visual (YOLO [10]), and hybrid (LayoutLM [11]) models
+for page layout analysis in historical commentaries. YOLO
+excelled in identifying semantic regions with subtle graph-
+ical differences, while LayoutLM showed limited reliance
+on textual data in multilingual contexts. RoBERTa’s text-
+only approach underperformed, emphasizing the importance
+of visual and spatial information in such tasks.
+Other models for document layout analysis utilize multi-
+modal architectures that integrate text, layout, and image data.
+These include LayoutLMv2 [12], LayoutLMv3, DocFormer
+[13], VILA [14], and LayoutLLM [15], which have shown
+promising results in structured document processing. Addition-
+ally, Detectron2-based frameworks such as LayoutParser [16],
+have been employed for document segmentation and extraction
+tasks. While these approaches have been widely applied to
+historical manuscripts and standard digital documents, their
+use in educational textbooks remains limited.
+This study proposes an approach using the YOLO object
+detection model to extract and structure multimodal elements
+in educational textbooks. The method enhances accessibility
+for inclusive education by enabling more accurate and efficient
+content extraction.
+III. P ROPOSED APPROACH
+Previous methods for processing native PDFs relied heavily
+on layout analysis and NLP techniques but faced limitations in
+recognizing diverse elements. These methods were restricted
+by their reliance on native resources alone, making it difficult
+to generalize across different formats. By prioritizing computer
+vision, elements such as matching exercises, bold instructions,
+and lists can be identified effectively based on format, struc-
+ture, and design. This approach also enables the integration of
+another valuable data source (scanned textbooks) allowing us
+to leverage both native and scanned materials to build a more
+comprehensive and robust processing system.
+A. Dataset and Preprocessing
+Our dataset consists of 22 textbooks totaling approximately
+4,500 pages, covering French language learning, mathematics,
+science, and history-geography. It is divided into scanned
+textbooks (11 books, 2,630 pages) and native PDF textbooks
+(11 books, 1,870 pages). The scanned materials span various
+educational levels but are subject to strict copyright restric-
+tions, while the native PDFs, published between 2012 and
+2020, are in structured digital formats. The dataset features
+diverse content, with books ranging from 127 to 400 pages,
+ensuring a comprehensive resource for automated extraction
+and structuring of multimodal elements such as text, images,
+exercises, and layout structures. These textbooks are processed
+to detect and classify textual elements (titles, instructions,
+statements, numbers), visual elements (diagrams, formatted
+exercises), and structural layouts (columns, sections, multi-
+format pages). Although intellectual property constraints pre-
+vent public sharing of this dataset, it serves as a crucial
+foundation for developing accessible and inclusive educational
+
+===== P12 PDF PAGE 4 =====
+tools, and we remain committed to releasing other scholarly
+resources to support research in digital textbook processing.
+Once adapted, the textbooks will, in compliance with copy-
+right law, be made available to people with disabilities on
+PLATON3, a secure digital platform of the National Library
+of France dedicated to the exchange of files between publishers
+and authorized organizations.
+For native PDFs, we used PDFAlto 4 to convert documents
+to XML, followed by automated font-based classification of
+elements. Since this method lacked exercise classification
+capabilities, we converted the extracted data into images with
+bounding box annotations for integration with the scanned
+dataset.
+For scanned documents, manual annotation was required
+for each model, including marking columns, exercises, and
+other page elements. Since scanned materials were inherently
+of lower quality compared to native PDFs, preprocessing was
+a crucial step. This involved removing margins, correcting
+shadows, and splitting spreads to enhance clarity.
+To ensure consistency across all data sources, even native
+PDFs were ultimately converted into images, annotated, and
+used to train a computer vision model. To mitigate overfitting,
+we carefully selected a subset of pages from each textbook,
+using approximately 40 to 50 pages per book for training. This
+approach ensures a diverse representation of textbook struc-
+tures while preventing the model from being overly influenced
+by specific formatting styles or content distributions.
+B. Document Structuring and Classification
+The structuring process focused on detecting exercises as
+the primary objects and extracting their sub-elements, such
+as instructions, examples, statements, advice, and exercise
+numbers. To account for layout diversity, separate models
+were developed for single-column and multi-columns pages.
+This strategy mitigated the substantial differences between
+layouts and improved prediction accuracy by tailoring models
+to specific structures.
+To extract textual content, we tailored our approach based
+on the document type. For scanned textbooks, we used Rapi-
+dOCR [17], known for its speed and accuracy in recogniz-
+ing structured text like exercise numbers and instructions.
+However, it struggled with accented characters and occasional
+misrecognition, requiring fine-tuning. To enhance OCR per-
+formance, we applied thresholding techniques to improve text
+clarity [18].
+For native PDFs, PDFAlto was employed to extract content
+directly while preserving formatting. Unlike OCR, it ensures
+high-fidelity text extraction, making it more reliable for digi-
+tally generated textbooks.
+By combining both approaches, we ensure accurate and
+adaptable text extraction, covering all textbook formats.
+3https://exceptionhandicap.bnf.fr/
+4https://github.com/kermitt2/pdfalto
+C. System Architecture
+The exercise extraction process is structured into several
+steps, leveraging artificial intelligence models and parallel
+processing for accurate multimodal element extraction:
+Fig. 3: Activity Diagram of the Extraction System
+Ingesting PDF textbooks begins with converting each page
+into an image format to maintain uniformity in subsequent
+processing steps. Once converted, the system processes these
+images through an image processing pipeline, as illustrated in
+the activity diagram (Fig. 3).
+All detection models utilized YOLO V10x (736px images,
+batch 16, AdamW, 0.0001 LR with cosine decay). Performance
+metrics are reported using the standard computer vision con-
+fidence threshold of 0.50.
+• Exercise Detection:
+Identifies and localizes exercise zones as rectangular
+regions. Trained on 157 images and tested on 39, covering
+approximately 800 exercises, the model achieved a 93%
+accuracy.
+• Page Format Detection: The system analyzes the page
+layout to distinguish between single and multi-column
+formats. The column detection model identifies and lo-
+calizes columns as rectangular regions, verifying element
+placement within these zones. Trained on 110 annotated
+pages and tested on 27, covering around 200 columns,
+the model achieved a 98% accuracy.
+• Page Element Detection: After applying page format
+detection, the system determines whether the page con-
+tains single or multiple columns. Depending on this, the
+system selects one of the following models:
+– Element Detection Model for Multiple-Columns
+Pages: This model detects elements such as in-
+structions, statements, numbers, titles, indicators,
+lessons, examples, and tips in multiple-columns. It
+was trained on 157 annotated pages and tested on
+39 pages.
+– Element Detection Model for Single-Column
+Pages: This model identifies elements such as titles,
+instructions, statements, numbers, lessons, and exam-
+ples in single-column pages. It was trained on 110
+annotated pages and tested on 27 pages.
+
+===== P12 PDF PAGE 5 =====
+Tab. I shows the element distribution for the last two
+detection models.
+TABLE I: Distribution of Elements
+Instr. Stmt. Num. Titles Ind. Lessons Ex. Tips
+MC 1500 3500 1000 600 700 600 200 ¡100
+SC 700 800 600 300 - 20 10 -
+aNote: ”MC” stands for Multi-columns, ”SC” stands for Single-column.
+Both models perform well on frequent categories, but
+improvements are needed for rarer elements.
+• Element Validation: After detecting exercises and their
+elements, a verification step ensures that each element be-
+longs to an exercise. Irrelevant or misclassified elements
+are discarded at this stage.
+• Text Extraction: Once relevant elements are validated,
+text extraction is performed using two complementary
+approaches: OCR and PDFAlto. Both methods generate
+a bag of words along with their respective bounding box
+positions. The system then maps each extracted word to
+its corresponding prediction box from the previous de-
+tection step, ensuring precise alignment between textual
+content and detected elements.
+• JSON Generation: The validated and extracted con-
+tent is organized into a structured JSON file. This file
+summarizes the detected exercises, their elements (e.g.,
+instructions, statements, examples), and their text content
+for each page. The JSON structure provided below ex-
+emplifies the extraction and structuring of the exercise
+depicted in Fig. 2.
+{ "number": 4,
+"instruction": "Ecris un, une ou des
+devant chaque nom.",,→
+"tip": "L'un de ces noms peut tre au
+singulier et au pluriel.",,→
+"statements": [".... chat", "....
+ours", ".... lions", "....
+gazelle", "....girafe", ..] }
+,→
+,→
+IV. R ESULTS & D ISCUSSION
+1) Exercice and Column Detection Model: The perfor-
+mance evaluation of the Exercise Detection and Column
+Detection models, as illustrated in (Tab. II), demonstrate that
+both the Exercise Detection and Column Detection models
+perform well across key metrics. High accuracy, precision,
+recall, and F1 scores indicate their effectiveness in detecting
+the respective elements. The models exhibit strong reliability,
+making them sure and well-suited for our pipeline.
+TABLE II: Metrics for Exercise and Column Detection
+Metric Precision Recall F1 MAP50 Acc.
+Exercise Det. 0.90 0.80 0.93 0.80 0.93
+Column Det. 0.95 0.80 0.98 0.90 0.98
+2) Element Detection Model: The multiple-columns el-
+ements detection model performed well for frequent ele-
+ments. ”Statements” had 81% accuracy, while ”Indicators”
+(89%), ”Tips” (83%), and ”Instructions” (73%) were also
+well detected. ”Titles” were nearly perfect at 99%. However,
+”Lessons” (40%) were not well recognized due to limited
+focus during annotation and were often confused with ”Ex-
+amples,” likely because some ”Lessons” contain examples.
+”Examples” detection was weaker due to data imbalance, with
+fewer than 200 instances available (Tab. III).
+TABLE III: Multiple-Columns Confusion Matrix
+P
+T Instr. Stmt. Num. Titles Ind. Lessons Ex. Tips Backgr.
+Instr. 0.73 0.01 0.11
+Stmt. 0.81 0.03
+Num. 0.94
+Titles 0.01 0.99 0.03
+Ind. 0.89
+Lessons 0.40 0.09
+Exmp. 0.39
+Tips 0.83 0.01
+Backgr. 0.26 0.18 0.05 0.01 0.11 0.60 0.58 0.17
+The single-column elements detection model showed
+(Tab. IV) high accuracy for ”Titles” (89%), ”Instructions”
+(86%), and ”Numbers” (85%). However, it faced similar issues
+with ”Lessons” (50%) and ”Examples” (50%) due to the
+extremely low number of training samples (only 10 Examples
+and 20 Lessons (Tab. I) ). ”Statements” (62%) showed some
+inconsistencies, likely due to format variations and differences
+in annotation methods. Automated annotation, which detected
+text line by line based on font recognition, differed from
+manual annotation, which used larger bounding boxes. Addi-
+tionally, manual annotation introduced some errors, including
+added margins and occasional mislabeling, further contributing
+to inconsistencies.
+TABLE IV: Single-Column Confusion Matrix
+P
+T Titles Instr. Stmt. Num. Lessons Ex. Backgr.
+Titles 0.89 0.04 0.10
+Instr. 0.04 0.86 0.02 0.50 0.50 0.24
+Stmt. 0.01 0.62 0.50
+Num. 0.85 0.14
+Lessons 0.01
+Exmp. 0.01
+Backgr. 0.07 0.13 0.36 0.15 0.50 0.50
+As shown in Tabs III and IV, both models performed well
+for frequent elements but struggled with rare categories due
+to dataset imbalance.
+This study encountered several challenges. One of the
+primary issues was the limited diversity and balance of the
+training data, which reduced the system’s performance on rare
+classes (it is evident that not all pages will contain an example
+or a tip). Additionally, the manual annotation process proved to
+be resource-intensive and prone to errors, affecting the quality
+of the training datasets.
+Furthermore, minor inaccuracies in text detection due to
+OCR, especially in complex layouts or with some handwriting,
+
+===== P12 PDF PAGE 6 =====
+or innovative fonts and layouts by editors, posed additional
+obstacles to system reliability.
+3) Implications and Future Directions: To make the system
+more effective, especially when it comes to rare or less
+frequent elements, ongoing improvements are essential. A key
+challenge is dataset imbalance, which can be addressed by
+annotating more pages where those underrepresented elements
+actually appear and by harmonizing annotation protocols to
+ensure consistency across the board. Exploring techniques like
+synthetic data generation and few-shot learning could also help
+the model learn from limited examples.
+Beyond data, advancing the model architecture and deep-
+ening multimodal strategies will be crucial for handling the
+wide range of layouts and content styles found in educational
+materials. Expanding this approach to cover a broader variety
+of resources could help scale accessibility more broadly.
+Ultimately, these improvements open the door to more per-
+sonalized learning experiences, such as Braille-ready content,
+flexible layouts, or adaptive interfaces tailored to individual
+needs. When integrated into assistive technologies and learning
+platforms, such tools could help shape a more inclusive and
+equitable digital education ecosystem.
+V. C ONCLUSION
+This study demonstrates the potential of computer vision
+and deep learning in automating the extraction and structuring
+of multimodal content in textbooks, a crucial step toward
+exercise classification and textbook adaptation for children
+with disabilities. Despite challenges such as data imbalance
+and the complexities of manual annotation, our approach
+achieves high accuracy in detecting layouts, exercises, and
+most of their elements, paving the way for more inclusive
+and adaptable educational resources, suitable for conversion
+into formats meeting diverse accessibility needs. Future work
+should focus on expanding datasets and refining models to
+enhance performance and generalization. This research con-
+tributes to the broader goal of equitable education, ensuring
+that all students have access to essential learning materials.
+REFERENCES
+[1]U. Nations, “Convention on the rights of persons with disabilities
+(crpd),” United Nations, 2006.
+[2]J. Smith and J. Doe, “Accessibility challenges of digital textbooks
+for students with disabilities,” Journal of Inclusive Education ,
+vol. 34, no. 2, pp. 123–135, 2020.
+[3]C. Ou, A. Goel, and D. Joyner, “Towards a pedagogical frame-
+work for designing and developing itextbooks,” Proceedings of
+the 4th International Workshop on Intelligent Textbooks, 23rd
+International Conference on Artificial Intelligence in Education ,
+2022.
+[4] ´E. Lincker, O. Pons, C. Guinaudeau, I. Barbet, J. Dupire, C.
+Hudelot, et al. , “Layout- and activity-based textbook modeling
+for automatic pdf textbook extraction,” Proceedings of the Intel-
+ligent Textbooks Workshop at the 24th International Conference
+on Artificial Intelligence in Education (AIED) , Available under a
+Creative Commons Attribution 4.0 International License, CEUR
+Workshop Proceedings, 2023, pp. 37–53.
+[5]S. Rahtz, N. Walsh, and L. Burnard, “A unified model for text
+markup: Tei, docbook, and beyond,”Proceedings of XML Europe,
+2004.
+[6]L.-L. Stahn, S. Hennicke, and E. W. De Luca, “Using tei
+for textbook research,” Proceedings of the Workshop on Lan-
+guage Technology Resources and Tools for Digital Humanities
+(LT4DH), 2016.
+[7] ´E. Lincker, C. Guinaudeau, O. Pons, J. Dupire, C. Hudelot,
+V . Mousseau, et al. , “Classification automatique de donn ´ees
+d´es´equilibr´ees et bruit ´ees : Application aux exercices de manuels
+scolaires,” Actes de la 30e Conf ´erence sur le Traitement Automa-
+tique des Langues Naturelles , 2023.
+[8]S. Najem-Meyer and M. Romanello, “Page layout analysis of
+text-heavy historical documents: A comparison of textual and vi-
+sual approaches,” Proceedings of the Computational Humanities
+Research Conference 2022, 2022.
+[9]Y . Liu, M. Ott, N. Goyal, J. Du, M. Joshi, D. Chen, et al. ,
+Roberta: A robustly optimized bert pretraining approach , 2019.
+[10]J. Redmon, S. Divvala, R. Girshick, and A. Farhadi, “You only
+look once: Unified, real-time object detection,” Proceedings of
+the IEEE conference on computer vision and pattern recognition ,
+2016.
+[11]Y . Huang, T. Lv, L. Cui, Y . Lu, and F. Wei, Layoutlmv3: Pre-
+training for document ai with unified text and image masking ,
+2022.
+[12]Y . Xu, Y . Xu, T. Lv, L. Cui, F. Wei, G. Wang,et al., Layoutlmv2:
+Multi-modal pre-training for visually-rich document understand-
+ing, 2022.
+[13]S. Appalaraju, M. Kisantal, Y . Xie, V . Natarajan, M. Primus, A.
+Patel, et al. , “Docformer: End-to-end transformer for document
+understanding,” Proceedings of the IEEE/CVF Conference on
+Computer Vision and Pattern Recognition (CVPR) , 2021.
+[14]J. Shen, B. Zhao, Y . Shen, X. Li, Y . Zhang, X. Liu, et al. ,
+“Vila: Improving structured document understanding with vision-
+language pretraining,” arXiv preprint arXiv:2302.10100 , 2023.
+[15]C. Luo, Y . Shen, Z. Zhu, Q. Zheng, Z. Yu, and C. Yao,
+Layoutllm: Layout instruction tuning with large language models
+for document understanding , 2024.
+[16]Z. Shen, Y . Zhang, Z. Zeng, S. Huang, L. Jin, A. Kar, et
+al., “Layoutparser: A unified toolkit for deep learning based
+document image analysis,” Proceedings of the 2021 IEEE/CVF
+International Conference on Computer Vision (ICCV) , 2021.
+[17]R. Team, “Rapidocr: A fast, multi-platform ocr tool,”Proceedings
+of the 2020 International Conference on Computer Vision , 2020.
+[18]N. Otsu, “A threshold selection method from gray-level his-
+tograms,” IEEE Transactions on Systems, Man, and Cybernetics ,
+vol. 9, no. 1, pp. 62–66, 1979.

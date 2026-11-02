@@ -1,0 +1,1263 @@
+===== PDF PAGE 1 =====
+MALIN: extraction to adaptation
+Working manuscript
+MALIN: From Multimodal Textbook Extraction to
+Human-Supervised Accessible Adaptation
+Authorship, affiliations and corresponding author: TODO: Author confirmation required
+Working manuscript for MethodsX; provisional methodological-review format
+Literature and platform inspection: 20 October 2026; visual revision: 21 October 2026
+Scientific status. This manuscript explains the MALIN extraction–classification–adaptation workflow
+and its scientific development. Published component evaluations, thesis-reported integration and a read-
+only inspection of the working platform provide different levels of evidence. No new model benchmark
+or learner experiment is reported. Full-chain effectiveness and reproducible correspondence between
+deployed and published versions remain to be established.
+Article information
+Article type: Method-centred synthesis; Review format pending author/editorial confirmation.
+Keywords: Textbooks; Accessibility; Multimodality; Extraction; Classification; Adaptation;
+Reproducibility.
+Abstract
+Transforming a textbook into an accessible exercise requires preserving its instructional content
+while changing how a learner responds. MALIN addresses this problem through a sequence of
+multimodal extraction, adaptation-type classification and supervised generation of interactive
+resources. This manuscript explains the workflow through the scientific problems that motivated
+its successive methods. Early activity models identified the semantic structure that extraction
+must recover; collection-dependent parsing and visual detection then motivated a hybrid route
+combining native PDF text and styles, detected illustrations and vision–language structuring. In
+the latest published extraction comparison, this route achieved a content-text F1 of 0.897 with
+Gemini 2.5 Flash on 791 exercises. Downstream classification selects an adaptation category,
+which conditions generation of a structured interactive representation and its HTML rendering.
+The thesis documents this connected chain, and inspection of the working MALIN platform
+corroborates configurable stage transitions and rendered examples. Illustration-role classification
+informs a complementary visual-accessibility question, without a verified automatic connection
+to the complete chain. Published component scores do not measure final pedagogical fidelity,
+accessible usability or expert correction savings. We specify these evidence boundaries and an
+exercise-level evaluation strategy for determining whether the workflow preserves instructional
+purpose throughout transformation.
+Review Highlights
+• Native text, visual regions and semantic structuring address complementary extraction failures.
+• Adaptation categories connect recovered exercises to constrained interactive generation.
+• The working platform supports stage transitions; final accessibility and correction savings still
+require evaluation.
+1
+
+
+===== PDF PAGE 2 =====
+MALIN: extraction to adaptation
+Working manuscript
+Graphical abstract
+Textbook PDF
+Text, layout
+and illustrations
+Extraction
+Native text
++ vision
+Structured
+exercise
+Classification
+Adaptation
+category
+for the exercise
+Adaptation
+Interactive
+JSON
+and HTML
+resource
+Human review across stages
+Preserve source content and learning demand; verify accessible interaction.
+Original synthesis of the extraction, classification and adaptation chain [1–3]. The lower line identifies
+validation requirements, not measured results. All explanatory diagrams were prepared with AI assistance
+as editable vector code.
+Specifications table
+Table 1: Scope of the MALIN workflow described here.
+Subject area
+Computer science; educational accessibility.
+Specific area
+Multimodal textbook structuring and expert-supervised adaptation.
+Workflow
+PDF acquisition; semantic extraction; adaptation-category prediction;
+adapted JSON; interactive HTML; expert review.
+Central question
+How can extraction preserve the information that classification and
+accessible adaptation need downstream?
+Resources
+Published methods, source thesis, working platform and linked repositories.
+Textbook corpora have redistribution restrictions.
+Validation boundary
+Component experiments and documented integration; no new full-chain
+benchmark, correction-effort study or learner trial.
+1
+Background
+Textbook accessibility requires a transformation of an activity, not simply a change of file format.
+A learner may understand an exercise but encounter barriers when copying a sentence, drawing
+a response or navigating a dense page. MALIN (MAnuels scoLaires INclusifs) studies automated
+textbook adaptation, initially emphasizing developmental coordination disorder (DCD) and
+visual disability [1, 4]. Its operational objective is to recover an exercise, identify the adaptation
+it requires and produce a usable digital interaction under expert supervision.
+The target is grounded in cognitive and practical evidence. Research on counting and subitizing
+identifies difficulties in children with DCD that cannot be reduced to one visual-tracking expla-
+nation [5]. The Cartable Fantastique documents adaptation through cognitive and pedagogical
+expertise [6]. Expert transcription for visual disability similarly involves contextual decisions,
+verification and feedback [7]. These findings motivate preserving both task information and
+the reasoning expected of the learner; they do not establish the effectiveness of automatically
+generated resources.
+Three dependent questions organize the workflow. First, extraction must distinguish instructions,
+statements, examples, hints and images while preserving their exact content. Second, classification
+2
+
+
+===== PDF PAGE 3 =====
+MALIN: extraction to adaptation
+Working manuscript
+must identify an adaptation category from those recovered fields. Third, generation must turn
+that category into suitable response controls without solving the exercise. An extraction error
+can therefore become a pedagogical error downstream: restoring a missing accent in a correction
+task, omitting a word-bank item or assigning a neighboring illustration can change what the
+learner is asked to do.
+The latest published MALIN extraction method addresses the first dependency through source-
+text anchoring and visual reasoning [2]. It combines native text and styles, detected image assets
+and vision–language structuring. Earlier activity models and extraction experiments explain
+why these channels are needed; adaptation classification and generation explain what they must
+preserve [8, 9]. The thesis describes the connected platform, and the working web interface
+provides inspectable evidence of its stages [1, 3].
+This manuscript follows that transformation from extraction through classification to accessible
+output. Its contribution is a technical account of the dependencies, representations and evidence
+underlying the workflow, together with explicit validation requirements. The latest extraction
+configuration is the best-performing configuration within its published comparison; no common
+benchmark establishes superiority over every earlier MALIN method or external parser. Likewise,
+a working chain does not establish full-chain effectiveness. The account consequently separates
+evaluated extraction, published classification results, documented adaptation mechanisms and
+outcomes that still require experimental evidence.
+2
+Method details
+2.1
+Scope and evidence supporting the workflow
+The technical account draws on a supplied corpus of 28 PDFs (556 physical pages), including
+the MALIN thesis, extraction and classification papers, accessibility studies and contextual
+practitioner material.
+A page-resolved inventory, literature matrix and contribution audit
+accompany the manuscript.
+Conference versions, posters and thesis accounts of the same
+experiment are not independent replications. Contextual studies are used for requirements rather
+than treated as processing components.
+Complementary literature was checked through publisher records, official proceedings, repositories
+and Crossref. The search is focused rather than a preregistered systematic review. Docling
+and MinerU are identified as technical preprints in the versions examined [10, 11]. Read-only
+inspection of https://malin.cahiersfantastiques.fr/ on 20 October 2026 examined the extraction,
+classification and adaptation forms and an existing rendered example [3]. No batch was submitted
+and no model inference or user experiment was run. Interface observations establish available
+controls and visible outputs; they do not independently establish backend execution, model
+identity or effectiveness.
+Published, implemented, proposed and unverified capabilities are
+distinguished throughout.
+2.2
+Why the extraction method evolved
+2.2.1
+The activity as the unit to preserve
+An accessible resource must retain an exercise’s learning objective while allowing a different
+response action. This requirement makes the exercise, rather than a paragraph or page, the
+central unit of processing. The first MALIN document model separates the textbook hierarchy
+from the page’s physical structure [8]. Instructions, statements, examples, hints, numbers,
+indicators and illustrations have distinct roles. Coordinates and typography retain evidence of
+their visual organization; XML definitions and TEI/DocBook mappings describe their conceptual
+3
+
+
+===== PDF PAGE 4 =====
+MALIN: extraction to adaptation
+Working manuscript
+relationships.
+That distinction persists in the later workflow even though serialization changes. A hint must
+remain distinguishable from the statement because it may be displayed separately; a word
+bank must remain available when adaptation builds a set of choices. Retaining such roles is a
+functional requirement for downstream generation, not merely an annotation preference. The
+early model identifies these requirements without proving that every later JSON schema is a
+lossless implementation of its XML hierarchy.
+2.2.2
+From native-PDF rules to visual localization
+The initial extraction route uses pdfalto and MuPDF to retain words, fonts, images and coordi-
+nates. Rules group segments; an HTML annotation interface supports labeling and correction.
+LiLT with an educationally adapted CamemBERT model then predicts coarse page-region labels
+[8]. Its strong within-collection scores and pronounced decline on an unseen collection expose
+dependence on familiar page organization. The scientific lesson is that native text is valuable for
+fidelity, while formatting alone is an unstable guide to semantic ownership across collections.
+Visual methods address that limitation by localizing exercises and their constituent regions on
+rendered pages [12, 13]. A YOLOv10x route associates words with detected boxes and outputs
+structured JSON; PDFAlto supplies native text and RapidOCR handles scanned text. The 2025
+study reports 157 training and 39 test images for exercise detection, and 110 training and 27
+test pages for column detection, drawn from a larger collection of 22 textbooks. The collection’s
+approximately 4,500 pages are not all detector training examples. Annotation geometry, rare
+classes and complex layouts remain limitations: locating a box does not guarantee correct text,
+field assignment or grouping.
+Figure 1 provides actual screenshots from this visual predecessor. The annotation interface
+records the semantic regions used to prepare classification data, while the JSON example shows
+the serialization of recovered exercise fields [12]. They illustrate two different source examples.
+Annotation, extraction and subsequent prediction should remain distinguishable: the screenshot
+of the annotation interface is not a new detector evaluation. Together, the panels make concrete
+why both region membership and typed textual fields are needed downstream.
+2.2.3
+Why the latest route combines evidence channels
+A vision–language model can infer the roles and relationships that fixed geometry rules miss,
+but image-only generation may change source characters.
+In the thesis’s small 69-exercise
+comparison, native-text routes achieve higher whole-exercise exact match than the image-only
+Gemini configuration under that protocol [1, PDF pp. 70–71]. This is a specific observation, not
+a universal ranking of architectures. It motivates retaining source text while using visual context
+for organization.
+The 2026 hybrid method makes that division explicit [2]. Native PDF content anchors text
+and typography; a detector supplies illustration crops and identifiers; the VLM organizes those
+inputs into pedagogical fields. Post-processing checks references and restores style information.
+The method therefore addresses different weaknesses with different evidence channels. Its best
+reported VLM configuration is Gemini 2.5 Flash within a common 100-page extraction test.
+The absence of cross-generation controlled experiments prevents describing it as empirically
+superior to every earlier pipeline. It is nevertheless the latest published, quantitatively evaluated
+extraction route on which the remainder of this account concentrates.
+4
+
+
+===== PDF PAGE 5 =====
+MALIN: extraction to adaptation
+Working manuscript
+(a) Published annotation interface
+(b) Published extraction/structuring output
+Figure 1: Actual screenshots from the earlier visual-processing work: (a) annotation for classification;
+(b) a structured JSON output. Reproduced from Lasheb et al. (2025) [12, Fig. 9, PDF p. 11; Fig. 8, PDF
+p. 10], under CC BY 4.0, as stated in the supplied HAL version. Panels were cropped from their source
+pages and arranged vertically; the screenshot contents were not altered. Embedded textbook content
+retains its third-party rights. These are published illustrations of the 2025 route, not new outputs of the
+2026 hybrid experiment.
+2.3
+Positioning against document understanding and accessibility methods
+2.3.1
+Layout categories and instructional roles
+Public layout datasets provide different forms of supervision. PubLayNet derives annotations by
+matching scientific PDFs and their XML representations; DocBank offers large-scale token-level
+annotations; DocLayNet adds human annotations and broader layout variation [14–16]. M6Doc
+broadens document formats, types, layouts, languages and annotation categories [17]. These
+resources are relevant for region detection and document representation, but their labels and
+evaluation targets should not be presumed equivalent to adaptation roles.
+The distinction concerns the information required downstream. A region labeled as text may
+contain a directive, the data on which to operate, a worked example or an intentionally erroneous
+sequence. A generic table can be an information source, a response grid or a matching structure.
+MALIN’s activity-based model makes these differences explicit [8]. The methodological issue is
+therefore how to align layout and content with instructional function, rather than whether generic
+5
+
+
+===== PDF PAGE 6 =====
+MALIN: extraction to adaptation
+Working manuscript
+2023
+2025
+2025
+2026
+Represent and recover the activity
+Native PDF words, fonts and coordinates; semantic page model.
+Limitation: transfer across unfamiliar collections.
+Localize visual structure
+Exercise/element detection, text association and JSON.
+Limitation: geometry does not ensure complete content.
+Use visual–language reasoning
+Flexible interpretation of exercise fields and visual relations.
+Limitation: generated text can alter source characters.
+Anchor hybrid structuring in source evidence
+Native text/styles + identified image crops + VLM organization.
+Current published evaluation: connected extraction task.
+Figure 2: Original scientific development of extraction. Each transition is motivated by a failure
+mode, not assumed to be a sequence of deployed software releases. Sources: activity modeling [8], visual
+extraction [12, 13], thesis comparisons [1] and hybrid extraction [2].
+layout analysis is useful. A parser trained on a broad dataset could supply an upstream component;
+its suitability for accessible exercise transformation still requires task-specific assessment.
+LayoutLMv3 combines textual and visual pretraining through unified masking and a word–patch
+alignment objective [18]. Such architectures support multimodal document learning, but their
+existence does not demonstrate automatic recovery of the pedagogical categories needed by
+MALIN. Nor does the MALIN literature establish that every newer document model is inferior
+to its chosen detector. Comparisons must be restricted to the models, annotations and test
+conditions actually evaluated.
+2.3.2
+Native text, visual parsing and hybrid architectures
+Native PDF text offers a route to preserving characters, positions and style without recognizing
+them again from pixels. It is not inherently a semantic representation: reading order, font
+encoding and the grouping of dispersed content may still be incorrect. MALIN’s early extraction
+uses pdfalto and MuPDF, while its later hybrid approach uses a PDFMiner text–style map
+together with detected image regions [2, 8]. Keeping the original text as a reference is particularly
+relevant for exercises containing blanks, missing accents or ungrammatical sequences.
+This principle is not unique to MALIN. The inspected Docling technical report describes a PDF
+backend that retrieves programmatic text and coordinates, layout detection, table recognition
+and assembly into a typed document object [10]. It is a relevant reproducible parsing baseline,
+rather than evidence of a MALIN-compatible adaptation interface. MinerU2.5 separates global
+layout analysis from recognition on high-resolution crops [11]. Its architectural relevance is the
+6
+
+
+===== PDF PAGE 7 =====
+MALIN: extraction to adaptation
+Working manuscript
+explicit separation of localization and recognition. Neither report establishes the quality of
+accessible transformations in French primary-school exercises.
+Recent vision–language parsing also weakens categorical claims that a VLM cannot return spatial
+information. The defensible reason to retain detector-provided crop identifiers is that they make
+references testable against actual image files. Whether this strategy outperforms contemporary
+grounded VLMs on the target corpus remains a comparative question. The MALIN hybrid study
+evaluates several language-model configurations within its own pipeline; it does not supply a
+comprehensive current comparison against Docling, MinerU or all document VLMs [2].
+2.3.3
+Textbook parsing and evaluation granularity
+The relevant novelty boundary is finer than the inclusion of textbook pages in a benchmark.
+OmniDocBench explicitly includes diverse document sources and supports end-to-end parsing as
+well as element- and attribute-level evaluation [19]. It provides a useful model for separating
+error categories and for avoiding a single misleading headline score. Its parsing targets still differ
+from selecting response widgets, preserving instructional intent and evaluating the resulting
+learner interaction.
+For MALIN, an end-to-end evaluation unit should therefore be a complete adapted exercise with
+its source references, pedagogical operation, response structure and necessary visual information.
+Native-text accuracy and valid JSON are contributing measurements. They are not substitutes
+for the exercise-level target. This distinction supports comparison with general parsers without
+claiming that benchmark coverage alone resolves the accessibility problem.
+2.3.4
+Image descriptions and accessible task equivalence
+Web accessibility guidance treats text alternatives according to an image’s purpose and context
+[20]. In an exercise, that purpose includes what the learner is expected to infer. An alternative
+description can be factual yet invalidate the task if it supplies the target answer. Conversely,
+omitting an apparently decorative image may remove a cue that matters to a particular learner.
+The image-role classifier is thus a decision aid, whose predicted label requires contextual review
+[21].
+MALIN’s alt-text work and the associated AD2AT study distinguish replacement descriptions
+from captions that complement an image [22, 23]. AD2AT concerns professionally derived movie
+descriptions; it does not constitute an educational-transcription benchmark. Its connection to
+MALIN is methodological transfer under a data shortage. Kapur and Kreiss show that commonly
+used reference-based description metrics can align differently with sighted and blind or low-vision
+preferences [24]. Their result strengthens the case for user-informed evaluation; it does not
+validate a particular proposed reference-free score.
+2.4
+Extraction: from PDF evidence to a structured exercise
+2.4.1
+Inputs and complementary processing branches
+The DB&IS method processes a page through two complementary branches [2, Sec. 3; PDF
+pp. 8–12]. Native text is extracted with typographic information, including font family, size,
+color, dominant style and local overrides. The visual branch detects exercise-related illustrations
+with YOLOv11x, produces crops, and annotates the page with bounding boxes and identifiers.
+A VLM receives the annotated page and, when available, the text–style map, and generates
+structured exercises.
+7
+
+
+===== PDF PAGE 8 =====
+MALIN: extraction to adaptation
+Working manuscript
+An exercise representation includes an identifier, an exercise number, pedagogically labeled
+text fields, visual references and recovered style information. The reported text fields include
+instruction, labels, statement, hint, example and references. Crop references are checked against
+the available files. The consistency condition can be written as
+∀k ∈Γ(Y ),
+π(k) ∈F,
+(1)
+where Y is the structured output, Γ(Y ) its referenced crop identifiers, and F the set of extracted
+image files. Equation 1 restates the source’s crop-existence constraint; it does not establish that
+a referenced crop belongs to the correct exercise.
+The source presents a consistency-penalized decoding formulation but operationalizes it through
+output validation and regular-expression corrections. It should therefore not be described here
+as jointly trained constrained decoding. A later alignment step uses regular expressions and
+sequence matching to restore style metadata from the original text–style map. This separation
+helps identify distinct responsibilities, but style reconstruction should not be interpreted as a
+mathematical guarantee of textual fidelity. Token substitutions, repeated phrases and ambiguous
+alignments still require assessment.
+When native text is unavailable, the reported route uses the visual model for recognition and
+structuring. This is a different input condition whose fidelity should be reported separately. The
+paper evaluates four VLM configurations over 100 pages and 791 exercises from five publishers.
+Those results demonstrate connected extraction and structuring under the reported conditions.
+They do not isolate the contribution of each branch without corresponding ablations.
+2.4.2
+What the next stage needs from extraction
+The output is useful downstream because its fields have operational meanings. The instruction
+describes the action; the statement contains the items on which to act; an example demonstrates
+the expected transformation; hints and labels supply auxiliary information. Their separation
+permits classification and adaptation to consume different views of the same exercise. A crop
+identifier links a visual asset to the generated structure without embedding an untraceable
+description in place of the image.
+Text and style have different preservation obligations. The source text is protected evidence:
+blanks, punctuation, accents and deliberately abnormal forms may be the subject of the exercise.
+Styles help recover grouping and pedagogical emphasis, but should not be treated as sufficient
+semantic labels. A color can encode a response target in one book and decoration in another.
+Consequently, well-formed JSON, valid crop paths and plausible typography are necessary checks,
+but cannot establish complete exercise correctness.
+The working platform exposes a versioned extraction schema with English field names, including
+instruction, labels, statement, hint, example and references [3].
+Its visible prompt
+requests exact copying from a native text table and uses the page image for boundaries and
+structure. This corroborates the design principle of source-text anchoring. The displayed schema
+and prompt are operational observations, not evidence that every production run used the 2026
+paper’s configuration.
+2.5
+Classification: converting exercise content into an adaptation decision
+2.5.1
+Prediction target and published evidence
+The international classification study constructs 2,566 single-label exercises from three French
+textbooks, retaining 32 adaptation classes [9]. Its data are noisy both because extraction can
+fail and because educational statements intentionally contain fragments, blanks or abnormal
+8
+
+
+===== PDF PAGE 9 =====
+MALIN: extraction to adaptation
+Working manuscript
+PDF page
+Native text branch
+PDFMiner: text and
+typographic metadata
+Visual branch
+Render the page
+with Ghostscript
+Illustration detection
+YOLOv11x + OpenCV
+Crops and identifiers
+Text–style map
+Content, fonts, colors
+and local overrides
+Annotated page
+Visible bounding boxes
+and crop identifiers
+Vision–language structuring
+Organize exercises into
+instruction, statement,
+labels, hint, example and references
+Post-processing
+Validate crop references; align source text
+and reconstruct style annotations
+Structured exercise JSON
+Source text + semantic
+fields + image links
+Input to downstream processing
+Without native text:
+visual recognition and
+structuring; fidelity must
+be evaluated separately.
+Figure 3: Original technical reconstruction of the latest published extraction method [2, Secs. 3–4].
+Native text and styles anchor content; the rendered page and identified crops support visual organization.
+Crop validation establishes file existence, not correct pedagogical ownership. The no-native-text route has
+a distinct fidelity condition.
+language. A language model that automatically “corrects” such content can remove the very
+feature the exercise teaches the learner to analyze.
+The study compares French text encoding with CamemBERT, text–layout–image processing with
+LayoutLMv2, and French text plus layout with LiLT. Late fusion combines scores or decisions;
+the best reported configuration uses majority voting among the three classifiers. The initial split
+is stratified at exercise level, with 70% training, 10% validation and 20% testing. An additional
+experiment holds out a collection. These protocols answer different questions: performance on
+examples with familiar collection characteristics versus transfer to a new collection.
+The main result, accuracy 0.802 and macro-F1 0.714, must be read with the minority-class
+subset accuracy of 0.583 [9, Table 1]. Focal loss and undersampling do not consistently solve the
+difficulty in this setting. This discourages treating a single imbalance technique as a sufficient
+methodological fix. At application time, the presence of poorly supported classes motivates review,
+abstention and explicit handling of atypical or multiple-operation exercises. Such application
+safeguards are recommendations here, unless their implementation is specifically documented.
+9
+
+
+===== PDF PAGE 10 =====
+MALIN: extraction to adaptation
+Working manuscript
+The thesis revises the label inventory and also studies a second classification objective: pedagogical
+operation [1, PDF pp. 106–118]. It reports 3,301 retained exercises over 16 operations, with 1,519
+examples shared between the two annotation tasks. A text model with two classification heads is
+studied under simultaneous and sequential learning. The simultaneous target-task accuracy is
+reported as 0.777, compared with a 0.758 baseline in that implementation. These numbers should
+not be interpreted as a trend against the 2023 accuracy: labels, samples and implementation
+differ, and the thesis explicitly identifies such differences.
+2.5.2
+The interface to adaptation
+Adaptation categories have a different purpose from subject labels. They describe how the activity
+can be presented and answered. A word-selection task, a constrained completion and an open
+written response may require different controls even when they concern the same grammatical
+concept. Classification therefore provides a routing decision between semantic extraction and
+generation; it does not itself produce an accessible resource or infer an individual learner’s needs.
+The platform’s separate classification form makes this interface concrete [3].
+It accepts
+page/exercise identifiers, a combined instruction_hint_example field and a statement field,
+or a TSV containing these fields. It displays a vocabulary of adaptation categories and offers an
+option to run adaptations after classification. These observations support an explicit transition
+between stages. They do not identify the exact deployed checkpoint, ensemble configuration or
+mapping from the 2023/2025 label inventories to the current vocabulary. That mapping must be
+versioned before published classifier scores can be assigned to the deployed service.
+For a reproducible run, extraction fields should be assembled under a documented rule rather than
+concatenated without separators or provenance. The original fields should remain recoverable
+after construction of the classification input. A human override must likewise be distinguishable
+from the model prediction. Confidence calibration and abstention on ambiguous or multiple-
+operation activities are appropriate research directions, but no validated production threshold is
+inferred from the available studies.
+2.6
+Adaptation: from category to interactive learning resource
+2.6.1
+Constrained generation and rendering
+The strongest description of implemented cross-component adaptation appears in the thesis [1,
+Sec. 7.2; PDF pp. 165–167]. A structured and classified exercise selects a category-specific prompt.
+A language model produces an adapted JSON representation containing text and response
+controls, including freeTextInput, selectableInput and multipleChoiceInput. The output
+is converted into interactive HTML. The platform allows users to correct, modify and validate
+the outputs of extraction, classification and adaptation.
+This is documentary evidence for an implemented chain. It does not establish public deployment
+scale, a frozen reproducible release or completed end-to-end performance. The same source states
+that evaluation against 918 manually adapted exercises from an unseen CM1 textbook is ongoing.
+That statement is retained as a planned evaluation resource, not converted into a result.
+The 2025 transcription study gives a complementary account of expert work for visually impaired
+pupils [7]. Shadowing involves four experts in two organizations, followed by nine interviews. It
+describes requests, preparation, retrieval, adaptation choices, verification, delivery and feedback.
+Braille and graphics introduce their own review needs. This qualitative evidence explains why
+human intervention is methodologically substantive: it handles information not determined
+by the source document alone. It does not prove that the MALIN platform implements each
+observed transcription practice.
+10
+
+
+===== PDF PAGE 11 =====
+MALIN: extraction to adaptation
+Working manuscript
+The working adaptation form exposes allowed component types separately for instructions,
+examples, hints, statements and references [3]. Visible statement controls include free text,
+multiple choice, selection, swapping, editable text and word splitting. The prompt explicitly
+requests adaptation without solving the exercise. The examples page pairs adapted JSON
+with rendered interactions; an inspected example uses editable swappable units for sentence
+construction. These observations connect the abstract representation to a concrete browser
+output, while leaving usability and pedagogical equivalence to be tested.
+The exact component names also show why representation versions matter. The thesis uses names
+such as multipleChoiceInput, whereas the inspected interface exposes multipleChoicesInput.
+This difference is not resolved by silently rewriting one source. The implemented schema version
+and conversion rules must be stated for a reproducible experiment.
+2.6.2
+Visual information and the limits of automatic adaptation
+The illustration study uses 652 image–text pairs from three French textbooks, including 408
+training/validation pairs and 244 pairs from an unseen publisher for testing [21]. Experts define
+three roles: essential images are needed to understand or solve an activity; informative images
+provide supplementary information; decorative images are not needed for the target activity.
+These are contextual roles, not intrinsic visual categories.
+The compared methods include text encoders, image encoders, CLIP-based features and multi-
+modal fusion. Class weighting and augmentation with 150 decorative pairs are investigated. The
+strongest reported result is obtained with the French text model and both imbalance strategies:
+85.25% accuracy, rounded to 0.853 in the results table. Multimodal fusion does not outperform
+the text model in that experiment. Similarity between an image and the surrounding words is
+therefore an insufficient proxy for its instructional necessity.
+The predicted role can guide expert attention, but the source does not quantify the downstream
+cost of mistakenly removing an essential image. A production assessment should distinguish
+this error from retaining a decorative element. It should also acknowledge that an adaptation
+can move, describe, simplify or replace an image rather than choosing only between keeping
+and deleting it. Visual-accessibility guidance must be grounded in the task and the learner’s
+requirements [7, 20].
+The thesis and preliminary alt-text paper extend this analysis toward generation and evaluation
+[1, 22]. AD2AT is a relevant supporting dataset, with descriptions derived from films rather
+than textbooks [23]. The thesis distinguishes the 37,266 source pairs in MPII-MD from 3,607
+annotated AD2AT-MD pairs and 226 AD2AT-VIW pairs associated with 28 images. This
+distinction prevents treating the full source collection as validated alt-text annotations. Proposed
+LoRA/preference-tuning and AltScore studies remain exploratory. The thesis reports a limited
+preliminary tuning exercise; it does not establish a validated educational alt-text service.
+Illustration-role prediction addresses a complementary decision within the overall accessibility
+problem. The inspected evidence does not establish that this classifier or the exploratory alt-text
+generator is automatically invoked by the working extraction–classification–adaptation chain.
+They should therefore inform a visual review policy without being drawn as verified production
+stages. An essential image must remain available in a suitable form; a decorative prediction
+should not automatically authorize deletion without assessing the cost of error.
+11
+
+
+===== PDF PAGE 12 =====
+MALIN: extraction to adaptation
+Working manuscript
+2.7
+The connected workflow and the final MALIN platform
+2.7.1
+Stage transitions supported by the evidence
+Figure 4 describes the operational chain: recover a structured exercise, assign an adaptation
+category, generate an adapted representation and render it for use and review. The thesis
+documents this integration, including correction opportunities at extraction, classification and
+adaptation [1, Sec. 7.2; PDF pp. 165–167]. The latest extraction paper evaluates a detailed
+hybrid implementation inside the first stage [2]. The two accounts support the same functional
+decomposition without establishing identical software versions.
+Read-only inspection of the working platform adds a more concrete boundary [3]. Its extraction
+form accepts a PDF and exposes independent follow-up switches for classification and adaptation.
+The classification form accepts structured textual inputs and can request subsequent adaptation.
+The adaptation form exposes model selection, response-schema constraints and permitted in-
+teraction components. The examples page displays JSON and rendered interactive resources.
+These are directly observed interface connections. No new batch was run, so backend completion,
+automatic field mappings and final quality were not independently tested here.
+1. Source acquisition
+Native / scanned PDF
+2. Extract exercises
+Semantic fields,
+text/styles,
+image assets
+and identifiers
+3. Classify
+Adaptation category
+from recovered content
+4. Adapt
+Category-
+specific prompt
+and constrained JSON
+5. Render
+Interactive HTML
+for the learner
+6. Verify output
+Content, task
+preservation
+and usable interaction
+Expert supervision: inspect, correct and validate intermediate outputs
+Platform forms expose follow-up options; exam-
+ples pair adapted JSON with browser rendering.
+Final-output effectiveness requires evaluation; no new full-chain benchmark is reported here.
+Figure 4: Original overview of the MALIN chain documented in the thesis and corroborated by the
+platform’s visible forms [1, 3]. The hybrid extractor is detailed in Fig. 3. Solid arrows denote documented
+functional transitions; they do not certify version equivalence or full-chain performance. Human review
+is available across stages. Illustration-role and alt-text methods are complementary research, with no
+verified automatic connection shown.
+2.7.2
+From a response instruction to a usable control
+The adaptation must preserve the distinction between the operation being learned and the motor
+action used to express a response. Figure 5 reproduces the real original/adapted pair published
+by Lincker et al. [8]. A fill-in-the-blank exercise asks the learner to choose between the French
+forms “on” and “ont”. The adapted version exposes a choice control at the response position,
+avoiding the need to copy and complete the entire sentence by hand. The contrast makes the role
+of an adaptation category concrete: it determines an interaction pattern, while the grammatical
+12
+
+
+===== PDF PAGE 13 =====
+MALIN: extraction to adaptation
+Working manuscript
+decision remains with the learner.
+(a) Published original exercise
+6 ** Complète les phrases avec on ou ont.
+a. Si … allait au cinéma ?
+b. Ils … vu ce film dix fois.
+c. … s’installe dans les fauteuils moelleux.
+d. Mes parents … pris du pop-corn.
+e. Les enfants … sursauté devant une scène du film.
+(b) Published adapted interaction
+Figure 5: Real exercise/adaptation pair reproduced from Lincker et al. [8, Fig. 1, p. 38; supplied PDF
+p. 3], © 2023 the authors, under CC BY 4.0. The source instruction is “Complete the sentences using on
+or ont”. Panels were cropped from the source page and given English panel labels; their contents were
+not changed. The original/adapted example illustrates the target interaction and is not presented as a
+newly generated output, a complete-pipeline test or a learner-effect result. Underlying educational content
+retains its original rights.
+The extraction stage must preserve the response items and available forms; classification must
+route the exercise to a compatible completion pattern; adaptation must place the controls at
+the intended response positions. The published screenshot illustrates the output demand that
+motivates this dependency. It does not show an automatic trace through every current module,
+so the need for a versioned full-chain example remains.
+The learner-facing output is therefore more than an HTML transcription. Instructions may be
+reformulated to describe the new action; source items and the target reasoning must remain
+controlled. Selectable units must not already mark the answer. Word boundaries, distractors
+and necessary examples must survive the transformation. Accessible operation also depends on
+focus order, keyboard behavior, target sizes, contrast and compatibility with assistive input. A
+visible browser rendering alone does not establish those properties.
+2.7.3
+Representation boundaries and traceability
+Three published representations must remain distinguishable: the activity/page XML model,
+extraction JSON and adapted interactive JSON [1, 2, 8]. Their purposes are related, but a
+lossless universal schema conversion is not documented. Likewise, the classifier’s assembled input
+is a particular textual view of the structured exercise, not the entire activity model. The working
+interface confirms several field names and stage options, while a frozen cross-version mapping
+remains necessary.
+A minimal reproducibility record should link the source document/page, extracted fields and
+regions, image assets, classification vocabulary and decision, adaptation schema, model configu-
+ration and expert edits. These are proposed reporting requirements, not a newly implemented
+MALIN data model. Retaining source and adapted versions separately would make an authorized
+instruction change distinguishable from an extraction error. Stable exercise identifiers would
+permit the same item to be followed across stages and scored before and after correction.
+Three checks have different scopes. Referenced image files must exist; recovered text and images
+must belong to the correct source exercise; and the adapted activity must preserve the intended
+learning demand. The first can be automated mechanically. The second requires content and
+spatial verification. The third requires pedagogical criteria and, ultimately, evidence from use.
+Collapsing them into a single schema-validity score would hide the central transformation risk.
+13
+
+
+===== PDF PAGE 14 =====
+MALIN: extraction to adaptation
+Working manuscript
+2.7.4
+Failures and intervention points
+Errors propagate through the chain. A missing word-bank item can lead to incomplete choices
+even after correct classification. A neighboring image can produce a plausible but wrong adapted
+statement. A correct extraction can still be routed to an incompatible response type, and
+a correct category can still yield an answer-bearing instruction. Review should consequently
+preserve the initial outputs and record where corrections occurred. Reporting only final corrected
+exercises would conceal both automatic failure and expert effort.
+The platform and thesis support the existence of human intervention, but not a measured
+reduction in production work. A standardized edit history, an abstention rule and rejection criteria
+remain proposed improvements unless confirmed in a versioned implementation. Reproduction
+additionally requires prompts, decoding settings, API model identifiers and dates, checkpoints,
+split manifests and scoring code. The repositories linked in the thesis corroborate development,
+while their existence and the current website do not alone establish a complete reproducible
+release.
+TODO: Integration not yet verified: pin the deployed release, establish extraction-
+to-classification field assembly and category-to-prompt mappings, and document
+correspondence with the evaluated 2026 extractor.
+2.8
+Validation evidence and the experiments still needed
+2.8.1
+Available evidence is local to its task
+Table 2 summarizes selected results using their original task units. Its rows are not a leaderboard.
+Some concern tokens or detected regions, others adaptation labels, image roles or extracted
+exercise content. Training material may also overlap across publications. Multiplying or averaging
+the numbers would imply a common population and a shared error model that the studies do
+not establish.
+Table 2: Selected source-reported evidence. Scores are not directly comparable across rows. Page
+references identify the supplied PDFs, including repository covers.
+Study and task
+Data/protocol boundary
+Reported finding and interpretation limit
+2023 model: coarse to-
+ken labels [8]
+167 source pages; additional
+30-page tests from familiar
+and unseen collections
+Macro-F1 0.9867 on the held-out known book and 0.6168
+on the unseen collection. Coarse region labels, not
+complete exercise fidelity (PDF p.12).
+2023 adaptation clas-
+sifier [9]
+2,566 exercises, 32 retained
+classes;
+stratified exercise
+split
+Accuracy 0.802, macro-F1 0.714; minority-subset accuracy
+0.583. Not performance on generated accessible output
+(PDF pp.3–6).
+2025 visual elements
+[12]
+YOLOv10x and stated com-
+parison configurations
+AP50 0.781 and AP50:95 0.556; examples AP50 0.538 and
+lessons 0.418. Measures detection, not final textual
+fidelity (PDF p.12).
+2025 image roles [21]
+652 pairs; 244 test pairs from
+another publisher
+Best text model 85.25% accuracy, table rounding 0.853;
+F1 0.849. No measured downstream removal risk (PDF
+pp.7,11–13).
+2026 hybrid extrac-
+tion [2]
+100 pages, 791 exercises, five
+publishers
+Gemini configuration: text F1 0.897, JSON structure
+0.998, image recall 0.978. Connected extraction, not
+adaptation/learner validation (PDF p.12).
+The thesis provides a useful caution about detection and content correctness. On a small 11-page,
+69-exercise comparison, component-identification measures are high, yet whole-exercise exact
+match differs substantially between methods [1, Tables 3.6–3.7; PDF pp. 70–71]. It reports exact
+match of 0.957 for LayoutLMv2, 0.797 for YOLOv10x and 0.652 for Gemini 2.0 Flash under that
+protocol. The first two recover text from native PDFs, whereas the VLM regenerates it from the
+14
+
+
+===== PDF PAGE 15 =====
+MALIN: extraction to adaptation
+Working manuscript
+page image. This is evidence for examining input conditions and text fidelity separately. It is not
+a controlled demonstration that one method dominates all scanned or heterogeneous documents.
+2.8.2
+What the hybrid comparison establishes
+The hybrid study reports its own connected-pipeline evaluation, summarized in Table 3. The
+native source content, annotated page images, crop references and semantic output are evaluated
+together under the stated extraction task [2]. These results support the feasibility of the extraction
+design on that test material. Without ablations, they do not identify how much of the score is
+caused by native text, typographic metadata, image identifiers or post-processing individually.
+Table 3: Within-study comparison in the hybrid extraction paper [2, Table 1; PDF p. 12]. All configura-
+tions are reported on 791 exercises; model names follow the source and require exact checkpoint/API
+pinning for reproduction.
+Metric
+Gemini 2.5
+Llama 4
+Qwen 2.5VL
+Llama 3.2-V
+Flash
+128×17B
+72B
+90B
+Exercise ID recall
+.980
+.910
+.960
+.380
+JSON structure
+.998
+.996
+.970
+.917
+Labels score
+.978
+.855
+.826
+.762
+Content text F1
+.897
+.767
+.725
+.612
+Image recall
+.978
+.894
+.746
+.148
+Source-defined global score
+.931
+.785
+.773
+.235
+The paper’s composite score is
+G = Rid (0.40Ftext + 0.25SJSON + 0.20Rimg + 0.15Slabels) .
+(2)
+The weights are explicitly described as heuristic [2]. They express priorities within extraction, not
+an empirically calibrated accessibility utility. A valid schema may receive a high score even when
+a pedagogically important character is wrong; a wrong image association can remain possible
+despite file existence. For comparison with general parsers, the component definitions, matching
+code and normalization rules must be available. The printed, rounded component values also do
+not exactly reconstruct every reported composite; full-precision predictions are required before
+recomputation or re-ranking.
+2.8.3
+Reporting discrepancies and unresolved definitions
+The 2025 ICALT paper displays exercise-detection precision 0.90 and recall 0.80 alongside F1
+0.93, and column precision 0.95 and recall 0.80 alongside F1 0.98 [13, Table II; PDF p. 5].
+If those are the same predictions, threshold and aggregation, the harmonic means would be
+approximately 0.847 and 0.869. Different averaging conventions could explain a discrepancy,
+but the supplied table does not resolve it. Its F1 values are consequently not used as validated
+comparable measures in this account.
+The illustration paper’s displayed test counts are 131 essential, 75 informative and 38 decorative
+pairs. A majority-class accuracy derived from that table is 131/244 ≈0.537, which does not
+match the printed 0.727 baseline [21, Tables 2,4]. This discrepancy does not, by itself, refute
+the reported best classifier result. It does prevent using that baseline to quantify a trustworthy
+improvement until the exact evaluation subset or calculation is clarified.
+The thesis also reports 2,578 retained adaptation examples in one location and 2,579 in the double-
+task summary [1, PDF pp. 82,108]. These are not silently reconciled. Likewise, the illustration
+detector in the thesis is YOLOv10x, whereas the 2026 hybrid paper specifies YOLOv11x, with
+15
+
+
+===== PDF PAGE 16 =====
+MALIN: extraction to adaptation
+Working manuscript
+different annotation counts. Shared page counts do not establish identical checkpoints or splits.
+The audit file lists each issue with its source locator.
+TODO: Author confirmation required: resolve metric aggregation, dataset-version
+counts, split units, model identifiers and full-precision composite calculations.
+2.8.4
+Proposed end-to-end evaluation
+The thesis identifies 918 manually adapted exercises from a CM1 textbook that was not used for
+training the integrated models [1, PDF pp. 166–167]. It proposes comparing adapted content
+and reformulated instructions. This is a concrete starting point. The inspected sources do not
+supply completed results, executable scoring outputs or confidence intervals for that experiment.
+The working website corroborates available processing stages and rendered examples, but its
+batch lists and configurable controls do not constitute benchmark results [3].
+We propose evaluating the automatic output before human correction and the accepted output
+after correction as separate conditions. Each reference exercise should retain its page, publisher,
+collection, source modality, operation and adaptation category. Splits should hold out complete
+books or collections where possible, with explicit checks for overlap in training and prompt
+development. Native, scanned and mixed pages should be separate strata. A single French-
+language textbook can support a focused evaluation, but cannot establish generalization to
+mathematics or other scripts.
+The first evaluation level is source recovery: exercise recall, semantic-field assignment, textual
+fidelity, reading order and visual association. Exact match should be accompanied by a docu-
+mented character- or token-level measure and error categories. Normalization rules must not erase
+pedagogically relevant blanks, accents, spacing or punctuation. Matching should penalize missed
+and spurious exercises rather than calculating content quality only on convenient successful
+alignments. Image matching must assess correct ownership and geometric coverage, not just
+whether a file exists.
+The second level is adaptation correctness. Expert raters should assess preserved task information,
+response-control compatibility, appropriate instruction reformulation, omission/addition errors
+and answer leakage. The same complete exercise is the unit of judgment across all stages. An
+example can pass extraction and classification while failing generation; the final acceptance
+denominator must still include it. The raters’ criteria, independent judgments and adjudication
+procedure should be recorded. Rater agreement should be reported where the task supports it,
+rather than treating a single reference realization as the only valid adaptation.
+An exercise-level acceptance rate can be defined prospectively as
+Aexercise = 1
+N
+N
+X
+i=1
+1{Ci ∧Pi ∧Ii ∧Vi},
+(3)
+where Ci means required source content is preserved, Pi that pedagogical intent is retained, Ii
+that the response interaction is appropriate, and Vi that required visual information remains
+accessible. The conjunction prevents strong performance on one dimension from compensating
+for a critical failure on another. Equation 3 defines a proposed endpoint, not a newly measured
+or validated metric. The operational criteria and severity thresholds require expert and user
+input.
+The third level concerns production effort. Expert correction time, number and type of edits,
+rejected exercises, model runtime and operational costs should be logged separately. A paired
+comparison with manual preparation on matched exercises would estimate whether automation
+saves effort without lowering quality. Time estimates reported informally in individual papers are
+16
+
+
+===== PDF PAGE 17 =====
+MALIN: extraction to adaptation
+Working manuscript
+not a substitute for a controlled, reproducible measurement of the complete workflow. Timing
+should include recovery from failures and review, rather than only model inference.
+The final level concerns use. Keyboard, assistive-device and screen-reader operation require
+functional inspection; educational usability requires evidence from the intended population. The
+2023 accessibility abstract proposes single-case designs to address heterogeneous profiles [25].
+The thesis mentions sessions with four children but describes analysis as pending [1, PDF p. 164].
+No completed efficacy result is inferred here. Any new user study must have an appropriate
+ethical and consent framework and distinguish response speed, errors, fatigue, assistance and
+learning outcomes.
+1. Source recovery and component decisions
+Region detection, text fidelity, semantic labels and crop associations
+Task-specific
+evidence
+available
+2. Complete adapted exercise
+Preserved content and intent; appropriate response and visual infor-
+mation
+Global
+evaluation
+pending
+3. Expert production process
+Correction time, rejected outputs, edit types, runtime and operational
+cost
+Controlled
+effort
+comparison
+needed
+4. Learner use and educational validity
+Assistive access, usability, errors, fatigue and task performance
+User evidence
+needed
+Figure 6: Original proposed evaluation structure. Documentary evidence and reported component
+metrics occupy the first level; adaptation acceptance, production effort and learner outcomes require
+distinct observations. Inspired by the evaluation gaps in the thesis [1], the multi-level parsing perspective
+of OmniDocBench [19], and user-informed accessibility evaluation [24, 25]. No arrows indicate measured
+causal effects. Diagram prepared with AI assistance as editable vector code.
+TODO: Experimental evidence required: complete the exercise-level evaluation,
+ablations, correction-effort comparison and accessibility testing on a frozen integrated
+configuration.
+TODO: Data unavailable: raw predictions, adjudicated adapted references and
+complete end-to-end scoring outputs were not supplied with this corpus.
+2.9
+Critical synthesis, limitations and research priorities
+2.9.1
+What the research demonstrates
+The strongest combined finding is a convergence of requirements and technical mechanisms.
+Activity-based modeling provides semantic units; classification connects exercises to adaptation
+choices; visual extraction handles page regions; hybrid extraction explicitly associates text and
+image assets; and the thesis documents an implemented pathway to interactive output [1, 2, 8, 9].
+This combination explains the coherence of MALIN as a research programme. The coherence is
+supported by published references and explicit platform descriptions, not inferred solely from a
+newly drawn architecture.
+17
+
+
+===== PDF PAGE 18 =====
+MALIN: extraction to adaptation
+Working manuscript
+The research also provides negative or qualified findings that should shape the workflow. High in-
+collection token scores can fall under a collection shift. Minority categories remain difficult despite
+respectable overall accuracy. Image-role classification does not automatically improve when
+image features are added. Generative extraction can lose characters while producing plausible
+structure. These observations favor task-specific component selection, content-preservation checks
+and expert supervision over a uniform assumption that a larger multimodal model solves every
+stage.
+The implemented platform is an important qualification to the idea that MALIN is only conceptual.
+The thesis explicitly describes connected operations and correction opportunities, and inspection
+of the working platform corroborates stage options and rendered outputs [3]. At the same time,
+its announced full-output evaluation makes clear that implementation and validation are separate
+achievements. A manuscript should credit the former without manufacturing the latter. A
+stronger integration claim would need a frozen release, examples traversing every interface and
+measured output quality before correction.
+2.9.2
+Pedagogical fidelity as a non-negotiable target
+Faithful adaptation is not always literal copying. Instructions may change when a handwriting
+action is replaced by a selection or keyboard response. However, the information and reasoning
+demanded of the learner should remain controlled. The task objective determines which mod-
+ifications are legitimate. Automatic grammatical correction of a deliberately faulty sentence,
+restoration of missing punctuation or an explanatory description that gives away the answer can
+make a superficially polished output scientifically and pedagogically invalid.
+This requirement complicates both generation and evaluation. A single reference adaptation may
+be insufficient because multiple interfaces can preserve the same learning objective. Conversely,
+semantic similarity to a reference may tolerate an omission that changes the task. A suitable
+assessment must therefore combine exact checks on protected source content with expert criteria
+for authorized changes. Visual descriptions need the same distinction between supplying necessary
+perceptual access and supplying the inference the learner should make [1, 22].
+The diversity of learner profiles further limits a universal adaptation rule. A digital manipulation
+may reduce a motor barrier for one learner while adding navigation demands for another. The
+contextual cognitive studies and expert transcription observations support careful requirement
+analysis, not a fixed profile inferred from a diagnostic label [5, 7]. User configuration should be
+documented as a decision with evidence and review, rather than represented as automatically
+personalized treatment.
+2.9.3
+Generalization and sampling
+The available computational studies are concentrated on French primary-school language material.
+Different school subjects change both the page grammar and the relationship between source
+content and response action. Mathematics adds quantities, spatial arrangements, symbols and
+geometric constructions; history and science may add linked documents or complex diagrams. The
+core workflow described here has not been shown to cover those demands across the curriculum.
+The corpus size available to a project is not the same as the sample used to validate a detector.
+Likewise, hundreds of exercises from a few books can contain less independent layout diversity
+than their count suggests. Future evaluations should report both exercise counts and the number
+of books, collections and publishers. Confidence intervals and comparisons should account for
+clustering within documents. Repeated seeds are useful for small imbalanced classification sets,
+but do not replace evaluation on genuinely held-out collections.
+Claims about cross-language or cross-script transfer should be distinguished from exploratory
+18
+
+
+===== PDF PAGE 19 =====
+MALIN: extraction to adaptation
+Working manuscript
+checks. A few successful pages can motivate a larger study without establishing a quantified
+international generalization result. A method’s ability to accept an image also does not prove
+equivalent handling of scans, handwriting, low resolution or mixed text directions.
+These
+conditions should be designed into the test matrix rather than summarized by a single generality
+statement.
+2.9.4
+Reproducibility under source restrictions
+Copyright restrictions recur throughout the MALIN literature. They constrain redistribution
+of original pages and can hinder independent replication. They do not eliminate the possibility
+of releasing schemas, label definitions, split identifiers where permissible, synthetic or openly
+licensed examples, prompts, scoring code and versioned model configurations. Such releases
+would separate reproducibility of the method from public redistribution of protected source
+content.
+The reviewed repositories provide evidence of development, but a link alone does not establish
+that all dependencies, weights and configuration files required for reproduction are available
+and consistent. Cloud model names can also denote changing services. Each evaluation should
+preserve exact model identifiers, dates, generation settings and raw outputs, together with a
+statement of which artefacts can be shared. The present manuscript explains the transformation
+dependencies and preserves their evidence trail; it does not report an independent execution of
+the MALIN backend.
+2.9.5
+Scope and scientific contribution
+The starting set is supplied and project-centered, so selection bias is possible. The complementary
+literature search is targeted and does not justify claims of exhaustive coverage or universal novelty.
+The documents also vary in publication status and reporting detail. Posters and project summaries
+supply contextual or architectural information but weaker experimental evidence. The thesis
+is central to integration evidence, while its component results often overlap earlier papers and
+cannot be treated as additional independent studies.
+Already published contributions include the XML models, classifiers, visual extraction route,
+hybrid extraction method and exploratory accessibility work. Demonstrated integration includes
+the connected extraction route evaluated in 2026 and the core adaptation implementation
+documented in the thesis, with interface observations corroborating available transitions. The
+proposed provenance requirements, review gates and evaluation endpoint in this manuscript
+are synthesis-derived recommendations; they are not validated system contributions. Missing
+evidence includes full-chain performance, reproducible cross-version interfaces, error propagation
+to accessible output, measured correction savings and completed learner outcomes.
+This boundary determines the editorial positioning. A method-centred account can explain how
+the extraction output serves classification and how the predicted category constrains generation,
+while identifying the requirements for reproducible integration. A new-method article claiming
+an experimentally validated end-to-end framework would exceed the available evidence. The
+title describes the transformation pathway without claiming a newly validated end-to-end
+system. Further work should prioritize the complete exercise as the unit of validation, then
+establish whether automation improves the expert production process while preserving access
+and instructional purpose.
+19
+
+
+===== PDF PAGE 20 =====
+MALIN: extraction to adaptation
+Working manuscript
+3
+Conclusion
+MALIN addresses textbook accessibility as a dependent sequence: preserve an exercise through
+multimodal extraction, identify an adaptation category and generate an interactive resource
+under expert supervision. The history of its extraction methods explains the latest hybrid design.
+Native text protects source content, visual localization supplies image assets, and vision–language
+reasoning organizes pedagogical fields. These outputs matter because downstream classification
+and generation depend on their fidelity.
+The thesis documents a connected adaptation chain, and inspection of the working platform cor-
+roborates configurable transitions and rendered examples. Published extraction and classification
+experiments establish component capabilities under their own protocols. They do not establish a
+unified success rate, reduced correction effort or learning benefit. Illustration-role prediction and
+exploratory visual descriptions address complementary questions whose automatic integration
+remains unverified.
+The next scientific requirement is to evaluate complete exercises on a frozen configuration,
+retaining automatic and corrected outputs. Source fidelity, adaptation correctness, accessible
+interaction and expert effort must be measured separately and linked by stable exercise identifiers.
+This would determine whether the implemented pathway preserves instructional purpose and
+usable access throughout transformation, while making its remaining failures visible.
+Ethics statements
+This review reports no newly conducted human or animal experiment and presents no new
+participant-level data. Participant studies are discussed only as described in the cited sources.
+Ethical approvals and consent statements from those studies must not be presumed to cover
+future integrated-system or learner evaluations.
+TODO: Author confirmation required: validate the ethics statement, any reuse of
+non-public material and the approvals/consents applicable to subsequent evaluation.
+CRediT author statement
+TODO: Author confirmation required: determine the human author list, order,
+affiliations, corresponding author and individual CRediT roles. No roles have been
+assigned from coauthorship in earlier publications.
+Data and code availability
+The review uses the supplied documentary corpus and the cited public literature. The source
+textbooks and annotated experimental corpora are not redistributed here.
+The accompa-
+nying inventory, literature matrix, provenance notes, verified-source bibliography and ed-
+itable vector figures document the synthesis. Public repositories identified in the thesis in-
+clude https://github.com/eliselinc/adaptation-MALIN and https://github.com/aminelasheb/
+MALIN-extraction-with-images. Their existence does not certify a complete, runnable or version-
+consistent system; this review did not execute the research pipeline. Experimental predictions
+and the completed 918-exercise evaluation were not supplied.
+TODO: Data unavailable: provide permitted access conditions, frozen software
+20
+
+
+===== PDF PAGE 21 =====
+MALIN: extraction to adaptation
+Working manuscript
+identifiers, model assets, prompts, split manifests, evaluation code and shareable
+reference outputs.
+Declaration of interests
+TODO: Author confirmation required: all human authors must declare relevant
+financial or personal interests, or approve an explicit statement that none exist.
+Declaration of generative AI and AI-assisted technologies in the
+manuscript preparation process
+Codex was used to assist with documentary extraction and analysis, bibliographic checking,
+English drafting and LaTeX/vector-diagram development. The original vector diagrams are
+explanatory syntheses, not generated experimental images. The reproduced screenshots and
+exercise panels were extracted from the cited supplied publications, without generative editing;
+their sources and stated licences are identified in the captions. Human scientific review, editing
+and approval of this draft remain pending. Before submission, the human authors must review
+the complete manuscript, correct it as necessary and accept responsibility for its content; no such
+approval is represented as already obtained.
+Acknowledgments
+The reviewed MALIN research acknowledges support from the French Agence Nationale de
+la Recherche under grant ANR-21-CE38-0014 [4]. This statement identifies funding of the
+underlying project; it does not assign unverified funding or a sponsor role to preparation of the
+present review.
+TODO: Author confirmation required: confirm funding of this manuscript, the
+funder’s role, and any additional acknowledgments.
+References
+[1] É. Lincker, Structuration, classification et génération automatiques pour l’accessibilité
+des manuels scolaires, Ph.D. thesis, Conservatoire national des arts et métiers, nNT
+2025CNAM0066; HAL deposit 18 May 2026; PDF pagination includes HAL cover; Doctoral
+dissertation (2025).
+URL https://theses.hal.science/tel-05625126
+[2] M. A. Lasheb, O. Pons, I. Barbet, C. Huron, Hybrid Vision-Language Extraction for Inclusive
+and Accessible Educational Content, in: Digital Business and Intelligent Systems (DB&IS
+2026), Vol. 3085 of Communications in Computer and Information Science, Springer Nature
+Switzerland, 2026, pp. 234–248, publisher conference record verified; HAL: hal-05676837.
+doi:10.1007/978-3-032-30863-4_15.
+[3] MALIN project, MALIN: working textbook extraction, classification and adaptation platform,
+access-controlled web interface inspected read-only on 20 October 2026; no inference batch
+submitted. Interface observation, not an experimental publication (2026).
+URL https://malin.cahiersfantastiques.fr/
+21
+
+
+===== PDF PAGE 22 =====
+MALIN: extraction to adaptation
+Working manuscript
+[4] Agence Nationale de la Recherche, MAnuels scoLaires INclusifs (MALIN), ANR-21-CE38-
+0014, project record, accessed 20 October 2026 (2021).
+URL https://anr.fr/Projet-ANR-21-CE38-0014
+[5] A. Gomez, C. Huron, Subitizing and counting impairments in children with developmental
+coordination disorder, Research in Developmental Disabilities 104 (2020) 103717. doi:
+10.1016/j.ridd.2020.103717.
+[6] Le Cartable Fantastique, Les Fantastiques Exercices de mathématiques cycles 2 et 3: rapport
+final, Tech. Rep. Dossier 00000809, Le Cartable Fantastique, cNSA final report supplied in
+the documentary corpus, PDF pp. 1–28 (January 2022).
+[7] L. Pacini, J. Dupire, I. Barbet, O. Pons, C. Huron, Modeling transcription process of
+educational documents for visually impaired students, in: AAATE 2025, Nicosia, Cyprus,
+2025, hAL author manuscript; body heading uses “task instead of “process; final proceedings
+pagination not established.
+URL https://hal.science/hal-05042750
+[8] É. Lincker, O. Pons, C. Guinaudeau, I. Barbet, J. Dupire, C. Hudelot, V. Mousseau,
+C. Huron, Layout- and Activity-based Textbook Modeling for Automatic PDF Textbook
+Extraction, in: Proceedings of the 5th International Workshop on Intelligent Textbooks
+(iTextbooks 2023), Vol. 3444 of CEUR Workshop Proceedings, 2023, pp. 37–53, hAL: hal-
+04184895; supplied PDF pp. 2–18.
+URL https://hal.science/hal-04184895
+[9] E. Lincker, C. Guinaudeau, O. Pons, J. Dupire, C. Hudelot, V. Mousseau, I. Barbet,
+C. Huron, Noisy and unbalanced multimodal document classification: Textbook exercises as
+a use case, in: 20th International Conference on Content-based Multimedia Indexing, ACM,
+2023, pp. 71–78. doi:10.1145/3617233.3617239.
+[10] C. Auer, M. Lysak, A. Nassar, M. Dolfi, N. Livathinos, P. Vagenas, C. B. Ramis, M. Omenetti,
+F. Lindlbauer, K. Dinkla, V. Weber, L. Morin, I. Meijer, V. Kuropiatnyk, P. W. J. Staar,
+Docling Technical Report, arXiv preprint, version 1; not represented here as a peer-reviewed
+journal article (2024). doi:10.48550/arXiv.2408.09869.
+URL https://arxiv.org/abs/2408.09869
+[11] J. Niu, Z. Liu, Z. Gu, B. Wang, L. Ouyang, Z. Zhao, T. Chu, T. He, F. Wu, Q. Zhang,
+Z. Jin, G. Liang, R. Zhang, W. Zhang, Y. Qu, Z. Ren, Y. Sun, Y. Zheng, D. Ma, Z. Tang,
+B. Niu, Z. Miao, H. Dong, S. Qian, J. Zhang, J. Chen, F. Wang, X. Zhao, L. Wei, W. Li,
+S. Wang, R. Xu, Y. Cao, L. Chen, Q. Wu, H. Gu, L. Lu, K. Wang, D. Lin, G. Shen, X. Zhou,
+L. Zhang, Y. Zang, X. Dong, J. Wang, B. Zhang, L. Bai, P. Chu, W. Li, J. Wu, L. Wu,
+Z. Li, G. Wang, Z. Tu, C. Xu, K. Chen, Y. Qiao, B. Zhou, D. Lin, W. Zhang, C. He,
+MinerU2.5: A Decoupled Vision-Language Model for Efficient High-Resolution Document
+Parsing, arXiv preprint, version 1; not represented here as a peer-reviewed journal article
+(2025). doi:10.48550/arXiv.2509.22186.
+URL https://arxiv.org/abs/2509.22186
+[12] M. A. Lasheb, O. Pons, M. Bekkouche, I. Barbet, C. Huron, De l’image à la représentation
+structurée: analyse et modélisation des manuels scolaires, in: Actes du congrès INFORSID
+2025, Pau, France, 2025, hAL: hal-05106133; final proceedings pagination not established in
+supplied copy.
+URL https://hal.science/hal-05106133
+[13] M. A. Lasheb, O. Pons, M. Bekkouche, É. Lincker, I. Barbet, C. Huron, Extracting and
+structuring textbooks for inclusive education: A computer vision approach, in: 2025 IEEE
+22
+
+
+===== PDF PAGE 23 =====
+MALIN: extraction to adaptation
+Working manuscript
+International Conference on Advanced Learning Technologies (ICALT), IEEE, 2025, pp.
+199–203. doi:10.1109/icalt64023.2025.00062.
+[14] X. Zhong, J. Tang, A. Jimeno Yepes, PubLayNet: Largest Dataset Ever for Document
+Layout Analysis, in: 2019 International Conference on Document Analysis and Recognition
+(ICDAR), 2019, pp. 1015–1022. doi:10.1109/ICDAR.2019.00166.
+URL https://arxiv.org/abs/1908.07836
+[15] M. Li, Y. Xu, L. Cui, S. Huang, F. Wei, Z. Li, M. Zhou, Docbank: A benchmark dataset
+for document layout analysis, in: Proceedings of the 28th International Conference on
+Computational Linguistics, International Committee on Computational Linguistics, 2020,
+pp. 949–960. doi:10.18653/v1/2020.coling-main.82.
+[16] B. Pfitzmann, C. Auer, M. Dolfi, A. S. Nassar, P. Staar, Doclaynet: A large human-
+annotated dataset for document-layout segmentation, in: Proceedings of the 28th ACM
+SIGKDD Conference on Knowledge Discovery and Data Mining, ACM, 2022, pp. 3743–3751.
+doi:10.1145/3534678.3539043.
+[17] H. Cheng, P. Zhang, S. Wu, J. Zhang, Q. Zhu, Z. Xie, J. Li, K. Ding, L. Jin, M6Doc: A
+Large-Scale Multi-Format, Multi-Type, Multi-Layout, Multi-Language, Multi-Annotation
+Category Dataset for Modern Document Layout Analysis, in: Proceedings of the IEEE/CVF
+Conference on Computer Vision and Pattern Recognition, 2023, pp. 15138–15147.
+URL
+https://openaccess.thecvf.com/content/CVPR2023/papers/Cheng_M6Doc_
+A_Large-Scale_Multi-Format_Multi-Type_Multi-Layout_Multi-Language_
+Multi-Annotation_Category_Dataset_CVPR_2023_paper.pdf
+[18] Y. Huang, T. Lv, L. Cui, Y. Lu, F. Wei, LayoutLMv3: Pre-training for Document AI
+with Unified Text and Image Masking, in: Proceedings of the 30th ACM International
+Conference on Multimedia, 2022, pp. 4083–4091, conference metadata checked against DBLP
+and arXiv:2204.08387. doi:10.1145/3503161.3548112.
+[19] L. Ouyang, Y. Qu, H. Zhou, J. Zhu, R. Zhang, Q. Lin, B. Wang, Z. Zhao, M. Jiang,
+X. Zhao, J. Shi, F. Wu, P. Chu, M. Liu, Z. Li, C. Xu, B. Zhang, B. Shi, Z. Tu, C. He,
+OmniDocBench: Benchmarking Diverse PDF Document Parsing with Comprehensive
+Annotations, in: Proceedings of the IEEE/CVF Conference on Computer Vision and
+Pattern Recognition, 2025, pp. 24838–24848.
+URL https://openaccess.thecvf.com/content/CVPR2025/html/Ouyang_OmniDocBench_
+Benchmarking_Diverse_PDF_Document_Parsing_with_Comprehensive_Annotations_
+CVPR_2025_paper.html
+[20] W3C Web Accessibility Initiative, Images Tutorial, updated 8 April 2026; accessed 20
+October 2026 (2026).
+URL https://www.w3.org/WAI/tutorials/images/
+[21] S. Yadav, É. Lincker, C. Huron, S. Martin, C. Guinaudeau, S. Satoh, J. Shukla, Towards
+inclusive education: Multimodal classification of textbook images for accessibility, in:
+Lecture Notes in Computer Science, Springer Nature Singapore, 2025, pp. 212–225. doi:
+10.1007/978-981-96-2071-5_16.
+[22] É. Lincker, E. Olamisan, T. Pazakou, M. Gouiffès, C. Guinaudeau, F. Dufaux, Accessibilité
+visuelle et éducation inclusive: Étude préliminaire sur la génération de textes alternatifs, in:
+Actes de l’atelier Intelligence Artificielle générative et ÉDUcation (IA-ÉDU 2025), 2025, pp.
+1–9.
+URL https://ia-edu.lis-lab.fr/doc/Actes_IA_EDU_2025.pdf
+23
+
+
+===== PDF PAGE 24 =====
+MALIN: extraction to adaptation
+Working manuscript
+[23] E. Lincker, C. Guinaudeau, S. Satoh, Ad2at: Audio description to alternative text, a dataset
+of alternative text from movies, in: Lecture Notes in Computer Science, Springer Nature
+Singapore, 2025, pp. 58–71. doi:10.1007/978-981-96-2054-8_5.
+[24] R. Kapur, E. Kreiss, Reference-Based Metrics Are Biased Against Blind and Low-Vision
+Users’ Image Description Preferences, in: Proceedings of the Third Workshop on NLP
+for Positive Impact, Association for Computational Linguistics, 2024, pp. 308–314. doi:
+10.18653/v1/2024.nlp4pi-1.26.
+[25] L. Pacini, J. Dupire, I. Barbet, O. Pons, C. Guinaudeau, V. Mousseau, C. Hudelot, C. Huron,
+Textbook’s accessibility for children with dyspraxia and visual disability, in: 17th Interna-
+tional Conference of the Association for the Advancement of Assistive Technology in Europe
+(AAATE 2023), 2023, extended abstract; HAL: hal-04410340.
+URL https://hal.science/hal-04410340
+24

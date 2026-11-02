@@ -1,0 +1,614 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2025,
+        5,
+        5
+      ]
+    ],
+    "date-time": "2025-05-05T20:08:33Z",
+    "timestamp": 1746475713055,
+    "version": "3.40.3"
+  },
+  "publisher-location": "Singapore",
+  "reference-count": 33,
+  "publisher": "Springer Nature Singapore",
+  "isbn-type": [
+    {
+      "type": "print",
+      "value": "9789819620708"
+    },
+    {
+      "type": "electronic",
+      "value": "9789819620715"
+    }
+  ],
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2025,
+            1,
+            1
+          ]
+        ],
+        "date-time": "2025-01-01T00:00:00Z",
+        "timestamp": 1735689600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2025,
+            1,
+            1
+          ]
+        ],
+        "date-time": "2025-01-01T00:00:00Z",
+        "timestamp": 1735689600000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "link.springer.com"
+    ],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+    "date-parts": [
+      [
+        2025
+      ]
+    ]
+  },
+  "DOI": "10.1007/978-981-96-2071-5_16",
+  "type": "book-chapter",
+  "created": {
+    "date-parts": [
+      [
+        2025,
+        1,
+        1
+      ]
+    ],
+    "date-time": "2025-01-01T15:34:30Z",
+    "timestamp": 1735745670000
+  },
+  "page": "212-225",
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 1,
+  "title": [
+    "Towards Inclusive Education: Multimodal Classification of Textbook Images for Accessibility"
+  ],
+  "prefix": "10.1007",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0003-3747-961X",
+      "authenticated-orcid": false,
+      "given": "Saumya",
+      "family": "Yadav",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0005-1104-1785",
+      "authenticated-orcid": false,
+      "given": "Élise",
+      "family": "Lincker",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-3890-6110",
+      "authenticated-orcid": false,
+      "given": "Caroline",
+      "family": "Huron",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Stéphanie",
+      "family": "Martin",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-7249-8715",
+      "authenticated-orcid": false,
+      "given": "Camille",
+      "family": "Guinaudeau",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-6995-6447",
+      "authenticated-orcid": false,
+      "given": "Shin’ichi",
+      "family": "Satoh",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6526-0087",
+      "authenticated-orcid": false,
+      "given": "Jainendra",
+      "family": "Shukla",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    }
+  ],
+  "member": "297",
+  "published-online": {
+    "date-parts": [
+      [
+        2025,
+        1,
+        2
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "16_CR1",
+      "unstructured": "Alpizar-Chacon, I., et al.: Transformation of PDF textbooks into intelligent educational resources. In: Proceedings of the 2nd International Workshop on Intelligent Textbooks, 21st International Conference on Artificial Intelligence in Education (2020)"
+    },
+    {
+      "key": "16_CR2",
+      "unstructured": "Babij, S., et al.: Cumulative prenatal risk factors and developmental coordination disorder in young children. Matern. Child Health J. 1–7 (2023)"
+    },
+    {
+      "key": "16_CR3",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Ch, D.R., Saha, S.K.: Generation of multiple-choice questions from textbook contents of school-level subjects. IEEE Trans. Learn. Technol. (2022)",
+      "DOI": "10.1109/TLT.2022.3224232"
+    },
+    {
+      "key": "16_CR4",
+      "doi-asserted-by": "publisher",
+      "first-page": "820",
+      "DOI": "10.1007/s40593-020-00207-1",
+      "volume": "31",
+      "author": "H Chau",
+      "year": "2021",
+      "unstructured": "Chau, H., Labutov, I., Thaker, K., He, D., Brusilovsky, P.: Automatic concept extraction for domain and student modeling in adaptive textbooks. Int. J. Artif. Intell. Educ. 31, 820–846 (2021)",
+      "journal-title": "Int. J. Artif. Intell. Educ."
+    },
+    {
+      "issue": "1",
+      "key": "16_CR5",
+      "doi-asserted-by": "publisher",
+      "first-page": "31",
+      "DOI": "10.1016/j.ejpn.2018.10.005",
+      "volume": "23",
+      "author": "F Craig",
+      "year": "2019",
+      "unstructured": "Craig, F., Savino, R., Trabacca, A.: A systematic review of comorbidity between cerebral palsy, autism spectrum disorders and attention deficit hyperactivity disorder. Eur. J. Paediatr. Neurol. 23(1), 31–42 (2019)",
+      "journal-title": "Eur. J. Paediatr. Neurol."
+    },
+    {
+      "key": "16_CR6",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Delgado-Lobete, L., Santos-del Riego, S., Pértega-Díaz, S., Montes-Montes, R.: Prevalence of suspected developmental coordination disorder and associated factors in Spanish classrooms. Res. Dev. Disabil. (2019)",
+      "DOI": "10.1016/j.ridd.2019.01.004"
+    },
+    {
+      "key": "16_CR7",
+      "unstructured": "Gerald, T., Ettayeb, S., Le, H.Q., Vilnat, A., Paroubek, P., Illouz, G.: An annotated corpus for abstractive question generation and extractive answer for education. In: Conférence sur le Traitement Automatique des Langues Naturelles (2022)"
+    },
+    {
+      "issue": "7",
+      "key": "16_CR8",
+      "doi-asserted-by": "publisher",
+      "first-page": "3249",
+      "DOI": "10.1109/TIP.2016.2563981",
+      "volume": "25",
+      "author": "C Gong",
+      "year": "2016",
+      "unstructured": "Gong, C., Tao, D., Maybank, S.J., Liu, W., Kang, G., Yang, J.: Multi-modal curriculum learning for semi-supervised image classification. IEEE Trans. Image Process. 25(7), 3249–3260 (2016)",
+      "journal-title": "IEEE Trans. Image Process."
+    },
+    {
+      "key": "16_CR9",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Hakami, W.A.S., Al-Aama, A.Y.: A framework to improve web form accessibility for the visually impaired. IEEE Access (2023)",
+      "DOI": "10.1109/ACCESS.2023.3330370"
+    },
+    {
+      "key": "16_CR10",
+      "doi-asserted-by": "crossref",
+      "unstructured": "He, K., Zhang, X., Ren, S., Sun, J.: Deep residual learning for image recognition. In: IEEE Conference on Computer Vision and Pattern Recognition (2016)",
+      "DOI": "10.1109/CVPR.2016.90"
+    },
+    {
+      "key": "16_CR11",
+      "unstructured": "Jiang, Z., Zhang, Y., Li, X.: MOOCon: a framework for semi-supervised concept extraction from MOOC content. In: Database Systems for Advanced Applications: DASFAA 2017 International Workshops: BDMS, BDQM, SeCoP, and DMMOOC, Suzhou, China, March 27-30, 2017, Proceedings 22, pp. 303–315. Springer (2017)"
+    },
+    {
+      "key": "16_CR12",
+      "unstructured": "Kenton, J.D.M.W.C., Toutanova, L.K.: BERT: pre-training of deep bidirectional transformers for language understanding. In: Proceedings of NAACL-HLT, pp. 4171–4186 (2019)"
+    },
+    {
+      "key": "16_CR13",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.tate.2022.103922",
+      "volume": "122",
+      "author": "S Kielblock",
+      "year": "2023",
+      "unstructured": "Kielblock, S., Woodcock, S.: Who’s included and who’s not? an analysis of instruments that measure teachers’ attitudes towards inclusive education. Teach. Teach. Educ. 122, 103922 (2023)",
+      "journal-title": "Teach. Teach. Educ."
+    },
+    {
+      "key": "16_CR14",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Klein, G., Kim, Y., Deng, Y., et al.: OpenNMT: open-source toolkit for neural machine translation. In: Association for Computational Linguistics - System Demonstrations (2017)",
+      "DOI": "10.18653/v1/P17-4012"
+    },
+    {
+      "key": "16_CR15",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Lincker, É., Guinaudeau, C., Pons, O., et al.: Noisy and unbalanced multimodal document classification: Textbook exercises as a use case. In: 20th International Conference on Content-based Multimedia Indexing (2023)",
+      "DOI": "10.1145/3617233.3617239"
+    },
+    {
+      "key": "16_CR16",
+      "unstructured": "Lincker, E., Pons, O., Guinaudeau, C., et al.: Layout-and activity-based textbook modeling for automatic pdf textbook extraction. In: Intelligent Textbooks 2023"
+    },
+    {
+      "key": "16_CR17",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Martin, L., Muller, B., Suárez, P.J.O., et al.: CamemBERT: a tasty French language model. In: Annual Meeting of the Association for Computational Linguistics (2020)",
+      "DOI": "10.18653/v1/2020.acl-main.645"
+    },
+    {
+      "issue": "1",
+      "key": "16_CR18",
+      "volume": "1",
+      "author": "C Missiuna",
+      "year": "2004",
+      "unstructured": "Missiuna, C., Rivard, L., Pollock, N.: They’re bright but can’t write: developmental coordination disorder in school aged children. Teach. Except. Child. Plus 1(1), n1 (2004)",
+      "journal-title": "Teach. Except. Child. Plus"
+    },
+    {
+      "issue": "11",
+      "key": "16_CR19",
+      "doi-asserted-by": "publisher",
+      "first-page": "346",
+      "DOI": "10.3390/educsci10110346",
+      "volume": "10",
+      "author": "H Miyauchi",
+      "year": "2020",
+      "unstructured": "Miyauchi, H.: A systematic review on inclusive education of students with visual impairment. Educ. Sci. 10(11), 346 (2020)",
+      "journal-title": "Educ. Sci."
+    },
+    {
+      "key": "16_CR20",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Morris, D., Müller-Budack, E., Ewerth, R.: Slideimages: a dataset for educational image classification. In: Advances in Information Retrieval: 42nd European Conference on IR Research, ECIR 2020, Lisbon, Portugal, April 14–17, 2020, Proceedings, Part II 42, pp. 289–296. Springer (2020)",
+      "DOI": "10.1007/978-3-030-45442-5_36"
+    },
+    {
+      "issue": "4",
+      "key": "16_CR21",
+      "first-page": "92",
+      "volume": "10",
+      "author": "MM Mugambi",
+      "year": "2017",
+      "unstructured": "Mugambi, M.M.: Approaches to inclusive education and implications for curriculum theory and practice. Int. J. Humanit. Soc. Sci. Educ. 10(4), 92–106 (2017)",
+      "journal-title": "Int. J. Humanit. Soc. Sci. Educ."
+    },
+    {
+      "key": "16_CR22",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Nowell, K.P., Bodner, K.E., Mohrland, M.D., Kanne, S.M.: Neurodevelopmental disorders (2019)",
+      "DOI": "10.1037/0000129-021"
+    },
+    {
+      "key": "16_CR23",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Otto, C., Springstein, M., Anand, A., Ewerth, R.: Characterization and classification of semantic image-text relations. Int. J. Multimedia Inf. Retrieval (2020)",
+      "DOI": "10.1007/s13735-019-00187-6"
+    },
+    {
+      "key": "16_CR24",
+      "unstructured": "Pedregosa, F., et al.: Scikit-learn: machine learning in python. J. Mach. Learn. Res. 12, 2825–2830 (2011)"
+    },
+    {
+      "key": "16_CR25",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Qu, L., Liu, M., Wu, J., Gao, Z., Nie, L.: Dynamic modality interaction modeling for image-text retrieval. In: 44th International ACM SIGIR Conference on Research and Development in Information Retrieval (2021)",
+      "DOI": "10.1145/3404835.3462829"
+    },
+    {
+      "key": "16_CR26",
+      "unstructured": "Radford, A., Kim, J.W., Hallacy, C., et al.: Learning transferable visual models from natural language supervision. In: International Conference on Machine Larning (2021)"
+    },
+    {
+      "key": "16_CR27",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Ribeiro, M.T., Singh, S., Guestrin, C.: “why should i trust you?” Explaining the predictions of any classifier. In: International Conference on Knowledge Discovery and Data Mining (2016)",
+      "DOI": "10.18653/v1/N16-3020"
+    },
+    {
+      "key": "16_CR28",
+      "doi-asserted-by": "publisher",
+      "first-page": "344",
+      "DOI": "10.3758/BF03193412",
+      "volume": "34",
+      "author": "CA Sanchez",
+      "year": "2006",
+      "unstructured": "Sanchez, C.A., Wiley, J.: An examination of the seductive details effect in terms of working memory capacity. Memory Cogn. 34, 344–355 (2006)",
+      "journal-title": "Memory Cogn."
+    },
+    {
+      "key": "16_CR29",
+      "unstructured": "Simonyan, K., Zisserman, A.: Very deep convolutional networks for large-scale image recognition. In: 3rd International Conference on Learning Representations (ICLR 2015). Computational and Biological Learning Society (2015)"
+    },
+    {
+      "key": "16_CR30",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Szegedy, C., Vanhoucke, V., Ioffe, S., Shlens, J., Wojna, Z.: Rethinking the inception architecture for computer vision. In: IEEE Conference on Computer Vision and Pattern Recognition (2016)",
+      "DOI": "10.1109/CVPR.2016.308"
+    },
+    {
+      "issue": "1",
+      "key": "16_CR31",
+      "doi-asserted-by": "publisher",
+      "first-page": "19",
+      "DOI": "10.1007/s10032-023-00443-w",
+      "volume": "27",
+      "author": "J Thiyam",
+      "year": "2024",
+      "unstructured": "Thiyam, J., Singh, S.R., Bora, P.K.: Chart classification: a survey and benchmarking of different state-of-the-art methods. Int. J. Doc. Anal. Recogn. (IJDAR) 27(1), 19–44 (2024)",
+      "journal-title": "Int. J. Doc. Anal. Recogn. (IJDAR)"
+    },
+    {
+      "key": "16_CR32",
+      "unstructured": "Tian, Z., Flanagan, B., Dai, Y., Ogata, H.: Automated matching of exercises with knowledge components. In: 30th International Conference on Computers in Education Conference Proceedings, pp. 24–32 (2022)"
+    },
+    {
+      "issue": "11",
+      "key": "16_CR33",
+      "first-page": "164",
+      "volume": "3",
+      "author": "MW Wambaria",
+      "year": "2019",
+      "unstructured": "Wambaria, M.W.: Accessible digital textbook for learners with disabilities: opportunities and challenges. Educ. Rev. USA 3(11), 164–174 (2019)",
+      "journal-title": "Educ. Rev. USA"
+    }
+  ],
+  "container-title": [
+    "Lecture Notes in Computer Science",
+    "MultiMedia Modeling"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://link.springer.com/content/pdf/10.1007/978-981-96-2071-5_16",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        1,
+        1
+      ]
+    ],
+    "date-time": "2025-01-01T16:02:34Z",
+    "timestamp": 1735747354000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://link.springer.com/10.1007/978-981-96-2071-5_16"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2025
+      ]
+    ]
+  },
+  "ISBN": [
+    "9789819620708",
+    "9789819620715"
+  ],
+  "references-count": 33,
+  "URL": "https://doi.org/10.1007/978-981-96-2071-5_16",
+  "relation": {},
+  "ISSN": [
+    "0302-9743",
+    "1611-3349"
+  ],
+  "issn-type": [
+    {
+      "type": "print",
+      "value": "0302-9743"
+    },
+    {
+      "type": "electronic",
+      "value": "1611-3349"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2025
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "2 January 2025",
+      "order": 1,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+        "name": "ChapterHistory",
+        "label": "Chapter History"
+      }
+    },
+    {
+      "value": "MMM",
+      "order": 1,
+      "name": "conference_acronym",
+      "label": "Conference Acronym",
+      "group": {
+        "name": "ConferenceInfo",
+        "label": "Conference Information"
+      }
+    },
+    {
+      "value": "International Conference on Multimedia Modeling",
+      "order": 2,
+      "name": "conference_name",
+      "label": "Conference Name",
+      "group": {
+        "name": "ConferenceInfo",
+        "label": "Conference Information"
+      }
+    },
+    {
+      "value": "Nara",
+      "order": 3,
+      "name": "conference_city",
+      "label": "Conference City",
+      "group": {
+        "name": "ConferenceInfo",
+        "label": "Conference Information"
+      }
+    },
+    {
+      "value": "Japan",
+      "order": 4,
+      "name": "conference_country",
+      "label": "Conference Country",
+      "group": {
+        "name": "ConferenceInfo",
+        "label": "Conference Information"
+      }
+    },
+    {
+      "value": "2025",
+      "order": 5,
+      "name": "conference_year",
+      "label": "Conference Year",
+      "group": {
+        "name": "ConferenceInfo",
+        "label": "Conference Information"
+      }
+    },
+    {
+      "value": "9 January 2025",
+      "order": 7,
+      "name": "conference_start_date",
+      "label": "Conference Start Date",
+      "group": {
+        "name": "ConferenceInfo",
+        "label": "Conference Information"
+      }
+    },
+    {
+      "value": "11 January 2025",
+      "order": 8,
+      "name": "conference_end_date",
+      "label": "Conference End Date",
+      "group": {
+        "name": "ConferenceInfo",
+        "label": "Conference Information"
+      }
+    },
+    {
+      "value": "31",
+      "order": 9,
+      "name": "conference_number",
+      "label": "Conference Number",
+      "group": {
+        "name": "ConferenceInfo",
+        "label": "Conference Information"
+      }
+    },
+    {
+      "value": "mmm2025",
+      "order": 10,
+      "name": "conference_id",
+      "label": "Conference ID",
+      "group": {
+        "name": "ConferenceInfo",
+        "label": "Conference Information"
+      }
+    },
+    {
+      "value": "https://mmm2025.net/",
+      "order": 11,
+      "name": "conference_url",
+      "label": "Conference URL",
+      "group": {
+        "name": "ConferenceInfo",
+        "label": "Conference Information"
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+\begin{center}
+{\Large\bfseries\color{navy} MALIN: From Multimodal Textbook Extraction to Human-Supervised Accessible Adaptation\par}
+\vspace{8pt}
+{\small Authorship, affiliations and corresponding author: TODO: Author confirmation required\par}
+\vspace{5pt}
+{\small Working manuscript for MethodsX; provisional methodological-review format\par}
+{\small Literature and platform inspection: 20 October 2026\par}
+\end{center}
+\begingroup\small
+\noindent\fcolorbox{navy}{lightblue}{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{\textbf{Scientific status.} This manuscript explains the MALIN extraction--classification--adaptation workflow and its scientific development. Published component evaluations, thesis-reported integration and a read-only inspection of the working platform provide different levels of evidence. No new model benchmark or learner experiment is reported. Full-chain effectiveness and reproducible correspondence between deployed and published versions remain to be established.}}
+\endgroup
+
+\section*{Article information}
+\textbf{Article type:} Method-centred synthesis; Review format pending author/editorial confirmation.\par
+\textbf{Keywords:} Textbooks; Accessibility; Multimodality; Extraction; Classification; Adaptation; Reproducibility.
+
+\section*{Abstract}
+Transforming a textbook into an accessible exercise requires preserving its instructional content while changing how a learner responds. MALIN addresses this problem through a sequence of multimodal extraction, adaptation-type classification and supervised generation of interactive resources. This manuscript explains the workflow through the scientific problems that motivated its successive methods. Early activity models identified the semantic structure that extraction must recover; collection-dependent parsing and visual detection then motivated a hybrid route combining native PDF text and styles, detected illustrations and vision--language structuring. In the latest published extraction comparison, this route achieved a content-text F1 of 0.897 with Gemini 2.5 Flash on 791 exercises. Downstream classification selects an adaptation category, which conditions generation of a structured interactive representation and its HTML rendering. The thesis documents this connected chain, and inspection of the working MALIN platform corroborates configurable stage transitions and rendered examples. Illustration-role classification informs a complementary visual-accessibility question, without a verified automatic connection to the complete chain. Published component scores do not measure final pedagogical fidelity, accessible usability or expert correction savings. We specify these evidence boundaries and an exercise-level evaluation strategy for determining whether the workflow preserves instructional purpose throughout transformation.
+
+\section*{Review Highlights}
+\begin{itemize}
+\item Native text, visual regions and semantic structuring address complementary extraction failures.
+\item Adaptation categories connect recovered exercises to constrained interactive generation.
+\item The working platform supports stage transitions; final accessibility and correction savings still require evaluation.
+\end{itemize}
+
+\section*{Graphical abstract}
+\begin{center}\input{figures/graphical_abstract.tikz}\end{center}
+{\small Original synthesis of the extraction, classification and adaptation chain \cite{lincker2025thesis,lasheb2026hybrid,malinplatform}. The lower line identifies validation requirements, not measured results. All explanatory diagrams were prepared with AI assistance as editable vector code.}
+
+\section*{Specifications table}
+\begin{table}[htbp]\centering\small
+\caption{Scope of the MALIN workflow described here.}\label{tab:specifications}
+\begin{tabularx}{\linewidth}{@{}p{.26\linewidth}Y@{}}\toprule
+Subject area & Computer science; educational accessibility.\\
+Specific area & Multimodal textbook structuring and expert-supervised adaptation.\\
+Workflow & PDF acquisition; semantic extraction; adaptation-category prediction; adapted JSON; interactive HTML; expert review.\\
+Central question & How can extraction preserve the information that classification and accessible adaptation need downstream?\\
+Resources & Published methods, source thesis, working platform and linked repositories. Textbook corpora have redistribution restrictions.\\
+Validation boundary & Component experiments and documented integration; no new full-chain benchmark, correction-effort study or learner trial.\\\bottomrule
+\end{tabularx}\end{table}

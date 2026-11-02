@@ -1,0 +1,314 @@
+===== P08 PDF PAGE 1 =====
+ 
+A.N.A.E., 2017; 151; 001-004 DYSPRAXIE ET MATHÉMATIQUES
+A.N.A.E. N° 151 – DÉCEMBRE 2017
+1
+© copyright Anae
+Pour citer cet article : HURON, C.  (2017). Dyspraxie et mathématiques. A.N.A.E., 151, 000-000.
+Dyspraxie et mathématiques 
+C. HURON 
+Chargée de recherche Inserm. Centre Neurospin, Commissariat à l’énergie atomique, F-91191, Gif-sur-Yvette, France. 
+Laboratoire de neuroimagerie cognitive, Institut national de la santé et de la recherche médicale, U992,  
+F-91191, Gif-sur-Yvette, France. Université Paris-Sud, 91405, Orsay, France.  
+Email : caroline.huron.unicog@gmail.com
+RÉSUMÉ : Dyspraxie et mathématiques 
+Des difficultés en mathématiques sont rapportées chez certains enfants dyspraxiques. Elles 
+débutent souvent dès la maternelle, les problèmes de pointage avec le doigt et les yeux gênant le 
+dénombrement de collections d’objets. La prise en compte précoce de ces difficultés est indispen
+-
+sable pour éviter la perturbation du sens du nombre. Au fur à mesure de la scolarité peuvent appa-
+raître des difficultés en calcul et en géométrie. Enfin, l’écriture mathématique pose des problèmes 
+à bien des élèves qui ne peuvent pas utiliser l’écriture manuscrite et qui sont confrontés aux limites 
+technologiques des éditeurs d’équations lorsqu’ils utilisent l’ordinateur. Anticiper ces difficultés 
+pour pouvoir les compenser est essentiel pour permettre à ces élèves de faire les apprentissages en 
+mathématiques que leur compréhension des concepts rend possible.  
+Mots clés : Dyspraxie – Mathématiques – Inclusion scolaire – Dyscalculie spatiale – 
+ 
+Compensation. 
+SUMMARY: xxxx  
+Difficulties in mathematics are reported in some children with dyspraxia. They often start in kin -
+dergarten because impairments of finger and eyes pointing affects the enumeration of objects sets. 
+Early consideration of these difficulties is essential to avoid disruption of the number sense. When 
+children grow up, difficulties in calculation and geometry can appear. Finally, many students 
+struggle for writing mathematics since they cannot use handwriting and have to face the techno
+-
+logical limitations of equation editors when using the computer. Anticipating these difficulties 
+in order to compensate them is critical to allow these students to learn mathematics since their 
+understanding of concepts makes it possible.
+Key words: Dyspraxia – Mathematics – School inclusion – Spatial dyscalculia – Compensation.
+RESUMEN: xxxx 
+xxxx 
+Palabras clave: xxxx. 
+
+===== P08 PDF PAGE 2 =====
+C. HURON
+A.N.A.E. N° 151 – DÉCEMBRE 2017
+2
+© copyright Anae
+L
+es difficultés d’écriture des enfants dyspraxiques 
+ne sont pas les seules auxquelles ils ont à faire 
+face à l’école. Beaucoup d’entre eux sont aussi en 
+difficulté en mathématiques. Ainsi, Vaivre-Douret et colla-
+borateurs, dans un article publié en 2011, observaient que 
+sur 43 enfants dyspraxiques âgés de 5 à 15 ans, 88 % pré-
+sentaient des difficultés dans cette matière en géométrie ou 
+en arithmétique. Ces difficultés débutent dès le plus jeune 
+âge avec le comptage et se prolongent tout au long de la 
+scolarité de certains de ces enfants. Pour autant, l’échec en 
+mathématiques n’est pas inéluctable. Un certain nombre 
+de solutions peuvent être proposées tant au niveau de la 
+remédiation que de la compensation.
+COMMENT COMPTER  
+QUAND ON NE PEUT PAS POINTER
+Les enfants dyspraxiques peuvent avoir des difficultés 
+à pointer avec leurs doigts mais aussi avec leurs yeux 
+(Huron, 1991). Dans ces conditions, compter une collec -
+tion d’objets s’avère compliqué. Face à 6 cubes étalés 
+devant lui, l’enfant dyspraxique va tantôt en dénombrer 5, 
+parfois 4 ou 7 et de temps à autre parvenir au bon résultat. 
+Ces erreurs sont liées, non pas à une difficulté à mémoriser 
+la comptine numérique, mais à des erreurs de pointage, 
+l’enfant comptant parfois 2 fois le même cube ou oubliant 
+d’en compter 1. Loin d’être anodines, ces erreurs risquent 
+de mettre à mal le sens du nombre en empêchant l’enfant 
+de stabiliser le lien entre une quantité d’objets et le chiffre 
+qui lui correspond puisque ce chiffre varie d’un essai à 
+l’autre. Plusieurs solutions existent pour contourner ces 
+difficultés de pointage. Une possibilité consiste à pointer 
+à la place de l’enfant. L’adulte pointe et l’enfant compte. 
+Une alternative intéressante est d’utiliser des logiciels spé-
+cifiques. Ainsi, la Course aux nombres, logiciel conçu pour 
+remédier les difficultés liées au sens du nombre chez les 
+enfants dyscalculiques, permet aux enfants dyspraxiques 
+de stabiliser leur sens du nombre sans être gênés par leurs 
+difficultés de pointage. 
+COMPÉTENCES NUMÉRIQUES
+Deux articles (Gomez et al., 2015, 2016) se sont intéressés 
+à l’étude des compétences numériques d’enfants dys-
+praxiques en utilisant des méthodes issues de la psycho-
+logie cognitive, et plus particulièrement du champ de la 
+cognition numérique. Les performances de 20 enfants dys-
+praxiques, âgés de 7 à 10 ans, ont été comparées à celles 
+de 20 enfants sans particularité développementale. Dans 
+une première tâche, on demandait aux enfants de comparer 
+deux séries de points variant entre 10 et 22 ou entre 20 et 
+44 selon les essais et d’indiquer la série qui contenait le 
+plus de points possibles. Ce type de tâche permet d’évaluer 
+la précision du sens de la quantité des enfants. Ce sens de 
+la quantité existe dès la naissance et devient de plus en plus 
+précis avec l’âge et surtout avec l’éducation formelle, les 
+enfants pouvant distinguer entre 2 quantités de plus en plus 
+proches. Les résultats de l’étude montrent que les enfants 
+dyspraxiques ont un sens de la quantité moins précis que 
+le groupe contrôle. Ils étaient aussi confrontés à une tâche 
+de comparaison de chiffres, dans laquelle ils devaient 
+indiquer le chiffre le plus grand parmi les 2 présentés et à 
+une tâche d’additions simples (additions de 2 chiffres). Les 
+performances des enfants dyspraxiques étaient perturbées 
+dans les deux tâches. Ces résultats suggèrent une perturba-
+tion du traitement des nombres qu’ils soient présentés sous 
+forme symbolique (comparaison de chiffres, additions) ou 
+non symbolique (comparaison de séries de points).
+Le second article décrit les résultats d’une tâche dans 
+laquelle les enfants devaient évaluer à quel nombre cor -
+respondait une marque verticale placée sur une ligne 
+horizontale allant de 0 à 100. Les résultats montrent que 
+les enfants dyspraxiques sont moins précis pour estimer 
+les nombres correspondant aux marques sur la ligne mais 
+qu’ils organisent ces nombres de façon linéaire. Des études 
+précédentes ont montré que les performances scolaires en 
+mathématiques dépendaient de la capacité des enfants à 
+comprendre que les nombres entre 0 et 100 se répartissent 
+de façon linéaire sur une ligne numérique : la distance entre 
+9 et 10 est la même qu’entre 99 et 100. On peut en conclure 
+qu’en dépit d’une estimation numérique moins précise, les 
+enfants dyspraxiques ont compris le concept de linéarité 
+qui leur permet de résoudre la tâche. En dépit d’un sens du 
+nombre perturbé, la compréhension des concepts mathé -
+matiques pourrait être un atout majeur dans l’apprentissage 
+des mathématiques chez les enfants dyspraxiques. À condi-
+tion de percevoir que l’imprécision de leur sens du nombre 
+et ses répercussions éventuelles sur leur capacité à calculer 
+n’est pas liée à une incompréhension des fondements de la 
+numération.
+LA DYSCALCULIE SPATIALE
+Les difficultés de gestion de l’espace, organisation dans 
+une page, reconnaissance droite-gauche, entre autres, 
+peuvent poser un certain nombre de problèmes aux enfants 
+dyspraxiques quand ils font des mathématiques. Ainsi, 
+pour déterminer si à l’intérieur d’un nombre un chiffre 
+correspond à un chiffre d’unité ou de dizaine. Nous nous 
+basons sur la position de ce chiffre. Un certain nombre 
+d’enfants dyspraxiques peuvent confondre 12 et 21 parce 
+qu’au lieu de lire le nombre de gauche à droite, ils le lisent 
+de droite à gauche (Crouail, 2009). Une bonne option est 
+alors de remplacer la norme de position par une norme de 
+couleur (figure 1) avec, par exemple, des unités en bleu, 
+des dizaines en rouge et des centaines en vert. Il faut alors 
+être conscient que la norme de couleur initialement choi-
+sie doit être utilisée par tous les intervenants qui accom -
+pagnent l’enfant (parents, enseignants et ergothérapeute). 
+De plus, cette norme de couleur ne peut pas être changée 
+d’une année sur l’autre même si l’enseignant utilise une 
+norme de couleur différente parce que cela équivaut à dire 
+que les unités sont une année à droite et l’année suivante 
+à gauche, ce qui ne viendrait à l’idée de personne tant cela 
+engendrerait une confusion pour les élèves.
+
+===== P08 PDF PAGE 3 =====
+DYSPRAXIE ET MATHÉMATIQUES
+A.N.A.E. N° 151 – DÉCEMBRE 2017
+3
+© copyright Anae
+De la même façon, la pose d’opérations en colonnes 
+dépend de la résolution d’un algorithme spatial. Les unités 
+doivent être sous les unités, les dizaines sous les dizaines, 
+les centaines sous les centaines et il faut ajouter les chiffres 
+à l’intérieur d’une même colonne. Toutes ces étapes 
+peuvent poser problème pour des enfants qui ont du mal à 
+gérer l’espace. Le chiffre des dizaines du second nombre 
+peut ainsi être placé par erreur sous le chiffre des centaines 
+non pas parce que l’enfant n’a pas compris le concept 
+mathématique sous-jacent mais parce qu’il se repère mal 
+dans l’espace et confond les colonnes. Une solution est 
+de proposer des gabarits reprenant les normes de couleur 
+(figures 2a et 2b) qui vont permettre à l’enfant de placer 
+correctement les chiffres les uns sous les autres et lui évi-
+teront les confusions de colonnes lorsqu’il devra résoudre 
+l’opération. On peut aussi lui proposer des logiciels de 
+pose d’opérations dans lesquels l’élève tape les nombres 
+et l’opération posée s’affiche directement (figure 2c). Il 
+lui reste alors à la résoudre. Enfin, lors de la résolution de 
+problèmes mathématiques, dans la mesure où le premier 
+objectif pédagogique est de savoir si l’élève est capable 
+d’identifier les opérations qui doivent être faites, on peut 
+lui proposer soit d’indiquer simplement l’opération qu’il 
+faut faire, soit de la résoudre en utilisant une calculatrice 
+ou la fonctionnalité de calcul automatique qui existe par 
+exemple dans le logiciel OneNote. Enfin, une fois que 
+l’enseignant a la certitude que son élève a compris les prin-
+cipes de résolution des opérations, il peut être judicieux 
+de permettre l’usage systématique de la calculatrice, en 
+particulier quand les opérations se complexifient (nombres 
+plus grands, plus d’opérandes) pour éviter à l’enfant un 
+surcoût. Par ailleurs, on observe chez un certain nombre 
+d’enfants dyspraxiques des difficultés à mémoriser les 
+tables de multiplication. Il faudra alors pouvoir leur pro-
+poser de recourir à des supports imprimés ou numériques 
+qui leur permettent de retrouver les résultats des différentes 
+tables de multiplication. Attention aux supports de type  
+« tables de Pythagore » qui ne sont souvent pas très adaptés 
+aux élèves dyspraxiques parce qu’en imposant de pouvoir 
+suivre des lignes et des colonnes pour obtenir le résultat de 
+la multiplication qui se trouve à l’intersection, ils s’avèrent 
+peu utilisables par des enfants qui ont des troubles des 
+mouvements oculaires. Là encore, une fois les principes 
+sous-tendant la compréhension de la multiplication, il peut 
+être judicieux d’autoriser l’utilisation de la calculatrice 
+pour limiter la fatigue de l’enfant. 
+GÉOMÉTRIE
+La première difficulté rencontrée par les élèves dys-
+praxiques en géométrie est liée aux difficultés de manipu -
+lation des outils pour tracer les figures. Tenir d’une main 
+Figure 1. Norme de couleurs pour remplacer les normes de position afin 
+de faciliter la distinction entre les unités et les dizaines.
+Figure 2. Gabarits pour faciliter la pose des opérations. 
+a. Gabarit imprimé sur du papier cartonné puis placé dans une pochette 
+plastique. L’élève écrit avec un feutre à ardoise.
+b. Kit mathématique du Cartable Fantastique incluant des gabarits pour 
+les opérations, des tableaux de numération et de conversion, des tables de 
+multiplication et d’additions.
+c. Gabarit créé à partir de l’onglet « mathématiques » du ruban Word du 
+Cartable Fantastique.
+ 
+
+===== P08 PDF PAGE 4 =====
+C. HURON
+A.N.A.E. N° 151 – DÉCEMBRE 2017
+4
+© copyright Anae
+une règle, ou une équerre tout en traçant avec un crayon 
+sur la feuille la figure demandée est loin d’être évident 
+pour des enfants qui présentent un trouble de coordina-
+tion.  À ces difficultés de traçage, s’ajoutent pour certains 
+des difficultés de la perception visuo-spatiale (Mazeau, 
+Le Lostec & Lirondière, 2016). Certains enfants n’appré-
+hendent pas correctement les longueurs et les angles et per-
+çoivent mal les différentes formes géométriques. Réaliser 
+des exercices tels que reproduire des figures en symétrie 
+en utilisant un quadrillage s’avère alors particulièrement 
+difficile. Pour autant, ces élèves peuvent comprendre les 
+concepts géométriques et apprendre et appliquer les règles 
+qui les sous-tendent. Il est alors possible de permettre aux 
+enfants dyspraxiques d’acquérir les notions de géométrie 
+en les dissociant de la réalisation pratique des figures. On 
+peut, par exemple, leur apprendre à utiliser un logiciel de 
+géométrie, tel que GeoGebra, qui leur permettra de mettre 
+en application les concepts de géométrie sans manipuler 
+d’outils. L’utilisation de ce type de logiciel nécessite un 
+apprentissage spécifique pour les enfants et une réflexion 
+pédagogique de leurs enseignants qui doivent réfléchir à la 
+transposition des constructions sur papier vers ce logiciel. 
+Des exemples de transposition sont présentés sur le site du 
+Cartable fantastique (https://www.cartablefantastique.fr/
+outils-pour-compenser/geometrie/).
+ÉCRIRE LES MATHÉMATIQUES
+Au lycée, pour ceux qui suivent des filières scientifiques, 
+l’écriture des équations mathématiques pose problème. 
+Nombreux sont les élèves qui, alors même qu’ils utilisent 
+l’ordinateur dans toutes les matières, choisissent de repasser 
+à l’écriture manuscrite en mathématiques. Néanmoins, la 
+longueur des épreuves d’examen (4 heures pour l’épreuve 
+de mathématiques au bac S auxquelles s’ajoute parfois 
+1 heure 20 de temps supplémentaire) rend cette stratégie 
+éprouvante et pas toujours pertinente pour les candidats, 
+qui s’épuisent. De plus, pour certains élèves dyspraxiques, 
+dont la dysgraphie est sévère avec des caractères très défor-
+més, le recours à l’écriture manuscrite n’est pas possible. 
+La mise en place de stratégies pour apprendre à écrire les 
+mathématiques à l’ordinateur est donc indispensable. Cette 
+stratégie doit être mise en œuvre progressivement dès le 
+collège pour permettre à l’enfant d’acquérir et d’automati-
+ser les raccourcis clavier qui lui seront utiles tout au long de 
+sa scolarité et les jours d’examen (cf. tutoriel « Écrire des 
+fractions », https://www.youtube.com/watch?v=65ZaFci 
+jxWU&list=PLkD-Gw5ATgHMfdK5s6wew2svLGWyx 
+p_H_). Actuellement, taper des formules mathématiques 
+reste plus long et plus coûteux que de les écrire à la main 
+pour un élève lambda. La compensation est donc impar -
+faite et rend nécessaire la mise en place d’un tiers temps 
+lors des examens.
+CONCLUSION
+Tous les élèves dyspraxiques ne seront pas en réussite 
+en mathématiques. Au même titre que tous les enfants, 
+certains mèneront des études scientifiques, d’autres pas. 
+Pour ceux qui en ont la possibilité et l’envie, faire des 
+mathématiques est néanmoins possible et les exemples 
+d’élèves dyspraxiques ayant intégré des écoles d’ingénieur 
+sélectives existent. Les outils technologiques pour leur 
+permettre de suivre aisément ces filières doivent continuer 
+à être améliorés afin de leur permettre d’utiliser leurs outils 
+de compensation de façon plus simple et moins couteuse. 
+RÉFÉRENCES 
+CROUAIL, A. (2009). Rééduquer dyscalculie et dyspraxia. Paris : Mas-
+son
+GOMEZ, A., PIAZZA, M., JOBERT, A., DEHAENE-LAMBERTZ, G. 
+& HURON, C. (2016). Numerical abilities of school-age children with 
+Developmental Coordination Disorder (DCD): A behavioral and eye-
+tracking study. Hum Mov Sci. 
+GOMEZ, A., PIAZZA, M., JOBERT, A., DEHAENE-LAMBERTZ, G., 
+DEHAENE, S & HURON, C. (2015) Mathematical difficulties in deve-
+lopmental coordination disorder: Symbolic and nonsymbolic number 
+processing. Res Dev Disabil, 67-78.
+HURON, C. (2011). L’Enfant dyspraxique : mieux l’aider à la maison et 
+à l’école. Éditions Odile Jacob.
+MAZEAU, M., LE LOSTEC, C. & LIRONDIÈRE, S. (2016). L’Enfant 
+dyspraxique et les apprentissages. Coordonner les actions thérapeutiques 
+et scolaires, 2
+e édition. Paris : Elsevier Masson. 
+V AIVRE-DOURET, L., LALANNE, C., INGSTER-MOATI, I., BOD-
+DAERT, N., CABROL, D., DUFIER, J.-L. & FALISSARD, B. (2011). 
+Subtypes of developmental coordination disorder: research on their nature 
+and etiology. Developmental Neuropsychology, 36 (5), 614-43. 
+ 

@@ -1,0 +1,13 @@
+﻿claim_id,claim,source_key,locator,status,scope
+C01,Activity and page representations preserve distinct roles,lincker2023model,P16 pp.6–10,Already published,evolution/components
+C02,"Hybrid extraction combines native text/styles, image crops and VLM",lasheb2026hybrid,P13 pp.8–12,Demonstrated integration,components; Fig.2
+C03,Gemini 2.5 Flash text F1 .897 on 791 exercises,lasheb2026hybrid,P13 Table1 PDF p.12,Already published,abstract/evaluation; no cross-study ranking
+C04,32-class classifier accuracy .802 macro-F1 .714,lincker2023classification,P19 Table1 PDF p.5,Already published,classification; corpus/protocol stated
+C05,Image roles depend on exercise context; text model best in study,yadav2025,"P26 pp.7,11–13",Already published,adaptation; automatic core integration unverified
+C06,Structured/classified exercise conditions generation and HTML,lincker2025thesis,P20 pp.165–166,Demonstrated integration,adaptation/workflow
+C07,Platform forms expose stage follow-up options,malinplatform,UI inspection 2026-10-20; saved states,Demonstrated integration,"Interface observation only, no inference submitted"
+C08,918-exercise full-chain evaluation is ongoing in source,lincker2025thesis,P20 pp.166–167,Missing evidence,No completed results claimed
+C09,Expert transcription involves choices and review,pacini2025,P21 pp.3–9,Already published,"Qualitative requirements, not pipeline efficacy"
+C10,Acceptance rate and correction effort protocol,This manuscript,"evaluation, prospective equation",Proposed but unvalidated,No measured values
+C11,"Published original/adapted exercise, with choice interaction",lincker2023model,"P16 Figure1(a/b), PDF p3 / article p38",Already published,Reproduced with attribution; no newly generated adaptation or learner trial
+C12,Real annotation interface and separate JSON output from visual predecessor,lasheb2025inforsid,"P10 Figures9/8, PDF pp11/10",Already published,Reproduced screenshots; distinct examples; not DBIS2026 evaluation outputs

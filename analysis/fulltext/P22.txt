@@ -1,0 +1,234 @@
+===== P22 PDF PAGE 1 =====
+HAL Id: hal-04410340
+https://hal.science/hal-04410340v1
+Submitted on 22 Jan 2024
+HAL is a multi-disciplinary open access archive
+for the deposit and dissemination of scientific re-
+search documents, whether they are published or not.
+The documents may come from teaching and research
+institutions in France or abroad, or from public or pri-
+vate research centers.
+L’archive ouverte pluridisciplinaire HAL, est des-
+tinée au dépôt et à la diffusion de documents scien-
+tifiques de niveau recherche, publiés ou non, émanant
+des établissements d’enseignement et de recherche
+français ou étrangers, des laboratoires publics ou
+privés.
+HAL Authorization
+Textbook’s accessibility for children with dyspraxia and
+visual disability
+Léa Pacini, Jérôme Dupire, Isabelle Barbet, Olivier Pons, Camille Guinaudeau,
+Vincent Mousseau, Céline Hudelot, Caroline Huron
+To cite this version:
+Léa Pacini, Jérôme Dupire, Isabelle Barbet, Olivier Pons, Camille Guinaudeau, et al.. Textbook’s accessibility
+for children with dyspraxia and visual disability. 17th International Conference of the Association for the
+Advancement of Assistive Technology in Europe, AAATE 2023, Association for the Advancement of Assistive
+Technology in Europe, Aug 2023, Paris, France. ⟨hal-04410340⟩
+
+===== P22 PDF PAGE 2 =====
+Textbook’s accessibility for children with dyspraxia
+and visual disability
+L´ea Pacinia,b*, J´erˆome Dupire a,Isabelle Barbet a,Olivier Ponsa,Camille Guinaudeau d,e,Vincent
+Mousseauf,C´eline Hudelot f, Caroline Huron b,c
+aCedric, CNAM, Paris, France
+bSystem Engineering and Evolution Dynamics, Inserm, University Paris Cit ´e, Paris, France
+cLearning Planet Institute, Paris, France
+dJapanese French Laboratory for Informatics, CNRS, NII, Japan
+eUniversity Paris-Saclay, Paris, France
+fMICS, CentraleSup´elec, Univeristy Paris-SAclay, Paris, France
+*Corresponding author : lea.pacini@lecnam.net
+Abstract
+This paper introduces the beginning of our work to design accessible textbook’s for children with disabilities, first
+with the understanding of transcription processes then with tests with end-users.
+Keywords
+LATEX Accessibility, Special Education, Single Case Design, Disabilities
+Context
+In France, the 11th February 2005 law, “for equality of
+rights and opportunities, participation and civic rights”
+supports inclusion of children with disabilities in schools.
+However, the access to scholarship and to the compensa-
+tion means, the materials and infrastructures remains low.
+Our work is part of the ANR project “MALIN” (MAnuels
+scoLaires INclusifs, ie. Inclusive Textbooks). Its purpose
+is to make digital textbooks more accessible. To this
+day, only few textbooks are adapted for children with
+disabilities and these process are still time- and money-
+consuming. The MALIN project seeks, on one hand, the
+automation of the process and, on the other hand, the
+conception of a platform allowing to choose for the most
+fitting adaptation depending on the user. The aim of the
+project is to allow for a better access of textbooks for
+the children with disabilities but the overall goal is to pro-
+vide a way to adapt the textbooks to try to compensate
+the difficulties children can face at school during their
+learning process. The core of the project focuses first on
+two specific populations (dyspraxic people and visually
+disabled people), but once expanded with other type of
+targeted user profiles, the created basis will make all of
+the students able to use the same pedagogical material.
+First, our goal is to better comprehend the execution of
+the textbooks transcription process, including the issues
+and needs the experts face. In order to do that, we chose
+an expert-centered method. The activity of transcription
+will be analyzed through shadowing observations. We
+Copyright: © AAATE and L.Pacini et al. 2023. This is an open-
+access extended abstract of a contribution (Oral contribution) given
+at the AAATE 2023 Conference in Paris.
+It is distributed under the terms of the Creative Commons
+Attribution-NonCommercial-NoDerivatives 4.0 International License
+(CC BY-NC-ND 4.0), which permits copy and reproduction of the
+material in any medium or format, provided the original author and
+source are credited.
+will work with the two following experts. The first one is
+the “Institut National des Jeunes Aveugles” (ie. Young
+Blind People National Institute, in Paris, France). This
+institute aims to develop the autonomy of children and
+provide adapted individual project with constant follow-
+up care during the whole education time. Hence, it also
+deals with transcription of textbooks and learning ma-
+terials for people with visual disabilities to make access
+to knowledge easier. The second one is the association
+“Le Cartable Fantastique” (ie. The Fantastic School-
+bag), which provides resources for teachers to facilitate
+the education of children with dyspraxia. Dyspraxia is a
+neuro-developmental disorder of the coordination which
+means that people struggle to automate gestures. One
+of the resource provided is an online platform allowing to
+recreate the exercises of a French language textbook on
+a web page. The exercises are then displayed on the com-
+puter and the dyspraxic children are able to do the same
+thing as their peers in class, without having to hand write.
+The expertise of both the association and the institute
+will allow us to better understand the process of creation
+of textbooks adapted for people with dyspraxia and with
+visual disabilities. We will then propose a modeling of the
+process, which will be integrated in the platform in the
+form of adaptive user profile. Then, we aim to understand
+how these experts take into consideration the drivers, con-
+straints and needs of the population they work for and
+with. This expertise and knowledge will help to think
+about the conception and implementation of adaption
+and the various features of the user profile. This will be
+tested by end-users using the Single-Case Design (SCD)
+methodology.
+Methodology
+The main issue about disabilities is the important het-
+erogeneity between profiles, hence the consequences on
+the reliability of the statistical evaluations of software,
+
+===== P22 PDF PAGE 3 =====
+hardware and other solutions implemented. For instance,
+the tiredness and fine motor skills difficulties will vary
+a lot among people with dyspraxia. Added to this, the
+high comorbidity in these specific population is another
+problem researchers may face in randomized trials. For
+these reasons, it can be difficult to obtain significant re-
+sults when using classical statistical analyses, as the large
+inter-individual variation is responsible for the excess of
+within variance inside the experimental group. To address
+this issue, there is a methodology called Single Case De-
+sign (SCD), as mentioned above. These types of design
+are not in opposition to classical randomized design, but
+rather complementary. To sum it up, each participant
+are at the same time the control “group” and the experi-
+mental “group” . [1] define SCD as “experimental, rather
+than correlational or descriptive” and whose goal is to
+show “causal (. . . ) relationships between independent
+and dependent variables” . They are designs often used in
+special education, due to the suitability of the procedure
+to assess the effectiveness of the independent variable,
+in a participant centered manner. That is why depen-
+dent variables in SCD are mostly behaviors, for instance
+self-injuring behaviors. The independent variables, (i.e.
+what is evaluated), are called interventions and need to
+be actively manipulated in the experiment. To evaluate if
+an intervention is effective, the experimenter has to follow
+a precise procedure depending on the type of SCD, and
+meet standards set by experts of SCD [ 1, 2, 3, 4]. Even if
+some features may differ depending on the type of design,
+some other are to apply in every case. The basic proce-
+dure of a SCD consists in first a baseline phase (Phase
+A), where the experimenter measure the performance of
+each participant without the intervention, then apply the
+intervention and measure again the performance (Phase
+B). The phases are measured over time. This basic de-
+sign is called the AB Design. Every other type of SCD
+requires a baseline phase and an intervention phase. The
+analysis of SCD is done in two steps: (1) with visual
+analysis and (2) with statistical analysis. According to
+[5], visual analysis can not be replace by any other type
+of analysis to represent changes in dependent variable in
+a comprehensive way, but “quantitative metrics can be
+helpful for summarizing data characteristics” . The process
+of visual analysis have to be very well understood by SCD
+researchers and requires to follow correctly the guidelines
+and standards[ 6, 7], and not every data analysis tech-
+niques are appropriate depending on the data[ 8]. We plan
+to use a specific design of SCD, called Alternating Treat-
+ment Design. This design allows to compare two or more
+interventions in a rapidly alternated manner. We want to
+compare the different adaptations using SCD to see if we
+can find any trends in the results. In our case, we want
+to know which are more facilitating for dyspraxic children
+in terms of right answers, speed of response, but also to
+study their strategies when answering. We also want to
+assess their preferences about the different adaptations.
+The goal is to understand what are the abilities and the
+limitations of these children in order to better adapt all
+the various types of exercises of textbooks. In the long
+term, this work aims to provide resources and a “user”
+template that could be re-used in other accessibility con-
+texts, in particular in school contexts, and that could be
+overall applied not only to dyspraxic and visually deficient
+children, but to any that face difficulties at some time.
+At the time of the AAATE Conference, the two models
+from the analyze of the textbooks transcription activity
+as well as initial results from SCD about assessment of
+one of our exercise adaptations for dyspraxic people will
+be presented.
+References
+[1] Horner RH, Carr EG, Halle J, McGee G, Odom S,
+Wolery M. The Use of Single-Subject Research to
+Identify Evidence-Based Practice in Special Education.
+Exceptional Children. 2005 Jan;71(2):165-79. Avail-
+able from: http://journals.sagepub.com/doi/
+10.1177/001440290507100203.
+[2] Kratochwill T, Hitchcock J, Horner R, Levin J, Odom
+S, Rindskopf D, et al. Single-Case Designs Technical
+Documentation. What Works Clearinghouse. 2010
+Jan.
+[3] Kratochwill TR, Hitchcock JH, Horner RH, Levin
+JR, Odom SL, Rindskopf DM, et al. Single-Case
+Intervention Research Design Standards. Remedial
+and Special Education. 2013 Jan;34(1):26-38. Avail-
+able from: http://journals.sagepub.com/doi/
+10.1177/0741932512452794.
+[4] Plavnick JB, Ferreri SJ. Single-Case Experimental
+Designs in Educational Research: A Methodology
+for Causal Analyses in Teaching and Learning. Ed-
+ucational Psychology Review. 2013 Dec;25(4):549-
+69. Available from: http://link.springer.com/
+10.1007/s10648-013-9230-6 .
+[5] Ledford JR, Lane JD, Severini KE. Systematic
+Use of Visual Analysis for Assessing Outcomes in
+Single Case Design Studies. Brain Impairment.
+2018 Mar;19(1):4-17. Available from: https://
+www.cambridge.org/core/product/identifier/
+S144396461700016X/type/journal_article.
+[6] Lane JD, Gast DL. Visual analysis in sin-
+gle case experimental design studies: Brief re-
+view and guidelines. Neuropsychological Re-
+habilitation. 2014 Jul;24(3-4):445-63. Available
+from: http://www.tandfonline.com/doi/abs/
+10.1080/09602011.2013.815636.
+[7] Manolov R, Moeyaert M. How Can Single-
+Case Data Be Analyzed? Software Resources,
+Tutorial, and Reflections on Analysis. Behav-
+ior Modification. 2017 Mar;41(2):179-228. Avail-
+able from: http://journals.sagepub.com/doi/
+10.1177/0145445516664307.
+[8] Manolov R, Moeyaert M. Recommendations for
+Choosing Single-Case Data Analytical Techniques.
+Behavior Therapy. 2017 Jan;48(1):97-114. Avail-
+able from: https://linkinghub.elsevier.com/
+retrieve/pii/S0005789416300284.

@@ -1,0 +1,676 @@
+===== P13 PDF PAGE 1 =====
+HAL Id: hal-05676837
+https://hal.science/hal-05676837v1
+Submitted on 1 Jul 2026
+HAL is a multi-disciplinary open access archive
+for the deposit and dissemination of scientific re-
+search documents, whether they are published or not.
+The documents may come from teaching and research
+institutions in France or abroad, or from public or pri-
+vate research centers.
+L’archive ouverte pluridisciplinaire HAL, est des-
+tinée au dépôt et à la diffusion de documents scien-
+tifiques de niveau recherche, publiés ou non, émanant
+des établissements d’enseignement et de recherche
+français ou étrangers, des laboratoires publics ou
+privés.
+Copyright - All rights reserved
+Hybrid Vision-Language Extraction for Inclusive and
+Accessible Educational Content
+Mohamed Amine Lasheb, Olivier Pons, Isabelle Barbet, Caroline Huron
+To cite this version:
+Mohamed Amine Lasheb, Olivier Pons, Isabelle Barbet, Caroline Huron. Hybrid Vision-Language Extraction
+for Inclusive and Accessible Educational Content. 15th International Baltic Conference on Databases and
+Information Systems (DB&IS 2026), University of Tartu, Jun 2026, Tartu, Estonia. pp.234-248, ⟨10.1007/978-3-
+032-30863-4_15⟩. ⟨hal-05676837⟩
+
+===== P13 PDF PAGE 2 =====
+Hybrid Vision-Language Extraction for Inclusive
+and Accessible Educational Content
+Mohamed Amine Lasheb1[0009−0008−8315−5388], Olivier
+Pons1[0000−0001−6423−8630], Isabelle Barbet1[0000−0003−4299−5061], and Caroline
+Huron2[0000−0002−3890−6110]
+1 Cedric, CNAM, Paris, France
+{mohamed-amine.lasheb,olivier.pons,isabelle.barbet}@lecnam.net
+2 SEED, Inserm, University Paris Cité, Paris, France
+caroline.huron@cri-paris.org
+Abstract.Inclusive education aims to ensure that every learner, re-
+gardless of ability, can access knowledge on equal terms. Yet for many
+children with developmental coordination disorder (DCD), a condition
+affecting the planning of fine motor tasks, the classroom remains a daily
+challenge. These students struggle to work with traditional printed text-
+books.Completing exercises requiresadditionaleffortduetohandwriting
+difficulties, while oculomotor disorders further hinder access because of
+visually dense layouts. To support them, educational materials must be
+adapted into interactive digital formats. However, manual adaptation of
+a single textbook can take three months, making large-scale inclusion
+logistically difficult. We present a hybrid vision-language pipeline that
+automates the extraction and structuring of multimodal exercise con-
+tent from primary school textbooks. Our system integrates YOLOv11x
+for detecting exercise-related illustrations (96.9% mAP@0.5, F1 = 0.93)
+with a vision-language model (e.g., Gemini or local open-weight alter-
+natives) for interpreting and organizing textual and visual information.
+The pipeline relies on a multimodal prompting process where annotated
+page images are paired with native PDF text enriched with styling cues.
+This design aligns text and visuals while avoiding OCR distortions. The
+extracted content is organized into JSON files, providing a unified repre-
+sentation where each exercise is categorized by its pedagogical type (e.g.,
+identification, classification) to map directly to accessible interface tem-
+plates. Experiments on textbooks with complex layouts show the system
+achieves near-perfect structural accuracy (JSON Structure = 0.998) and
+reproduces educational content with high character-level fidelity (Con-
+tent Text F1 = 0.897). This work illustrates a method to reduce the cost
+of digital adaptation, helping to provide accessible materials for children
+with learning differences.
+Keywords:Inclusive Education, Multimodal Document Understand-
+ing, Vision-Language Models, Information Extraction, Assistive Tech-
+nology
+
+===== P13 PDF PAGE 3 =====
+2 M. A. Lasheb et al.
+1 Introduction
+In France, the right to inclusive education is established by national legislation,
+most notably theLaw No. 2005-102 of February 11, 2005on equality of rights
+and opportunities for persons with disabilities. This law amended the French
+Education Code to guarantee access to education for children, adolescents, and
+adults with disabilities [1]. It defines inclusion not as a compensatory measure
+but as a structural principle of the educational system, requiring that teach-
+ing materials, learning environments, and pedagogical tools be adapted to each
+learner’s specific needs. This commitment to inclusion is further echoed at the
+international level.
+At the global scale, inclusive education is recognized as a fundamental human
+right by theUnited Nations Convention on the Rights of Persons with Disabili-
+ties (CRPD), which France ratified in 2010 [2]. The CRPD explicitly encourages
+the use of assistive and digital technologies to remove barriers to learning and
+participation. Yet despite this legal and moral framework, the practical realiza-
+tion of inclusion, particularly the adaptation of printed educational resources,
+remains limited and uneven across institutions.
+These legal instruments highlight the necessity of providing equitable access
+to educational resources for all students, especially those with specific learn-
+ing or motor difficulties. Among these,dyspraxiais one of the most frequently
+under-recognized developmental coordination disorders. It affects the planning
+and execution of fine motor tasks such as handwriting, page organization, or
+manipulating school materials. As described by Huron et al. [9], dyspraxic chil-
+dren often experience high cognitive load on mechanical actions, which interferes
+with comprehension and problem-solving. Without adapted interfaces, the cogni-
+tive overload caused by handwriting or spatial disorganization results in fatigue,
+frustration, and a gradual decline in confidence. Similarly, learners with visual
+impairments encounter static, visually dense textbooks that are incompatible
+with assistive readers and do not meet accessibility standards defined by the
+WHO and ISO guidelines [26].
+The transcription of educational materials for visually impaired students re-
+mains a complex and highly manual process, involving multiple experts and
+delays [19]. Such adaptations enable children to access identical academic con-
+tent through alternative modalities (tactile, auditory, or visual) depending on
+the learner’s profile (Figure 1). However, the manual adaptation of textbooks
+continues to represent a major bottleneck. Transforming printed textbooks into
+accessible digital formats is a time-consuming and resource-intensive process. At
+the international level, UNICEF reports that “the production of an Accessible
+Digital Textbook (ADT) typically takes six to nine months and costs between
+$20,000 and $50,000 for a single textbook” [24]. This estimate highlights the hu-
+manandfinancialinvestmentrequiredeveninwell-resourcedcontexts.InFrance,
+similar challenges are documented in the ANR–MALIN project (MAnuels sco-
+Laires INclusifs)3, which seeks to automate the adaptation of textbooks for stu-
+3 https://anr.fr/Projet-ANR-21-CE38-0014
+
+===== P13 PDF PAGE 4 =====
+Hybrid Vision-Language Extraction 3
+dents with disabilities, particularly those with dyspraxia, thereby underscoring
+the persistent delays and labor demands of current manual workflows [3]. To-
+gether, these findings confirm that large-scale inclusion remains economically
+and logistically unattainable without automation.
+Fig. 1.Example of a web adaptation from structured content.
+To address this, associations specializing in inclusive education, often in col-
+laboration with academic laboratories, have proposed semi-automated textbook
+adaptation pipelines (Figure 2). These systems follow a structured workflow:
+data acquisition from educational publishers, multimodal content extraction
+(text, layout, and images), exercise classification based on pedagogical functions,
+and final transformation into interactive web or tactile formats. Yet the extrac-
+tion stage remains the most labor-intensive and technically complex, particularly
+when handling heterogeneous layouts typical of primary-school textbooks.
+Input
+School Textbook
+Extraction and Structuring
+of Multimodal Content
+Exercise
+Classification
+Web-Based
+Adaptation
+Fig. 2.Global adaptation pipeline.
+
+===== P13 PDF PAGE 5 =====
+4 M. A. Lasheb et al.
+Our study focuses on this pivotal stage: the automated extraction and struc-
+turing of multimodal exercise content. We introduce a hybrid vision-language
+pipeline that integrates the spatial localization of computer vision for detect-
+ing exercise-related illustrations with the semantic capabilities of large language
+models. The system jointly processes a detailed native text extraction (retaining
+layout and typographic features) together with the annotated page image to pro-
+duce a coherent, structured output. This integration ensures both visual align-
+ment and pedagogical coherence, enabling downstream adaptation systems to
+directly map exercises onto inclusive interface templates. The dataset comprises
+French primary-school textbooks characterized by dense layouts, abundant illus-
+trations, and multilingual annotations spanning multiple subjects such as read-
+ing, mathematics, grammar, and science. The material originates from official
+educational publishers (e.g., https://www.magnard.fr ), and is therefore pro-
+tected by copyright. Although these restrictions prevent the public release of the
+original pages, Figure 3 presents a representative annotated example illustrating
+the visual and semantic diversity of the multimodal elements to be extracted, in-
+cluding exercises, illustrations, instructions, labels, statements, numbers, titles,
+indicators, lessons, examples, and tips.
+Despite advances in document AI, automating the extraction of structured
+pedagogical content from textbooks remains an open challenge. Existing models
+often fail to maintain reliable mappings between text and illustrations across
+complex layouts, particularly in visually rich educational materials.
+Our goal is to reduce the time and cost required to adapt these textbooks into
+interactive formats for learners with motor or visual challenges. In our proposed
+workflow, automation shifts the expert’s effort from manual data entry to con-
+tent review. The pipeline enforces strict image-text consistency checks through
+explicit identifier validation to prevent multimodal mismatches. By combining
+bounding box detection with language modeling, the system handles complex
+layout motifs and provides a stable foundation for human-in-the-loop validation,
+ultimately accelerating the creation of accessible learning environments.
+In summary, our main contributions are: (1) a hybrid pipeline combining
+YOLOv11x and LLMs to extract and structure educational content, (2) a style-
+aware text extraction method that preserves typographic cues for better segmen-
+tation, and (3) a decoding step that explicitly aligns text references with image
+crops.
+2 Related Work
+Textbook understanding for educational accessibility involves document layout
+analysis, multimodal representation learning, and pedagogical content structur-
+ing. Early work by Lincker et al. introduced a layout- and activity-based ex-
+traction framework aimed at generating TEI or DocBook representations of ed-
+ucational PDFs [16]. While effective within homogeneous textbook collections,
+their approach struggles to generalize across heterogeneous publishers, diverse
+layouts, and varied typographic conventions, and it remains restricted to na-
+
+===== P13 PDF PAGE 6 =====
+Hybrid Vision-Language Extraction 5
+Fig. 3.Sample annotated textbook page showing exercise zones, instructions, and vi-
+sual elements.
+tive PDFs, limiting its applicability to real-world inclusive education workflows
+where scanned documents are frequent.
+Computer-vision pipelines have long been used for page segmentation and
+layout detection. Frameworks such as Detectron2 [27] and LayoutParser [21] pro-
+vide standard baselines for generic document analysis, particularly because they
+natively support both detection and pixel-level segmentation. In contrast, stan-
+dardone-stageYOLOmodelsperformbounding-boxdetectiononly,andsegmen-
+tation requires fine-tuning a dedicated YOLO-Seg variant on mask-annotated
+data. Nevertheless, recent work has shown that YOLO-based detectors [20,25]
+still outperform Detectron2 and LayoutParser on fine-grained pedagogical ele-
+ments under heterogeneous and class-imbalanced settings, where object localiza-
+tion is more critical than dense segmentation.
+In this context, the earlier work of Lasheb et al. [12] applied a computer-
+vision pipeline to the same type of educational documents. While this approach
+demonstratedreliablevisualdetectioncapabilities,itremainedlimitedbyitslack
+of semantic reasoning. The system could detect visual regions such as exercise
+boxes or layout components, but it could not reconstruct the internal peda-
+
+===== P13 PDF PAGE 7 =====
+6 M. A. Lasheb et al.
+gogical structure of exercises, distinguish between roles (instruction, statement,
+example, hint), or interpret textual dependencies. As a result, CV-only pipelines
+cannot produce the semantic, pedagogically meaningful structures required for
+accessible textbook adaptation.
+Multimodal transformer architectures integrate textual, visual, and spatial
+cues, improving general document understanding. Representative approaches in-
+cludeLayoutLMv2/v3[28,8],DocFormer[4],VILA[15],whichperformjointrea-
+soning over OCR tokens and image features. Meanwhile, models such as Donut
+(ECCV 2022) [11] and Pix2Struct (ICML 2023) [13] propose end-to-end, OCR-
+free image-to-text modeling for visually rich documents.
+DespitetheirestablishedperformanceonbenchmarkssuchasPubLayNet[29]
+and DocBank [14], these unified architectures remain limited when applied to
+educational textbooks. Their training corpora primarily emphasize typographic
+patterns rather than pedagogical roles, making them poorly aligned with the
+functional structures found in exercises, examples, and instructional sequences.
+Moreover, the long-tailed and domain-specific categories characteristic of text-
+books (icons, cues, labels, boxed statements, multimodal prompts) are largely
+absent from public datasets, resulting in inconsistent behavior across publishers.
+Consequently, these models often fail to maintain reliable alignment between
+textual content and visual elements, particularly in dense, heterogeneous page
+layouts where pedagogical meaning depends on precise relationships between
+text, style, and illustrations.
+Modern LLMs, including multimodal variants such as Gemini [23] and the
+GPT family [18], provide semantic reasoning capabilities and can extract struc-
+tured information from textbook pages. Nonetheless, they cannot retrieve or
+reference the actual visual crops; at best, they note the presence of an image
+without providing its grounded location. Furthermore, LLMs often lose spatial
+fidelity when pages are densely structured, making them insufficient for tasks
+requiring precise alignment between text, layout, and visual elements, a require-
+ment central to accessible exercise adaptation.
+Hybrid pipelines that combine explicit vision modules with language-based
+reasoning provide an alternative. However, existing systems typically rely on
+OCR outputs and heuristic segmentation, lacking mechanisms for robust multi-
+modal grounding, style-aware text interpretation, or consistent crop referencing.
+Our work advances this direction by proposing a hybrid vision-language
+pipeline that integrates YOLOv11x for detecting exercise-related illustrations,
+PDFMiner-basedextractionoftextandtypographicmetadata[22],amultimodal
+LLM capable of semantically structuring content using the annotated page image
+and style-aware text map, and a consistency-constrained decoding mechanism
+ensuring exact alignment between textual references and visual crops. This de-
+sign overcomes the limitations of vision-only, language-only, and unified VLM
+approaches by enabling precise crop-level grounding, pedagogical role identifica-
+tion, and stylistically informed segmentation.
+
+===== P13 PDF PAGE 8 =====
+Hybrid Vision-Language Extraction 7
+PDF
+Input
+Convert PDF 
+to Images
+is
+native?
+Exercise Image
+Detection
+Text/Style Extraction
+Crop detected areas
+Annotation of images
+(boxes and identifier)
+Extraction and
+structuring of exercises
+illustrations
+annotated page
+image
+Text-Style Map
+list of exercises
+ghostscript Yolov11x  
+PDFMiner
+OpenCV
+OpenCV
+Gemini  
+yes
+Style ReconstructionFormatted Exercises
+Regex + Diff
+Ver
+Fig. 4.Overview of the proposed hybrid pipeline combining YOLOv11x-based image
+detection with Gemini-based semantic structuring.
+3 Proposed Approach
+Our approach combines computer vision for exercise-related image detection
+with large language models (LLMs) for the semantic extraction and structuring
+of multimodal content. The overall workflow is illustrated in Figure 4.
+Each PDF page is processed through two complementary branches that op-
+erate in parallel: atext-style extraction branchfor native PDF content and
+animage-based branchfor visual analysis. If the input PDF page isnative
+(i.e., contains an embedded text layer), we employPDFMinerto extract both
+textual content and detailed typographic attributes. Each extracted sentencewi
+is represented as a tuple:
+wi = (text,font_family,size,
+color_hex,style_tag,overrides)
+where thestyle_tagcaptures the dominant appearance of the phrase (e.g.,
+bold,medium,light), and the optional fieldoverrideslists local deviations in
+style for one or more words within the phrase (for instance, when a word is un-
+derlined, highlighted, or printed in a different color). This representation enables
+fine-grained modeling of stylistic contrasts such asbold keywordsor colored
+emphasis appearing within medium-weight statements. Each text segment thus
+preserves both its overall visual style and any embedded variations that carry
+semantic meaning at the word level. The resulting structured CSV, generated
+by our PDFMiner parser, provides line-level entries with global style attributes
+and local overrides that indicate deviations in font or color within each sentence.
+These cues later serve as soft constraints for the LLM to improve semantic
+segmentation between instructional, example, and statement zones during mul-
+timodal parsing. However, the LLM outputs a simplified text structure without
+
+===== P13 PDF PAGE 9 =====
+8 M. A. Lasheb et al.
+explicit typographic tags. To recover the exact formatting, a post-processing step
+based on Regex and text alignment is applied.
+The structured setT={w i}Np
+i=1, whereN p denotes the total number of ex-
+tracted text segments on pagep, preserves layout, visual hierarchy, and stylistic
+emphasis, which is key for distinguishing textual zones such as“title”,“instruc-
+tion”, or“example”. When a page isscannedand lacks a text layer, this branch
+is skipped (T=∅), and processing relies exclusively on the image branch with
+OCR-basedtextextraction.Thisfallbackdoesnotpreservestyleinformationand
+yields lower accuracy, but it is rarely required since most educational textbooks
+are distributed as native PDFs.
+In parallel, Ghostscript [5] is used to rasterize each page into a high-resolution
+image. The resulting imageX img is passed to the trained YOLOv11x detec-
+tor [10], which identifies and localizes exercise-related illustrations, such as dia-
+grams, figures, or pictorial elements explicitly associated with pedagogical tasks.
+While large language models can infer that an illustration is present, they can-
+not retrieve or represent the actual visual content; the vision branch therefore
+provides this missing modality explicitly.
+(B, I) =P ϕ(Ximg),
+whereBdenotes the bounding boxes andI={(id k, bk, sk)}is the set of de-
+tected crops with unique identifiers (pXXcY) and confidence scores. All detected
+crops are stored in a structured directory (crops/pXX/) for reproducibility and
+visualization, and red bounding boxes are overlaid on the original page image to
+create an annotated representation. Both branches operate independently and
+can be executed modularly, allowing easy reproducibility across new textbook
+collections.
+The LLM receives synchronized multimodal inputs: the annotated page im-
+age containing visual detections with crop identifiers, the textual content and
+style metadataTfrom PDFMiner (when available), and the symbolic identi-
+fiers{pXXcY}, which are used as referential anchors to maintain a consistent
+multimodal structure.
+The prompting strategy depends on the deployed model’s capacity. For the
+Gemini API, the system uses a single-step multimodal prompt that simulta-
+neously extracts the text, classifies the pedagogical roles, and maps the visual
+identifiers within a unified JSON schema. Conversely, local open-weight models
+(such as Llama [7,17] or Qwen [6]) often encounter context limitations when re-
+solving both dense text structuring and spatial image mapping simultaneously.
+For these local deployments, we implemented a sequential two-step prompting
+strategy. The first request focuses exclusively on textual extraction, JSON struc-
+turing, and pedagogical classification. A second request isolates the visual de-
+tection task, identifying which image crops belong to which exercise. Finally, a
+deterministic Python post-processing script sequentially merges the outputs of
+these two requests.
+
+===== P13 PDF PAGE 10 =====
+Hybrid Vision-Language Extraction 9
+If the page is scanned, the LLM operates only on the annotated image, using
+OCR to extract text and leveraging the spatial arrangement and bounding boxes
+to reconstruct the semantic hierarchy.
+Fig. 5.Example of annotated textbook pages with bounding boxes and structured
+JSON output referencing cropped images.
+Formally, letX img denote the rasterized page image andTthe set of text–
+style tuples (possibly empty). The multimodal inputUgiven to the extractor
+is:
+U=
+(
+{X img, B∗, I∗, T},if the PDF is native,
+{X img, B∗, I∗ },otherwise.
+(1)
+The structured prediction ˆYis obtained by:
+ˆY= arg max
+Y∈S
+[logP θ(Y|U)−λ Ω consistency(Y, I ∗)].(2)
+where:
+–Sis the space of admissible structured outputs (JSON/TSV);
+–(B∗, I∗)aretheboundingboxesandcropidentifierspredictedbythedetector
+Pϕ (YOLOv11x) fromX img;
+–Pθ is the vision–language extraction model (Gemini 2.5 flash in our experi-
+ments);
+–Tis the text-style map extracted from native PDFs (empty for scanned
+PDFs);
+
+===== P13 PDF PAGE 11 =====
+10 M. A. Lasheb et al.
+–λis a hyperparameter controlling the weight of the consistency penalty;
+–Ωconsistency(Y, I ∗)penalizes structural inconsistencies, notably whenYref-
+erences crop identifiers not present inI∗.
+Eq. (2) represents the decoding stage of the hybrid pipeline. The two models
+are trained independently, and the consistency termΩis enforced at inference
+time. In practice, this penalty is operationalized as a post-processing valida-
+tion step: any JSON output referencing an unmapped crop identifier triggers
+a formatting error. To handle the majority of formatting edge cases encoun-
+tered during development, we augmented this validation with specific Regular
+Expressions (Regex) adapted to correct common output anomalies before the
+final JSON is generated.
+Each extracted exercisee∈Yis represented using a unified notation:
+e=
+ 
+id(e), ne,textmap(e),img(e), γ(e), s e
+
+(3)
+where:
+–id(e)is a persistent identifier for the exercise;
+–ne is the exercise number;
+–textmap(e)contains the keys: {instruction,labels,statement,hint,ex-
+ample,references};
+–img(e)indicates whether the exercise references visual content;
+–γ(e)is the set of referenced crop identifiers;
+–se contains the recovered typographic metadata (font, size, emphasis) inte-
+grated by the Style Reconstruction engine.
+To ensure multimodal consistency, every crop identifier referenced inYmust
+map to an existing crop file. LetFdenote the set of all available crop images
+extracted from the page. Then:
+∀k∈γ(Y) :π(k)∈ F.(4)
+To produce the final Formatted Exercises, the unstyled structured output
+Yis passed through a Style Reconstruction engine. This text transformation
+module employs regular expressions (Regex) combined with a sequence match-
+ing algorithm (e.g., Python’s SequenceMatcher) to compute the differences be-
+tween the LLM-generated JSON text and the original Text-Style Map (T). By
+aligning the two representations, the engine automatically re-injects the missing
+typographic metadata (such as bold styling or color overrides) directly into the
+final structure. This decoupling ensures that the LLM focuses solely on seman-
+tic structuring, while the deterministic Regex and Diff engine guarantees the
+high-fidelity preservation of the original layout’s stylistic emphasis.
+The YOLOv11x model was trained on 228 annotated pages from four text-
+bookcollections,totalingapproximately500instances.Trainingused100epochs,
+batch size 9, input size 736×736, AdamW optimizer (1×10−4), cosine learning
+scheduler, and standard data augmentation. A pretrained YOLOv11x check-
+point served as initialization to ensure stable convergence across heterogeneous
+layouts.
+
+===== P13 PDF PAGE 12 =====
+Hybrid Vision-Language Extraction 11
+This hybrid strategy leverages both the semantic content of native PDF text
+and the spatial localization of computer vision. When PDFMiner style meta-
+data is available, it improves the discrimination between exercise components
+(titles, instructions, examples) and supports more accurate structuring. When
+only images are available, the system switches to a vision-only mode, ensuring
+wide applicability across both digital and scanned educational resources. The
+framework scales to hundreds of textbook pages, as both the YOLO inference
+and PDFMiner extraction are linear in page count and fully parallelizable.
+The complete implementation, including YOLO model weights, configuration
+files, and LLM prompts, will be released if the paper is accepted.
+4 Results and Discussion
+We first evaluated the YOLOv11x detector independently on a held-out test
+set to verify its ability to locate exercise-related visual elements. It achieved
+an average precision of 0.969 (mAP@0.5) and an F1-score of 0.93 at a 0.47
+confidence threshold. The 93% correct classification rate confirms that this stage
+providesaccuratelycroppedimageregions.Thisensuresthesubsequentlanguage
+models operate on clean multimodal inputs rather than cluttered full pages.
+To assess the complete pipeline, we expanded the evaluation to 100 textbook
+pages from 5 different publishers, representing a variety of layouts and peda-
+gogical formats. This provided a test set of 791 manually annotated exercises.
+We compared the system’s output against a gold-standard JSON schema based
+on four criteria: ID Recall (detecting the exercise), Structural accuracy (schema
+validity and categorization), Textual fidelity (content F1-score sensitive to syn-
+tax), and Image Recall (bounding box alignment for spatial traceability). Table 1
+details the metrics across four Vision-Language architectures. Gemini 2.5 Flash
+provided the most consistent results across all categories.
+T able 1.Evaluation metrics for the multimodal extraction pipeline across 791 exer-
+cises.
+Metric Gemini 2.5 Llama 4 Qwen 2.5VL Llama 3.2-V
+Flash (API) (128x17B) (72B) (90B)
+ID Recall 0.980 0.910 0.960 0.380
+JSON Structure 0.998 0.996 0.970 0.917
+Labels Score 0.978 0.855 0.826 0.762
+Content Text (F1) 0.897 0.767 0.725 0.612
+Image Recall 0.978 0.894 0.746 0.148
+Global Score∗ 0.931 0.785 0.773 0.235
+∗Calculated as: ID Recall×(Content Text×0.40 +JSON×0.25 +Image×0.20 +Labels×0.15)
+The Labels Score in Table 1 evaluates the accuracy of assigning the correct
+pedagogical tags (e.g., instruction, statement, hint) to the extracted text seg-
+ments. The weights for the composite Global Score were heuristically assigned
+
+===== P13 PDF PAGE 13 =====
+12 M. A. Lasheb et al.
+based on downstream requirements for accessible web adaptation, prioritizing
+strict textual fidelity (0.40) and structural validity (0.25) over auxiliary labels.
+These results indicate that combining explicit object detection with seman-
+tic reasoning provides a more stable strategy than relying solely on end-to-end
+transformers. Vision-only models lack semantic understanding, while genera-
+tive models often lose spatial precision. Our hybrid pipeline bridges this gap.
+YOLOv11x was chosen due to its observed accuracy over alternatives like Lay-
+outParser or Detectron2. Furthermore, this modular design allows independent
+fine-tuning of either the vision or language component without restructuring the
+entire application.
+The performance difference between Gemini and the local models highlights
+thatscalingupparametercountsdoesnotautomaticallyresolvespatialreasoning
+deficits. For example, Llama 3.2-Vision [7] demonstrated limitations with image
+identification (14.8% Image Recall). However, open-weight solutions like Qwen
+2.5VL-72B [6] and Llama 4 [17] remain practical for local execution, which is an
+important consideration for student data privacy and API costs. When tested on
+a high-end local workstation4, these local models achieved global scores around
+77-78%.
+The primary trade-off is inference latency: processing a single page took
+an average of 123.02 seconds for Qwen 2.5VL (72B), 127.61 seconds for Llama
+3.2-Vision (90B), and 464.46 seconds for Llama 4 (128x17B). It is important to
+note that this latency is hardware-dependent; upgrading the server configuration
+would reduce these processing times. Furthermore, to benefit from the cost-free
+nature of open-weight models while preserving student data privacy (avoiding
+external cloud APIs), real-time processing is not necessary. In such scenarios, the
+system is practical for offline, overnight batch-processing workflows. Specifically,
+the models can autonomously process textbooks during the night, generating
+structured outputs that human experts then validate and adapt during their
+regular daytime working hours. This operational workflow resolves the latency
+issue and aligns with the standard schedules of accessibility organizations.
+Finally, the 97.8% Image Recall achieved by the leading configuration is crit-
+ical for adapting materials for students with dyspraxia. To effectively relieve the
+cognitive and motor load associated with traditional textbooks, the structured
+output must include properly cropped visual elements. By generating accurate
+bounding boxes, the architecture ensures that the extracted text is consistently
+paired with its corresponding diagrams or figures in the final interactive web
+interface. Ultimately, the system relies on combining computer vision for spa-
+tial precision with language models for semantic structure, offering a reliable
+foundation for inclusive document digitization.
+Real-World Application and Future Work:It is important to note that
+the accessible digital formats and pedagogical templates targeted by our pipeline
+have already been extensively studied, designed, tested, and validated by special
+education experts to effectively support children with dyspraxia. Therefore, the
+4 Hardware configuration: Dual NVIDIA RTX Ada Generation 6000 GPUs (48GB
+VRAM each).
+
+===== P13 PDF PAGE 14 =====
+Hybrid Vision-Language Extraction 13
+primary objective of this study was not to re-evaluate and test the clinical or
+cognitive efficacy of these adaptations, but rather to solve the technical bot-
+tleneck of producing them at scale. By evaluating our system’s output against
+manually and expertly crafted “gold standard” adaptations, we demonstrated
+that the automated extraction achieves the strict structural and textual fidelity
+required for production. Future work will focus on integrating this pipeline into
+the daily workflow of accessibility associations (such as within the ANR-MALIN
+project) to formally quantify the reduction in manual labor time and assess
+the human-in-the-loop validation dynamics in a real-world production environ-
+ment. Furthermore, we plan to extend our framework to mathematics textbooks,
+which present unique multimodal challenges such as extracting geometric di-
+agrams, shapes, and complex spatial arrangements like vertical mathematical
+operations.
+5 Conclusion
+This work introduced a hybrid vision-language pipeline that combines spatial
+detection and semantic reasoning to automate the structuring of educational
+documents. By integrating YOLOv11x with large language models, the system
+addresses the limitations of both vision-only and language-only approaches. It
+achieved near-perfect structural validity (JSON Structure = 0.998) and a 0.931
+Global Score (using Gemini 2.5 Flash) under a strict evaluation protocol on
+dense textbook layouts. The inclusion of typographic metadata was necessary
+for distinguishing pedagogical roles, and the crop identifier mechanism main-
+tained alignment between text and images. These results indicate that effective
+document understanding relies heavily on combining complementary architec-
+tures rather than simply increasing model size.
+The framework provides a working foundation for scaling the adaptation
+of printed educational materials. Its modular design allows it to be applied to
+different languages and layouts, and the viability of open-weight models (like
+Qwen 2.5VL) shows that local, privacy-preserving processing is achievable. By
+automating the extraction phase, this approach reduces the manual workload re-
+quired to create interactive exercises, offering a technical solution to help support
+inclusive learning and equitable access to education.
+While these results are promising, the study has specific contextual bound-
+aries. The primary evaluation dataset was restricted to French curricula, as this
+was the explicit requirement of the underlying national inclusion project. How-
+ever, preliminary tests conducted on English-language textbooks yielded posi-
+tive results, indicating consistent cross-lingual generalizability. Furthermore, the
+pipeline already supports scanned documents by bypassing the PDFMiner text-
+style extraction and relying directly on the VLM for OCR and structuring;
+however, integrating a dedicated, optimized OCR module remains a viable path
+to further improve robustness.
+Acknowledgments.This work was supported by the ANR-21-CE38-0014 MALIN
+project.
+
+===== P13 PDF PAGE 15 =====
+14 M. A. Lasheb et al.
+References
+1. Law no. 2005-102 of february 11, 2005, for equality of rights and opportunities, par-
+ticipation and citizenship of persons with disabilities. Légifrance (2005), accessed
+online via Legifrance
+2. Convention on the rights of persons with disabilities (crpd). United Nations (2006),
+ratified by France in 2010
+3. Agence Nationale de la Recherche (ANR): Projet malin – manuels scolaires in-
+clusifs. https://anr.fr/Projet-ANR-21-CE38-0014 (2021), describes the objective of
+automating textbook adaptation for learners with disabilities (focus on dyspraxia)
+to reduce the lengthy manual processes in France.
+4. Appalaraju, S., Jasani, B., Kota, B.U., et al.: Docformer: End-to-end
+transformer for document understanding. In: 2021 IEEE/CVF Inter-
+national Conference on Computer Vision (ICCV). pp. 973–983 (2021).
+https://doi.org/10.1109/ICCV48922.2021.00103
+5. Artifex Software, Inc.: Ghostscript 10.03.0 (2024), https://www.ghostscript.com,
+interpreter for the PostScript language and PDF. Accessed: 2026-03-12
+6. Bai, S., Chen, K., Liu, X., et al.: Qwen2.5-vl technical report (02 2025).
+https://doi.org/10.48550/arXiv.2502.13923
+7. Grattafiori, A., Dubey, A., Jauhri, A., et al.: The llama 3 herd of models (2024),
+https://arxiv.org/abs/2407.21783
+8. Huang, Y., Lv, T., Cui, L., et al.: Layoutlmv3: Pre-training for document ai with
+unified text and image masking. In: Proceedings of the 30th ACM International
+Conference on Multimedia. p. 4083–4091. MM ’22, Association for Computing
+Machinery,NewYork,NY,USA(2022).https://doi.org/10.1145/3503161.3548112,
+https://doi.org/10.1145/3503161.3548112
+9. Huron, C.: Aider l’enfant dyspraxique à l’école. Approche Neuropsychologique des
+Apprentissages chez l’Enfant25(II), 197–201 (2013)
+10. Khanam, R., Hussain, M.: Yolov11: An overview of the key architectural enhance-
+ments (2024), https://arxiv.org/abs/2410.17725
+11. Kim, G., Hong, T., Yim, M., et al.: Ocr-free document understanding
+transformer. In: Computer Vision – ECCV 2022: 17th European Confer-
+ence, October 23–27, 2022, Proceedings, Part XXVIII. p. 498–517. Springer-
+Verlag, Berlin, Heidelberg (2022). https://doi.org/10.1007/978-3-031-19815-
+1\_29, https://doi.org/10.1007/978-3-031-19815-1_29
+12. Lasheb, M.A., Pons, O., Bekkouche, M., et al.: Extracting and structuring text-
+books for inclusive education: A computer vision approach. In: 2025 IEEE Inter-
+national Conference on Advanced Learning Technologies (ICALT). pp. 199–203
+(2025). https://doi.org/10.1109/ICALT64023.2025.00062
+13. Lee, K., Joshi, M., Turc, I., et al.: Pix2struct: screenshot parsing as pretraining for
+visual language understanding. In: Proceedings of the 40th International Confer-
+ence on Machine Learning. ICML’23, JMLR.org (2023)
+14. Li, M., Xu, Y., Cui, L., et al.: DocBank: A benchmark dataset for doc-
+ument layout analysis. In: Scott, D., Bel, N., Zong, C. (eds.) Proceed-
+ings of the 28th International Conference on Computational Linguistics. pp.
+949–960. International Committee on Computational Linguistics, Barcelona,
+Spain (Online) (Dec 2020). https://doi.org/10.18653/v1/2020.coling-main.82,
+https://aclanthology.org/2020.coling-main.82/
+15. Lin, J., Yin, H., Ping, W., et al.: VILA: On Pre-training for Visual Lan-
+guage Models . In: 2024 IEEE/CVF Conference on Computer Vision and
+
+===== P13 PDF PAGE 16 =====
+Hybrid Vision-Language Extraction 15
+Pattern Recognition (CVPR). pp. 26679–26689. IEEE Computer Society, Los
+Alamitos, CA, USA (Jun 2024). https://doi.org/10.1109/CVPR52733.2024.02520,
+https://doi.ieeecomputersociety.org/10.1109/CVPR52733.2024.02520
+16. Lincker, E., Pons, O., Guinaudeau, C., et al.: Layout- and Activity-based Textbook
+Modeling for Automatic PDF Textbook Extraction. In: Sosnovsky, S., Brusilovsky,
+P., Lan, A. (eds.) Proceedings of the 5h International Workshop on Intelligent
+Textbooks (iTextbooks 2023) co-located with the 24th International Conference
+on Artificial Intelligence in Education (AIED 2023). vol. 3444, pp. 37–53. CEUR-
+WS, Tokyo, Japan (Jul 2023), https://hal.science/hal-04184895
+17. MetaAI:Thellama4herd:Thebeginningofaneweraofnativelymultimodalaiin-
+novation. https://ai.meta.com/blog/llama-4-multimodal-intelligence/ (Apr 2025),
+meta AI Blog
+18. OpenAI, Achiam, J., Adler, S., et al.: Gpt-4 technical report (2024),
+https://arxiv.org/abs/2303.08774
+19. Pacini, L., Dupire, J., Barbet, I., et al.: Modeling transcription process of educa-
+tional documents for visually impaired students. In: AAATE2025. Nicosia, Cyprus
+(Sep 2025), https://hal.science/hal-05042750
+20. Redmon, J., Divvala, S., Girshick, R., et al.: You only look once: Unified, real-
+time object detection. In: 2016 IEEE Conference on Computer Vision and Pattern
+Recognition (CVPR). pp. 779–788 (2016). https://doi.org/10.1109/CVPR.2016.91
+21. Shen, Z., Zhang, R., Dell, M., et al.: Layoutparser: A unified toolkit for
+deep learning based document image analysis. In: Document Analysis and
+Recognition – ICDAR 2021: 16th International Conference, Lausanne, Switzer-
+land, September 5–10, 2021, Proceedings, Part I. p. 131–146. Springer-
+Verlag, Berlin, Heidelberg (2021). https://doi.org/10.1007/978-3-030-86549-8\_9,
+https://doi.org/10.1007/978-3-030-86549-8_9
+22. Shinyama, Y.: Pdfminer: Python pdf parser and analyzer.
+https://github.com/pdfminer/pdfminer.six (2016), accessed: 2026-03-20
+23. Team, G., Anil, R., Borgeaud, S., et al.: Gemini: A family of highly capable mul-
+timodal models (2025), https://arxiv.org/abs/2312.11805
+24. UNICEF: Openai and unicef accelerate digital textbook access.
+https://www.unicefusa.org/about-unicef-usa/partnerships/companies/openai
+(2024), accessed: 2026-03-20
+25. Wang, A., Chen, H., Liu, L., et al.: Yolov10: real-time end-to-end object detec-
+tion. In: Proceedings of the 38th International Conference on Neural Information
+Processing Systems. NIPS ’24, Curran Associates Inc., Red Hook, NY, USA (2024)
+26. World Health Organization: World Report on Vision. World Health Organization,
+Geneva (2019), see also ISO 9241-171: Ergonomics of Human-System Interaction
+— Guidance on Software Accessibility, ISO, 2008
+27. Wu, Y., Kirillov, A., Massa, F., et al.: Detectron2.
+https://github.com/facebookresearch/detectron2 (2019)
+28. Xu, Y., Xu, Y., Lv, T., et al.: LayoutLMv2: Multi-modal pre-training for visually-
+rich document understanding. In: Zong, C., Xia, F., Li, W., et al. (eds.) Pro-
+ceedings of the 59th Annual Meeting of the Association for Computational Lin-
+guistics and the 11th International Joint Conference on Natural Language Pro-
+cessing (Volume 1: Long Papers). pp. 2579–2591. Association for Computational
+Linguistics, Online (Aug 2021). https://doi.org/10.18653/v1/2021.acl-long.201,
+https://aclanthology.org/2021.acl-long.201/
+29. Zhong, X., Tang, J., Jimeno-Yepes, A.: Publaynet: Largest dataset ever for docu-
+ment layout analysis (09 2019). https://doi.org/10.1109/ICDAR.2019.00166

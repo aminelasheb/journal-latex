@@ -1,0 +1,682 @@
+===== P04 PDF PAGE 1 =====
+Mathematical difﬁculties  in developmental coordination
+disorder: Symbolic and nonsymbolic number processing
+Alice Gomez a,b,c, Manuela Piazza a,b,c, Antoinette Jobert a,b,c,
+Ghislaine Dehaene-Lambertz a,b,c, Stanislas Dehaene a,b,c, Caroline Huron a,b,c,*
+a INSERM, U992, Cognitive Neuroimaging Unit, CEA/SAC/DSV/DRM/NeuroSpin, Baˆt 145, Point Courrier 156, F-91191 Gif/Yvette, France
+b CEA, DSV/I2BM, NeuroSpin Center, Baˆt 145, Point Courrier 156, F-91191 Gif/Yvette, France
+c Univ Paris-Sud, Cognitive Neuroimaging Unit, Baˆt 300, 91405 Orsay Cedex, France
+1. Introduction
+Developmental Coordination Disorder (DCD) is deﬁned  as an impairment in motor coordination which interferes with
+academic achievement and daily life activities (DSM-IV-TR, American Psychiatric Association, 2000). DCD impairs gross and
+ﬁne  motor functions, as well as balance (Visser, 2003). For instance, children with DCD have difﬁculties  with throwing and
+catching a ball, tying their shoelaces, or buttoning their clothes. Among neurodevelopmental disorders, DCD is one of the less
+studied (Bishop, 2010) despite its high prevalence (from 1.4 to 19.0% of children aged 5 to 11; Lingam, Hunt, Golding,
+Jongmans, & Emond, 2009; Tsiotra et al., 2006; Wright & Sugden, 1996) and its association with persistent academic
+difﬁculties.  At school, handwriting difﬁculties  are very common in these children (Bo et al., 2014; Chang & Yu, 2010; Prunty,
+Research in Developmental Disabilities 43–44  (2015) 167–178
+A R T I C L E I N F O
+Article history:
+Received 10 November 2014
+Received in revised form 27 June 2015
+Accepted 29 June 2015
+Available online 15 July 2015
+Keywords:
+Developmental coordination disorder
+Numerical cognition
+Numerical development
+Approximate number system
+Mathematics learning difﬁculties
+A B S T R A C T
+At school, children with Developmental Coordination Disorder (DCD) struggle with
+mathematics. However, little attention has been paid to their numerical cognition abilities.
+The goal of this study was to better understand the cognitive basis for mathematical
+difﬁculties  in children with DCD.
+Twenty 7-to-10 years-old children with DCD were compared to twenty age—matched
+typically developing children using dot and digit comparison tasks to assess symbolic and
+nonsymbolic number processing and in a task of single digits additions.
+Results showed that children with DCD had lower performance in nonsymbolic and
+symbolic number comparison tasks than typically developing children. They were also
+slower to solve simple addition problems. Moreover, correlational analyses showed that
+children with DCD who experienced greater impairments in the nonsymbolic task also
+performed more poorly in the symbolic tasks.
+These ﬁndings  suggest that DCD impairs both nonsymbolic and symbolic number
+processing. A systematic assessment of numerical cognition in children with DCD could
+provide a more comprehensive picture of their deﬁcits  and help in proposing speciﬁc
+remediation.
+/C223 2015 Elsevier Ltd. All rights reserved.
+* Corresponding author at: INSERM-CEA Cognitive Neuroimaging unit, CEA/SAC/DSV/DRM/Neurospin center, Baˆt 145, Point Courier 156,
+F-91191 Gif-sur-Yvette Cedex, France. Tel.: +33 1 69 08 94 98.
+E-mail address: caroline.huron.unicog@gmail.com (C. Huron).
+Contents lists available at ScienceDirect
+Research in Developmental Disabilities
+http://dx.doi.org/10.1016/j.ridd.2015.06.011
+0891-4222//C223
+ 2015 Elsevier Ltd. All rights reserved.
+
+===== P04 PDF PAGE 2 =====
+Barnett, Wilmut, & Plumb, 2013; Prunty, Barnett, Wilmut, & Plumb, 2014; Rosenblum & Livneh-Zirinski, 2008; Rosenblum,
+Margieh, & Engel-Yeger, 2013). Importantly, they also experience particular difﬁculties  with mathematics learning.
+A recent study (Vaivre-Douret et al., 2011) reported that, among 43 children with DCD, 88% showed academic under-
+achievement in mathematics. Yet, and surprisingly, the learning difﬁculties  in mathematics experienced by children with
+DCD have received very little attention in the literature. Pieters, Desoete, Van Waelvelde, Vanderswalmen, and Roeyers
+(2012) suggested that number fact retrieval and procedural calculation were impaired in children with DCD but their study
+was inconclusive regarding the mechanisms underlying these impairments. Other studies investigated how working
+memory affects mathematical performances in children with DCD (Alloway, 2007; Alloway & Archibald, 2008). Alloway
+(2007) showed that children with DCD with low visuospatial memory skills performed signiﬁcantly  worse on numerical
+operations (addition, subtraction, division, multiplication, fractions, and algebra) and in mathematical reasoning (from
+Wechsler Objective Numerical Dimensions) subtests than those with high visuospatial memory skills. They suggested that
+visuospatial working memory plays a critical role in the learning difﬁculties  experienced by children with DCD. However, an
+intervention that improved visuospatial working memory of children with DCD, identiﬁed  as having learning difﬁculties,
+failed to enhance their math scores (Alloway & Warner, 2008). Overall, these studies showed that difﬁculties  in mathematics
+do exist in children with DCD but they do not provide sufﬁcient  functional insights about the basic numerical skills of these
+children. However, studying these basic numerical skills is as essential as identifying low level deﬁcits  for reading difﬁculties.
+Indeed, identifying low level deﬁcits  in numerical cognition is critical to help children with DCD and like Ansari and
+Karmiloff-Smith (2002), we think that there is ‘‘an urgent need to explore low-level, number-relevant causes’’  of
+mathematical difﬁculties  in developmental disorders. Only a methodical psychophysical approach that taps into elementary
+numerical processes can achieve this goal. In the present study, we will examine the foundational, numerical
+representations, as they have been deﬁned  in the ﬁeld  of numerical cognition, in children with DCD compared with
+typically developing children. Indeed, subtle impairments in a foundational system should affect higher-level numerical
+competencies like addition.
+The study of numerical cognition has considerably progressed during the past years. A prevalent theory has posited that
+numerical cognition is based on two systems of representation: an analogue-like, approximate, language-independent
+system, called the approximate number system (ANS), and an exact, symbolic, language and education-dependent system
+(e.g. Feigenson, Dehaene, & Spelke, 2004). For the numerical quantity 5, for example, the former would convey the
+approximate cardinal of a set of 5 objects or a sequence of ﬁve  tones whereas the latter would convey the speciﬁc  meaning
+attached to the symbol 5, or the spoken and written word ‘‘ﬁve’’.  Both systems could play a foundational role in mathematics
+learning.
+The ANS codes in an abstract and approximate way a broad range of numerosity starting from the ﬁrst  year of life (for
+reviews see Dehaene, Molko, Cohen, & Wilson, 2004; Dehaene, 1997; Feigenson et al., 2004; Piazza & Izard, 2009). The ANS
+supports an intuitive perception of numerical quantities that does not depend on language and which is shared by animals
+and preverbal infants alike (Dehaene, 1997; Nieder & Dehaene, 2009). In typical development, the ANS acuity follows a
+trajectory with a sharp increase during the ﬁrst  year of life and continues to increase at a slower rate until it reaches adult-
+like levels during the preteen years (Dehaene, Dehaene-Lambertz, & Cohen, 1998; Halberda & Feigenson, 2008; Izard, Sann,
+Spelke, & Streri, 2009; Piazza, Pica, Izard, Spelke, & Dehaene, 2013; Spelke, 2000; Xu & Arriaga, 2007; Xu, Spelke, & Goddard,
+2005). The ANS obeys Weber’s  law stating that the ability to discriminate between two numerosities depends on their ratio
+(Dehaene, 2003). Therefore, the acuity of the ANS can be measured by the minimal percent change in numerosity that
+enables a ﬁxed  level of discrimination performance, referred to as the Weber fraction (w). Lower values of w correspond to
+greater ANS acuity.
+Recently, the relationship between nonsymbolic abilities and formal mathematics was empirically tested. For instance,
+when 14-years old teenagers had to indicate which of the blue or yellow array of dots contained the largest number of dots,
+the observed Weber fraction was related to their past academic math scores (Halberda, Mazzocco, & Feigenson, 2008).
+Similarly, the ANS acuity of college students correlated with their scores in mathematics on a standardized college-entrance
+exam (Libertus, Odic, & Halberda, 2012). In kindergarten children, performance in nonsymbolic additions was shown to
+predict mathematics achievement at the end of the school year (Gilmore, McCarthy, & Spelke, 2010). In the same way,
+performance on mathematics at 6 years of age correlated with ANS acuity measured at preschool (Mazzocco, Feigenson, &
+Halberda, 2011b) and mathematical abilities at 3.5 years of age were related to ANS acuity at 6 months of age (Starr, Libertus,
+& Brannon, 2013). Moreover, training on approximate nonsymbolic additions and subtractions improves adults’
+performance on symbolic additions and subtractions (Park & Brannon, 2013). Overall, these results suggest that math
+proﬁciency  is related to ANS acuity. Therefore, difﬁculties  in mathematics at school experienced by children with DCD could
+be related to a lower ANS precision as has been reported in dyscalculia (Mazzocco, Feigenson, & Halberda, 2011a; Mussolin,
+Mejias, & Noe¨ l, 2010; Piazza et al., 2010; Price, Holloway, Ra¨sa¨ nen, Vesterinen, & Ansari, 2007).
+In contrast, some studies failed to ﬁnd  a link between math skills obtained at school and ANS acuity; rather, studies
+showed that it was the scores on symbolic number tasks which best predicted children’  mathematics achievement
+(Holloway & Ansari, 2009; Rousselle & Noe¨ l, 2007; Sasanguie, Go¨ bel, Moll, Smets, & Reynvoet, 2013). Holloway and Ansari
+(2009) used both symbolic (Arabic digits) and nonsymbolic (arrays of squares) numerical comparisons associated with
+standardized mathematics achievement measures in typically developing children of 6 to 8 years old. Their results showed a
+link between performance when comparing symbolic numbers (but not nonsymbolic) and ﬂuency  to solve single-digit
+operations. The performance of children with mathematics learning difﬁculties  was shown to be impaired when they
+A. Gomez et al. / Research in Developmental Disabilities 43–44  (2015) 167–178168
+
+===== P04 PDF PAGE 3 =====
+compared symbolic numbers (Rousselle & Noe¨ l, 2007), but spared when they compared nonsymbolic numbers (but see
+Piazza et al., 2010). Overall, these results suggest that lower achievements in mathematics may also be related to an impaired
+ability to process symbolic numbers, or to a difﬁculty  in accessing number magnitude from symbols.
+Additionally, numbers and space have been related in several ways (e.g., Dehaene, 1997; Fias, Dijck, & Gevers, 2011) and
+clinical studies have established a link between spatial and mathematical achievement (e.g., Zorzi, Priftis, & Umilta` , 2002).
+For instance, spatial processing dysfunction has been associated with basic numerical processing impairments in the
+22q11.2 deletion syndrome (Simon, 2008). Severe impairments in spatial cognition have also been reported in children with
+developmental dyscalculia (for review, see Wilson & Dehaene, 2007). Moreover, spatial and number representations share
+neural mechanisms within the parietal region (Bueti & Walsh, 2009; Hubbard, Piazza, Pinel, & Dehaene, 2005; Pinel, Piazza,
+Le Bihan, & Dehaene, 2004). In children with DCD, numerous studies (Alloway & Archibald, 2008; Alloway, 2007; Alloway,
+2009; Tsai et al., 2012; Tsai, Pan, Cherng, Hsu, & Chiu, 2009; Wilson & Maruff, 1999; Wilson, Maruff, & McKenzie, 1997;
+Wilson, Ruddock, Smits-Engelsman, Polatajko, & Blank, 2013a) reported impairments of visuo-spatial working memory or
+visuo-spatial attention. Therefore, it cannot be ruled out that impaired visuo-spatial abilities of children with DCD play a role
+in their difﬁculties  in mathematics.
+In this context, the present study compared the performances of children with DCD with those of typically developing
+age-matched peers in a nonsymbolic number comparison task (sets of dots), a symbolic number comparison task (Arabic
+digits) and a task of single digits additions.
+First, the low academic achievements of children with DCD in mathematics may rely on an impaired ANS. If this is the
+case, we should observe lower performance of children with DCD when they have to process nonsymbolic numbers in a task
+implicating the comparison of sets of dots.
+Second, difﬁculties  in mathematics of children with DCD could rely on a speciﬁc  deﬁcit  in processing symbolic numbers or
+in accessing number magnitude from symbols. If this is the case, performance of children with DCD will be impaired in the
+symbolic number task but spared in the nonsymbolic number task.
+Third, difﬁculties  to complete arithmetic problems in children with DCD may be related to impairments in processing
+symbolic numbers or in processing nonsymbolic numbers. If deﬁcits  in arithmetic of children with DCD depend on
+impairments in symbolic numbers processing only, we should ﬁnd  correlations between the scores in the additions task and
+the performances in the symbolic number comparison task but we should not ﬁnd  any link between the performances in the
+additions task and in the nonsymbolic task. Alternatively, if deﬁcits  in arithmetic arise from a cascade of deﬁcits  with a
+symbolic number processing deﬁcit  relying on a nonsymbolic number deﬁcit,  or a nonsymbolic number processing relying
+on a symbolic number deﬁcit,  we should observe correlational links between performances in the three tasks. However, it is
+critical to note that correlational analyses can suggest a relationship between these deﬁcits  but they will not reveal a causal
+link between them.
+To study the hypothesis of a relationship between impairments of numerical and spatial skills, spatial abilities of children
+were measured with the block design task of the WISC and the arrows task of the NEPSY that does not include any motor
+component.
+2. Method
+2.1. Participants
+The study involved twenty children with DCD and twenty healthy children from 7 to 10 years old (for a total of 54 children
+met). Children were recruited through advertisements in local newspapers and on the internet. Each child completed the
+Motor Assessment Battery for Children (M-ABC, Sudgen & Henderson, 1992; French version: Soppelsa & Albaret, 2004), three
+Table 1
+Demographical data and Mean score (SD) of each group (Developmental coordination disorder, DCD and Control group) on standard neuropsychological
+tests. Signiﬁcant  differences are reported with F, p and partial h2 values and test line is bolded. Similarities and Digit span sub-test indicates preserved verbal
+IQ and memory span. Impaired block design and Arrows score reﬂect  impaired visuo-spatial abilities. Each sub-scale of the MABC scale is impaired in
+children with DCD.
+Mean score (SE) Control Children with DCD F(1,38) or x2 p Value Partial h2
+Demographic data
+Age 8.5 (0.26) 8.45 (0.27) F < 1 p = 0.89
+Sex ratio 5 girls/15 boys 9 girls/11 boys 1.76 p = 0.18
+WISC-III:
+Digit span 11.6 (0.79) 10.2 (0.37) 2.42 p = 0.13
+Block design 12.27 (0.69) 7.53 (0.68) 24.00 p < 0.000 0.40
+Similarities 14.35 (0.72) 13.95 (0.72) F < 1 p = 0.70
+NEPSY
+Arrows
+ 13.1 (0.46) 8.9 (0.83) 18.44 p < 0.000 0.33
+M-ABC score 2.38 (2.35) 17.2 (5.43) 119.12 p < 0.000 0.76
+Manual dexterity 0.9 (1.23) 7.03 (3.53) 51.09 p < 0.000 0.57
+Aiming and catching 1.03 (1.44) 4.25 (2.93) 18.60 p < 0.000 0.33
+Balance 0.45 (0.82) 5.93 (3.68) 40.10 p < 0.000 0.51
+A. Gomez et al. / Research in Developmental Disabilities 43–44  (2015) 167–178  169
+
+===== P04 PDF PAGE 4 =====
+sub-scales of the WISC-IV (Digit span, Similarities, Block Design; Wechsler, 1991) and a sub-scale of the sensori-motor
+functions of the NEPSY (Korkman, Kirk, & Kemp, 2003). Results are displayed in Table 1. The two groups did not differ in
+verbal IQ, sex ratio and age as indicated in Table 1. The experiment was approved by the Ethical Committee of the Medical
+Faculty of Kremlin Biceˆtre (Paris). In accordance with the Declaration of Helsinki, a written informed consent was obtained
+from all participants and their parents before the experiment.
+2.1.1. Patients
+All children with DCD (5 girls, 15 boys) had an independent diagnosis from a pediatrician specializing in movement
+disorders and fulﬁlled  the four diagnostic criteria of the DSM-IV-TR (American Psychiatric Association, 2000) for DCD. They
+were included when they showed a signiﬁcant  motor coordination deﬁcit  as indicated by a score below the 15th percentile in
+the M-ABC (Criterion A, Sudgen & Henderson, 1992) and when this deﬁcit  had a signiﬁcant  impact on their daily life or their
+academic achievement (Criterion B). Eighteen children were known by the French Departmental Ofﬁce  for People with
+Disabilities (MDPH) because of the negative effects of their motor coordination impairments on their daily life and/or their
+academic performance. For the other two children, teachers received ofﬁcial  recommendations of the school doctor to adjust
+the academic work to their handwriting difﬁculties.  Exclusion criteria were intellectual difﬁculties  (Criterion D; WISC IV
+verbal sub scale score <8) and other medical or neurological conditions (Criterion C): a current or past history of neurological
+or psychiatric disorders, learning disabilities other than DCD, a current organic disease, a pharmacologic medication, or
+prematurity (<39 weeks of gestation). Three children with DCD were excluded: two had too low scores in WISC subtests
+suggesting the possibility of an intellectual deﬁcit 1, and one had suffered from a cerebral neonatal cytomegalovirus infection.
+One child who scored above the 15th percentile in the M-ABC was not included.
+2.1.2. Control children
+Control children (9 girls, 11 boys) were considered for inclusion in the study if they scored above the 20th percentile on
+the M-ABC. Nine control children were not included because they scored below the 15th percentile in the M-ABC. Exclusion
+criteria were the same as for children with DCD. Therefore, one child was also excluded because he had a genetic disease with
+hearing loss.
+2.2. Tests and materials
+Stimuli were displayed on a 23-inch monitor, with a 1280 /C2  1024 pixels resolution. Children were seated at a distance of
+approximately 60 cm from the screen. E-prime 2 software (www.pstnet.com) was used to control the presentation of stimuli
+and data collection.
+2.2.1. Procedure
+After a screening by phone, a questionnaire was sent to parents in order to eliminate the main causes of exclusion. All
+children performed the tests with AG and AJ, both present in the room. Tests were administered in the following ﬁxed  order:
+Verbal sub-scale of WISC-IV, blocks sub-scale of WISC-IV, ﬁne  motor sub-scales of M-ABC, nonsymbolic number comparison
+task, balance sub-scales of M-ABC, symbolic number comparison task, throwing and catching ball sub-scales of M-ABC,
+additions, Arrow sub-scale of NEPSY. All children were offered a stuffed toy at the end of the series of tests. Children spent 3 h
+in the lab, including both test sessions and periods of rest.
+2.2.2. Neuropsychological tests
+The neuropsychological assessment included three sub-scales (Digit span, Similarities, Block Design) of the WISC-IV, a
+sub-scale of the sensorimotor functions of the NEPSY (Korkman et al., 2003).
+In order to measure motor ability, children performed the Movement Assessment Battery for Children. The Movement
+Assessment Battery for Children (M-ABC, Sudgen & Henderson, 1992) provides an assessment of the everyday motor
+competence of children between the ages of 3 and 16 years. As items change with age, the appropriate age range (7–10  years)
+was applied to this study. The test included eight subtests across three different domains: ‘manual dexterity’  (placing pegs or
+changing the pegs’  row; threading a lace or threading a nut onto a bolt; drawing trail), ‘aiming and catching’  (bouncing a ball
+or catching it with two hands; throwing beanbag onto mat) and ‘balance’ (one-leg or one-board balance; walking heel-to-toe
+forwards; making a stand jump or hopping on mats). The test generated an overall motor impairment score besides a score
+for the separate domains. In this study, the French norms were used (Soppelsa & Albaret, 2004).
+2.2.3. Nonsymbolic number comparison (Fig. 1a)
+We used the same task as Piazza et al. (2010), in which participants were presented with two dots arrays and had to
+decide, without counting, which one contained more dots. The stimuli were pairs of arrays of black dots displayed in two
+white discs presented equidistant from a central ﬁxation  dot. On each trial, one array contained a ﬁxed  number of dots (n1,
+1 The ﬁrst  one scored at 6 for the similarities subtest and at 1 for the block design subtest, the second one scored at 3 for the similarities subtest and at 1 for
+the block design subtest.
+A. Gomez et al. / Research in Developmental Disabilities 43–44  (2015) 167–178170
+
+===== P04 PDF PAGE 5 =====
+the reference number): 16 for half of the trials and 32 for the other half. The other array (n2, the target number) contained
+between 10 and 22 dots (10, 12, 13, 14, 15, 17, 18, 19, 20, 22) when the reference number was 16 and between 20 and 44 dots
+(20, 24, 26, 28, 30, 34, 36, 38, 40, 44) when the reference number was 32. Stimuli were controlled for dot size and total
+occupied area in order to avoid participants using these physical features to make their decision (see Dehaene, Izard, &
+Piazza,2005), for a more detailed description of the logic behind such manipulations). Perceptual variables were randomly
+assigned to each stimulus pair such that, on average, on half of the trials, the dot size of the target number array (n2) was held
+constant, and on the other half, the size of the area occupied by the target number array (n2) was held constant; in the
+reference number arrays (n1), these parameters were varied simultaneously. Each pair was repeated 7 times. The
+experiment started with 12 training trials, followed by 140 experimental trials, organized in seven blocks. The location of the
+reference was counterbalanced and randomized. Trials were presented in a random order. Each trial began with a black
+screen of 300 ms before the presentation of a ﬁxation  white dot (500 ms) followed by two sets of dots presented for an
+unlimited duration. Participants were asked to decide which number was the largest by pressing the response box button
+corresponding to the side of the larger number of dots. In the instructions, the experimenter emphasizes both speed and
+accuracy and children were told not to count.
+2.2.4. Symbolic number comparison (Arabic digits, Fig. 1b)
+The stimuli were pairs of Arabic numerals 1–9,  measuring 200 pixels in height, presented equidistant from a ﬁxation  dot,
+in a black Pictchou2 font, size 58 (Fig. 1b). The stimuli included the 36 pairs that can be built with two different digits from 1
+to 9. Numerical distances varied from 1 to 8. All pairs were used twice. The experiment started with 3 training trials, followed
+by a block of 72 experimental trials. Each trial started with a white screen of 300 ms before the presentation of a ﬁxation
+cross (500 ms) followed by a pair of digits presented for an unlimited duration. Participants were asked to be as accurate and
+as fast as possible to decide which number was the largest by pressing the response box button on the side of the larger digit.
+2.2.5. Additions (Fig. 1c)
+Eighteen different addition problems were tested. They were composed of pairs of digits from 1 to 9 with the exclusion of
+tie problems (e.g., 5 + 5). They were presented horizontally, on the center of the screen, on a white background, in a large
+black Pictchou font, size 58, in a random order (Fig. 1c). Each trial began with a ﬁxation  cross (‘‘+’’) on the screen presented for
+1500 ms followed by an addition problem presented for an unlimited duration. Children were asked to be as accurate and as
+fast as possible to give their verbal response. Arithmetic problems remained on the screen until the experimenter had typed
+the child’s  response. Vocal responses were recorded. The onset of each vocal response was recorded with E-prime 2. Vocal
+response times were manually computed using the CheckFiles software (Protopapas, 2007) on a trial by trial basis.
+2.3. Statistical analyses
+The mean percentage of correct responses and reaction times were computed for each participant, each ratio (numerosity
+of larger set/numerosity of smaller set) in the dots patterns comparison task and each distance effect (larger digit–smaller
+digit) in the digits comparison task. RTs shorter than 150 ms and RTs slower or faster than 3 SD of the global mean (i.e. across
+all participants and conditions) were excluded from the analyses. All analyses were performed using Statistica 8 data
+analysis software (StatSoft, 2010).
+The EZ-diffusion model for two alternative-forced-choice and response time tasks (Wagenmakers, 2007) was used to
+decompose the percentage of correct responses and RT data into three distinct cognitive components: the rate of information
+processing, quantiﬁed  by drift rate (v) that indexes the signal-to-noise ratio of the information processing system; the
+response caution, quantiﬁed  by the boundary separation (a, large values of a indicate a conservative response criterion); and
+the non-decision time that accounts for the time of stimulus encoding and response execution processes (Ter). The advantage
+of this model over traditional RT analyses is that it allows to compare different components of the decision process to better
+understand processing differences between groups. ‘‘With the diffusion model, we could determine if the RT difference was
+due to more cautious responding (boundary separation), poorer evidence from the stimulus (drift rates), or slower motor
+response (non decision time)’’  (White, Ratcliff, Vasey, & McKoon, 2010). Diffusion model parameters (v, a, Ter) were
+computed for each child and for each condition according to formulas described in Wagenmakers (2007)3.
+Each of these variables was subjected to an ANOVA on repeated measure with the group (DCD versus controls) as a
+between subjects factor and the ratio (10 n2/n1 values, 0.625, 0.75, 0.8125, 0.875, 0.9375, 1.0625, 1.125, 1.1875, 1.25, 1.375)
+and the distance (6 values: 1, 2, 3, 4, 5, 6 to 8) as within subject variables in the nonsymbolic and symbolic tasks, respectively.
+As Gilmore et al (2013), we divided trials of the dot comparison task into incongruent trials and congruent trials as a
+function of the congruency between the perceptual characteristics of the dot array and its numerosity. Congruent trials
+referred to trials in which the perceptual characteristics correlate with the number of dots (for instance, in the area that
+contains the larger number of dots, the size of the dots is also larger). Incongruent trials referred to trials in which the
+perceptual characteristics and the number of dots vary in opposite directions (for instance, in the area that contains the
+2 http://lakanal.net/aide/pictchou.htm.
+3 For an excel implementation see http://www.ejwagenmakers.com/2007/EZ.xls.
+A. Gomez et al. / Research in Developmental Disabilities 43–44  (2015) 167–178  171
+
+===== P04 PDF PAGE 6 =====
+larger number of dots, the size of the dots is smaller). Mean percentage of correct responses and mean reaction times were
+subjected to an ANOVA on repeated measure with the group (DCD versus controls) as a between subjects factor and the
+congruency as a within subject factor.
+For the dot comparison task, following Pica, Lemer, Izard, and Dehaene (2004)’s  procedure, the Weber fraction (w) was
+estimated for each participant by ﬁtting  the responses curves for the two references (16 and 32) with a single sigmoid
+function of the log n1/n2 ratio. Data were analyzed in an ANOVA with the group (DCD versus controls) as a between-subject
+factor to compare ANS acuity between groups.
+3. Results
+3.1. Numerical comparison tasks
+3.1.1. Nonsymbolic number comparison
+3.1.1.1. Percentage of correct responses (Fig. 2a). An ANOVA using the percentage of correct responses as dependent variable
+showed a signiﬁcant  group effect (F(1, 38) = 10.13, p < 0.05, partial h2 = 0.21): children with DCD (M = 68%, SD = 7%) were less
+accurate in comparing sets of dots than control children (M = 75%, SD = 5%). However, the performance was modulated by the
+ratio to the same extent in both groups as indicated by a signiﬁcant  ratio effect, (F(9, 342) = 29.68, p < 0.000, partial h2 = 0.44)
+and a lack of signiﬁcant  interactions between the ratio and the group (F(9, 342) = 1.22, p = 0.28). Children in both groups were
+more accurate in discriminating between two numbers when the ratio between the numerosity of the largest and the
+smallest set increased.
+3.1.1.2. Reaction times (Fig. 2b). Following the data-trimming procedure, 1.18% of data from TD children and 2.5% of data
+from children with DCD were removed from the analyses Fig. 2.
+An ANOVA on mean RT showed no signiﬁcant  group effects (M = 1777.9, SD = 377.2 for children with DCD and M = 1799.6,
+SD = 507.0 for controls; F(1, 38) = 0.00, p = 0.92). A signiﬁcant  ratio effect was found (F(9, 342) = 3.71, p < 0.001, partial
+h2 = 0.09). Linear trend analysis indicated that the mean response time of children decreased linearly with the ratio (F(1,
+38) = 16.08, p < 0.001). The interaction between ratio and group was not signiﬁcant  (F(9, 342) = 0.95, p = 0.48). Children of
+both groups were faster to discriminate between two numbers when the ratio between the numerosity of the largest and the
+smallest set increased.
+Fig. 2. Percentage of correct responses (a) and reaction time (b) on the dots comparison task as a function of the ratio. Red circles are for children with DCD,
+blue diamonds are for controls. n1 is the larger numerosity, n2 is the smaller numerosity. Error bars are standard errors. * is for p < .05, NS is for non-
+signiﬁcant.
+Fig. 1. (a) Dots comparison task, (b) symbolic digits comparison task and (c) addition task.
+A. Gomez et al. / Research in Developmental Disabilities 43–44  (2015) 167–178172
+
+===== P04 PDF PAGE 7 =====
+3.1.1.3. Diffusion model parameters (a, v, Ter). An ANOVA on the drift rate (v) showed a signiﬁcant  group effect (F(1,
+38) = 28.87, p < 0.001, partial h2 = 0.43): the mean value of v was lower in children with DCD (M = 0.001, SD = 0.001) than in
+control children (M = 0.002, SD = 0.000). Therefore, despite no group differences in RTs, the difference in the drift rates
+indicated that children with DCD were impaired in extracting numerical evidence from nonsymbolic stimuli. The ratio effect
+was signiﬁcant  (F(9, 342) = 30.45, p < 0.001, partial h2 = 0.44). Linear trend analysis indicated that the value of v increased
+linearly with the ratio (F(1, 38) = 227.18, p < 0.001): in both groups, evidence of differences between the two nonsymbolic
+numbers were easier to extract when the ratio between the two numbers increased. To better understand this trend, we
+grouped the drift rate values (v) for the ﬁve  largest ratio on one hand and for the ﬁve  smallest ratio on the other hand. An
+ANOVA was conducted with the large/small ratio as a within factor and the group as a between factor. The results showed a
+signiﬁcant  interaction between ratio and group: (F(1, 38) = 13.14, p < 0.001). Post-hoc comparisons (Bonferroni) revealed
+that children with DCD were impaired in extracting numerical information for large ratio (p < 0.001), but were not different
+from controls for small ratio (p = 0.22).
+An ANOVA on the boundary separation (a) showed no signiﬁcant  group effect (M = 6.78, SD = 1.01 for children with DCD
+and M = 6.14, SD = 1.36 for controls; F(1, 38) = 2.81, p = 0.10). This suggests that children of both groups used the same
+decision criterion. The ratio effect was signiﬁcant  (F(9, 342) = 2.64, p < 0.01, partial h2 = 0.07). Linear trend analysis indicated
+that the mean value of a increased linearly with the ratio (F(1, 38) = 7.27, p < 0.05). The interaction between ratio and group
+was not signiﬁcant  (F(9, 342) = 1.22, p = 0.27).
+An ANOVA on the non-decision time (Ter) revealed a signiﬁcant  group effect (F(1, 38) = 15.095, p < 0.001, partial
+h2 = 0.28): the non-decision response time was shorter in children with DCD (M = 722 ms, SD = 163 ms) than in controls
+(M = 957 ms, SD = 216 ms). This result could reﬂect  an increase in impulsive responses in children with DCD. The ratio effect
+was also signiﬁcant  (F(9, 342) = 3.60, p < 0.001, partial h2 = 0.09). Linear trend analysis indicated that the non-decision
+response time decreased linearly with the size of the ratio (F(1, 38) = 10.61, p < 0.01). The interaction between ratio and
+group was not signiﬁcant  (F(9, 342) = 0.72, p = 0.69).
+3.1.1.4. Congruent and incongruent trials. All children were less accurate in the incongruent trials (M = 0.68, SD = 0.10) than in
+the congruent trials (M = 0.77, SD = 0.07), F(1, 38) = 22,67; p < 0.001). However, there was no signiﬁcant  interaction between
+congruency and the group on accuracy (F(1, 38) < 1). Children were not signiﬁcantly  slower in the incongruent trials
+(M = 1780 ms, SD = 413 ms) than in the congruent trials (M = 1732 ms, SD = 401 ms, F(1,38) = 22,67; p < 0.001) and the
+interaction between congruency and the group was not signiﬁcant  (F(1,38) < 1).
+3.1.1.5. Weber fractions (Fig. 3). We plotted the proportion of trials in which children responded that n2 was larger than n1
+(reference array of 16 or 32 dots) as a function of n2 for each group. In both groups, these curves were sigmoid (Fig. 3a) and
+became parallel when responses were plotted as a function of the log of the ratio of the two numbers to be compared (log n1/
+n2, Fig. 3b).
+An ANOVA on mean Weber fractions showed a signiﬁcant  group effect (F(1, 38) = 10.14, p < 0.01, partial h2 = 0.01): the
+mean value of w was signiﬁcantly  larger in children with DCD (0.34 /C6  0.18) than in control (0.20 /C6  0.06).
+Fig. 3. Performance in the dot comparison task as a function of group (Controls in blue, and Children with DCD in red) for each number of dots in the
+reference array (squares, n1 = 16; diamonds, n1 = 32). n1 is the reference numerosity, n2 is the deviant numerosity. The proportion of trials in which
+children responded that n2 was larger than n1 is plotted as a function of n2 on a linear scale (a) and on a logarithmic scale (b). The ﬁtted  curves are derived
+from the equations that are described in Piazza et al. (2004).
+A. Gomez et al. / Research in Developmental Disabilities 43–44  (2015) 167–178  173
+
+===== P04 PDF PAGE 8 =====
+3.1.2. Symbolic number comparison
+3.1.2.1. Percentage of correct responses (Fig. 4a). An ANOVA on percentage of correct responses showed no signiﬁcant  group
+effect (M = 92%, SD = 11.1% for children with DCD and M = 96.0%, SD = 5.1% for controls; F(1, 38) = 1.01, p = 0.32). Moreover,
+the performance was modulated by the distance to the same extent in both groups as indicated by the signiﬁcant  distance
+effect (F (5, 190) = 16.93, p < 0.001, partial h2 = 0.31) and the lack of a signiﬁcant  interaction between distance and group (F(5,
+190) = 1.0, p = 0.36). Children were more accurate in discriminating between two numbers when the distance between these
+two numbers increased (Fig. 4).
+3.1.2.2. Reaction times (Fig. 4b). Following the data-trimming procedure, 0.66% of data from TD children and 2.26% of data
+from children with DCD were removed from the analyses.
+An ANOVA on mean RT showed a signiﬁcant  group effect (F(1, 38) = 9.30, p < 0.01, partial h2 = 0.20): children with DCD
+(M = 1316.2 ms, SD = 240.0 ms) were slower in comparing Arabic digits than control children (M = 1079.6 ms, SD = 260.6 ms).
+However, the mean RT was modulated by the distance to the same extent in both groups as indicated by a signiﬁcant  effect of
+the distance (F(5, 190) = 26.60, p < 0.001, partial h2 = 0.41) and the lack of signiﬁcant  interaction between the distance and
+the group (F(5, 190) = 1.27, p = 0.28). Linear trend analyses indicated that the response time decreased linearly with the
+distance (F(1, 38) = 92.56, p < 0.001). Children were faster to discriminate between two numbers when the distance between
+these two numbers increased.
+3.1.2.3. Diffusion model parameters (a, v, Ter). An ANOVA on the drift rate (v) showed a signiﬁcant  group effect (F(1,
+38) = 18.02, p < 0.001, partial h2 = 0.32): the mean value of v was lower in children with DCD (M = 0.005, SD = 0.002) than in
+control children (M = 0.007; SD = 0.002). The effect of the distance was signiﬁcant  (F(5, 190) = 10.74, p < 0.001, partial
+h2 = 0.22). Linear trend analysis indicated that the value of v increased linearly with the distance (F(1, 38) = 63.51, p < 0.001).
+The interaction between distance and group was not signiﬁcant  (F < 1). An ANOVA on the boundary separation (a) showed a
+signiﬁcant  group effect (F(1, 38) = 17.09, p < 0.001, partial h2 = 0.31). The value of a was higher in children with DCD
+(M = 6.27, SD = 0.99) than in controls (M = 5.53, SD = 1.51). The effect of distance was signiﬁcant  (F(5, 190) = 2.54, p < 0.05,
+partial h2 = 0.06). Linear trend analysis indicated that the value of a increased linearly with the distance (F(1, 38) = 14.74,
+p < 0.001). No interactions were found between group and distance (F(5, 190) = 1.55, p = 0.18). An ANOVA on the non-
+decision time (Ter) showed no signiﬁcant  group effect (M = 715.0, SD = 124.0 for children with DCD and M = 673.9, SD = 129.8
+for controls; F(1, 38) < 1, p = 0.55). No signiﬁcant  effects of the distance were found (F(5, 190) = 5.07, p < 0.001, partial
+h2 = 0.12). Linear trend analysis indicated that non-decision response time decreased linearly with the distance (F(1,
+38) = 23.96, p < 0.001). The interaction between the distance and the group was not signiﬁcant  (F(5, 190) = 1.10, p = 0.36).
+3.2. Additions
+Accuracy scores (mean proportion of correct responses) and mean RT for correct responses were computed for each child.
+Each of these variables was subjected to an ANOVA on repeated measure with the group (DCD versus controls) as a between
+subjects factor.
+An ANOVA on percentage of correct response showed no signiﬁcant  group effect (F(1, 38) = 3.07, p = 0.09): children with
+DCD were as accurate in solving additions (M = 86.2%, SD = 16.7%) as control children (M = 93.9%, SD = 10.3%).
+An ANOVA on mean RT for correct responses also showed a signiﬁcant  group effect (F(1, 38) = 17.44, p < 0.001, partial
+h2 = 0.31): children with DCD were slower (M = 4 285 ms, SD = 1 545 ms) to solve single-digits additions than control children
+(M = 2 565ms, SD = 1 002 ms).
+Fig. 4. Percentage of correct responses (a) and reaction time (b) in the Arabic digit comparison task as a function of the distance between the two compared
+numbers. Red circles are for children with DCD, blue diamonds are for controls. Error bars are standard errors. * is for p < .05, NS is for non-signiﬁcant.
+A. Gomez et al. / Research in Developmental Disabilities 43–44  (2015) 167–178174
+
+===== P04 PDF PAGE 9 =====
+3.3. Correlational analyses in the DCD group
+To better understand the mechanisms of numerical impairments of children with DCD, Pearson correlational analyses
+were computed in the DCD group, after partialing out the effects of age and verbal IQ.
+First, we investigated the relationship between a deﬁcit  in nonsymbolic number processing and impaired symbolic
+numerical skills. To avoid multiple correlation analyses, we selected the measure for which we observed differences between
+the two groups of children (percentage of correct response in the dot comparison task, RT in the digit comparison task and
+addition tasks). The mean percentage of correct response in the dots comparison task was negatively correlated with the
+mean RT in both the digits comparison task (r = /C0 0.57, p < 0.05) and the additions task (r = /C0 0.50, p < 0.05): children who
+were less accurate in comparing sets of dots were also slower in comparing and adding symbolic digits. Accordingly, the
+acuity of the ANS as measured by w, was also signiﬁcantly  correlated with the mean RT to compare Arabic digits (r = 54,
+p < 0.05): children with lower ANS acuity were slower in comparing symbolic numbers. The mean RTs in the digits
+comparison task and in the additions task were also correlated (r = 0.59, p < 0.01): children who were slower to compare two
+Arabic digits were also slower in solving single digits additions. There was no direct correlation between the Weber fraction
+w and the mean RT to solve additions (r = 0.43, p < 0.075).
+Second, we computed Pearson correlations between performance in spatial tasks and numerical scores: none of these
+correlations were signiﬁcant  (jrsj < 0.43, ps > 0.086).
+4. Discussion
+This study shows for the ﬁrst  time that children with DCD are impaired in processing both symbolic and nonsymbolic
+numbers. When compared with typically developing children matched for age, children with DCD had higher weber
+fractions (i.e. less precise ANS) and they were less accurate when they had to compare two sets of dots. Even if children with
+DCD were as fast as control children to decide which of the two presented arrays contained the larger number of dots, they
+had more difﬁculties  in extracting numerical information from stimuli, as indicated by the lower drift rate values. In the
+symbolic number comparison task, children with DCD were slower to compare digits and had more difﬁculties  in extracting
+numerical information from Arabic symbols (lower drift rate values) relative to their typically developing peers.
+Many researchers (Dehaene & Changeux, 1993; Gallistel & Gelman, 1992; Verguts & Fias, 2004; Piazza, 2010) hold the
+view that the ANS is the basis on which children build their representation of symbolic numbers; according to this view,
+exact representations of symbolic numbers are mapped onto the ANS (e.g., Izard & Dehaene, 2008; Verguts & Fias, 2004).
+Accordingly, impairments in the processing of symbolic numbers and low mathematical achievements would result from a
+core dysfunction of approximate number representations (e.g., Mazzocco et al., 2011a; Piazza et al., 2010). A correlational
+approach, in the DCD group, showed that lower accuracy and acuity (w) in the dots comparison task was correlated with
+higher mean response time in the digits comparison task: this observation strongly suggests that children with DCD who
+experience large impairments in the nonsymbolic task will also perform poorly in a symbolic task. This is consistent with the
+view that differences in ANS acuity are associated with an impaired processing of symbolic numbers in children with DCD.
+Moreover, children with DCD were slower to solve simple additions of single digits and those who were the slowest in the
+additions task were also the least accurate in discriminating large numerosities in the nonsymbolic task. Overall, these
+ﬁndings  provide evidence for a link between a deﬁcit  in arithmetics, a deﬁcit  in symbolic number processing and a reduced
+acuity of the ANS in DCD. These results are consistent with the hypothesis that both arithmetics and symbolic number
+processing deﬁcits  could result from a core dysfunction of the ANS in DCD. Indeed, deﬁcits  in arithmetics in children with
+DCD could arise from a cascade of deﬁcits:  a fundamental impairment in the representation of nonsymbolic numbers can
+impair the representation of exact numbers, which in turn, would account for children’s  difﬁculties  in calculation. However,
+we cannot rule out the alternative hypothesis that DCD would initially impair the ability to construct an exact representation
+of symbolic number. This primary deﬁcit  would later prevent children with DCD from reﬁning  their ANS as efﬁciently  as
+typically developing children do (for a similar hypothesis in developmental dyscalculia, see Noe¨ l & Rousselle, 2011; De
+Smedt, Noe¨ l, Gilmore, & Ansari, 2013). Longitudinal studies in young children with DCD will be necessary to know which
+deﬁcit  occurs ﬁrst  and thus, to distinguish between these two hypotheses.
+Could the observed group differences be explained by general factors such as intellectual ability or executive functions?
+Indeed, a link between individual differences in ﬂuid  intelligence and mathematics achievement has been reported in several
+studies (Primi, Ferra˜o, & Almeida, 2010; Taub, Keith, Floyd, & McGrew, 2008). It has also been proposed that, in some cases,
+low mathematics achievement could be the consequence of low general cognitive processes, for instance, intelligence (i.e.,
+IQ), rather than of an impaired number-speciﬁc  cognitive process (e.g., Bartelet, Ansari, Vaessen, & Blomert, 2014). However,
+in the present study, there was no difference of verbal IQ between groups. Therefore, poor mathematical achievement in
+children with DCD cannot be attributed to a lower intelligence. These results are consistent with previous ﬁndings  in
+children with mathematical learning deﬁcits,  who had an average IQ, and still exhibited lower mathematics’  achievements
+than TD children when IQ was controlled (Geary, 2011).
+Several studies reported an impairment of executive functions, including inhibition, working memory and executive
+attention, in children with DCD (see Wilson, Ruddock, Smits-Engelsman, Polatajko, & Blank, 2013 for a metaanalysis). On the
+other hand, a series of studies showed that executive control predicted children’s  mathematics achievements (e.g., Bull, Espy,
+& Wiebe, 2008; Lefevre et al., 2013; Pritchard & Woodward, 2010). These two lines of research question the role of impaired
+A. Gomez et al. / Research in Developmental Disabilities 43–44  (2015) 167–178  175
+
+===== P04 PDF PAGE 10 =====
+executive functions in the mathematical difﬁculties  experienced by children with DCD. A recent study (Gilmore et al., 2013)
+provided evidence that the relationship between dot comparison performance and mathematics achievements speciﬁcally
+depended on inhibition skills as opposed to more general executive functions. In typical dot comparison tasks like the one we
+used here, physical features such as dot size, dot density or total area are controlled across trials so as to avoid participants
+using these cues when deciding which array contains the largest number of dots. In congruent trials, the physical
+characteristics correlate with the number of dots (for instance, in the area that contains the larger number of dots, the size of
+the dots is also larger); in incongruent trials, the perceptual characteristics and the number of dots vary in opposite
+directions (e.g., in the area that contains the larger number of dots, the size of the dots is smaller). Therefore, in incongruent
+trials, children have to inhibit the information about the physical features of the dots in order to respond only to the number
+of dots. Consistent with this, Gilmore et al (2013) reported that children were signiﬁcantly  less accurate and slower on the
+incongruent trials compared to the congruent trials. They argued that differences between incongruent and congruent trials
+reﬂected  the need to inhibit a response based on visual characteristics only in incongruent trials. Therefore, if differences in
+performance between children with DCD and typical developing children in the dot comparison task of the present study
+were due to lower inhibition skills in children with DCD, we would expect to ﬁnd  higher differences in performance between
+incongruent trials and congruent trials in children with DCD as compared to typically developing children. The results of the
+present study did not conﬁrm  this hypothesis: all children showed lower performance in incongruent as compared to
+congruent trials but the size of the differences in performance was identical between the two groups. Therefore, we have no
+evidence of a particular link between impaired inhibition skills and low performance in the dot comparison task in children
+with DCD.
+Consistent with previous studies showing visuo-spatial working memory and visuo-spatial attentional impairments
+studies (Alloway & Archibald, 2008; Alloway, 2007; Alloway, 2009; Tsai et al., 2012; Tsai et al., 2009; Wilson & Maruff, 1999;
+Wilson, 1997; Wilson et al., 2013), visuo-spatial abilities of children with DCD were severely impaired in the present study.
+Children’s  performance in the block design task of the WISC and in the arrows task of the NEPSY were far away lower than
+those of their control peers. These poor performance cannot be explained by a motor deﬁcit  since the NEPSY task involved no
+motor component and therefore is more likely to reﬂect  a visuo-spatial dysfunction. However, there was no correlation
+between the scores in these two tasks and children’s  performance in the numerical tasks. Therefore, the present study
+provides no evidence for a speciﬁc  link between visuo-spatial and numerical deﬁcits  in DCD. It has to be noted though that
+spatial ability refers to multiple skills and components And the present study did not exhaustively deal with all of them.
+Additional studies are thus needed to identify clearly whether some speciﬁc  visuo-spatial functions have an impact on
+numerical performance in children with DCD.
+This study shows that children with DCD are impaired in processing numerical information from stimuli regardless of the
+form of their presentation, whether symbolic (Arabic numbers) or nonsymbolic (sets of dots). This is a ﬁrst  step towards a
+better characterisation of difﬁculties  in mathematics in DCD. These results suggest that a systematic evaluation by clinicians
+using both symbolic and nonsymbolic numerical processing in children with DCD could provide a comprehensive picture of
+their deﬁcits.  Our results also suggest that educational interventions that tap into both nonsymbolic and symbolic systems
+could be efﬁcient  for children with DCD who struggle with mathematics at school.
+Additional studies will be conducted to conﬁrm  these impairments and to better understand the mechanisms that
+underlie these numerical deﬁcits.  Future research will test the existence of a causal link between impairments of the
+nonsymbolic and symbolic systems, as well as between impairments of numerical cognition and mathematic achievement in
+children with DCD. The role played by the impairments on the different components of visuospatial processing and executive
+functions in the mathematical difﬁculties  of these children should also be explored. Neuroimaging studies will be essential to
+examine the neural correlates of these impairments in DCD and, in particular, the role played by the parietal region. We
+propose that future studies using numerical educational interventions to enhance numerical abilities in children with DCD
+should focus on remediation programs allowing to assess which speciﬁc  component is efﬁcient.
+Role of the funding source
+The Fondation pour la Recherche Me´ dicale (FRM) funded the ﬁrst  author’s  position and provided ﬁnancial  support for the
+conduct of the research. The FRM has not be involved in the study design; in the collection, analysis and interpretation of
+data; in the writing of the report; and in the decision to submit the article for publication.
+References
+Alloway, T. P. (2007). Working memory, reading, and mathematical skills in children with developmental coordination disorder. Journal of Experimental Child
+Psychology, 96(1), 20–36.  DOI 10.1016/j.jecp.2006.07.002.
+Alloway, T. P. (2009). Working memory in children with developmental disorders. Journal of Learning Disabilities, 42, 372–382.
+Alloway, T. P., & Archibald, L. (2008). Working memory and learning in children with developmental coordination disorder and speciﬁc  language impairment.
+Journal of Learning Disabilities, 41(3), 251–262.  DOI 10.1177/0022219408315815.
+Alloway, T. P., & Warner, C. (2008). Task-speciﬁc  training, learning, and memory for children with developmental coordination disorder: A pilot study. Perceptual
+and Motor Skills, 107(2), 473–480.  DOI 10.2466/pms.107.2.473-480.
+American Psychiatric Association (2000). DSM-IV-TR. diagnostic and statistical manual of mental disorders (Fourth edition). Washington, DC: Text Revision (A P
+Association Ed).
+A. Gomez et al. / Research in Developmental Disabilities 43–44  (2015) 167–178176
+
+===== P04 PDF PAGE 11 =====
+Ansari, D., & Karmiloff-Smith, A. (2002). Atypical trajectories of number development: A neuroconstructivist perspective. Trends in Cognitive Sciences, 6(12), 511–
+516. DOI 10.1016/S1364-6613(02)02040-5.
+Bartelet, D., Ansari, D., Vaessen, A., & Blomert, L. (2014). Cognitive subtypes of mathematics learning difﬁculties  in primary education. Research in Developmental
+Disabilities, 35(3), 657–670.
+Bishop, D. V. M. (2010). Which neurodevelopmental disorders get researched and why? PLoS ONE, 5(11), e15112. DOI 10.1371/journal.pone.0015112.
+Bo, J., Colbert, A., Lee, C., Schaffert, J., Oswald, K., & Neill, R. (2014). Examining the relationship between motor assessments and handwriting consistency in
+children with and without probable Developmental Coordination Disorder. Research in Developmental Disabilities, 35(9), 2035–2043.  Retrieved from http://
+www.sciencedirect.com/science/article/pii/S0891422214001838
+Bueti, D., & Walsh, V. (2009). The parietal cortex and the representation of time, space, number and other magnitudes. Philosophical Transactions of the Royal Society
+of London. Series B, Biological Sciences, 364(1525), 1831–1840.  DOI 10.1098/rstb.2009.0028.
+Bull, R., Espy, K. K. A., & Wiebe, S. A. (2008). Short-term memory, working memory, and executive functioning in preschoolers: Longitudinal predictors of
+mathematical achievement at age 7 years. Developmental Neuropsychology, 33(3), 205–228.  http://dx.doi.org/10.1080/87565640801982312
+Chang, S.-H., & Yu, N.-Y. (2010). Characterization of motor control in handwriting difﬁculties  in children with or without developmental coordination disorder.
+Developmental Medicine and Child Neurology, 52(3), 244–250.  DOI 10.1111/j.1469-8749.2009.03478.x.
+Dehaene, S. (1997). The number sense: How the mind creates mathematics (Vol. 1997). Retrieved from hhttp://books.google.com/book-
+s?hl=fr&lr=&id=2zkS7ylIDlsC&pgis=1i.
+Dehaene, S. (2003). The neural basis of the Weber-Fechner law: A logarithmic mental number line. Trends in Cognitive Sciences, 7(4), 145–147.  Retrieved from
+hhttp://www.ncbi.nlm.nih.gov/pubmed/12691758i.
+Dehaene, S., & Changeux, J. (1993). Development of elementary numerical abilities: A neuronal model. Journal of Cognitive Neuroscience, 5(4), 390–407.  http://
+dx.doi.org/10.1162/jocn.1993.5.4.390
+Dehaene, S., Dehaene-Lambertz, G., & Cohen, L. (1998). Abstract representations of numbers in the animal and human brain. Trends in Neurosciences, 21(8), 355–
+361. DOI 10.1016/S0166-2236(98)01263-6.
+Dehaene, S., Izard, V., & Piazza, M. (2005). Control over non-numerical parameters in numerosity experiments. (Unpublished Manuscript) Available on
+hwww.unicog.orgi.
+Dehaene, S., Molko, N., Cohen, L., & Wilson, A. J. (2004). Arithmetic and the brain. Current Opinion in Neurobiology, 14, 218–224  DOI 10.1016/j.conb.2004.03.008.
+De Smedt, B., Noe¨ l, M., Gilmore, C., & Ansari, D. (2013). How do symbolic and non-symbolic numerical magnitude processing skills relate to individual differences
+in children’s  mathematical skills?. A review of evidence from. Trends in Neuroscience and Education, 2(2), 48–55.  Retrieved from hhttp://www.sciencedir-
+ect.com/science/article/pii/S221194931300015Xi.
+Feigenson, L., Dehaene, S., & Spelke, E. (2004). Core systems of number. Trends in Cognitive Sciences, 8(7), 307–314.  DOI 10.1016/j.tics.2004.05.002.
+Fias, W., Dijck, J. v., & Gevers, W. (2011). How number is associated with space?: The role of working memory. Attention and Performance, 24, 133–148  (Space, Time
+and number in the brain) Retrieved from hhttps://biblio.ugent.be/publication/1226998/ﬁle/3146624.pdf i.
+Gallistel, C., & Gelman, R. (1992). Preverbal and verbal counting and computation. Cognition, 44(1), 43–74.  Retrieved from http://www.sciencedirect.com/science/
+article/pii/001002779290050R
+Geary, D. C. (2011). Cognitive predictors of achievement growth in mathematics: A 5-year longitudinal study. Developmental Psychology, 47(6), 1539–1552.  DOI
+10.1037/a0025510.
+Gilmore, C., Attridge, N., Clayton, S., Cragg, L., Johnson, S., Marlow, N., et al. (2013). Individual differences in inhibitory control, not non-verbal number acuity,
+correlate with mathematics achievement. PLoS ONE, 8(6), 1–9.  DOI 10.1371/journal.pone.0067374.
+Gilmore, C., McCarthy, S. E., & Spelke, E. S. (2010). Non-symbolic arithmetic abilities and mathematics achievement in the ﬁrst  year of formal schooling. Cognition,
+115(3), 394–406.  DOI 10.1016/j.cognition.2010.02.002.
+Halberda, J., & Feigenson, L. (2008). Developmental change in the acuity of the ‘‘Number Sense’’:  The approximate number system in 3-, 4-, 5-, and 6-year-olds and
+adults. Developmental Psychology, 44(5), 1457–1465.  DOI 10.1037/a0012682.
+Halberda, J., Mazzocco, M. M. M., & Feigenson, L. (2008). Individual differences in non-verbal number acuity correlate with maths achievement. Nature, 455(7213),
+665–668.  DOI 10.1038/nature07246.
+Holloway, I. D. I., & Ansari, D. (2009). Mapping numerical magnitudes onto symbols: The numerical distance effect and individual differences in children’s
+mathematics achievement. Journal of Experimental Child Psychology, 103(1), 17–29.  DOI 10.1016/j.jecp.2008.04.001.
+Hubbard, E. M., Piazza, M., Pinel, P., & Dehaene, S. (2005). Interactions between number and space in parietal cortex. Nature Reviews Neuroscience, 6(6), 435–448.
+DOI 10.1038/nrn1684.
+Izard, V., & Dehaene, S. (2008). Calibrating the mental number line. Cognition, 106(3), 1221–1247.  DOI 10.1016/j.cognition.2007.06.004.
+Izard, V., Sann, C., Spelke, E. S., & Streri, A. (2009). Newborn infants perceive abstract numbers. Proceedings of the National Academy of Sciences of the United States of
+America, 106(25), 10382–10385.  DOI 10.1073/pnas.0812142106.
+Korkman, M., Kirk, U., & Kemp, S. L. (2003). Bilan neuropsychologique de l’enfant  (NEPSY). Paris, France: Les Editions du centre de psychologie applique´ e.
+Lefevre, J.-A., Berrigan, L., Vendetti, C., Kamawar, D., Bisanz, J., Skwarchuk, S.-L., & Smith-Chant, B. L. (2013). The role of executive attention in the acquisition of
+mathematical skills for children in Grades 2 through 4. Journal of Experimental Child Psychology, 114(2), 243–261.  http://dx.doi.org/10.1016/j.jecp.2012.10.005
+Libertus, M. E., Odic, D., & Halberda, J. (2012). Intuitive sense of number correlates with math scores on college-entrance examination. Acta Psychologica, 141(3),
+373–379.  DOI 10.1016/j.actpsy.2012.09.009.
+Lingam, R., Hunt, L., Golding, J., Jongmans, M., & Emond, A. (2009). Prevalence of developmental coordination disorder using the DSM-IV at 7 years of age: a UK
+population-based study. Pediatrics, 123(4), e693–e700.  DOI 10.1542/peds.2008-1770.
+Mazzocco, M., Feigenson, L., & Halberda, J. (2011a). Impaired acuity of the approximate number system underlies mathematical learning disability (dyscalculia).
+Child Development, 82(4), 1224–1237.
+Mazzocco, M., Feigenson, L., & Halberda, J. (2011b). Preschoolers’  precision of the approximate number system predicts later school mathematics performance.
+PLoS ONE, 6(9), 1–8.  DOI 10.1371/journal.pone.0023749.
+Mussolin, C., Mejias, S., & Noe¨ l, M.-P. (2010). Symbolic and nonsymbolic number comparison in children with and without dyscalculia. Cognition, 115(1), 10–25.
+DOI 10.1016/j.cognition.2009.10.006.
+Nieder, A., & Dehaene, S. (2009). Representation of number in the brain. Annual Review of Neuroscience, 32, 185–208  DOI 10.1146/annurev.neuro.051508.135550.
+Noe¨ l, M.-P., & Rousselle, L. (2011). Developmental changes in the proﬁles  of dyscalculia: An explanation based on a double exact-and-approximate number
+representation model. Frontiers in Human Neuroscience, 5(December), 165. DOI 10.3389/fnhum.2011.00165.
+Park, J., & Brannon, E. M. (2013). Training the approximate number system improves math proﬁciency.  Psychological Science, 24(10), 2013–2019.  DOI 10.1177/
+0956797613482944.
+Piazza, M. (2010). Neurocognitive start-up tools for symbolic number representations. Trends in Cognitive Sciences, 14(12), 542–551.  DOI 10.1016/
+j.tics.2010.09.008.
+Piazza, M., Facoetti, A., Trussardi, A. N., Berteletti, I., Conte, S., Lucangeli, D., et al. (2010). Developmental trajectory of number acuity reveals a severe impairment
+in developmental dyscalculia. Cognition, 116(1), 33–41.  DOI 10.1016/j.cognition.2010.03.012.
+Piazza, M., & Izard, V. (2009). How humans count: Numerosity and the parietal cortex. The Neuroscientist, 15(3), 261–273.  DOI 10.1177/1073858409333073.
+Piazza, M., Pica, P., Izard, V., Spelke, E. S., & Dehaene, S. (2013). Education enhances the acuity of the nonverbal approximate number system. Psychological Science,
+24(6), 1037–1043.  DOI 10.1177/0956797612464057.
+Pica, P., Lemer, C., Izard, V., & Dehaene, S. (2004). Exact and approximate arithmetic in an Amazonian indigene group. Science, 306(5695), 499–503.  DOI 10.1126/
+science.1102085.
+Pieters, S., Desoete, A., Van Waelvelde, H., Vanderswalmen, R., & Roeyers, H. (2012). Mathematical problems in children with developmental coordination
+disorder. Research in Developmental Disabilities, 33(4), 1128–1135.  DOI 10.1016/j.ridd.2012.02.007.
+A. Gomez et al. / Research in Developmental Disabilities 43–44  (2015) 167–178  177
+
+===== P04 PDF PAGE 12 =====
+Pinel, P., Piazza, M., Le Bihan, D., & Dehaene, S. (2004). Distributed and overlapping cerebral representations of number, size, and luminance during comparative
+judgments. Neuron, 41(6), 983–993.  Retrieved from hhttp://www.ncbi.nlm.nih.gov/pubmed/15046729i.
+Price, G. R., Holloway, I., Ra¨ sa¨ nen, P., Vesterinen, M., & Ansari, D. (2007). Impaired parietal magnitude processing in developmental dyscalculia. Current Biology,
+17(24), 1042–1043.  DOI 10.1016/j.cub.2007.10.013.
+Primi, R., Ferra˜o, M., & Almeida, L. (2010). Fluid intelligence as a predictor of learning: A longitudinal multilevel approach applied to math. Learning and Individual
+Differences, 20(5), 446–451.
+Pritchard, V. E., & Woodward, L. L. J. (2010). Preschool executive functioning abilities predict early mathematics achievement. Developmental Psychology, 46(5),
+1176–1191.  Retrieved from http://psycnet.apa.org/journals/dev/46/5/1176/
+Protopapas, A. (2007). CheckVocal: A program to facilitate checking the accuracy and response time of vocal responses from DMDX. Behavior Research Methods,
+39(4), 859–862.
+Prunty, M. M., Barnett, A. L., Wilmut, K., & Plumb, M. S. (2013). Handwriting speed in children with developmental coordination disorder: Are they really slower?
+Research in Developmental Disabilities, 34(9), 2927–2936.  DOI 10.1016/j.ridd.2013.06.005.
+Prunty, M. M., Barnett, A. L., Wilmut, K., & Plumb, M. S. (2014). Research in developmental disabilities: An examination of writing pauses in the handwriting of
+children with developmental coordination disorder. Research in Developmental Disabilities, 35(11), 2894–2905.  DOI 10.1016/j.ridd.2014.07.033.
+Rosenblum, S., & Livneh-Zirinski, M. (2008). Handwriting process and product characteristics of children diagnosed with developmental coordination disorder.
+Human Movement Science, 27(2), 200–214.  DOI 10.1016/j.humov.2008.02.011.
+Rosenblum, S., Margieh, J. A., & Engel-Yeger, B. (2013). Handwriting features of children with developmental coordination disorder—Results  of triangular
+evaluation. Research in Developmental Disabilities, 34(11), 4134–4141.  DOI 10.1016/j.ridd.2013.08.009.
+Rousselle, L., & Noe¨ l, M.-P. (2007). Basic numerical skills in children with mathematics learning disabilities: A comparison of symbolic vs non-symbolic number
+magnitude processing. Cognition, 102(3), 361–395.  DOI 10.1016/j.cognition.2006.01.005.
+Sasanguie, D., Go¨ bel, S., Moll, K., Smets, K., & Reynvoet, B. (2013). Approximate number sense, symbolic number processing, or number–space  mappings: What
+underlies mathematics achievement? Journal of Experimental Child Psychology, 114(3), 418–431.  Retrieved from hhttp://www.sciencedirect.com/science/
+article/pii/S0022096512002020i.
+Simon, T. T. J. (2008). An new account of the neurocognitive foundations of impairments in space, time and number processing in children with chromosome
+22q11.2 deletion syndrome. Developmental Disabilities Research Reviews, 14(1), 52–58.
+Soppelsa, R., & Albaret, J. (2004). M-ABC, Batterie d’e´valuation du mouvement de l’enfant,  Henderson Sudgen, 1992, adaptation franc¸aise. Paris, France: Les Editions du
+centre de psychologie applique´ e.
+Spelke, E. S. (2000). Core knowledge. American Psychologist, 55(11), 1233–1243.
+Starr, A., Libertus, M. E., & Brannon, E. M. (2013). Number sense in infancy predicts mathematical abilities in childhood. Proceedings of the National Academy of
+Sciences of the United States of America, 110(45), 18116–18120.  DOI 10.1073/pnas.1302751110.
+StatSoft (2010). Statistica. StatSoft, Inc Retrieved from hhttp://www.statsoft.com/i.
+Sudgen, D., & Henderson, S. (1992). Movement assessment battery for children (movement ABC). Oxford, UK: Pearson Assessment.
+Taub, G., Keith, T., Floyd, R., & McGrew, K. (2008). Effects of general and broad cognitive abilities on mathematics achievement. School Psychology Quaterly, 23(2),
+187.
+Tsai, C., Chang, Y.-K., Hung, T.-M., Tseng, Y.-T., Chen, T.-C., Alloway, T. P., et al. (2012). The neurophysiological performance of visuospatial working memory in
+children with developmental coordination disorder. Developmental Medicine and Child Neurology, 54(12), 1–7.  DOI 10.1111/j.1469-8749.2012.04427.x.
+Tsai, C., Pan, C.-Y., Cherng, R.-J., Hsu, Y.-W., & Chiu, H.-H. (2009). Mechanisms of deﬁcit  of visuospatial attention shift in children with developmental coordination
+disorder: A neurophysiological measure of the endogenous Posner paradigm. Brain and Cognition, 71(3), 246–258.  DOI 10.1016/j.bandc.2009.08.006.
+Tsiotra, G. D., Flouris, A. D., Koutedakis, Y., Faught, B. E., Nevill, A. M., Lane, A. M., et al. (2006). A comparison of developmental coordination disorder prevalence
+rates in Canadian and Greek children. The Journal of Adolescent Health, 39(1), 125–127.  DOI 10.1016/j.jadohealth.2005.07.011.
+Vaivre-Douret, L., Lalanne, C., Ingster-Moati, I., Boddaert, N., Cabrol, D., Duﬁer,  J.-L., et al. (2011). Subtypes of developmental coordination disorder: Research on
+their nature and etiology. Developmental Neuropsychology, 36(5), 614–643.  DOI 10.1080/87565641.2011.560696.
+Verguts, T., & Fias, W. (2004). Representation of number in animals and humans: A neural model. Journal of Cognitive Neuroscience, 16(9), 1493–1504.  DOI 10.1162/
+0898929042568497.
+Visser, J. (2003). Developmental coordination disorder: A review of research on subtypes and comorbidities. Human Movement Science, 22(4–5),  479–493.  DOI
+10.1016/j.humov.2003.09.005.
+Wagenmakers, E. (2007). An EZ-diffusion model for response time and accuracy. Psychonomic Bulletin & Review, 14(1), 3–22.
+Wechsler, D. (1991). In ECPA (Ed.), WISC-III: Wechsler intelligence scale for children. San Antonio, TX: Psychological Corporation.
+White, C. N., Ratcliff, R., Vasey, M. W., & McKoon, G. (2010). Using diffusion models to understand clinical disorders. Journal of Mathematical Psychology, 54(1), 39–
+52. http://dx.doi.org/10.1016/j.jmp.2010.01.004
+Wilson, A. J., & Dehaene, S. (2007). Number sense and developmental dyscalculia. In D. Coch, G. Dawson, & K. Fischer (Eds.), Human behavior, learning, and the
+developing brain: A typical development (pp. 212–238).  New York, NY: The Guilford Press.
+Wilson, P. H., Maruff, P., & McKenzie, B. E. (1997). Covert orienting of visuospatial attention in children with developmental coordination disorder. Developmental
+Medicine & Child Neurology, 39, 736–745.
+Wilson, P. H., & Maruff, P. (1999). Deﬁcits  in the endogenous control of covert visuospatial attention in children with developmental coordination disorder. Human
+Movement Science, 18, 421–442.
+Wilson, P. H., Ruddock, S., Smits-Engelsman, B., Polatajko, H., & Blank, R. (2013). Understanding performance deﬁcits  in developmental coordination disorder: A
+meta-analysis of recent research. Developmental Medicine and Child Neurology, 55, 217–228  DOI 10.1111/j.1469-8749.2012.04436.x.
+Wright, H. C., & Sugden, D. A. (1996). A two-step procedure for the identiﬁcation  of children with developmental co-ordination disorder in singapore.
+Developmental Medicine & Child Neurology, 38(12), 1099–1105.
+Xu, F., & Arriaga, R. I. (2007). Number discrimination in 10-month-old infants. British Journal of Developmental Psychology, 25(1), 103–108.  DOI 10.1348/
+026151005X90704.
+Xu, F., Spelke, E. S. E., & Goddard, S. (2005). Number sense in human infants. Developmental Science, 8(1), 88–101.  DOI 10.1111/j.1467-7687.2005.00395.x.
+Zorzi, M., Priftis, K., & Umilta` , C. (2002). Neglect disrupts the mental number line. Nature, 417(May), 138–139.
+A. Gomez et al. / Research in Developmental Disabilities 43–44  (2015) 167–178178
