@@ -1,12 +1,12 @@
 # État scientifique du manuscrit MALIN
 
-**Révision : 21 octobre 2026. Niveau : manuscrit complet de travail, provisoire, non prêt à soumettre.**
+**Révision : 9 novembre 2026. Niveau : manuscrit complet de travail, provisoire, non prêt à soumettre.**
 
 PDF : `MALIN_Journal.pdf`, 24 pages. Titre : *MALIN: From Multimodal Textbook Extraction to Human-Supervised Accessible Adaptation*.
 
 ## Sections rédigées
 
-Résumé, mots-clés, highlights, graphical abstract, tableau de spécifications, contexte/accessibilité, portée des preuves, évolution motivée de l’extraction, état de l’art critique, dernière extraction hybride, classification et interface vers adaptation, génération et information visuelle, workflow et plateforme finale, validations disponibles, protocole global proposé, discussion, conclusion, déclarations et bibliographie. Cinq schémas originaux, deux figures composées de quatre panneaux extraits des articles P10/P16, et trois tableaux sont intégrés. Les images réelles figurent en pages 5 et 13. Les paragraphes TODO signalent les confirmations ou expériences requises.
+Résumé, contexte, évolution, état de l’art, extraction, classification, adaptation, architecture Patty, contrats, exécution, corrections, export, reproductibilité, validation, discussion et déclarations. Le document inclut cinq figures (graphical abstract compris) et cinq tableaux, dont deux nouveaux tableaux de contrats et composants. Les quatre panneaux publiés sont conservés.
 
 ## Sources exploitées
 
@@ -26,6 +26,10 @@ P20 pp.165–166 décrit un outil extraction→classification→génération de 
 
 Rédaction originale centrée sur les dépendances entre transformations, traçabilité des sources, inspection de l’interface actuelle, cinq schémas originaux et proposition d’évaluation. Les quatre panneaux P10/P16 sont des illustrations déjà publiées, attribuées; ils ne constituent pas des sorties nouvelles de la chaîne actuelle. **Aucune nouvelle expérience, intégration logicielle réalisée ici, métrique validée ou preuve de bénéfice utilisateur.** La nouveauté scientifique d’un article de méthode reste à établir au-delà de cette explication structurée.
 
+## Audit Patty (9 novembre 2026)
+
+Code local épinglé à 9bc8e7e (tag 20251015-152730). Le site déclare une autre migration. La chaîne auditée utilise une image annotée seule à l’extraction et un classifieur textuel; ne pas les confondre avec l’expérience hybride et les contrôles v3/CSV plus récents. Deux parseurs ont été exécutés hors ligne sur des fixtures factices du dépôt. Aucune exécution complète, mesure d’inférence ou évaluation participant n’a été ajoutée. Les neuf images annoncées ne sont pas jointes au texte reçu. Voir PLATFORM_CODE_EVIDENCE.md et PLATFORM_REPRODUCIBILITY.md.
+
 ## Problèmes non résolus et données manquantes
 
 - Version déployée et correspondance avec P13; mapping des schémas, vocabulaire de classes et catégorie→prompt.
@@ -38,7 +42,7 @@ Rédaction originale centrée sur les dépendances entre transformations, traça
 
 ## MethodsX : conformité partielle
 
-Guide officiel et modèles Method/Review consultés. `.tex` accepté; classe MethodsX spécifique non confirmée, donc classe `article` stable avec rubriques du modèle Review et style numérique `elsarticle-num`. Les limites du modèle sont contrôlées (résumé 200 mots, contexte 500, conclusion 250, sept mots-clés, dix éléments maximum); voir audit automatique. 25 références réelles citées. Frais affichés lors de la consultation : 1660 USD hors taxes; aucun engagement ni soumission.
+Guide officiel et modèles Method/Review consultés. `.tex` accepté; classe MethodsX spécifique non confirmée, donc classe `article` stable avec rubriques du modèle Review et style numérique `elsarticle-num`. Les limites du modèle sont contrôlées (résumé 200 mots, contexte 500, conclusion 250, sept mots-clés, dix éléments maximum); voir audit automatique. 26 références citées, dont l’instantané logiciel Patty. Frais affichés lors de la consultation : 1660 USD hors taxes; aucun engagement ni soumission.
 
 Le format de travail reste **Review**, avec un exposé centré sur la méthode et une analyse critique, car une nouveauté méthodologique et une validation intégrée nouvelles ne sont pas démontrées. Ce choix n’est pas une décision scientifique des auteurs ni une garantie éditoriale. Si les auteurs souhaitent Method, il faut définir une contribution distincte et fournir ses expériences. Une simple reformulation des publications ne suffit pas. UAIS est une alternative plausible examinée, sans changement de cible effectué.
 

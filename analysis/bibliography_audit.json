@@ -1,22 +1,21 @@
 {
-  "reference_count": 25,
-  "cited_key_count": 25,
+  "reference_count": 26,
+  "cited_key_count": 26,
   "missing_keys": [],
   "uncited_entries": [],
   "duplicate_keys": [],
   "duplicate_dois": [],
   "doi_syntax_errors": [],
-  "abstract_words": 195,
-  "background_words": 383,
-  "conclusion_words": 183,
+  "abstract_words": 174,
+  "background_words": 390,
+  "conclusion_words": 199,
   "figure_inputs": [
     "figures/hybrid_extraction.tikz",
-    "figures/evaluation.tikz",
-    "figures/evolution.tikz",
     "figures/graphical_abstract.tikz",
-    "figures/architecture.tikz"
+    "figures/architecture.tikz",
+    "figures/patty_software.tikz"
   ],
-  "figure_count_including_graphical_abstract": 7,
+  "figure_count_including_graphical_abstract": 5,
   "published_image_assets": [
     "figures/published_annotation_interface.pdf",
     "figures/published_extraction_json.pdf",
@@ -24,7 +23,7 @@
     "figures/published_adapted_exercise.pdf"
   ],
   "missing_image_assets": [],
-  "table_count": 3,
+  "table_count": 5,
   "total_figure_and_table_elements": 10,
   "digicpa_in_manuscript": false,
   "unverified_metadata": [

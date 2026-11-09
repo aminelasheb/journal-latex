@@ -1,12 +1,22 @@
-\resizebox{\linewidth}{!}{%
-\begin{tikzpicture}[font=\sffamily\small,>=Latex,b/.style={draw=navy,rounded corners,fill=lightblue,text width=3.5cm,align=center,minimum height=1.25cm,inner sep=7pt}]
-\node[b] (pdf) at (0,0) {\textbf{1. Source acquisition}\\Native / scanned PDF};
-\node[b] (ext) at (5,0) {\textbf{2. Extract exercises}\\Semantic fields, text/styles,\\image assets and identifiers};
-\node[b] (cls) at (10,0) {\textbf{3. Classify}\\Adaptation category\\from recovered content};
-\node[b] (gen) at (10,-2.6) {\textbf{4. Adapt}\\Category-specific prompt\\and constrained JSON};
-\node[b] (html) at (5,-2.6) {\textbf{5. Render}\\Interactive HTML\\for the learner};
-\node[b] (check) at (0,-2.6) {\textbf{6. Verify output}\\Content, task preservation\\and usable interaction};
-\draw[->,thick,navy] (pdf)--(ext);\draw[->,thick,navy] (ext)--(cls);\draw[->,thick,navy] (cls)--(gen);\draw[->,thick,navy] (gen)--(html);\draw[->,thick,navy] (html)--(check);
-\node[draw=teal,rounded corners,text width=13.7cm,align=center,inner sep=9pt] (review) at (5,-4.9) {\textbf{Expert supervision: inspect, correct and validate intermediate outputs}\\Platform forms expose follow-up options; examples pair adapted JSON with browser rendering.};
-\node[font=\sffamily\scriptsize,text=amber,align=center,text width=13cm] at (5,-6.1) {Final-output effectiveness requires evaluation; no new full-chain benchmark is reported here.};
+\resizebox{.96\linewidth}{!}{%
+\begin{tikzpicture}[font=\sffamily\small,>=Latex,n/.style={draw=navy,fill=lightblue,rounded corners,align=center,minimum height=10mm,text width=27mm},v/.style={->,thick,draw=teal},o/.style={->,dashed,draw=amber}]
+\node[n] (pdf) at (0,0) {PDF / book\\range};
+\node[n] (x) at (3.5,0) {Page raster\\crops + JSON};
+\node[n] (c) at (7,0) {Text classifier\\routing label};
+\node[n] (a) at (10.5,0) {Strategy + LLM\\adapted JSON};
+\node[n] (h) at (14,0) {Export selection\\HTML / JSON};
+\node[n,text width=33mm] (r) at (10.5,-1.85) {Operator review\\reclassify, adjust, edit};
+\node[align=center] (tsv) at (7,1.2) {TSV / manual input};
+\node[align=center] (txt) at (10.5,1.2) {Text / text ZIP};
+\draw[v] (pdf)--(x);
+\draw[o] (x)--(c);
+\draw[o] (c)--(a);
+\draw[v] (a)--(h);
+\draw[o] (tsv)--(c);
+\draw[o] (txt)--(a);
+\draw[v] (a.south)--(r.north);
+\draw[o] (r.west)-|(c.south);
+\draw[o] (r.east)-|(h.south);
+\node[anchor=west,align=left,font=\sffamily\scriptsize] at (0,-2.65)
+{Solid: recorded data path.\quad Dashed: optional stage, independent entry or operator feedback.};
 \end{tikzpicture}}

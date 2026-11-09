@@ -1,0 +1,8 @@
+# Manuscript change log — 9 November 2026
+
+- Replaced the interface-only account with a source-based implementation section: application architecture, textbook and batch entities, inference, prompt revisions, human correction, failure states, export selection and reproducibility.
+- Pinned Patty at historical commit 9bc8e7eaa673d884602ace49f1d1cdd4333c34c8; compared the local migration tree against the current public health response. Explicitly separated published algorithms, audited code and deployed-interface observations.
+- Revised the abstract, scope, discussion, validation, conclusions and availability statement; added the software reference and linked source evidence. Documented the offline parser fixture run, without republishing input text, images or prompts.
+- Updated the workflow and added a software architecture panel; added processing-contract and response-component tables. Moved the earlier timeline and evaluation diagrams out of the manuscript body to stay within the MethodsX Review ten-element limit; their editable sources remain. Retained both publication-derived image figures and the hybrid method diagram.
+- Added PLATFORM_ARCHITECTURE.md, PLATFORM_CODE_EVIDENCE.md, IMPLEMENTATION_WORKFLOW.md, PLATFORM_REPRODUCIBILITY.md and PLATFORM_CAPABILITIES.md. Updated scientific blockers in TODO_SCIENTIFIC.md.
+- Still needed: current deployed source/build mapping, redistribution permission, the nine anonymized captures, a matched real exercise trace and release-specific evaluation data. No production batch, live export, external model call, or participant experiment was performed.

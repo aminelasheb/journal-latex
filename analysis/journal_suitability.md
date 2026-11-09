@@ -47,3 +47,8 @@ Le modèle méthode demande de citer les méthodes originales; cela ne constitue
 ## Révision centrée sur le workflow
 
 Le titre et le récit suivent désormais extraction hybride → classification → adaptation → plateforme, avec une histoire motivée par les difficultés scientifiques. L’inspection de l’interface apporte une corroboration documentaire, sans nouvelle expérience intégrée. Le format Review reste provisoire : une préférence des auteurs pour Method imposerait une méthode distincte et des preuves complémentaires, et ne peut être satisfaite par un changement d’étiquette. Après ajout des images réelles, cinq schémas originaux (graphical abstract compris), deux figures reproduites et trois tableaux atteignent dix éléments, sans dépasser la limite du modèle.
+
+
+## Révision du 9 novembre 2026
+
+La nouvelle section Patty figure sous Method details du format Review. Le modèle officiel conservé indique au maximum 10 éléments et 100 références. Cinq figures et cinq tableaux, y compris le graphical abstract et les spécifications, totalisent dix éléments. La revue cite désormais 26 entrées, avec le code logiciel épinglé. L’audit du code et le contrôle de parseurs ne constituent pas une validation d’article Method. La consultation directe du guide a renvoyé HTTP 403; aucun changement de politique n’est inféré.

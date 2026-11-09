@@ -8,45 +8,45 @@ Database file #1: references.bib
 Warning--empty pages in pacini2025
 Warning--empty pages in lasheb2025inforsid
 Warning--empty pages in pacini2023
-You've used 25 entries,
+You've used 26 entries,
             2952 wiz_defined-function locations,
-            840 strings with 14547 characters,
-and the built_in function-call counts, 11731 in all, are:
-= -- 1019
-> -- 607
+            845 strings with 14889 characters,
+and the built_in function-call counts, 11994 in all, are:
+= -- 1045
+> -- 617
 < -- 17
-+ -- 219
-- -- 194
-* -- 912
-:= -- 1585
-add.period$ -- 38
-call.type$ -- 25
-change.case$ -- 38
++ -- 223
+- -- 197
+* -- 928
+:= -- 1621
+add.period$ -- 39
+call.type$ -- 26
+change.case$ -- 40
 chr.to.int$ -- 0
-cite$ -- 28
-duplicate$ -- 421
-empty$ -- 1215
-format.name$ -- 214
-if$ -- 2987
+cite$ -- 29
+duplicate$ -- 431
+empty$ -- 1246
+format.name$ -- 218
+if$ -- 3058
 int.to.chr$ -- 0
-int.to.str$ -- 25
+int.to.str$ -- 26
 missing$ -- 18
-newline$ -- 110
-num.names$ -- 25
-pop$ -- 244
+newline$ -- 114
+num.names$ -- 26
+pop$ -- 255
 preamble$ -- 1
 purify$ -- 0
 quote$ -- 0
-skip$ -- 710
+skip$ -- 725
 stack$ -- 0
-substring$ -- 508
-swap$ -- 183
+substring$ -- 510
+swap$ -- 185
 text.length$ -- 17
 text.prefix$ -- 0
 top$ -- 0
 type$ -- 0
 warning$ -- 3
-while$ -- 68
-width$ -- 27
-write$ -- 273
+while$ -- 69
+width$ -- 28
+write$ -- 282
 (There were 3 warnings)

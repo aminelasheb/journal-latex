@@ -10,6 +10,10 @@ Le manuscrit est entièrement rédigé et compilé. Les points suivants sont des
 
 ## 2. Geler et documenter la chaîne réelle
 
+- Fournir le SHA ou une archive en lecture seule de la version effectivement déployée, ses digests d’images et la migration 45f38dacee6f : le commit local historique ne correspond pas à cette révision de base. Confirmer la licence au SHA cité et le droit de redistribution des poids.
+- Fournir les neuf captures anonymisées et une trace réelle autorisée du même exercice (original → JSON d’extraction → décision de classe → JSON adapté → rendu). Vérifier le chemin CSV/v3, le prétendu téléchargement JSON/ZIP et le rapport d’erreur anonymisé pour le lot signalé. Aucune cause ni fréquence n’est attribuable sans journaux.
+- Pour la livraison, documenter les exclusions de l’export et vérifier séparément la couverture, les corrections et l’approbation; l’export historique ne filtre pas sur l’approbation.
+
 - TODO: Integration not yet verified — commit/version de plateforme, environnement, modèles/checkpoints ou API datée, prompts, paramètres de génération, schémas et logiciels.
 - Confirmer quelle extraction est réellement déployée et son lien avec le DB&IS 2026; le modèle sélectionné par défaut dans un formulaire n’est pas une identification complète du backend.
 - Documenter le montage des champs extraction vers `instruction_hint_example` et `statement`, le vocabulaire actuel et la sélection catégorie→prompt→composants.

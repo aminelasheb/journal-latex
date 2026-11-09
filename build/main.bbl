@@ -26,8 +26,8 @@ M.~A. Lasheb, O.~Pons, I.~Barbet, C.~Huron, {Hybrid Vision-Language Extraction
 {MALIN project}, \href{https://malin.cahiersfantastiques.fr/}{{MALIN: working
   textbook extraction, classification and adaptation platform}},
   access-controlled web interface inspected read-only on 20 October 2026; no
-  inference batch submitted. Interface observation, not an experimental
-  publication (2026).
+  inference batch submitted. Public health endpoint checked 9 November 2026;
+  interface and health observations, not an experiment (2026).
 \newline\urlprefix\url{https://malin.cahiersfantastiques.fr/}
 
 \bibitem{anrmalin}
@@ -73,6 +73,13 @@ E.~Lincker, C.~Guinaudeau, O.~Pons, J.~Dupire, C.~Hudelot, V.~Mousseau,
   Content-based Multimedia Indexing, ACM, 2023, pp. 71--78.
 \newblock \href {https://doi.org/10.1145/3617233.3617239}
   {\path{doi:10.1145/3617233.3617239}}.
+
+\bibitem{pattyaudit}
+E.~Lincker, M.~A. Lasheb, V.~Jacques,
+  \href{https://github.com/jacquev6/Patty/tree/9bc8e7eaa673d884602ace49f1d1cdd4333c34c8}{Patty:
+  Malin adaptation platform, release 20251015-152730}, pinned local software
+  snapshot; audited 9 November 2026. Direct remote access unavailable (2025).
+\newline\urlprefix\url{https://github.com/jacquev6/Patty/tree/9bc8e7eaa673d884602ace49f1d1cdd4333c34c8}
 
 \bibitem{docling}
 C.~Auer, M.~Lysak, A.~Nassar, M.~Dolfi, N.~Livathinos, P.~Vagenas, C.~B. Ramis,

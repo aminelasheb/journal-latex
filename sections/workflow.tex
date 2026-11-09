@@ -1,46 +1,79 @@
-\subsection{The connected workflow and the final MALIN platform}
+\subsection{Implementation of the MALIN platform and human-supervised adaptation workflow}
 \label{sec:workflow}
-\subsubsection{Stage transitions supported by the evidence}
-Figure~\ref{fig:architecture} describes the operational chain: recover a structured exercise, assign an adaptation category, generate an adapted representation and render it for use and review. The thesis documents this integration, including correction opportunities at extraction, classification and adaptation \cite[Sec.~7.2; PDF pp.~165--167]{lincker2025thesis}. The latest extraction paper evaluates a detailed hybrid implementation inside the first stage \cite{lasheb2026hybrid}. The two accounts support the same functional decomposition without establishing identical software versions.
+\subsubsection{Source and deployment boundary}
+Patty is the operational prototype that organizes textbook transformation and supports experiments with extraction and adaptation settings \cite{pattyaudit}. The source tree includes an operator interface, API, worker, persistence, tests and export renderers. We audited a clean local checkout of commit \texttt{9bc8e7e}, tagged \texttt{20251015-152730}; source links below identify the full commit. The sandbox serves operators and researchers; standalone exports supply learner-facing interactions. Neither artifact establishes classroom deployment or benefit.
 
-Read-only inspection of the working platform adds a more concrete boundary \cite{malinplatform}. Its extraction form accepts a PDF and exposes independent follow-up switches for classification and adaptation. The classification form accepts structured textual inputs and can request subsequent adaptation. The adaptation form exposes model selection, response-schema constraints and permitted interaction components. The examples page displays JSON and rendered interactive resources. These are directly observed interface connections. No new batch was run, so backend completion, automatic field mappings and final quality were not independently tested here.
+Direct GitHub access failed. On 9 November 2026 the live health endpoint reported migration \texttt{45f38dacee6f}, absent from the audited tree \cite{malinplatform}. This difference prevents identification of the checkout with the deployed build. The October read-only interface inspection corroborates options and preview behavior; the implementation claims below concern the pinned 2025 snapshot. The supplied brief describes nine screenshots but no image files accompanied it. No new live job, export download or participant evaluation was performed.
 
-\begin{figure}[htbp]\centering\input{figures/architecture.tikz}
-\caption{Original overview of the MALIN chain documented in the thesis and corroborated by the platform's visible forms \cite{lincker2025thesis,malinplatform}. The hybrid extractor is detailed in Fig.~\ref{fig:hybridarchitecture}. Solid arrows denote documented functional transitions; they do not certify version equivalence or full-chain performance. Human review is available across stages. Illustration-role and alt-text methods are complementary research, with no verified automatic connection shown.}
+\subsubsection{Architecture and persistence}
+The Vue/TypeScript frontend separates sandbox and textbook routes. FastAPI serves operations; a separate Python worker consumes pending records from the shared PostgreSQL database via SQLAlchemy \pc{S01}\pc{S02}\pc{S27}. The production-like Compose configuration includes Nginx, a frontend, API, worker and database; Vite builds single-file export templates \pc{S03}\pc{S04}. Figure~\ref{fig:architecture} describes these code relationships, not the current hosting topology.
+
+Textbook records hold title and optional publisher, year, ISBN and page count. PDFs are registered by SHA-256, with bytes uploaded separately if missing. A range maps PDF indices to logical book pages and creates per-page work. An exercise location links to its book and page number; the page-processing row keeps its own model, settings and result. External exercises attach files at exercise locations. File storage handles PDF bytes, PNG crops and attachments, while the database stores the identifying metadata, processing relationships and responses \pc{S05}\pc{S06}\pc{S07}\pc{S08}\pc{S39}. Multiple ranges may contribute to a book; distinct PDF organization modes in the current UI require confirmation from the deployed source.
+
+\begin{figure}[htbp]\centering
+{\small\bfseries (a) Processing and review dependencies\par}\smallskip
+\input{figures/architecture.tikz}
+\par\medskip
+{\small\bfseries (b) Software and storage boundaries\par}\smallskip
+\input{figures/patty_software.tikz}
+\caption{Patty workflow and architecture at the audited snapshot \cite{pattyaudit}. Sandbox inputs can bypass earlier stages. Follow-up adaptation requires both a model and class settings. Review can change the class or adapted representation; approval is recorded but does not gate the pinned export. The native-text channel in Fig.~\ref{fig:hybridarchitecture} belongs to the later extraction study. Code: \pc{S01}\pc{S03}\pc{S09}\pc{S16}\pc{S26}\pc{S27}\pc{S29}.}
 \label{fig:architecture}\end{figure}
 
-\subsubsection{From a response instruction to a usable control}
+\subsubsection{Extraction and classification}
+The worker renders one page using Poppler's \texttt{pdftoppm}. An externally configured Ultralytics YOLO checkpoint localizes illustrations; the worker sorts boxes top-to-bottom then left-to-right, crops PNGs, and overlays IDs using OpenCV \pc{S09}\pc{S10}. The Gemini adapter submits a saved prompt and annotated raster to \texttt{gemini-2.0-flash}; this call has no native-text CSV argument \pc{S11}\pc{S14}\pc{S39}. After fence cleanup, Pydantic validates the French-field JSON array \pc{S12}\pc{S13}. Extra fields are ignored, empty arrays can be valid, and only numbered records become downstream exercises. The October UI's English-field version~3/CSV controls and the native-text/style channel evaluated in the hybrid paper cannot be attributed to this call path \cite{lasheb2026hybrid,malinplatform}.
 
-The adaptation must preserve the distinction between the operation being learned and the motor action used to express a response. Figure~\ref{fig:workedexample} reproduces the real original/adapted pair published by Lincker et al. \cite{lincker2023model}. A fill-in-the-blank exercise asks the learner to choose between the French forms ``on'' and ``ont''. The adapted version exposes a choice control at the response position, avoiding the need to copy and complete the entire sentence by hand. The contrast makes the role of an adaptation category concrete: it determines an interaction pattern, while the grammatical decision remains with the learner.
+For classification, instructions, hint and example form one field; the statement forms the other. The sandbox can also read these fields from TSV with page/number or a structured exercise identifier. The classifier loads an external CamemBERT checkpoint on CPU, tokenizes the two fields, truncates or pads to 256 tokens, then maps argmax to 29 fixed names \pc{S09}\pc{S15}\pc{S16}. This is a textual route, distinct from the published multimodal fusion \cite{lincker2023classification}. Names such as \texttt{CochePhrase}, \texttt{CliqueEcrire}, \texttt{CocheMot}, \texttt{Associe}, \texttt{Texte} and \texttt{EditPhrase} are routing labels, not a validated instructional taxonomy. A class without settings cannot trigger adaptation; eligible jobs can be submitted after settings are supplied \pc{S16}\pc{S25}\pc{S38}.
 
-\begin{figure}[htbp]
-\centering
-\begin{minipage}[t]{.57\linewidth}
-\centering\small\textbf{(a) Published original exercise}\par\medskip
+\subsubsection{Generation, constraints and operator review}
+The worker sends stored exercise full text with the system prompt for the chosen class. A direct sandbox batch can instead accept typed or imported text, including text entries inside ZIP files. Settings can have parent versions; each adaptation links to its specific settings and provider/model instead of resolving the current settings at read time \pc{S17}\pc{S18}\pc{S31}\pc{S36}. Historical options include \texttt{gemini-2.0-flash}, \texttt{gpt-4o-2024-08-06} and \texttt{mistral-medium-2505}, not performance comparisons. The adapter can request JSON in text, a JSON object, or a schema-constrained response. OpenAI and Mistral implement structured requests; the pinned Gemini adapter falls back from provider schema to JSON object mode. Local Pydantic validation remains in the response path \pc{S20}\pc{S21}\pc{S22}\pc{S23}\pc{S24}.
+
+Generation is LLM-based, with typed validation and deterministic rendering. Version~1 defines one exercise layout; version~2 can represent several phases. In schema mode the operator can constrain which components appear in each field (Table~\ref{tab:pattycontrols}). Syntax and schema do not ensure preservation of instructional content, absence of answer leakage, or correct crop linkage. Operators can inspect previews, reclassify, request conversational adjustments, edit typed JSON, remove the last adjustment, and approve or unapprove; changing an adjustment or manual edit clears the approval marker \pc{S19}\pc{S20}\pc{S25}\pc{S26}\pc{S40}.
+
+\begin{table}[htbp]\centering\small
+\caption{Patty processing stages and data contracts at the audited commit \cite{pattyaudit}. Source IDs link to code.}
+\label{tab:pattycontracts}
+\begin{tabularx}{\linewidth}{@{}p{.17\linewidth}Y Y@{}}\toprule
+Stage & Inputs, processing and output & Configuration, review and source\\\midrule
+Register & PDF hash/bytes and textbook metadata; map PDF span to page work records and optionally attach files. & Check mapping and rights. \pc{S05}\pc{S06}\pc{S07}\\
+Extract & Raster, crop IDs and prompt; validated JSON array, then text for numbered items. & Model, prompt, follow-up; inspect omissions and image links. \pc{S09}\pc{S10}\pc{S13}\pc{S14}\\
+Classify & Instruction/hint/example and statement from records or TSV; CPU argmax gives routing label. & External checkpoint; operator can override class. \pc{S15}\pc{S16}\pc{S25}\\
+Adapt & Full text and strategy; validated v1/v2 JSON or error. & Model and response constraints; inspect meaning and control choice. \pc{S17}\pc{S18}\pc{S19}\pc{S20}\\
+Review/deliver & Preview and corrections; TSV, JSON and standalone HTML with applicable assets. & Verify omissions and final approval status before delivery. \pc{S26}\pc{S28}\pc{S29}\\\bottomrule
+\end{tabularx}\end{table}
+
+\begin{table}[htbp]\centering\small
+\caption{Verified response components. Examples illustrate the contract, not evaluated outcomes or a fixed mapping from classifier labels to current prompts \pc{S19}\pc{S20}\pc{S30}\pc{S34}.}
+\label{tab:pattycontrols}
+\begin{tabularx}{\linewidth}{@{}p{.32\linewidth}Y@{}}\toprule
+Schema component & Action and illustrative use\\\midrule
+\texttt{freeTextInput} & Type a response; the upstream fixture names an illustrated object.\\
+\texttt{multipleChoicesInput} & Select from explicit options, such as grammatical forms for a blank.\\
+\texttt{selectableInput} & Mark supplied content; may use box and color options.\\
+\texttt{swappableInput} & Exchange supplied content blocks to reorganize a sequence.\\
+\texttt{editableTextInput} & Edit supplied text; the original text may be shown.\\
+\texttt{splitWordInput} & Select a division within a supplied word.\\\bottomrule
+\end{tabularx}\end{table}
+
+\subsubsection{Execution, failures and export selection}
+Batches preserve creation metadata and links to their stage records. The worker polls pending records, prioritizes extraction over classification and adaptation, and commits by processing phase \pc{S27}. Caught initial LLM errors distinguish non-JSON, schema-invalid JSON and unknown exceptions. Caught errors are terminal for the pending selector; work failing outside the covered call may remain pending and be selected again. No bounded retry or backoff policy was established. An empty valid extraction is different from either failure. The brief's reported unknown-error example lacks an inspectable response or execution log, so no provider cause or failure rate is inferred \pc{S09}\pc{S13}\pc{S18}\pc{S21}\pc{S27}\pc{S37}.
+
+Extraction JSON contains page results and crop data URLs; extracted TSV carries page, number, instruction/hint/example and statement. Classified TSV adds a class from the classification chunk and is not a canonical export of subsequent overrides. Adapted JSON and standalone HTML carry the selected exercise and applicable image data URLs; book HTML can embed external files. Selection uses a manual edit if present, otherwise the last adjustment or the initial response. An unsuccessful selected result is omitted. Book export skips removed exercises, but these export routes do not check approval. Thus a downloaded file does not by itself document completion or release approval. The renderer can store answers in the local browser; centralized collection was not established. ZIP import is verified, while the reported current JSON/ZIP download is unverified \pc{S28}\pc{S29}\pc{S30}\pc{S31}.
+
+\subsubsection{Published example and bounded implementation check}
+Figure~\ref{fig:workedexample} presents a published original/adapted pair: the learner chooses a French grammatical form at the response position. No matching intermediate extraction, assigned class or generated JSON was supplied for this exact pair \cite{lincker2023model}.
+\begin{figure}[htbp]\centering
+\begin{minipage}[t]{.57\linewidth}\centering\small\textbf{(a) Published original exercise}\par\medskip
 \includegraphics[width=\linewidth]{figures/published_original_exercise.pdf}
 \end{minipage}\hfill
-\begin{minipage}[t]{.40\linewidth}
-\centering\small\textbf{(b) Published adapted interaction}\par\medskip
+\begin{minipage}[t]{.40\linewidth}\centering\small\textbf{(b) Published adapted interaction}\par\medskip
 \includegraphics[width=\linewidth]{figures/published_adapted_exercise.pdf}
 \end{minipage}
-\caption{Real exercise/adaptation pair reproduced from Lincker et al. \cite[Fig.~1, p.~38; supplied PDF p.~3]{lincker2023model}, \textcopyright~2023 the authors, under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. The source instruction is ``Complete the sentences using on or ont''. Panels were cropped from the source page and given English panel labels; their contents were not changed. The original/adapted example illustrates the target interaction and is not presented as a newly generated output, a complete-pipeline test or a learner-effect result. Underlying educational content retains its original rights.}
-\label{fig:workedexample}
-\end{figure}
+\caption{Exercise and adapted interaction reproduced from Lincker et al. \cite[Fig.~1, p.~38; supplied PDF p.~3]{lincker2023model}, \textcopyright~2023 the authors, under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. Panels were cropped and relabelled; contents were not changed. Underlying educational material retains its original rights. This example is not a recovered current pipeline trace.}
+\label{fig:workedexample}\end{figure}
 
-The extraction stage must preserve the response items and available forms; classification must route the exercise to a compatible completion pattern; adaptation must place the controls at the intended response positions. The published screenshot illustrates the output demand that motivates this dependency. It does not show an automatic trace through every current module, so the need for a versioned full-chain example remains.
+We separately ran the pinned parsers using the repository's deterministic image-exercise test adapters. Extraction returned five crop placeholders; the valid v2 adaptation referenced three, each followed by a free-text control. The extraction parser also distinguished non-JSON, wrong-shaped JSON, an exception and a valid empty list. This is a check of a pre-existing fixture and contract behavior. It did not execute YOLO, CamemBERT, provider inference, persistence or browser rendering. The upstream Cypress test specifies a wider path through classification and HTML; it was inspected, not run \pc{S13}\pc{S21}\pc{S32}\pc{S33}\pc{S34}\pc{S42}. The test values do not estimate semantic loss. No private fixture text or images are republished. A legally reusable trace with actual matched outputs remains an author deliverable.
 
-The learner-facing output is therefore more than an HTML transcription. Instructions may be reformulated to describe the new action; source items and the target reasoning must remain controlled. Selectable units must not already mark the answer. Word boundaries, distractors and necessary examples must survive the transformation. Accessible operation also depends on focus order, keyboard behavior, target sizes, contrast and compatibility with assistive input. A visible browser rendering alone does not establish those properties.
+\subsubsection{Reproducibility and methodological contribution}
+The pinned repository declares Python~3.12, Node~22, PostgreSQL~15 in preview, versioned requirements and an npm lockfile \pc{S03}\pc{S04}. It provides generated schemas and tests. Reproducing the deployed service requires its code SHA and image digests, migration tree, permitted prompts or hashes, checkpoint digests, configuration, approved inputs and expected outputs. Access to current code and redistribution terms at the audited revision remain unverified. The accompanying reproduction note supplies the executed offline check and the requirements for a complete replication.
 
-\subsubsection{Representation boundaries and traceability}
-Three published representations must remain distinguishable: the activity/page XML model, extraction JSON and adapted interactive JSON \cite{lincker2023model,lasheb2026hybrid,lincker2025thesis}. Their purposes are related, but a lossless universal schema conversion is not documented. Likewise, the classifier's assembled input is a particular textual view of the structured exercise, not the entire activity model. The working interface confirms several field names and stage options, while a frozen cross-version mapping remains necessary.
-
-A minimal reproducibility record should link the source document/page, extracted fields and regions, image assets, classification vocabulary and decision, adaptation schema, model configuration and expert edits. These are proposed reporting requirements, not a newly implemented MALIN data model. Retaining source and adapted versions separately would make an authorized instruction change distinguishable from an extraction error. Stable exercise identifiers would permit the same item to be followed across stages and scored before and after correction.
-
-Three checks have different scopes. Referenced image files must exist; recovered text and images must belong to the correct source exercise; and the adapted activity must preserve the intended learning demand. The first can be automated mechanically. The second requires content and spatial verification. The third requires pedagogical criteria and, ultimately, evidence from use. Collapsing them into a single schema-validity score would hide the central transformation risk.
-
-\subsubsection{Failures and intervention points}
-Errors propagate through the chain. A missing word-bank item can lead to incomplete choices even after correct classification. A neighboring image can produce a plausible but wrong adapted statement. A correct extraction can still be routed to an incompatible response type, and a correct category can still yield an answer-bearing instruction. Review should consequently preserve the initial outputs and record where corrections occurred. Reporting only final corrected exercises would conceal both automatic failure and expert effort.
-
-The platform and thesis support the existence of human intervention, but not a measured reduction in production work. A standardized edit history, an abstention rule and rejection criteria remain proposed improvements unless confirmed in a versioned implementation. Reproduction additionally requires prompts, decoding settings, API model identifiers and dates, checkpoints, split manifests and scoring code. The repositories linked in the thesis corroborate development, while their existence and the current website do not alone establish a complete reproducible release.
-
-\todo{Integration not yet verified: pin the deployed release, establish extraction-to-classification field assembly and category-to-prompt mappings, and document correspondence with the evaluated 2026 extractor.}
+The engineering contribution is the integration of extraction fields, class-based routing and typed interactions. The new contribution of this review is a versioned account of the boundaries, provenance and failure modes of that integration. Neither the integration nor the source audit constitutes a new algorithm or a validated full-chain method. Component results from the hybrid extraction and multimodal classification studies cannot be assigned to either the pinned historical path or the current deployed service.

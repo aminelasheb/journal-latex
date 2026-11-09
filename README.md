@@ -4,7 +4,7 @@ Ouvrir **MALIN_Journal.pdf** dans ce dossier. Source principale : **main.tex**. 
 
 Titre : **MALIN: From Multimodal Textbook Extraction to Human-Supervised Accessible Adaptation**.
 
-Version révisée du 21 octobre 2026 : 24 pages, rédigées en anglais, avec cinq schémas originaux et deux figures composées de quatre images réellement extraites des publications, trois tableaux et 25 références citées. Les images publiées sont en pages 5 (annotation et JSON INFORSID) et 13 (exercice original et adaptation iTextbooks). Le récit suit les besoins de chaque transformation : histoire de l’extraction et dernière méthode hybride publiée → classification selon l’adaptation → génération d’un exercice interactif → plateforme finale. DigiCPA est une approche indépendante et a été retiré du papier et des schémas.
+Révision du 9 novembre 2026 : audit du code Patty intégré au manuscrit MethodsX. Les figures issues des publications sont conservées. La nouvelle section décrit la chaîne à partir du commit historique, la distingue du site actuel et précise les limites de l’export et de la validation.
 
 ## Ce qui a été réalisé
 
@@ -29,6 +29,8 @@ Version révisée du 21 octobre 2026 : 24 pages, rédigées en anglais, avec cin
 - `figures/` : cinq schémas TikZ inclus et leurs PDF séparés, quatre crops PDF/PNG issus des publications; l’ancien exemple TikZ non inclus est conservé pour traçabilité. `sections/` : texte anglais modulaire.
 - `extracted_figures/` : rendus et capture réservés à l’examen. Leur présence ne donne pas de droit de publication.
 - `build/` : sorties de compilation, rendus de contrôle et outils intermédiaires. Tout travail temporaire reste dans ce dossier de projet.
+
+Les nouveaux livrables sont [l’architecture](PLATFORM_ARCHITECTURE.md), [les preuves dans le code](PLATFORM_CODE_EVIDENCE.md), [le workflow](IMPLEMENTATION_WORKFLOW.md), [la reproductibilité](PLATFORM_REPRODUCIBILITY.md), [les capacités vérifiées](PLATFORM_CAPABILITIES.md) et [le journal des modifications](MANUSCRIPT_CHANGELOG.md).
 
 ## Recompiler
 
