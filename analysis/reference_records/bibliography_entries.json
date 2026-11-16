@@ -120,27 +120,6 @@
     "note": "Extended abstract; HAL: hal-04410340"
   },
   {
-    "key": "lincker2025alt",
-    "type": "inproceedings",
-    "author": "Lincker, Élise and Olamisan, Elisabeth and Pazakou, Theodora and Gouiffès, Michèle and Guinaudeau, Camille and Dufaux, Frédéric",
-    "title": "{Accessibilité visuelle et éducation inclusive: Étude préliminaire sur la génération de textes alternatifs}",
-    "booktitle": "Actes de l'atelier Intelligence Artificielle générative et ÉDUcation (IA-ÉDU 2025)",
-    "pages": "1--9",
-    "year": "2025",
-    "url": "https://ia-edu.lis-lab.fr/doc/Actes_IA_EDU_2025.pdf"
-  },
-  {
-    "key": "ad2at2025",
-    "type": "inproceedings",
-    "author": "Lincker, Elise and Guinaudeau, Camille and Satoh, Shin’ichi",
-    "title": "AD2AT: Audio Description to Alternative Text, a Dataset of Alternative Text from Movies",
-    "year": "2025",
-    "doi": "10.1007/978-981-96-2054-8_5",
-    "booktitle": "Lecture Notes in Computer Science",
-    "pages": "58--71",
-    "publisher": "Springer Nature Singapore"
-  },
-  {
     "key": "gomez2020",
     "type": "article",
     "author": "Gomez, Alice and Huron, Caroline",
@@ -246,17 +225,6 @@
     "doi": "10.48550/arXiv.2509.22186",
     "url": "https://arxiv.org/abs/2509.22186",
     "note": "arXiv preprint, version 1; not represented here as a peer-reviewed journal article"
-  },
-  {
-    "key": "kapur2024",
-    "type": "inproceedings",
-    "author": "Kapur, Rhea and Kreiss, Elisa",
-    "title": "{Reference-Based Metrics Are Biased Against Blind and Low-Vision Users' Image Description Preferences}",
-    "year": "2024",
-    "doi": "10.18653/v1/2024.nlp4pi-1.26",
-    "booktitle": "Proceedings of the Third Workshop on NLP for Positive Impact",
-    "pages": "308--314",
-    "publisher": "Association for Computational Linguistics"
   },
   {
     "key": "w3cimages",

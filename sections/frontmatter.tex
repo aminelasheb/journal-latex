@@ -1,32 +1,22 @@
 \begin{center}
 {\Large\bfseries\color{navy} MALIN: From Multimodal Textbook Extraction to Human-Supervised Accessible Adaptation\par}
-\vspace{8pt}
-{\small Authorship, affiliations and corresponding author: TODO: Author confirmation required\par}
-\vspace{5pt}
-{\small Working manuscript for MethodsX; provisional methodological-review format\par}
-{\small Platform source audit: 9 November 2026\par}
 \end{center}
-\begingroup\small
-\noindent\fcolorbox{navy}{lightblue}{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{\textbf{Scientific status.} This manuscript explains the MALIN extraction--classification--adaptation workflow and its scientific development. Published results, historical source code and deployed interface evidence are kept separate. This revision reports a bounded offline parser check; it does not report a model benchmark, learner experiment or validation of the current release.}}
-\endgroup
-
-\section*{Article information}
-\textbf{Article type:} Method-centred synthesis; Review format pending author/editorial confirmation.\par
-\textbf{Keywords:} Textbooks; Accessibility; Multimodality; Extraction; Classification; Adaptation; Reproducibility.
 
 \section*{Abstract}
-MALIN aims to preserve instructional content while changing how learners interact with textbook exercises. We review the progression from activity modeling and visual detection to hybrid extraction, adaptation-type classification and interactive rendering. The hybrid extraction study reported content-text F1 of 0.897 for its Gemini 2.5 Flash configuration on 791 exercises. We audit the Patty prototype at a pinned historical commit and document its textbook records, batch worker, class-based prompt routing, typed outputs, correction controls and standalone HTML exports. The historical image-only extraction call differs from the published text-anchored method and the later interface's CSV controls. A different live database revision prevents assigning the audited source to the deployed build. An offline check of the repository's dummy fixtures confirms parser behavior and illustrates that schema validity does not guarantee content completeness. The code records approval, but the audited export path does not use it to gate delivery. These findings clarify what the integration implements and what requires validation. Published component scores do not measure complete adaptation quality, accessibility, correction effort or learning benefit.
+Transforming textbook exercises into accessible digital resources requires preservation of instructional content across extraction, classification and adaptation. This methodological review specifies the dependencies linking native text and visual evidence, semantic exercise fields, adaptation-category prediction, strategy selection, typed generation, human supervision and interactive delivery. Published MALIN studies provide component-level evidence; the hybrid extraction study reports content-text F1 of 0.897 on 791 exercises. Implementation analysis distinguishes the text--style extraction/classification route from the reference Patty adaptation architecture and defines preservation requirements for their interchange. Structural verification of 278 distinct exported adaptation bodies finds 225 compliant with a historical strict JSON Schema and all 278 accepted by the corresponding isolated permissive models in a separately specified validation environment. Parser acceptance therefore does not certify field preservation, renderability or pedagogical correctness. The methodological contribution is an evidence-qualified specification of stage contracts and failure boundaries, rather than a new extraction algorithm or validated cross-repository integration. A provenance-matched full-chain trace and learner-outcome evaluation remain outside the demonstrated scope. The specification supports version-aware reproduction and integration while keeping content fidelity, expert correction and accessibility evaluation distinct.
 
-\section*{Review Highlights}
+\noindent\textbf{Keywords:} Textbooks; Accessibility; Multimodality; Extraction; Classification; Adaptation; Reproducibility.
+
+\section*{Highlights}
 \begin{itemize}
 \item Native text, visual regions and semantic structuring address complementary extraction failures.
 \item Adaptation categories connect recovered exercises to constrained interactive generation.
-\item A pinned Patty audit separates processing, review and export from unverified deployment and learner outcomes.
+\item Version-aware contracts distinguish output structure, source preservation and human approval.
 \end{itemize}
 
 \section*{Graphical abstract}
 \begin{center}\input{figures/graphical_abstract.tikz}\end{center}
-{\small Original synthesis of the extraction, classification and adaptation chain \cite{lincker2025thesis,lasheb2026hybrid,malinplatform}. The lower line identifies validation requirements, not measured results. All explanatory diagrams were prepared with AI assistance as editable vector code.}
+{\small Original synthesis of the extraction, classification and adaptation chain \cite{lincker2025thesis,lasheb2026hybrid,malinplatform}. The dashed arrow marks the unverified handoff from the independent extraction/classification repository to Patty. The lower line identifies validation requirements, not measured results. Diagram code was developed with OpenAI Codex assistance (model version not retained) and rendered with TikZ.}
 
 \section*{Specifications table}
 \begin{table}[htbp]\centering\small
@@ -36,6 +26,7 @@ Subject area & Computer science; educational accessibility.\\
 Specific area & Multimodal textbook structuring and expert-supervised adaptation.\\
 Workflow & PDF acquisition; semantic extraction; adaptation-category prediction; adapted JSON; interactive HTML; expert review.\\
 Central question & How can extraction preserve the information that classification and accessible adaptation need downstream?\\
-Resources & Published studies, source thesis, pinned Patty checkout and live observations. Textbook corpora have redistribution restrictions.\\
+Resources & Published studies, thesis, text--style extraction implementation, reference Patty release, interface observations and adaptation exports. Textbook material and derivatives require rights clearance.\\
 Validation boundary & Component experiments and documented integration; no new full-chain benchmark, correction-effort study or learner trial.\\\bottomrule
 \end{tabularx}\end{table}
+

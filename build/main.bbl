@@ -9,7 +9,7 @@
 {\'E}.~Lincker, \href{https://theses.hal.science/tel-05625126}{{Structuration,
   classification et g{\'e}n{\'e}ration automatiques pour l'accessibilit{\'e}
   des manuels scolaires}}, Ph.D. thesis, Conservatoire national des arts et
-  m{\'e}tiers, nNT 2025CNAM0066; HAL deposit 18 May 2026; PDF pagination
+  m{\'e}tiers, {NNT} 2025CNAM0066; {HAL} deposit 18 May 2026; PDF pagination
   includes HAL cover; Doctoral dissertation (2025).
 \newline\urlprefix\url{https://theses.hal.science/tel-05625126}
 
@@ -18,16 +18,14 @@ M.~A. Lasheb, O.~Pons, I.~Barbet, C.~Huron, {Hybrid Vision-Language Extraction
   for Inclusive and Accessible Educational Content}, in: Digital Business and
   Intelligent Systems (DB\&IS 2026), Vol. 3085 of Communications in Computer
   and Information Science, Springer Nature Switzerland, 2026, pp. 234--248,
-  publisher conference record verified; HAL: hal-05676837.
+  {HAL}: hal-05676837.
 \newblock \href {https://doi.org/10.1007/978-3-032-30863-4_15}
   {\path{doi:10.1007/978-3-032-30863-4_15}}.
 
 \bibitem{malinplatform}
-{MALIN project}, \href{https://malin.cahiersfantastiques.fr/}{{MALIN: working
-  textbook extraction, classification and adaptation platform}},
-  access-controlled web interface inspected read-only on 20 October 2026; no
-  inference batch submitted. Public health endpoint checked 9 November 2026;
-  interface and health observations, not an experiment (2026).
+{MALIN project}, \href{https://malin.cahiersfantastiques.fr/}{{MALIN: textbook
+  extraction, classification and adaptation platform}}, access-controlled web
+  interface; observations dated 20 October 2026 (2026).
 \newline\urlprefix\url{https://malin.cahiersfantastiques.fr/}
 
 \bibitem{anrmalin}
@@ -46,15 +44,13 @@ A.~Gomez, C.~Huron, Subitizing and counting impairments in children with
 \bibitem{cartable2022}
 {Le Cartable Fantastique}, {Les Fantastiques Exercices de math{\'e}matiques
   cycles 2 et 3: rapport final}, Tech. Rep. Dossier 00000809, Le Cartable
-  Fantastique, cNSA final report supplied in the documentary corpus, PDF pp.
-  1--28 (January 2022).
+  Fantastique, {CNSA} final report (January 2022).
 
 \bibitem{pacini2025}
 L.~Pacini, J.~Dupire, I.~Barbet, O.~Pons, C.~Huron,
   \href{https://hal.science/hal-05042750}{{Modeling transcription process of
   educational documents for visually impaired students}}, in: AAATE 2025,
-  Nicosia, Cyprus, 2025, hAL author manuscript; body heading uses ``task
-  instead of ``process; final proceedings pagination not established.
+  Nicosia, Cyprus, 2025, {HAL} author manuscript.
 \newline\urlprefix\url{https://hal.science/hal-05042750}
 
 \bibitem{lincker2023model}
@@ -63,7 +59,7 @@ L.~Pacini, J.~Dupire, I.~Barbet, O.~Pons, C.~Huron,
   Activity-based Textbook Modeling for Automatic PDF Textbook Extraction}}, in:
   Proceedings of the 5th International Workshop on Intelligent Textbooks
   (iTextbooks 2023), Vol. 3444 of CEUR Workshop Proceedings, 2023, pp. 37--53,
-  hAL: hal-04184895; supplied PDF pp. 2--18.
+  {HAL}: hal-04184895.
 \newline\urlprefix\url{https://hal.science/hal-04184895}
 
 \bibitem{lincker2023classification}
@@ -77,8 +73,8 @@ E.~Lincker, C.~Guinaudeau, O.~Pons, J.~Dupire, C.~Hudelot, V.~Mousseau,
 \bibitem{pattyaudit}
 E.~Lincker, M.~A. Lasheb, V.~Jacques,
   \href{https://github.com/jacquev6/Patty/tree/9bc8e7eaa673d884602ace49f1d1cdd4333c34c8}{Patty:
-  Malin adaptation platform, release 20251015-152730}, pinned local software
-  snapshot; audited 9 November 2026. Direct remote access unavailable (2025).
+  Malin adaptation platform, release 20251015-152730}, software release
+  20251015-152730; reference source snapshot (2025).
 \newline\urlprefix\url{https://github.com/jacquev6/Patty/tree/9bc8e7eaa673d884602ace49f1d1cdd4333c34c8}
 
 \bibitem{docling}
@@ -86,8 +82,7 @@ C.~Auer, M.~Lysak, A.~Nassar, M.~Dolfi, N.~Livathinos, P.~Vagenas, C.~B. Ramis,
   M.~Omenetti, F.~Lindlbauer, K.~Dinkla, V.~Weber, L.~Morin, I.~Meijer,
   V.~Kuropiatnyk, P.~W.~J. Staar,
   \href{https://arxiv.org/abs/2408.09869}{{Docling Technical Report}}, arXiv
-  preprint, version 1; not represented here as a peer-reviewed journal article
-  (2024).
+  preprint, version 1 (2024).
 \newblock \href {https://doi.org/10.48550/arXiv.2408.09869}
   {\path{doi:10.48550/arXiv.2408.09869}}.
 \newline\urlprefix\url{https://arxiv.org/abs/2408.09869}
@@ -102,27 +97,10 @@ J.~Niu, Z.~Liu, Z.~Gu, B.~Wang, L.~Ouyang, Z.~Zhao, T.~Chu, T.~He, F.~Wu,
   G.~Wang, Z.~Tu, C.~Xu, K.~Chen, Y.~Qiao, B.~Zhou, D.~Lin, W.~Zhang, C.~He,
   \href{https://arxiv.org/abs/2509.22186}{{MinerU2.5: A Decoupled
   Vision-Language Model for Efficient High-Resolution Document Parsing}}, arXiv
-  preprint, version 1; not represented here as a peer-reviewed journal article
-  (2025).
+  preprint, version 1 (2025).
 \newblock \href {https://doi.org/10.48550/arXiv.2509.22186}
   {\path{doi:10.48550/arXiv.2509.22186}}.
 \newline\urlprefix\url{https://arxiv.org/abs/2509.22186}
-
-\bibitem{lasheb2025inforsid}
-M.~A. Lasheb, O.~Pons, M.~Bekkouche, I.~Barbet, C.~Huron,
-  \href{https://hal.science/hal-05106133}{{De l'image {\`a} la
-  repr{\'e}sentation structur{\'e}e: analyse et mod{\'e}lisation des manuels
-  scolaires}}, in: Actes du congr{\`e}s INFORSID 2025, Pau, France, 2025, hAL:
-  hal-05106133; final proceedings pagination not established in supplied copy.
-\newline\urlprefix\url{https://hal.science/hal-05106133}
-
-\bibitem{lasheb2025icalt}
-M.~A. Lasheb, O.~Pons, M.~Bekkouche, {\'E}.~Lincker, I.~Barbet, C.~Huron,
-  Extracting and structuring textbooks for inclusive education: A computer
-  vision approach, in: 2025 IEEE International Conference on Advanced Learning
-  Technologies (ICALT), IEEE, 2025, pp. 199--203.
-\newblock \href {https://doi.org/10.1109/icalt64023.2025.00062}
-  {\path{doi:10.1109/icalt64023.2025.00062}}.
 
 \bibitem{publaynet}
 X.~Zhong, J.~Tang, A.~Jimeno~Yepes,
@@ -161,8 +139,8 @@ H.~Cheng, P.~Zhang, S.~Wu, J.~Zhang, Q.~Zhu, Z.~Xie, J.~Li, K.~Ding, L.~Jin,
 \bibitem{layoutlmv3}
 Y.~Huang, T.~Lv, L.~Cui, Y.~Lu, F.~Wei, {LayoutLMv3: Pre-training for Document
   AI with Unified Text and Image Masking}, in: Proceedings of the 30th ACM
-  International Conference on Multimedia, 2022, pp. 4083--4091, conference
-  metadata checked against DBLP and arXiv:2204.08387.
+  International Conference on Multimedia, 2022, pp. 4083--4091,
+  arXiv:2204.08387.
 \newblock \href {https://doi.org/10.1145/3503161.3548112}
   {\path{doi:10.1145/3503161.3548112}}.
 
@@ -190,30 +168,21 @@ S.~Yadav, {\'E}.~Lincker, C.~Huron, S.~Martin, C.~Guinaudeau, S.~Satoh,
 \newblock \href {https://doi.org/10.1007/978-981-96-2071-5_16}
   {\path{doi:10.1007/978-981-96-2071-5_16}}.
 
-\bibitem{lincker2025alt}
-{\'E}.~Lincker, E.~Olamisan, T.~Pazakou, M.~Gouiff{\`e}s, C.~Guinaudeau,
-  F.~Dufaux,
-  \href{https://ia-edu.lis-lab.fr/doc/Actes_IA_EDU_2025.pdf}{{Accessibilit{\'e}
-  visuelle et {\'e}ducation inclusive: {\'E}tude pr{\'e}liminaire sur la
-  g{\'e}n{\'e}ration de textes alternatifs}}, in: Actes de l'atelier
-  Intelligence Artificielle g{\'e}n{\'e}rative et {\'E}DUcation (IA-{\'E}DU
-  2025), 2025, pp. 1--9.
-\newline\urlprefix\url{https://ia-edu.lis-lab.fr/doc/Actes_IA_EDU_2025.pdf}
+\bibitem{lasheb2025inforsid}
+M.~A. Lasheb, O.~Pons, M.~Bekkouche, I.~Barbet, C.~Huron,
+  \href{https://hal.science/hal-05106133}{{De l'image {\`a} la
+  repr{\'e}sentation structur{\'e}e: analyse et mod{\'e}lisation des manuels
+  scolaires}}, in: Actes du congr{\`e}s INFORSID 2025, Pau, France, 2025,
+  {HAL}: hal-05106133.
+\newline\urlprefix\url{https://hal.science/hal-05106133}
 
-\bibitem{ad2at2025}
-E.~Lincker, C.~Guinaudeau, S.~Satoh, Ad2at: Audio description to alternative
-  text, a dataset of alternative text from movies, in: Lecture Notes in
-  Computer Science, Springer Nature Singapore, 2025, pp. 58--71.
-\newblock \href {https://doi.org/10.1007/978-981-96-2054-8_5}
-  {\path{doi:10.1007/978-981-96-2054-8_5}}.
-
-\bibitem{kapur2024}
-R.~Kapur, E.~Kreiss, {Reference-Based Metrics Are Biased Against Blind and
-  Low-Vision Users' Image Description Preferences}, in: Proceedings of the
-  Third Workshop on NLP for Positive Impact, Association for Computational
-  Linguistics, 2024, pp. 308--314.
-\newblock \href {https://doi.org/10.18653/v1/2024.nlp4pi-1.26}
-  {\path{doi:10.18653/v1/2024.nlp4pi-1.26}}.
+\bibitem{lasheb2025icalt}
+M.~A. Lasheb, O.~Pons, M.~Bekkouche, {\'E}.~Lincker, I.~Barbet, C.~Huron,
+  Extracting and structuring textbooks for inclusive education: A computer
+  vision approach, in: 2025 IEEE International Conference on Advanced Learning
+  Technologies (ICALT), IEEE, 2025, pp. 199--203.
+\newblock \href {https://doi.org/10.1109/icalt64023.2025.00062}
+  {\path{doi:10.1109/icalt64023.2025.00062}}.
 
 \bibitem{pacini2023}
 L.~Pacini, J.~Dupire, I.~Barbet, O.~Pons, C.~Guinaudeau, V.~Mousseau,

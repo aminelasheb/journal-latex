@@ -1,3 +1,7 @@
+# Revision du 15 novembre 2026
+
+Révision du récit méthodologique et audit séparé du dépôt extractionPipeline-TxtStyle ajoutés. Voir SCIENTIFIC_AUDIT_REPORT.md et MASTER_PROMPT_REMAINING.md. Les états antérieurs ci-dessous sont historiques et ne certifient pas cette nouvelle révision. Les cinq relectures et le benchmark complet restent à terminer après interruption des agents.
+
 # MALIN — manuscrit scientifique de travail
 
 Ouvrir **MALIN_Journal.pdf** dans ce dossier. Source principale : **main.tex**. Bibliographie : **references.bib**.

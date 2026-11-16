@@ -1,0 +1,70 @@
+{
+  "unique": 278,
+  "strict_schema_valid": 225,
+  "runtime_accepted": 278,
+  "cases": [
+    [
+      "CE2_2019",
+      "P117Ex10.json"
+    ],
+    [
+      "CE2_2019",
+      "P46Ex5.json"
+    ],
+    [
+      "CE2_2019",
+      "P29Ex11.json"
+    ],
+    [
+      "CE2_2019",
+      "P23Ex11.json"
+    ],
+    [
+      "CE2_2019",
+      "P51Ex9.json"
+    ],
+    [
+      "CE2_2019",
+      "P18Ex8.json"
+    ],
+    [
+      "CE2_2019",
+      "P9Ex3.json"
+    ],
+    [
+      "CE2_2019",
+      "P52Ex1.json"
+    ],
+    [
+      "CE2_2019",
+      "P52Ex1.json"
+    ]
+  ],
+  "flags": [
+    [
+      "CM1_2019",
+      "P13Ex7.json",
+      6,
+      "empty_contents"
+    ],
+    [
+      "CM1_2019",
+      "P15Ex15.json",
+      1,
+      "empty_contents"
+    ],
+    [
+      "CE2_2019",
+      "P33Ex8.json",
+      6,
+      "empty_contents"
+    ],
+    [
+      "CE2_2019",
+      "P121Ex17.json",
+      1,
+      "empty_lines"
+    ]
+  ],
+  "manuscript_unchanged": true
+}

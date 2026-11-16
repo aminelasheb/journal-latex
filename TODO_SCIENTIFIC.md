@@ -1,3 +1,7 @@
+# Revision du 15 novembre 2026
+
+Révision du récit méthodologique et audit séparé du dépôt extractionPipeline-TxtStyle ajoutés. Voir SCIENTIFIC_AUDIT_REPORT.md et MASTER_PROMPT_REMAINING.md. Les états antérieurs ci-dessous sont historiques et ne certifient pas cette nouvelle révision. Les cinq relectures et le benchmark complet restent à terminer après interruption des agents.
+
 # Travaux scientifiques restant avant soumission
 
 Le manuscrit est entièrement rédigé et compilé. Les points suivants sont des besoins de preuves et des décisions; ils ne doivent pas être résolus en inventant des expériences ou en remplaçant des TODO par des affirmations.

@@ -1,0 +1,51 @@
+\subsection{Human supervision and delivery}
+\label{sec:workflow}
+\subsubsection{Implementation scope}
+Patty organizes textbook transformation through an operator interface, API, worker, persistent records and export renderers \cite{pattyaudit}. The implementation described here is release \texttt{20251015-152730}, commit \texttt{9bc8e7e}. Sandbox routes support operator experiments; standalone exports provide learner-facing interactions. Their availability establishes software functionality, not classroom deployment or educational benefit.
+
+Source-level mechanisms and platform observations have different provenance. The deployed interface displays rendered adaptations and approval state, whereas the finite 2019 textbook export cohort contains machine-readable adaptation bodies. Neither identifies a producing release shared with the analyzed source. The exports therefore support output-structure analysis without establishing their relationship to the observed 2025 textbook record or to the independent text--style extraction route.
+
+\subsubsection{Architecture and persistence}
+The Vue/TypeScript frontend separates sandbox and textbook routes. FastAPI serves operations; a separate Python worker consumes pending records from the shared PostgreSQL database via SQLAlchemy. The production-like Compose configuration includes Nginx, a frontend, API, worker and database; Vite builds single-file export templates. Figure~\ref{fig:architecture} describes these code relationships, not the current hosting topology.
+
+Textbook records hold title and optional publisher, year, ISBN and page count. PDFs are registered by SHA-256, with bytes uploaded separately if missing. A range maps PDF indices to logical book pages and creates per-page work. An exercise location links to its book and page number; the page-processing row keeps its own model, settings and result. External exercises attach files at exercise locations. File storage handles PDF bytes, PNG crops and attachments, while the database stores the identifying metadata, processing relationships and responses. Multiple ranges may contribute to a book.
+
+\begin{figure}[htbp]\centering
+{\small\bfseries (a) Processing and review dependencies\par}\smallskip
+\input{figures/architecture.tikz}
+\par\medskip
+{\small\bfseries (b) Software and storage boundaries\par}\smallskip
+\input{figures/patty_software.tikz}
+\caption{Patty workflow and architecture in the reference release \cite{pattyaudit}. Sandbox inputs can bypass earlier stages. Follow-up adaptation requires both a model and class settings. Review can change the class or adapted representation; approval is recorded but does not gate the reference export. The native-text channel in Fig.~\ref{fig:hybridarchitecture} belongs to the later extraction study. Diagram code: OpenAI Codex assistance (model version not retained); TikZ rendering.}
+\label{fig:architecture}\end{figure}
+
+\begin{table}[htbp]\centering\footnotesize
+\caption{Stage contracts across the independent extraction working tree (L) and reference Patty (H). R denotes a compatibility requirement, not an implemented bridge.}
+\label{tab:pattycontracts}
+\begin{tabularx}{\linewidth}{@{}p{.18\linewidth}Y Y@{}}\toprule
+Boundary & Implemented input/output & Preservation or conversion requirement (R)\\\midrule
+Source identity & L: PDF interval and page files. H: SHA-256 PDF, mapped range, exercise location. & Retain document/run identity and PDF-to-printed-page mapping; local IDs alone are insufficient.\\
+Exercise fields & L: instruction, hint, example, labels, statement. H: consignes, conseil, exemple, enonce; references and autre in full text. & Preserve each source field; explicitly map word banks and styles rather than relying on ignored extra fields.\\
+Visual assets & L: named crop files. H: local crop identifiers plus stored image IDs; exports embed data URLs. & Map crop to destination asset with source/run identity and verify ownership.\\
+Classification & L: label added to source JSON. H: two text inputs; predicted or overridden class record. & Record whether a decision is recomputed or imported as an attributed override; TSV does not import class\_name as such.\\
+Strategy/output & H: class settings and model produce a concrete adaptation record and typed v1/v2 JSON. & Preserve exact settings/prompt, class vocabulary, checkpoint and schema/renderer versions.\\
+Review/export & H: manual edit, else last adjustment, else initial response; approval recorded separately. & Reconcile selected/omitted outputs and release approval; current export does not enforce approval.\\\bottomrule
+\end{tabularx}\end{table}
+
+
+
+\subsubsection{Execution, failures and export selection}
+Batches preserve creation metadata and links to their stage records. The worker polls pending records, prioritizes extraction over classification and adaptation, and commits by processing phase. Caught initial LLM errors distinguish non-JSON, schema-invalid JSON and unknown exceptions. Caught errors are terminal for the pending selector; work failing outside the covered call may remain pending and be selected again. No bounded retry or backoff policy was established. An empty valid extraction is different from either failure.
+
+Extraction JSON contains page results and crop data URLs; extracted TSV carries page, number, instruction/hint/example and statement. Classified TSV adds a class from the classification chunk and is not a canonical export of subsequent overrides. Adapted JSON and standalone HTML carry the selected exercise and applicable image data URLs; book HTML can embed external files. Selection uses a manual edit if present, otherwise the last adjustment or the initial response. An unsuccessful selected result is omitted. Book export skips removed exercises, but these export routes do not check approval. Thus a downloaded file does not by itself document completion or release approval. The renderer can store answers in the local browser; centralized collection was not established. ZIP import is verified in the reference code; the JSON/ZIP cohort establishes exported output bodies, while their exact producing route and deployment version remain unverified.
+
+The exported bodies retain typed content but omit per-record classification decisions, strategy/model identifiers, prompt/settings revisions, correction history and approval events. Filenames provide page/exercise labels without a source-PDF digest or confirmed import mapping. This characterizes the downloads, rather than all records potentially stored by the application. Reproducible delivery requires the selected body together with source identity, concrete settings and correction/approval provenance.
+
+
+
+
+
+\subsubsection{Reproducibility requirements}
+The reference release declares Python~3.12, Node~22, PostgreSQL~15 in preview, versioned Python requirements and an npm lockfile \cite{pattyaudit}. It also contains generated schemas and tests. Reproduction requires the code SHA, container image digests, migration tree, permitted prompts or their hashes, checkpoint digests, configuration, authorized inputs and expected outputs. The release and redistribution terms of the deployed service are not established by these source-level descriptions.
+
+The stage contracts distinguish implemented representations from proposed conversion obligations (Table~\ref{tab:pattycontracts}). They provide a specification for preserving exercise information across heterogeneous implementations. Demonstrating interchange requires a matched release and exercise trace; component performance remains attributable to the configuration originally evaluated.

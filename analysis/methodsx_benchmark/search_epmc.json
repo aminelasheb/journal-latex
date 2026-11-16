@@ -1,0 +1,3860 @@
+{
+  "version": "6.9",
+  "hitCount": 21,
+  "request": {
+    "queryString": "JOURNAL:MethodsX AND (TITLE:\"text\" OR TITLE:\"grading\" OR DOI:10.1016/j.mex.2025.103596 OR DOI:10.1016/j.mex.2025.103775 OR DOI:10.1016/j.mex.2024.102686 OR DOI:10.1016/j.mex.2023.102508)",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 100,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "41551257",
+        "source": "MED",
+        "pmid": "41551257",
+        "pmcid": "PMC12808514",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC12808514"
+          ]
+        },
+        "doi": "10.1016/j.mex.2025.103775",
+        "title": "Resume data extract and job recruitment Chatbot features for AI-based resume screening &amp; analytics.",
+        "authorString": "Chong KW, Ng KW, Fu YH.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Chong KW",
+              "lastName": "Chong",
+              "firstName": "Kar Weng",
+              "initials": "KW",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Faculty of Computing and Informatics, Multimedia University, Persiaran Multimedia, 63100 Cyberjaya, Selangor, Malaysia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ng KW",
+              "lastName": "Ng",
+              "firstName": "Kok Why",
+              "initials": "KW",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-4516-4634"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Faculty of Computing and Informatics, Multimedia University, Persiaran Multimedia, 63100 Cyberjaya, Selangor, Malaysia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Fu YH",
+              "lastName": "Fu",
+              "firstName": "Yong Hong",
+              "initials": "YH",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Faculty of Computing and Informatics, Multimedia University, Persiaran Multimedia, 63100 Cyberjaya, Selangor, Malaysia."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0003-4516-4634"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "volume": "16",
+          "journalIssueId": 4079765,
+          "dateOfPublication": "2026 Jun",
+          "monthOfPublication": 6,
+          "yearOfPublication": 2026,
+          "journal": {
+            "medlineAbbreviation": "MethodsX",
+            "title": "MethodsX",
+            "essn": "2215-0161",
+            "issn": "2215-0161",
+            "nlmid": "101639829",
+            "isoabbreviation": "MethodsX"
+          },
+          "printPublicationDate": "2026-06-01"
+        },
+        "pubYear": "2026",
+        "pageInfo": "103775",
+        "abstractText": "AI technologies are changing the field of manpower recruitment since they make it much more efficient, accurate, and scalable than conventional approaches. The project builds an AI recruitment system that is combined to have two main elements of an integrated AI recruitment system including a Resume Screening AI and a Job Recruitment Chatbot, which have the goal of improving the process in hiring as well as making the experience of the candidates better in the process. The Resume Screening AI uses a mixed approach incorporating both classical document processing, and capabilities of advanced language models. The unstructured data of raw resumes are mined and normalized into standard forms to allow evaluation and ranking of the candidates in an organized and systematic manner according to the position's requirements. The Job Recruitment Chatbot entails a programmed chat system of interactive communication during the job recruitment procedure comprising the component of FAQ, conversation-based direction, and voice-to-text dynamic to make the system more accessible to a diverse group of users.•<b>Document Processing Pipeline</b>: Parsed all-format resumes by the means of PyPDF2 and python-docx libraries and programmed the data in a structured manner, via Google Gemini 1.5 Flash API and engineered special prompts to validate the set of JSON-Schema.•<b>Intelligent Screening System</b>: Created automated candidate screening based on (large language model) inference process to compare resume text with job requirements, producing relevance scores and classified evaluations.•<b>Interactive Chatbot Development</b>: Developed natural language processing AI interface with chat capabilities and with speech-to-text and FAQ automation that could be used to answer candidate questions and optimize the recruitment process.",
+        "affiliation": "Faculty of Computing and Informatics, Multimedia University, Persiaran Multimedia, 63100 Cyberjaya, Selangor, Malaysia.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Rasa",
+            "Tf-idf",
+            "Bert",
+            "Word Error Rate (Wer)",
+            "Google Gemini",
+            "Whisper-large"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.mex.2025.103775"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12808514"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12808514?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 0,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2026-01-19",
+        "dateOfCreation": "2026-01-19",
+        "dateOfRevision": "2026-01-19",
+        "electronicPublicationDate": "2025-12-17",
+        "firstPublicationDate": "2025-12-17",
+        "firstIndexDate": "2026-01-19",
+        "fullTextReceivedDate": "2026-01-18",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "40949828",
+        "source": "MED",
+        "pmid": "40949828",
+        "pmcid": "PMC12423416",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC12423416"
+          ]
+        },
+        "doi": "10.1016/j.mex.2025.103596",
+        "title": "Voice-based user interface for hands-free data entry and automation at workplaces.",
+        "authorString": "Harihar D, Shrivastava V, Talele P, Jahagirdar A.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Harihar D",
+              "lastName": "Harihar",
+              "firstName": "Daiwiik",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "School of Computer Science and Engineering, Dr. Vishwanath Karad MIT World Peace University, Paud Road, Kothrud, Pune, Maharashtra 411038, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Shrivastava V",
+              "lastName": "Shrivastava",
+              "firstName": "Vedansh",
+              "initials": "V",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "School of Computer Science and Engineering, Dr. Vishwanath Karad MIT World Peace University, Paud Road, Kothrud, Pune, Maharashtra 411038, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Talele P",
+              "lastName": "Talele",
+              "firstName": "Pratvina",
+              "initials": "P",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "School of Computer Science and Engineering, Dr. Vishwanath Karad MIT World Peace University, Paud Road, Kothrud, Pune, Maharashtra 411038, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Jahagirdar A",
+              "lastName": "Jahagirdar",
+              "firstName": "Aditi",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "School of Computer Science and Engineering, Dr. Vishwanath Karad MIT World Peace University, Paud Road, Kothrud, Pune, Maharashtra 411038, India."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "volume": "15",
+          "journalIssueId": 3972882,
+          "dateOfPublication": "2025 Dec",
+          "monthOfPublication": 12,
+          "yearOfPublication": 2025,
+          "journal": {
+            "medlineAbbreviation": "MethodsX",
+            "title": "MethodsX",
+            "essn": "2215-0161",
+            "issn": "2215-0161",
+            "nlmid": "101639829",
+            "isoabbreviation": "MethodsX"
+          },
+          "printPublicationDate": "2025-12-01"
+        },
+        "pubYear": "2025",
+        "pageInfo": "103596",
+        "abstractText": "The increasing demand for hands-free interaction in modern workplaces has led to the development of Voice-Based User Interfaces (VUIs) that enhance accessibility, efficiency and automation. This research presents the Voice-Based User Interface for Hands-Free Data Entry and Automation at Workplaces. The system enables real-time speech-to-text transcription, allowing users to interact with workplace applications without manual input, making it intuitive, user-friendly and capable of enhancing efficiency and convenience in various workplace scenarios. Through extensive testing and evaluation, the study demonstrates the practicality and benefits of the Voice-Based User Interface for hands-free data entry and automation. <b>Methodology Overview</b>:•Utilized WIT.AI API for speech-to-text transcription.•Implemented chunking, caching, and concurrency control to optimize processing.•Evaluated performance using Word Error Rate (WER), Levenshtein Distance and Cosine Similarity on real world datasets.The system proves to be upto 88.8% accurate in recognizing spoken commands and efficiently converting them into text with best performance achieved when the audio was divided into 7 optimal chunks. Cosine Similarity for these chunks is more accurate than that of sizeable file and approximately 2. Moreover, the integration of real-time updates across different domains (educational, legal, medical) and data synchronization enhances productivity and usability. In conclusion, the Voice-Based User Interface offers a viable solution for hands-free data entry and automation at workplaces.",
+        "affiliation": "School of Computer Science and Engineering, Dr. Vishwanath Karad MIT World Peace University, Paud Road, Kothrud, Pune, Maharashtra 411038, India.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Voice Recognition",
+            "User Experience",
+            "Natural Language Processing (Nlp)",
+            "Human-computer Interaction (Hci)",
+            "Speech-to-text",
+            "Workplace Automation",
+            "Automation In Workplace",
+            "Hands-Free Data Entry",
+            "Real-Time Transcription",
+            "Voice-Based User Interface (Vui)",
+            "Webspeechapi",
+            "Wit.Ai"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.mex.2025.103596"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12423416"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12423416?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 1,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "Y",
+        "license": "cc by-nc-nd",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2025-09-15",
+        "dateOfCreation": "2025-09-15",
+        "dateOfRevision": "2025-09-17",
+        "electronicPublicationDate": "2025-08-28",
+        "firstPublicationDate": "2025-08-28",
+        "firstIndexDate": "2025-09-16",
+        "fullTextReceivedDate": "2025-11-29",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "42603948",
+        "source": "MED",
+        "pmid": "42603948",
+        "pmcid": "PMC13476469",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC13476469"
+          ]
+        },
+        "doi": "10.1016/j.mex.2026.104085",
+        "title": "Visible and near-infrared spectroscopic method for correlative joint tissue analysis and visual and histologic grading.",
+        "authorString": "Spurri A, Kust SJ, Arnold A, Baylin P, Allen N, Fentaw B, Barnes L, Proca D, Pleshko N.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Spurri A",
+              "lastName": "Spurri",
+              "firstName": "Amanda",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Temple University, Department of Bioengineering, 1947 N. 12th Street, Philadelphia, PA, 19122, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kust SJ",
+              "lastName": "Kust",
+              "firstName": "Shu-Jin",
+              "initials": "SJ",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Temple University, Department of Bioengineering, 1947 N. 12th Street, Philadelphia, PA, 19122, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Arnold A",
+              "lastName": "Arnold",
+              "firstName": "Alexandra",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Lewis Katz School of Medicine, Temple University, Department of Orthopedic Surgery and Sports Medicine, 3500 N. Broad Street, Philadelphia, PA, 19140, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Baylin P",
+              "lastName": "Baylin",
+              "firstName": "Petra",
+              "initials": "P",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Temple University, Department of Bioengineering, 1947 N. 12th Street, Philadelphia, PA, 19122, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Allen N",
+              "lastName": "Allen",
+              "firstName": "Nicholas",
+              "initials": "N",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Lewis Katz School of Medicine, Temple University, Department of Orthopedic Surgery and Sports Medicine, 3500 N. Broad Street, Philadelphia, PA, 19140, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Fentaw B",
+              "lastName": "Fentaw",
+              "firstName": "Binyam",
+              "initials": "B",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Lewis Katz School of Medicine Temple University, Department of Pathology and Laboratory Medicine, 3500 N. Broad Street, Philadelphia, PA, 19140, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Barnes L",
+              "lastName": "Barnes",
+              "firstName": "Leslie",
+              "initials": "L",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Lewis Katz School of Medicine, Temple University, Department of Orthopedic Surgery and Sports Medicine, 3500 N. Broad Street, Philadelphia, PA, 19140, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Proca D",
+              "lastName": "Proca",
+              "firstName": "Daniela",
+              "initials": "D",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-3771-036X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Lewis Katz School of Medicine Temple University, Department of Pathology and Laboratory Medicine, 3500 N. Broad Street, Philadelphia, PA, 19140, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Pleshko N",
+              "lastName": "Pleshko",
+              "firstName": "Nancy",
+              "initials": "N",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Temple University, Department of Bioengineering, 1947 N. 12th Street, Philadelphia, PA, 19122, USA."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-3771-036X"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "volume": "17",
+          "journalIssueId": 4218932,
+          "dateOfPublication": "2026 Dec",
+          "monthOfPublication": 12,
+          "yearOfPublication": 2026,
+          "journal": {
+            "medlineAbbreviation": "MethodsX",
+            "title": "MethodsX",
+            "essn": "2215-0161",
+            "issn": "2215-0161",
+            "nlmid": "101639829",
+            "isoabbreviation": "MethodsX"
+          },
+          "printPublicationDate": "2026-12-01"
+        },
+        "pubYear": "2026",
+        "pageInfo": "104085",
+        "abstractText": "Visible near-infrared (VNIR) spectroscopy is an analytical modality being investigated for non-destructive compositional assessment of musculoskeletal tissues, with recent work focused on development to enhance arthroscopic diagnostics. In this context, a primary objective is validation of the approach with histological grading which entails 1. Collection of hundreds of spectra from regions of joint cartilage in various degradation states followed by 2. Gold standard tissue histological grading, and 3. Correlative analysis of those data sets. A significant related challenge is spatial identification of regions of VNIR spectra collection from intact tissue segments and subsequent precision matching of those regions to guide locations for histological grading. Through establishing robust data sets, improved multivariate models can be developed for optical spectroscopic data-guided cartilage diagnostics. The method described here proposes a strategy to support this essential aspect of data collection required to advance the VNIR modality for arthroscopic use and includes guidance for the following: •Collection of VNIR spectra from human joint tissues after surgical tissue excision as part of arthroplasty surgery •Association of collected spectra with tissue spatial location and identification of locations for histology grading •Correlative multivariate analysis of VNIR spectra with corresponding histologic grade.",
+        "affiliation": "Temple University, Department of Bioengineering, 1947 N. 12th Street, Philadelphia, PA, 19122, USA.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "NIAMS NIH HHS",
+              "acronym": "AR",
+              "grantId": "P30 AR069619",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIAMS NIH HHS",
+              "acronym": "AR",
+              "grantId": "R01 AR056145",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institute of Arthritis and Musculoskeletal and Skin Diseases",
+              "orderIn": 0
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Cartilage",
+            "Vibrational spectroscopy",
+            "Musculoskeletal Tissues",
+            "Histologic Grading",
+            "Fiber Optic Probes"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.mex.2026.104085"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13476469"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13476469?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 0,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2026-08-16",
+        "dateOfCreation": "2026-08-16",
+        "dateOfRevision": "2026-08-18",
+        "electronicPublicationDate": "2026-08-01",
+        "firstPublicationDate": "2026-08-01",
+        "firstIndexDate": "2026-08-16",
+        "fullTextReceivedDate": "2026-09-09",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "42564918",
+        "source": "MED",
+        "pmid": "42564918",
+        "pmcid": "PMC13446035",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC13446035"
+          ]
+        },
+        "doi": "10.1016/j.mex.2026.104060",
+        "title": "Benchmarking supervised classifiers within a design-of-experiments framework: Robust statistical inference in text mining.",
+        "authorString": "Sabatini AM.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Sabatini AM",
+              "lastName": "Sabatini",
+              "firstName": "Angelo Maria",
+              "initials": "AM",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The BioRobotics Institute, Scuola Superiore Sant'Anna, Pisa, Italy."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "volume": "17",
+          "journalIssueId": 4218932,
+          "dateOfPublication": "2026 Dec",
+          "monthOfPublication": 12,
+          "yearOfPublication": 2026,
+          "journal": {
+            "medlineAbbreviation": "MethodsX",
+            "title": "MethodsX",
+            "essn": "2215-0161",
+            "issn": "2215-0161",
+            "nlmid": "101639829",
+            "isoabbreviation": "MethodsX"
+          },
+          "printPublicationDate": "2026-12-01"
+        },
+        "pubYear": "2026",
+        "pageInfo": "104060",
+        "abstractText": "Supervised classification based on Bag-of-Words representations is widely used in literary text mining, yet benchmarking practices often remain methodologically fragile. Common problems include feature selection before train/test separation, comparisons based on non-shared resampling splits, and inferential conclusions drawn from average accuracy alone. These choices may produce misleading significance and overstate marginal performance differences between classifiers. This article presents a reproducible workflow for benchmarking supervised classifiers within a design-of-experiments framework for text analysis in R, using Dante's Divina Commedia as an empirical testbed. The workflow combines leakage-free preprocessing, shared Monte Carlo train/test splits, paired statistical comparison, pilot-based power assessment, and validation through deliberately mispaired designs. Elastic-net multinomial logistic regression and linear support vector machine are used as competing classifiers. The objective is not to propose a new classifier, but to show how established methods can be applied under statistically coherent conditions. Shared train/test splits should be treated as part of the inferential design rather than as a technical detail of model fitting. Leakage-free preprocessing remains essential even when bias appears numerically small, because leakage can alter classifier ranking and distort inferential interpretation. Small performance differences should be interpreted alongside model transparency, inferential stability, and practical relevance, rather than through accuracy alone.",
+        "affiliation": "The BioRobotics Institute, Scuola Superiore Sant'Anna, Pisa, Italy.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "statistical inference",
+            "Supervised Classification",
+            "Text Mining",
+            "Design Of Experiments",
+            "Data Leakage"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.mex.2026.104060"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13446035"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13446035?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 0,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2026-08-07",
+        "dateOfCreation": "2026-08-07",
+        "dateOfRevision": "2026-08-13",
+        "electronicPublicationDate": "2026-07-24",
+        "firstPublicationDate": "2026-07-24",
+        "firstIndexDate": "2026-08-07",
+        "fullTextReceivedDate": "2026-09-04",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "42239694",
+        "source": "MED",
+        "pmid": "42239694",
+        "pmcid": "PMC13226216",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC13226216"
+          ]
+        },
+        "doi": "10.1016/j.mex.2026.103956",
+        "title": "Enhancing camera-captured Devanagari documents via geometric filtering for improved vision-language model text extraction.",
+        "authorString": "Kelkar A, Deshpande P, Kakde OG.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Kelkar A",
+              "lastName": "Kelkar",
+              "firstName": "Anup",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Computer Science and Engineering, Indian Institute of Information Technology (IIIT), Nagpur, Maharashtra, 440024, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Deshpande P",
+              "lastName": "Deshpande",
+              "firstName": "Parag",
+              "initials": "P",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Computer Science and Engineering, Visvesvaraya National Institute of Technology (VNIT), Nagpur, Maharashtra, 440032, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kakde OG",
+              "lastName": "Kakde",
+              "firstName": "O G",
+              "initials": "OG",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Computer Science and Engineering, Visvesvaraya National Institute of Technology (VNIT), Nagpur, Maharashtra, 440032, India."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "journalInfo": {
+          "volume": "16",
+          "journalIssueId": 4079765,
+          "dateOfPublication": "2026 Jun",
+          "monthOfPublication": 6,
+          "yearOfPublication": 2026,
+          "journal": {
+            "medlineAbbreviation": "MethodsX",
+            "title": "MethodsX",
+            "essn": "2215-0161",
+            "issn": "2215-0161",
+            "nlmid": "101639829",
+            "isoabbreviation": "MethodsX"
+          },
+          "printPublicationDate": "2026-06-01"
+        },
+        "pubYear": "2026",
+        "pageInfo": "103956",
+        "abstractText": "Despite significant advances, modern Vision-Language Model (VLM) platforms remain constrained by the scarcity of training data in non-English languages, limiting their global applicability in Text extraction for regional languages written in Devanagari scripts. Recognizing Devanagari text, particularly in literary materials, poses significant challenges in achieving high accuracy and efficient execution. Effective Text extraction in current VLM platforms must perform several pre-processing steps to retain crucial information while preserving sentence structure and meaning. • This study proposes an image enhancement method for Devanagari text based on geometric filters and clustering algorithms. • By leveraging the unique geometrical characteristics of Devanagari characters, the technique accurately detects Devanagari sentences in various font sizes, orientations, and degraded hand-held camera-captured images. It is robust to variations in document rotation, size, and color. • The method was tested on a dataset of images from books, papers, brochures, and pamphlets, demonstrating superior performance over existing OCR pre-processing techniques for current VLM platforms. The proposed approach achieved a success rate of 95.23 % in locating Devanagari sentences, improving the accuracy of current VLM platforms Text extraction.",
+        "affiliation": "Department of Computer Science and Engineering, Indian Institute of Information Technology (IIIT), Nagpur, Maharashtra, 440024, India.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Text Extraction",
+            "Camera-Captured Document Image",
+            "Devanagari Character’S Geometric Properties",
+            "Vlm Platforms"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.mex.2026.103956"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13226216"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13226216?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 0,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "N",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "N",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2026-06-04",
+        "dateOfCreation": "2026-06-04",
+        "dateOfRevision": "2026-08-13",
+        "electronicPublicationDate": "2026-05-15",
+        "firstPublicationDate": "2026-05-15",
+        "firstIndexDate": "2026-06-05",
+        "fullTextReceivedDate": "2026-06-04",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "38585179",
+        "source": "MED",
+        "pmid": "38585179",
+        "pmcid": "PMC10995967",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC10995967"
+          ]
+        },
+        "doi": "10.1016/j.mex.2024.102686",
+        "title": "Topology Regulated Background Extraction (TRBE) method for eye fundus images.",
+        "authorString": "Avilés-Rodríguez GJ, Nieto-Hipólito JI, Cosío-León MA, Romo-Cárdenas GS, Sánchez-López JD, Vázquez-Briseño M.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Avilés-Rodríguez GJ",
+              "lastName": "Avilés-Rodríguez",
+              "firstName": "G J",
+              "initials": "GJ",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-7010-652X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Escuela de Ciencias de la Salud, Universidad Autónoma de Baja California, Blvd. Juan A. Zertuche y Blvd. Los Lagos S/N. Fracc. Valle Dorado 22890 Ensenada, Baja California, Mexico."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Nieto-Hipólito JI",
+              "lastName": "Nieto-Hipólito",
+              "firstName": "J I",
+              "initials": "JI",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Facultad de Ingeniería, Arquitectura y Diseño, Universidad Autónoma de Baja California, Carretera Transpeninsular Ensenada-Tijuana Número 3917, Colonia Playitas 22860, Ensenada, Baja California, Mexico."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Cosío-León MA",
+              "lastName": "Cosío-León",
+              "firstName": "M A",
+              "initials": "MA",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-4407-1495"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Universidad Politécnica de Pachuca, Carr. Cdad. Sahagún-Pachuca Km. 20, Ex-Hacienda de Santa Bárbara, 43830 Zempoala, Hidalgo, Mexico."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Romo-Cárdenas GS",
+              "lastName": "Romo-Cárdenas",
+              "firstName": "G S",
+              "initials": "GS",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Blueriver, Professional Services, Shutan Medina 139A, Mérida, 97133, Mexico."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sánchez-López JD",
+              "lastName": "Sánchez-López",
+              "firstName": "J D",
+              "initials": "JD",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Facultad de Ingeniería, Arquitectura y Diseño, Universidad Autónoma de Baja California, Carretera Transpeninsular Ensenada-Tijuana Número 3917, Colonia Playitas 22860, Ensenada, Baja California, Mexico."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Vázquez-Briseño M",
+              "lastName": "Vázquez-Briseño",
+              "firstName": "M",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Facultad de Ingeniería, Arquitectura y Diseño, Universidad Autónoma de Baja California, Carretera Transpeninsular Ensenada-Tijuana Número 3917, Colonia Playitas 22860, Ensenada, Baja California, Mexico."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-7010-652X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-4407-1495"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "volume": "12",
+          "journalIssueId": 3683128,
+          "dateOfPublication": "2024 Jun",
+          "monthOfPublication": 6,
+          "yearOfPublication": 2024,
+          "journal": {
+            "medlineAbbreviation": "MethodsX",
+            "title": "MethodsX",
+            "essn": "2215-0161",
+            "issn": "2215-0161",
+            "nlmid": "101639829",
+            "isoabbreviation": "MethodsX"
+          },
+          "printPublicationDate": "2024-06-01"
+        },
+        "pubYear": "2024",
+        "pageInfo": "102686",
+        "abstractText": "One of the initial steps in the preprocessing of digital fundoscopy images is the identification of pixels containing relevant information. This can be achieved through different approaches, one of them is implementing background extraction, reducing the set of pixels to be analyzed later in the process. In this work, we present a background extraction method for digital fundoscopy images based on computational topology. By interpreting binarized images as cubical complexes and extracting their homological groups in 1 and 2 dimensions we identify a subset of luminescence values that can be used to binarize the original grayscale image, obtaining a mask to achieve background extraction. This method is robust to noise and suboptimal image quality, facilitating the analytical pipeline in the context of computer aided diagnosis approaches. This method facilitates the segmentation of the background of a digital fundoscopy image, which allows further methods to focus on pixels with relevant information (eye fundus). This tool is best suited to be implemented in the preprocessing stages of the analytical pipeline by computational ophthalmology specialists.•It is robust to noise and low-quality images.•Output provides an ideal scenario for down-the-line analysis by facilitating only relevant pixels in a digital fundoscopy.",
+        "affiliation": "Escuela de Ciencias de la Salud, Universidad Autónoma de Baja California, Blvd. Juan A. Zertuche y Blvd. Los Lagos S/N. Fracc. Valle Dorado 22890 Ensenada, Baja California, Mexico.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "CONACYT",
+              "orderIn": 0
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Dynamic Range",
+            "Digital Fundoscopy",
+            "Foreground Selection",
+            "Computational Homology",
+            "Topology Regulated Background Extraction For Digital Fundoscopy (Trbe)"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.mex.2024.102686"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC10995967"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC10995967?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 0,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "Y",
+        "license": "cc by-nc",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCreation": "2024-04-08",
+        "dateOfRevision": "2024-04-09",
+        "electronicPublicationDate": "2024-04-01",
+        "firstPublicationDate": "2024-04-01",
+        "firstIndexDate": "2024-04-08",
+        "fullTextReceivedDate": "2025-02-04",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "38162148",
+        "source": "MED",
+        "pmid": "38162148",
+        "pmcid": "PMC10755776",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC10755776"
+          ]
+        },
+        "doi": "10.1016/j.mex.2023.102508",
+        "title": "Assessing the efficacy of machine learning algorithms for syncope classification: A systematic review.",
+        "authorString": "Goh CH, Ferdowsi M, Gan MH, Kwan BH, Lim WY, Tee YK, Rosli R, Tan MP.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Goh CH",
+              "lastName": "Goh",
+              "firstName": "Choon-Hian",
+              "initials": "CH",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-8914-8524"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Mechatronics and BioMedical Engineering, Lee Kong Chian Faculty of Engineering and Science, Universiti Tunku Abdul Rahman, 43000 Kajang, Selangor, Malaysia."
+                  },
+                  {
+                    "affiliation": "Centre for Healthcare Science and Technology, Universiti Tunku Abdul Rahman, 43000 Kajang, Selangor, Malaysia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ferdowsi M",
+              "lastName": "Ferdowsi",
+              "firstName": "Mahbuba",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-3478-4301"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Mechatronics and BioMedical Engineering, Lee Kong Chian Faculty of Engineering and Science, Universiti Tunku Abdul Rahman, 43000 Kajang, Selangor, Malaysia."
+                  },
+                  {
+                    "affiliation": "Centre for Healthcare Science and Technology, Universiti Tunku Abdul Rahman, 43000 Kajang, Selangor, Malaysia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gan MH",
+              "lastName": "Gan",
+              "firstName": "Ming Hong",
+              "initials": "MH",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Mechatronics and BioMedical Engineering, Lee Kong Chian Faculty of Engineering and Science, Universiti Tunku Abdul Rahman, 43000 Kajang, Selangor, Malaysia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kwan BH",
+              "lastName": "Kwan",
+              "firstName": "Ban-Hoe",
+              "initials": "BH",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Mechatronics and BioMedical Engineering, Lee Kong Chian Faculty of Engineering and Science, Universiti Tunku Abdul Rahman, 43000 Kajang, Selangor, Malaysia."
+                  },
+                  {
+                    "affiliation": "Centre for Healthcare Science and Technology, Universiti Tunku Abdul Rahman, 43000 Kajang, Selangor, Malaysia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lim WY",
+              "lastName": "Lim",
+              "firstName": "Wei Yin",
+              "initials": "WY",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-5867-0619"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Electrical and Computer Systems Engineering, School of Engineering and Advanced Engineering Platform, Monash University Malaysia, Bandar Sunway 47500, Selangor, Malaysia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tee YK",
+              "lastName": "Tee",
+              "firstName": "Yee Kai",
+              "initials": "YK",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Mechatronics and BioMedical Engineering, Lee Kong Chian Faculty of Engineering and Science, Universiti Tunku Abdul Rahman, 43000 Kajang, Selangor, Malaysia."
+                  },
+                  {
+                    "affiliation": "Centre for Healthcare Science and Technology, Universiti Tunku Abdul Rahman, 43000 Kajang, Selangor, Malaysia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Rosli R",
+              "lastName": "Rosli",
+              "firstName": "Roshaslina",
+              "initials": "R",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0001-3676-1384"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "ACT4Health Services and Consultancy, 47300 Petaling Jaya, Malaysia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tan MP",
+              "lastName": "Tan",
+              "firstName": "Maw Pin",
+              "initials": "MP",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-3400-8540"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Ageing and Age-Associated Disorders Research Group, Department of Medicine, Faculty of Medicine, Universiti Malaya, 50603 Kuala Lumpur, Malaysia."
+                  },
+                  {
+                    "affiliation": "Department Medical Sciences, Faculty of Healthcare and Medical Sciences, Sunway University, 47500 Bandar Sunway, Malaysia."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-3400-8540"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-5867-0619"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-8914-8524"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-3478-4301"
+            },
+            {
+              "type": "ORCID",
+              "value": "0009-0001-3676-1384"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "volume": "12",
+          "journalIssueId": 3683128,
+          "dateOfPublication": "2024 Jun",
+          "monthOfPublication": 6,
+          "yearOfPublication": 2024,
+          "journal": {
+            "medlineAbbreviation": "MethodsX",
+            "title": "MethodsX",
+            "essn": "2215-0161",
+            "issn": "2215-0161",
+            "nlmid": "101639829",
+            "isoabbreviation": "MethodsX"
+          },
+          "printPublicationDate": "2024-06-01"
+        },
+        "pubYear": "2024",
+        "pageInfo": "102508",
+        "abstractText": "Syncope is a transient loss of consciousness with rapid onset. The aims of the study were to systematically evaluate available machine learning (ML) algorithm for supporting syncope diagnosis to determine their performance compared to existing point scoring protocols. We systematically searched IEEE Xplore, Web of Science, and Elsevier for English articles (Jan 2011 - Sep 2021) on individuals aged five and above, employing ML algorithms in syncope detection with Head-up titl table test (HUTT)-monitored hemodynamic parameters and reported metrics. Extracted data encompassed subject count, age range, syncope protocols, ML type, hemodynamic parameters, and performance metrics. Of the 6301 studies initially identified, 10 studies, involving 1205 participants aged 5 to 82 years, met the inclusion criteria, and formed the basis for it. Selected studies must use ML algorithms in syncope detection with hemodynamic parameters recorded throughout HUTT. The overall ML algorithm performance achieved a sensitivity of 88.8% (95% CI: 79.4-96.1%), specificity of 81.5% (95% CI: 69.8-92.8%) and accuracy of 85.8% (95% CI: 78.6-92.8%). Machine learning improves syncope diagnosis compared to traditional scoring, requiring fewer parameters. Future enhancements with larger databases are anticipated. Integrating ML can curb needless admissions, refine diagnostics, and enhance the quality of life for syncope patients.",
+        "affiliation": "Department of Mechatronics and BioMedical Engineering, Lee Kong Chian Faculty of Engineering and Science, Universiti Tunku Abdul Rahman, 43000 Kajang, Selangor, Malaysia.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Classification",
+            "Systematic review",
+            "Machine Learning",
+            "Syncope Diagnosis",
+            "Methodology For Conducting A Systematic Literature Review"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "doi",
+              "site": "Unpaywall",
+              "url": "https://doi.org/10.1016/j.mex.2023.102508"
+            },
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.mex.2023.102508"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC10755776"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC10755776?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 5,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCreation": "2024-01-01",
+        "dateOfRevision": "2024-01-03",
+        "electronicPublicationDate": "2023-12-06",
+        "firstPublicationDate": "2023-12-06",
+        "firstIndexDate": "2024-01-03",
+        "fullTextReceivedDate": "2024-01-03",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "41378376",
+        "source": "MED",
+        "pmid": "41378376",
+        "pmcid": "PMC12686638",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC12686638"
+          ]
+        },
+        "doi": "10.1016/j.mex.2025.103725",
+        "title": "From detection to grading: A hybrid KOA-YOLOv5-RF model for knee osteoarthritis diagnosis.",
+        "authorString": "Perumalsamy M, Govindarajan P, Bran R, Kp AK, Jyothi NV, Batumalay M.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Perumalsamy M",
+              "lastName": "Perumalsamy",
+              "firstName": "Manikandaprabhu",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-3821-1455"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Computer Science, School of Computing, Amrita Vishwa Vidyapeetham, Mysuru, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Govindarajan P",
+              "lastName": "Govindarajan",
+              "firstName": "Priya",
+              "initials": "P",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5835-802X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Computer Science, School of Computing, Amrita Vishwa Vidyapeetham, Mysuru, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Bran R",
+              "lastName": "Bran",
+              "firstName": "Rinhas",
+              "initials": "R",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Computer Science, School of Computing, Amrita Vishwa Vidyapeetham, Mysuru, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kp AK",
+              "lastName": "Kp",
+              "firstName": "Adarsh Krishna",
+              "initials": "AK",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Computer Science, School of Computing, Amrita Vishwa Vidyapeetham, Mysuru, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Jyothi NV",
+              "lastName": "Jyothi",
+              "firstName": "Niranjan V",
+              "initials": "NV",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Computer Science, School of Computing, Amrita Vishwa Vidyapeetham, Mysuru, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Batumalay M",
+              "lastName": "Batumalay",
+              "firstName": "M",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Faculty of Data Science and IT, INTI International University, Nilai, Negeri Sembilan, Malaysia."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5835-802X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-3821-1455"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "volume": "15",
+          "journalIssueId": 3972882,
+          "dateOfPublication": "2025 Dec",
+          "monthOfPublication": 12,
+          "yearOfPublication": 2025,
+          "journal": {
+            "medlineAbbreviation": "MethodsX",
+            "title": "MethodsX",
+            "essn": "2215-0161",
+            "issn": "2215-0161",
+            "nlmid": "101639829",
+            "isoabbreviation": "MethodsX"
+          },
+          "printPublicationDate": "2025-12-01"
+        },
+        "pubYear": "2025",
+        "pageInfo": "103725",
+        "abstractText": "This study presents a novel computer-aided diagnostic (CAD) system for detecting and grading the severity of knee osteoarthritis(KOA) from X-ray images, utilizing a hybrid deep learning and machine learning framework. The system combines YOLOv5 for precise knee joint localization and segmentation with a Random Forest classifier for ordinal Kellgren-Lawrence (KL) grading. Trained on a curated and augmented dataset of 1535 X-ray images, the model achieves an overall KL grading accuracy of 87 %. Evaluation includes ROC-AUC curves, Cohen's kappa scores, and grade-wise sensitivity and specificity metrics. This hybrid approach offers a scalable, interpretable, and clinically relevant tool for supporting radiologists in early KOA diagnosis, especially in resource-constrained settings.•Combines the powerful feature extraction capabilities of the YOLOv5 deep learning architecture with the classification strength of the Random Forest model.•YOLOv5 is used for knee joint segmentation to reduce background noise and improve classifier accuracy by focusing on the region of interest.•Achieves 87 % overall accuracy in KL grading, with enhanced sensitivity to subtle changes in early-stage KOA (Grades 1-2).",
+        "affiliation": "Department of Computer Science, School of Computing, Amrita Vishwa Vidyapeetham, Mysuru, India.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Image segmentation",
+            "Computer-aided Diagnosis",
+            "Medical Diagnosis",
+            "Machine Learning",
+            "Joint Space Narrowing",
+            "Random Forest",
+            "Deep Learning",
+            "Early Disease Detection",
+            "Process Innovation",
+            "Yolov5",
+            "Accessibility To Healthcare"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.mex.2025.103725"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12686638"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12686638?pdf=render"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "source": "MED",
+              "id": "41551268",
+              "reference": "MethodsX. 2025 Dec 06;16:103751. doi: 10.1016/j.mex.2025.103751.",
+              "type": "Erratum in",
+              "orderIn": 1
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 2,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "Y",
+        "license": "cc by-nc-nd",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2025-12-11",
+        "dateOfCreation": "2025-12-11",
+        "dateOfRevision": "2026-01-19",
+        "electronicPublicationDate": "2025-11-19",
+        "firstPublicationDate": "2025-11-19",
+        "firstIndexDate": "2025-12-12",
+        "fullTextReceivedDate": "2025-12-22",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "41551268",
+        "source": "MED",
+        "pmid": "41551268",
+        "pmcid": "PMC12808532",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC12808532"
+          ]
+        },
+        "doi": "10.1016/j.mex.2025.103751",
+        "title": "Corrigendum to \"From detection to grading: A hybrid KOA-YOLOv5-RF model for knee osteoarthritis diagnosis\" [MethodsX, Volume 15, December 2025, 103725].",
+        "authorString": "Perumalsamy M, Govindarajan P, Bran R, Kp AK, Jyothi NV, Batumalay M.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Perumalsamy M",
+              "lastName": "Perumalsamy",
+              "firstName": "Manikandaprabhu",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-3821-1455"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Computer Science, School of Computing, Amrita Vishwa Vidyapeetham, Mysuru, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Govindarajan P",
+              "lastName": "Govindarajan",
+              "firstName": "Priya",
+              "initials": "P",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Computer Science, School of Computing, Amrita Vishwa Vidyapeetham, Mysuru, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Bran R",
+              "lastName": "Bran",
+              "firstName": "Rinhas",
+              "initials": "R",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Computer Science, School of Computing, Amrita Vishwa Vidyapeetham, Mysuru, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kp AK",
+              "lastName": "Kp",
+              "firstName": "Adarsh Krishna",
+              "initials": "AK",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Computer Science, School of Computing, Amrita Vishwa Vidyapeetham, Mysuru, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Jyothi NV",
+              "lastName": "Jyothi",
+              "firstName": "Niranjan V",
+              "initials": "NV",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Computer Science, School of Computing, Amrita Vishwa Vidyapeetham, Mysuru, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Batumalay M",
+              "lastName": "Batumalay",
+              "firstName": "M",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Faculty of Data Science and IT, INTI International University, Nilai, Negeri Sembilan, Malaysia."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0003-3821-1455"
+            }
+          ]
+        },
+        "journalInfo": {
+          "volume": "16",
+          "journalIssueId": 4079765,
+          "dateOfPublication": "2026 Jun",
+          "monthOfPublication": 6,
+          "yearOfPublication": 2026,
+          "journal": {
+            "medlineAbbreviation": "MethodsX",
+            "title": "MethodsX",
+            "essn": "2215-0161",
+            "issn": "2215-0161",
+            "nlmid": "101639829",
+            "isoabbreviation": "MethodsX"
+          },
+          "printPublicationDate": "2026-06-01"
+        },
+        "pubYear": "2026",
+        "pageInfo": "103751",
+        "abstractText": "[This corrects the article DOI: 10.1016/j.mex.2025.103725.].",
+        "affiliation": "Department of Computer Science, School of Computing, Amrita Vishwa Vidyapeetham, Mysuru, India.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "Published Erratum",
+            "correction"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.mex.2025.103751"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12808532"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12808532?pdf=render"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.mex.2025.103751"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "source": "MED",
+              "id": "41378376",
+              "reference": "MethodsX. 2025 Nov 19;15:103725. doi: 10.1016/j.mex.2025.103725.",
+              "type": "Erratum for",
+              "orderIn": 1
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 0,
+        "hasReferences": "N",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2026-01-19",
+        "dateOfCreation": "2026-01-19",
+        "dateOfRevision": "2026-01-19",
+        "electronicPublicationDate": "2025-12-06",
+        "firstPublicationDate": "2025-12-06",
+        "firstIndexDate": "2026-01-19",
+        "fullTextReceivedDate": "2026-01-18",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "IND609231590",
+        "source": "AGR",
+        "title": "Automated grading using natural language processing and semantic analysis",
+        "authorString": "Ayaan A, Ng KW.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Ayaan A",
+              "lastName": "Ayaan",
+              "firstName": "Ahmad",
+              "initials": "A"
+            },
+            {
+              "fullName": "Ng KW",
+              "lastName": "Ng",
+              "firstName": "Kok-Why",
+              "initials": "KW"
+            }
+          ]
+        },
+        "journalInfo": {
+          "volume": "14",
+          "journalIssueId": 4093750,
+          "dateOfPublication": "2025 Jun",
+          "monthOfPublication": 6,
+          "yearOfPublication": 2025,
+          "journal": {
+            "title": "MethodsX"
+          },
+          "printPublicationDate": "2025-06-01"
+        },
+        "pubYear": "2025",
+        "pageInfo": "Not Available",
+        "abstractText": "Educational institutions' grading systems have evolved significantly toward automation, propelled by advances in Natural Language Processing (NLP) and Artificial Intelligence (AI). This research comprehensively explores automated grading systems, analyzing traditional methods alongside contemporary approaches and research on exam grading. Through extensive literature review, we examine the advantages and disadvantages of keyword-centric techniques, NLP-based systems, and hybrid models. We implement a novel NLP-based automatic grading system that combines multiple similarity measures with semantic analysis using TensorFlow's Universal Sentence Encoder. The system evaluates student responses by comparing them to reference answers using a weighted combination of edit similarity, cosine similarity, Jaccard similarity, normalized word count, and semantic similarity. Experiments conducted on 14 student responses demonstrate the system's ability to provide consistent and accurate grading while identifying cases requiring further human review. This study contributes to understanding automated grading systems, offering insights into their efficacy, limitations, and prospects in educational assessment practices.•Hybrid evaluation: The proposed methodology combines traditional NLP techniques with advanced semantic analysis to provide comprehensive evaluation of student answers; the system integrates both surface-level textual similarity and deep semantic analysis to evaluate open-ended student responses.•Weighted scoring: The system computes a weighted base score by combining four NLP metrics (Jaccard, edit distance, cosine similarity, normalized word count) and then blends this with a semantic similarity score from the Universal Sentence Encoder to assign marks.•Rule-based final scoring: The final scoring layer applies threshold logic to assign zero, partial, or full marks based on semantic score and word count, and flags responses that fall into ambiguous ranges for teacher review.",
+        "language": "eng",
+        "pubModel": "Undetermined",
+        "pubTypeList": {
+          "pubType": [
+            "Journal Article"
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 0,
+        "hasReferences": "N",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2025-09-08",
+        "dateOfCreation": "2025-09-08",
+        "firstPublicationDate": "2025-06-01",
+        "firstIndexDate": "2026-01-16",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "40529512",
+        "source": "MED",
+        "pmid": "40529512",
+        "pmcid": "PMC12171532",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC12171532"
+          ]
+        },
+        "doi": "10.1016/j.mex.2025.103395",
+        "title": "Automated grading using natural language processing and semantic analysis.",
+        "authorString": "Ayaan A, Ng KW.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Ayaan A",
+              "lastName": "Ayaan",
+              "firstName": "Ahmad",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Faculty of Computing and Informatics, Multimedia University, Cyberjaya, 63100, Selangor, Malaysia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ng KW",
+              "lastName": "Ng",
+              "firstName": "Kok-Why",
+              "initials": "KW",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-4516-4634"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Faculty of Computing and Informatics, Multimedia University, Cyberjaya, 63100, Selangor, Malaysia."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0003-4516-4634"
+            }
+          ]
+        },
+        "journalInfo": {
+          "volume": "14",
+          "journalIssueId": 3877702,
+          "dateOfPublication": "2025 Jun",
+          "monthOfPublication": 6,
+          "yearOfPublication": 2025,
+          "journal": {
+            "medlineAbbreviation": "MethodsX",
+            "title": "MethodsX",
+            "essn": "2215-0161",
+            "issn": "2215-0161",
+            "nlmid": "101639829",
+            "isoabbreviation": "MethodsX"
+          },
+          "printPublicationDate": "2025-06-01"
+        },
+        "pubYear": "2025",
+        "pageInfo": "103395",
+        "abstractText": "Educational institutions' grading systems have evolved significantly toward automation, propelled by advances in Natural Language Processing (NLP) and Artificial Intelligence (AI). This research comprehensively explores automated grading systems, analyzing traditional methods alongside contemporary approaches and research on exam grading. Through extensive literature review, we examine the advantages and disadvantages of keyword-centric techniques, NLP-based systems, and hybrid models. We implement a novel NLP-based automatic grading system that combines multiple similarity measures with semantic analysis using TensorFlow's Universal Sentence Encoder. The system evaluates student responses by comparing them to reference answers using a weighted combination of edit similarity, cosine similarity, Jaccard similarity, normalized word count, and semantic similarity. Experiments conducted on 14 student responses demonstrate the system's ability to provide consistent and accurate grading while identifying cases requiring further human review. This study contributes to understanding automated grading systems, offering insights into their efficacy, limitations, and prospects in educational assessment practices.•Hybrid evaluation: The proposed methodology combines traditional NLP techniques with advanced semantic analysis to provide comprehensive evaluation of student answers; the system integrates both surface-level textual similarity and deep semantic analysis to evaluate open-ended student responses.•Weighted scoring: The system computes a weighted base score by combining four NLP metrics (Jaccard, edit distance, cosine similarity, normalized word count) and then blends this with a semantic similarity score from the Universal Sentence Encoder to assign marks.•Rule-based final scoring: The final scoring layer applies threshold logic to assign zero, partial, or full marks based on semantic score and word count, and flags responses that fall into ambiguous ranges for teacher review.",
+        "affiliation": "Faculty of Computing and Informatics, Multimedia University, Cyberjaya, 63100, Selangor, Malaysia.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "Multimedia University",
+              "orderIn": 0
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Natural Language Processing",
+            "Semantic Analysis",
+            "Automatic Grading System",
+            "Automated Grading Using Natural Language Processing And Semantic Analysis"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.mex.2025.103395"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12171532"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12171532?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 1,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "N",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCreation": "2025-06-18",
+        "dateOfRevision": "2025-06-20",
+        "electronicPublicationDate": "2025-05-26",
+        "firstPublicationDate": "2025-05-26",
+        "firstIndexDate": "2025-06-18",
+        "fullTextReceivedDate": "2025-06-19",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "40491513",
+        "source": "MED",
+        "pmid": "40491513",
+        "pmcid": "PMC12148580",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC12148580"
+          ]
+        },
+        "doi": "10.1016/j.mex.2025.103325",
+        "title": "Improved graph convolutional network for emotion analysis in social media text.",
+        "authorString": "Khemani B, Patil S, Malave S, Gupta J.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Khemani B",
+              "lastName": "Khemani",
+              "firstName": "Bharti",
+              "initials": "B",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "A. P. Shah Institute of Technology, Mumbai University, Thane, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Patil S",
+              "lastName": "Patil",
+              "firstName": "Shruti",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Symbiosis Centre for Applied Artificial Intelligence (SCAAI), Symbiosis Institute of Technology Pune Campus, Symbiosis International (Deemed University) (SIU), Lavale, Pune 412115, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Malave S",
+              "lastName": "Malave",
+              "firstName": "Sachin",
+              "initials": "S",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1731-7536"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "HOD, Department of Computer Engineering, A. P. Shah Institute of Technology, Mumbai, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gupta J",
+              "lastName": "Gupta",
+              "firstName": "Jaya",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "HOD, AIML Department, A. P. Shah Institute of Technology, Mumbai University, Mumbai, India."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1731-7536"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-9328-3868"
+            }
+          ]
+        },
+        "journalInfo": {
+          "volume": "14",
+          "journalIssueId": 3877702,
+          "dateOfPublication": "2025 Jun",
+          "monthOfPublication": 6,
+          "yearOfPublication": 2025,
+          "journal": {
+            "medlineAbbreviation": "MethodsX",
+            "title": "MethodsX",
+            "essn": "2215-0161",
+            "issn": "2215-0161",
+            "nlmid": "101639829",
+            "isoabbreviation": "MethodsX"
+          },
+          "printPublicationDate": "2025-06-01"
+        },
+        "pubYear": "2025",
+        "pageInfo": "103325",
+        "abstractText": "Understanding emotions in social media text is crucial for mental health monitoring, sentiment analysis, and misinformation detection applications. This study presents an Improved Graph Convolutional Network (IGCN) that leverages the network structure of social media text to enhance emotion classification. Unlike conventional GCN models, our approach integrates a Pointwise Mutual Information (PMI) based graph construction method, which improves the representation of semantic relationships between words. Additionally, an attention mechanism selectively emphasizes contextually significant words, enhancing interpretability and classification accuracy. <b>Key contributions:</b> •Graph-based sentiment modelling to capture deep semantic relationships in text.•Improved interpretability through attention-weighted word importance.•Scalability for large social media datasets, ensuring efficient processing. Through extensive comparative experiments, our model achieves 78.64% and 92.38% accuracy, demonstrating the effectiveness of GNNs in large-scale emotion classification. This research underscores the transformative potential of graph-based NLP models for decoding emotional tones in social media, paving the way for more accurate and insightful sentiment analysis. The research is conducted on two large-scale datasets: Twitter_EA: Categorizing tweets into six emotions-Sadness, Joy, Love, Anger, Fear, and Surprise. Emotion Recognition Dataset: Labelling emotions as Anxiety, Depression, Happiness, and Stress.",
+        "affiliation": "A. P. Shah Institute of Technology, Mumbai University, Thane, India.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Emotion Analysis",
+            "Graph-Based Sentiment Classification",
+            "Improved Graph Convolutional Network (Igcn)",
+            "Scalable Natural Language Processing (Nlp)",
+            "Text Graph Convolutional Networks (Textgcn)"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.mex.2025.103325"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12148580"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12148580?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 1,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "N",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCreation": "2025-06-10",
+        "dateOfRevision": "2025-06-11",
+        "electronicPublicationDate": "2025-04-25",
+        "firstPublicationDate": "2025-04-25",
+        "firstIndexDate": "2025-06-12",
+        "fullTextReceivedDate": "2025-11-28",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "40491515",
+        "source": "MED",
+        "pmid": "40491515",
+        "pmcid": "PMC12148620",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC12148620"
+          ]
+        },
+        "doi": "10.1016/j.mex.2025.103370",
+        "title": "HEDL: Deep learning multiple approaches for early detection of depression using sarcastic text.",
+        "authorString": "Kshirsagar V, Pachpor N, Brahme A, Aapre R, Suryawanshi S, Bhosale D.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Kshirsagar V",
+              "lastName": "Kshirsagar",
+              "firstName": "Vanita",
+              "initials": "V",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Dr. D. Y. Patil Institute of Technology, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Pachpor N",
+              "lastName": "Pachpor",
+              "firstName": "Nishant",
+              "initials": "N",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "International Institute of Management Science, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Brahme A",
+              "lastName": "Brahme",
+              "firstName": "Ashwini",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0004-6283-5254"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "International Institute of Management Science, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Aapre R",
+              "lastName": "Aapre",
+              "firstName": "Ravindra",
+              "initials": "R",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "KJ's Educational Institute, Trinity College of Engineering and Research, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Suryawanshi S",
+              "lastName": "Suryawanshi",
+              "firstName": "Shubhangi",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Dr. D. Y. Patil Institute of Technology, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Bhosale D",
+              "lastName": "Bhosale",
+              "firstName": "Digvijay",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Dr. D. Y. Patil Institute of Technology, India."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0009-0004-6283-5254"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "volume": "14",
+          "journalIssueId": 3877702,
+          "dateOfPublication": "2025 Jun",
+          "monthOfPublication": 6,
+          "yearOfPublication": 2025,
+          "journal": {
+            "medlineAbbreviation": "MethodsX",
+            "title": "MethodsX",
+            "essn": "2215-0161",
+            "issn": "2215-0161",
+            "nlmid": "101639829",
+            "isoabbreviation": "MethodsX"
+          },
+          "printPublicationDate": "2025-06-01"
+        },
+        "pubYear": "2025",
+        "pageInfo": "103370",
+        "abstractText": "Sarcasm is particularly notorious towards mental health, and thus it is quite essential for early identification of depressive indicators. This paper introduces the Hybrid Ensemble Deep Learning model as novel for the task of the detection of sarcasm task, targeting the weaknesses which were found in traditional approaches of SVC, DT, RF, and LR by using unique combinations of CNN, LSTM, and GRU to capture the sarcasm patterns that appear fine feature representation and enhanced robustness and accuracy. Our model uniquely integrates the architectures of CNN, LSTM, and GRU into one framework for capturing more complex patterns in feature representation, accuracy, and robustness. We tested it on a news headline dataset; HEDL gained 84 % accuracy along with marked reduction in false positives compared to baseline models, which improved the accuracy as well as the recall. Results of the experiment do support that the HEDL model is indeed much more accurate and reliable sarcastic detection methodology; it can have applications such as monitoring mental health or analysing sentiment.•Proposed the Hybrid Ensemble Deep Learning Algorithm (HEDL) for text data.•The proposed model outperforms traditional models in cognitive skill impairment detection.•Demonstrated scalability for diverse healthcare datasets.",
+        "affiliation": "Dr. D. Y. Patil Institute of Technology, India.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Depression",
+            "Natural Language Processing (Nlp)",
+            "Sarcasm",
+            "Machine Learning (Ml)",
+            "Ensemble Model",
+            "Deep Learning (Dl)",
+            "Hybrid Ensemble Deep Learning"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.mex.2025.103370"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12148620"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12148620?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 0,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "Y",
+        "license": "cc by-nc-nd",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCreation": "2025-06-10",
+        "dateOfRevision": "2025-06-11",
+        "electronicPublicationDate": "2025-05-14",
+        "firstPublicationDate": "2025-05-14",
+        "firstIndexDate": "2025-06-12",
+        "fullTextReceivedDate": "2025-11-28",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "39897658",
+        "source": "MED",
+        "pmid": "39897658",
+        "pmcid": "PMC11787486",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC11787486"
+          ]
+        },
+        "doi": "10.1016/j.mex.2025.103168",
+        "title": "Analyzing large text data for vocabulary profiling in corpus-based studies of academic discourse.",
+        "authorString": "Xodabande I, Atai MR, Hashemi MR.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Xodabande I",
+              "lastName": "Xodabande",
+              "firstName": "Ismail",
+              "initials": "I",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5599-8582"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Foreign Languages, Kharazmi University, Tehran, Iran."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Atai MR",
+              "lastName": "Atai",
+              "firstName": "Mahmood Reza",
+              "initials": "MR",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Foreign Languages, Kharazmi University, Tehran, Iran."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hashemi MR",
+              "lastName": "Hashemi",
+              "firstName": "Mohammad R",
+              "initials": "MR",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Foreign Languages, Kharazmi University, Tehran, Iran."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5599-8582"
+            }
+          ]
+        },
+        "journalInfo": {
+          "volume": "14",
+          "journalIssueId": 3877702,
+          "dateOfPublication": "2025 Jun",
+          "monthOfPublication": 6,
+          "yearOfPublication": 2025,
+          "journal": {
+            "medlineAbbreviation": "MethodsX",
+            "title": "MethodsX",
+            "essn": "2215-0161",
+            "issn": "2215-0161",
+            "nlmid": "101639829",
+            "isoabbreviation": "MethodsX"
+          },
+          "printPublicationDate": "2025-06-01"
+        },
+        "pubYear": "2025",
+        "pageInfo": "103168",
+        "abstractText": "This article introduces a protocol designed to analyze large corpora for vocabulary profiling, aimed at enhancing corpus-based studies of academic discourse. Given the complexity and volume of data typical in academic fields, this protocol integrates advanced corpus compilation techniques with lexical analysis tools to effectively identify and categorize vocabulary suitable for academic use. The study details the systematic process of compiling a large corpus of academic texts, and describes the adaptations made to corpus linguistics tools to handle and analyze a corpus with 278 million running words efficiently. Validation of the mid-frequency word list demonstrated its strong relevance to chemistry, with 6.4% coverage in chemistry research articles and 2.5-3% coverage in related disciplines like biology and life sciences. However, the coverage was much lower in general corpora, highlighting its specialized nature. This methodology not only provides a framework for academic vocabulary profiling but also offers scalable solutions for educators and researchers dealing with extensive text datasets. The findings contribute to advancing vocabulary research in chemistry and related fields, offering practical applications for improving educational resources and designing more effective curricula for academic English. The resulting vocabulary lists have significant implications for the design of curricula and educational resources, aiming to improve both the precision and effectiveness of language instruction in specialized academic settings.•Developed a scalable protocol for analyzing large text data for vocabulary profiling.•Applied advanced lexical analysis to a 278-million-word academic corpus.•The mid-frequency vocabulary list produced offers pedagogical value in academic discourse.",
+        "affiliation": "Department of Foreign Languages, Kharazmi University, Tehran, Iran.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Educational Technology",
+            "Corpus Linguistics",
+            "Big Data Analytics",
+            "Lexical Analysis",
+            "Academic Discourse",
+            "Method For Analyzing Large Text Data For Vocabulary Profile In Corpus-based Studies Of Academic Discourse",
+            "Vocabulary Profiling"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.mex.2025.103168"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC11787486"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC11787486?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 0,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "N",
+        "license": "cc by-nc-nd",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCreation": "2025-02-03",
+        "dateOfRevision": "2025-02-04",
+        "electronicPublicationDate": "2025-01-11",
+        "firstPublicationDate": "2025-01-11",
+        "firstIndexDate": "2025-02-04",
+        "fullTextReceivedDate": "2025-11-29",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "38510932",
+        "source": "MED",
+        "pmid": "38510932",
+        "pmcid": "PMC10950881",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC10950881"
+          ]
+        },
+        "doi": "10.1016/j.mex.2024.102654",
+        "title": "Enhancement of handwritten text recognition using AI-based hybrid approach.",
+        "authorString": "Mahadevkar S, Patil S, Kotecha K.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Mahadevkar S",
+              "lastName": "Mahadevkar",
+              "firstName": "Supriya",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "PhD Research Scholar, Symbiosis Institute of Technology, Symbiosis International (Deemed University), Pune 412115, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Patil S",
+              "lastName": "Patil",
+              "firstName": "Shruti",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Symbiosis Centre for Applied Artificial Intelligence (SCAAI), Symbiosis Institute of Technology, Symbiosis International (Deemed University), Pune 412115, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kotecha K",
+              "lastName": "Kotecha",
+              "firstName": "Ketan",
+              "initials": "K",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Symbiosis Centre for Applied Artificial Intelligence (SCAAI), Symbiosis Institute of Technology, Symbiosis International (Deemed University), Pune 412115, India."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "volume": "12",
+          "journalIssueId": 3683128,
+          "dateOfPublication": "2024 Jun",
+          "monthOfPublication": 6,
+          "yearOfPublication": 2024,
+          "journal": {
+            "medlineAbbreviation": "MethodsX",
+            "title": "MethodsX",
+            "essn": "2215-0161",
+            "issn": "2215-0161",
+            "nlmid": "101639829",
+            "isoabbreviation": "MethodsX"
+          },
+          "printPublicationDate": "2024-06-01"
+        },
+        "pubYear": "2024",
+        "pageInfo": "102654",
+        "abstractText": "Handwritten text recognition (HTR) within computer vision and image processing stands as a prominent and challenging research domain, holding significant implications for diverse applications. Among these, it finds usefulness in reading bank checks, prescriptions, and deciphering characters on various forms. Optical character recognition (OCR) technology, specifically tailored for handwritten documents, plays a pivotal role in translating characters from a range of file formats, encompassing both word and image documents. Challenges in HTR encompass intricate layout designs, varied handwriting styles, limited datasets, and less accuracy achieved. Recent advancements in Deep Learning and Machine Learning algorithms, coupled with the vast repositories of unprocessed data, have propelled researchers to achieve remarkable progress in HTR. This paper aims to address the challenges in handwritten text recognition by proposing a hybrid approach. The primary objective is to enhance the accuracy of recognizing handwritten text from images. Through the integration of Convolutional Neural Networks (CNN) and Bidirectional Long Short-Term Memory (BiLSTM) with a Connectionist Temporal Classification (CTC) decoder, the results indicate substantial improvement. The proposed hybrid model achieved an impressive 98.50% and 98.80% accuracy on the IAM and RIMES datasets, respectively. This underscores the potential and efficacy of the consecutive use of these advanced neural network architectures in enhancing handwritten text recognition accuracy. •The proposed method introduces a hybrid approach for handwritten text recognition, employing CNN and BiLSTM with CTC decoder.•Results showcase a remarkable accuracy improvement of 98.50% and 98.80% on IAM and RIMES datasets, emphasizing the potential of this model for enhanced accuracy in recognizing handwritten text from images.",
+        "affiliation": "PhD Research Scholar, Symbiosis Institute of Technology, Symbiosis International (Deemed University), Pune 412115, India.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Machine Learning",
+            "Etc",
+            "Deep Learning",
+            "Long Short-term Memory (Lstm)",
+            "Handwritten Text Recognition",
+            "Cnn +Bilstm +Ctc Hybrid Approach Using Ai For Handwritten Text Recognition",
+            "Connectionist Temporal Classification (Ctc)"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.mex.2024.102654"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC10950881"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC10950881?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 2,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCreation": "2024-03-21",
+        "dateOfRevision": "2024-03-22",
+        "electronicPublicationDate": "2024-03-10",
+        "firstPublicationDate": "2024-03-10",
+        "firstIndexDate": "2024-03-21",
+        "fullTextReceivedDate": "2025-02-04",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "37693657",
+        "source": "MED",
+        "pmid": "37693657",
+        "pmcid": "PMC10491643",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC10491643"
+          ]
+        },
+        "doi": "10.1016/j.mex.2023.102339",
+        "title": "A method for analyzing text using VOSviewer.",
+        "authorString": "Bukar UA, Sayeed MS, Razak SFA, Yogarayan S, Amodu OA, Mahmood RAR.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Bukar UA",
+              "lastName": "Bukar",
+              "firstName": "Umar Ali",
+              "initials": "UA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centre for Intelligent Cloud Computing (CICC), Faculty of Information Science and Technology, Multimedia University, Melaka, Malaysia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sayeed MS",
+              "lastName": "Sayeed",
+              "firstName": "Md Shohel",
+              "initials": "MS",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centre for Intelligent Cloud Computing (CICC), Faculty of Information Science and Technology, Multimedia University, Melaka, Malaysia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Razak SFA",
+              "lastName": "Razak",
+              "firstName": "Siti Fatimah Abdul",
+              "initials": "SFA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centre for Intelligent Cloud Computing (CICC), Faculty of Information Science and Technology, Multimedia University, Melaka, Malaysia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Yogarayan S",
+              "lastName": "Yogarayan",
+              "firstName": "Sumendra",
+              "initials": "S",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-5151-2300"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centre for Intelligent Cloud Computing (CICC), Faculty of Information Science and Technology, Multimedia University, Melaka, Malaysia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Amodu OA",
+              "lastName": "Amodu",
+              "firstName": "Oluwatosin Ahmed",
+              "initials": "OA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Electrical, Electronics Systems Engineering, Universiti Kebangsaan Malaysia (UKM), Bangi, Selangor 43600, Malaysia."
+                  },
+                  {
+                    "affiliation": "Information and Communication Engineering Department, Elizade University, Ilara-Mokin, Ondo State, Nigeria."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mahmood RAR",
+              "lastName": "Mahmood",
+              "firstName": "Raja Azlina Raja",
+              "initials": "RAR",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Communication Technology and Network, Faculty of Computer Science and Information Technology, Universiti Putra Malaysia, Serdang, Selangor Darul Ehsan 43400, Malaysia."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-3983-6919"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-5151-2300"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6108-3183"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "volume": "11",
+          "journalIssueId": 3590238,
+          "dateOfPublication": "2023 Dec",
+          "monthOfPublication": 12,
+          "yearOfPublication": 2023,
+          "journal": {
+            "medlineAbbreviation": "MethodsX",
+            "title": "MethodsX",
+            "essn": "2215-0161",
+            "issn": "2215-0161",
+            "nlmid": "101639829",
+            "isoabbreviation": "MethodsX"
+          },
+          "printPublicationDate": "2023-12-01"
+        },
+        "pubYear": "2023",
+        "pageInfo": "102339",
+        "abstractText": "The need for technical support for data handling and visualization solutions has increased in tandem with the complexity of today's data and information, that is of multiple sources, huge in size and of different formats. This study focuses on handling and analyzing text-based data. Despite many available text analysis tools, there is a high demand among researchers for easy- to-use tools yet scalable and with incomparable visualization features. Of recent, there has been a significant focus on utilizing VOSviewer, an open-source software for bibliometric analysis. This software is able to analyze a significant amount of data and provide excellent network data mapping. However, there is a lack of existing work in evaluating this sophisticated tool for text analysis. Thus, this article explores the capability of VOSviewer and presents evidence-based implementation of this software for text analysis. Specifically, this study demonstrates the usage of VOSviewer to analyze text based on YouTube interviews related to ChatGPT. Hence, this study significantly contributes by processing textual data and producing visualization network maps that are different from bibliometric data. The study recognizes VOSviewer as a powerful tool for data visualization in mapping text data and illustrates the potential of this software for analyzing text networks in various fields. •The study illustrates how text analysis and visualization can be realized using VOSviewer, an open-source software mostly used for biblio- metric analysis.•The study presents the workflow indicating how the dataset can be prepared as input for VOSviewer for text analysis.•The study proves that VOSviewer is a powerful tool for data visualization and network mapping for any type of network data including transcripts from social media.",
+        "affiliation": "Centre for Intelligent Cloud Computing (CICC), Faculty of Information Science and Technology, Multimedia University, Melaka, Malaysia.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Visualization",
+            "Vosviewer",
+            "Text Analysis",
+            "Dataset",
+            "Analysis And Visualization Of Text Data"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.mex.2023.102339"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC10491643"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC10491643?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 77,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCreation": "2023-09-11",
+        "dateOfRevision": "2023-09-13",
+        "electronicPublicationDate": "2023-08-22",
+        "firstPublicationDate": "2023-08-22",
+        "firstIndexDate": "2023-09-12",
+        "fullTextReceivedDate": "2023-09-11",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "38328503",
+        "source": "MED",
+        "pmid": "38328503",
+        "pmcid": "PMC10847786",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC10847786"
+          ]
+        },
+        "doi": "10.1016/j.mex.2024.102585",
+        "title": "Three-tier quick-response code: Applications for encoded text and counterfeit prevention system.",
+        "authorString": "Ignacio-Cerrato S, Pacios D, Rodriguez JME, Vázquez-Poletti JL, Schetakis N, Stavrakakis K, Iorio AD, Mariño MEA.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Ignacio-Cerrato S",
+              "lastName": "Ignacio-Cerrato",
+              "firstName": "Sara",
+              "initials": "S",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-3020-2960"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Optics Department, Faculty of Optics and Optometry, Universidad Complutense de Madrid, Calle Arcos de Jalón, 118 28037, Madrid, Spain."
+                  },
+                  {
+                    "affiliation": "Alma Sistemi Srl, Guidonia, Rome 00012, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Pacios D",
+              "lastName": "Pacios",
+              "firstName": "David",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Computer Architecture and Automation, Faculty of Informatics, Universidad Complutense de Madrid, Calle del Prof. José García Santesmases, 9, Madrid 28040, Spain."
+                  },
+                  {
+                    "affiliation": "Alma Sistemi Srl, Guidonia, Rome 00012, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Rodriguez JME",
+              "lastName": "Rodriguez",
+              "firstName": "José Miguel Ezquerro",
+              "initials": "JME",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Quantum Innovation Pc, Chania 73100, Greece."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Vázquez-Poletti JL",
+              "lastName": "Vázquez-Poletti",
+              "firstName": "José Luis",
+              "initials": "JL",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Alma Sistemi Srl, Guidonia, Rome 00012, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Schetakis N",
+              "lastName": "Schetakis",
+              "firstName": "Nikolaos",
+              "initials": "N",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-8893-219X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Quantum Innovation Pc, Chania 73100, Greece."
+                  },
+                  {
+                    "affiliation": "Department of Production Engineering and Management, Technical University of Crete, Kounoupidianna, Chania 73100, Greece."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Stavrakakis K",
+              "lastName": "Stavrakakis",
+              "firstName": "Konstantinos",
+              "initials": "K",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Alma Sistemi Srl, Guidonia, Rome 00012, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Iorio AD",
+              "lastName": "Iorio",
+              "firstName": "Alessio Di",
+              "initials": "AD",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Alma Sistemi Srl, Guidonia, Rome 00012, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mariño MEA",
+              "lastName": "Mariño",
+              "firstName": "María Estefanía Avilés",
+              "initials": "MEA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Departamento de Lingüística Aplicada a la Ciencia y a la Tecnología, Universidad Politécnica de Madrid, Calle de José Gutiérrez Abascal, 2, Madrid 28006, Spain."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-3020-2960"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-8893-219X"
+            }
+          ]
+        },
+        "journalInfo": {
+          "volume": "12",
+          "journalIssueId": 3683128,
+          "dateOfPublication": "2024 Jun",
+          "monthOfPublication": 6,
+          "yearOfPublication": 2024,
+          "journal": {
+            "medlineAbbreviation": "MethodsX",
+            "title": "MethodsX",
+            "essn": "2215-0161",
+            "issn": "2215-0161",
+            "nlmid": "101639829",
+            "isoabbreviation": "MethodsX"
+          },
+          "printPublicationDate": "2024-06-01"
+        },
+        "pubYear": "2024",
+        "pageInfo": "102585",
+        "abstractText": "This paper introduces a novel approach for encoding information in PDF documents or similar files. The proposed encoding involves a dual-step method: firstly, the information is encoded in base64, and subsequently, it is uploaded in a user-selected color, while the rest of the colors contain dummy information. Merging of the encoded segments results in a single QR code. The Literature Review subsection investigates the usage of similar methods for information encoding, followed by a comparison of the luminance of the generated QR code with theoretical expectations. Finally, diverse use cases are presented. The proposed methodology is presented:•Compare the results obtained from the theorical approximation with those acquired in the merged QR code.•Use cases: encoding text sample to obtain a counterfeit system.•Results, contributions, and future work.",
+        "affiliation": "Optics Department, Faculty of Optics and Optometry, Universidad Complutense de Madrid, Calle Arcos de Jalón, 118 28037, Madrid, Spain.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "H2020 Marie Skłodowska-Curie Actions",
+              "grantId": "101007638",
+              "orderIn": 0
+            },
+            {
+              "agency": "Horizon 2020",
+              "orderIn": 0
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Coding",
+            "Color",
+            "RGB",
+            "Multiplexed",
+            "Color Quick Responses Codes Coding"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.mex.2024.102585"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC10847786"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC10847786?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 0,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "N",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "N",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCreation": "2024-02-08",
+        "dateOfRevision": "2024-02-10",
+        "electronicPublicationDate": "2024-01-29",
+        "firstPublicationDate": "2024-01-29",
+        "firstIndexDate": "2024-02-08",
+        "fullTextReceivedDate": "2024-02-09",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "38204981",
+        "source": "MED",
+        "pmid": "38204981",
+        "pmcid": "PMC10776976",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC10776976"
+          ]
+        },
+        "doi": "10.1016/j.mex.2023.102531",
+        "title": "Smart grading: A generative AI-based tool for knowledge-grounded answer evaluation in educational assessments.",
+        "authorString": "Tobler S.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Tobler S",
+              "lastName": "Tobler",
+              "firstName": "Samuel",
+              "initials": "S",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-0661-6055"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "ETH Zurich, Switzerland."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-0661-6055"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "volume": "12",
+          "journalIssueId": 3683128,
+          "dateOfPublication": "2024 Jun",
+          "monthOfPublication": 6,
+          "yearOfPublication": 2024,
+          "journal": {
+            "medlineAbbreviation": "MethodsX",
+            "title": "MethodsX",
+            "essn": "2215-0161",
+            "issn": "2215-0161",
+            "nlmid": "101639829",
+            "isoabbreviation": "MethodsX"
+          },
+          "printPublicationDate": "2024-06-01"
+        },
+        "pubYear": "2024",
+        "pageInfo": "102531",
+        "abstractText": "Evaluating text-based answers obtained in educational settings or behavioral studies is time-consuming and resource-intensive. Applying novel artificial intelligence tools such as ChatGPT might support the process. Still, currently available implementations do not allow for automated and case-specific evaluations of large numbers of student answers. To counter this limitation, we developed a flexible software and user-friendly web application that enables researchers and educators to use cutting-edge artificial intelligence technologies by providing an interface that combines large language models with options to specify questions of interest, sample solutions, and evaluation instructions for automated answer scoring. We validated the method in an empirical study and found the software with expert ratings to have high reliability. Hence, the present software constitutes a valuable tool to facilitate and enhance text-based answer evaluation.•Generative AI-enhanced software for customizable, case-specific, and automized grading of large amounts of text-based answers.•Open-source software and web application for direct implementation and adaptation.",
+        "affiliation": "ETH Zurich, Switzerland.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Artificial intelligence",
+            "GPT",
+            "Educational Assessment",
+            "Test Evaluation",
+            "Automated Grading",
+            "Large Language Model",
+            "Genai-Based Smart Grading"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.mex.2023.102531"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC10776976"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC10776976?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 5,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCreation": "2024-01-11",
+        "dateOfRevision": "2024-01-12",
+        "electronicPublicationDate": "2023-12-20",
+        "firstPublicationDate": "2023-12-20",
+        "firstIndexDate": "2024-01-12",
+        "fullTextReceivedDate": "2024-01-12",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "37674865",
+        "source": "MED",
+        "pmid": "37674865",
+        "pmcid": "PMC10477059",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC10477059"
+          ]
+        },
+        "doi": "10.1016/j.mex.2023.102346",
+        "title": "Classification of broadband network devices using text mining technique.",
+        "authorString": "Ketcham M, Ganokratanaa T, Sridoung N.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Ketcham M",
+              "lastName": "Ketcham",
+              "firstName": "Mahasak",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Information Technology Management, King Mongkut's University of Technology North Bangkok, Bangkok, Thailand."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ganokratanaa T",
+              "lastName": "Ganokratanaa",
+              "firstName": "Thittaporn",
+              "initials": "T",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Applied Computer Science Programme, Department of Mathematics, King Mongkut's University of Technology Thonburi, Bangkok, Thailand."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sridoung N",
+              "lastName": "Sridoung",
+              "firstName": "Nattapat",
+              "initials": "N",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Information Technology Management, King Mongkut's University of Technology North Bangkok, Bangkok, Thailand."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0003-0281-1993"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "volume": "11",
+          "journalIssueId": 3590238,
+          "dateOfPublication": "2023 Dec",
+          "monthOfPublication": 12,
+          "yearOfPublication": 2023,
+          "journal": {
+            "medlineAbbreviation": "MethodsX",
+            "title": "MethodsX",
+            "essn": "2215-0161",
+            "issn": "2215-0161",
+            "nlmid": "101639829",
+            "isoabbreviation": "MethodsX"
+          },
+          "printPublicationDate": "2023-12-01"
+        },
+        "pubYear": "2023",
+        "pageInfo": "102346",
+        "abstractText": "The Broadband Internet industry is highly competitive, with service providers investing heavily in network development to meet customer demands and competing on pricing. Effective cost management is crucial for profitability in this market. This work proposes a model for classifying broadband network devices based on text mining techniques applied to a device list from a leading broadband network company in Thailand. The device descriptions are used to generate a feature vector, which is then employed by a classification algorithm to categorize devices into core, access, and last mile hierarchies. Various algorithms including decision tree, naïve Bayes, Bayesian network, k-nearest neighbor, support vector machine, and deep neural network are compared, with support vector machine achieving the highest accuracy of 90.35%. The results are visualized to provide insights into network hierarchy, device replacement dates, and budget requirements, enabling support for cost management, budget planning, maintenance, and investment decision-making. The methodology outline includes,•Obtaining a device list from a major broadband network company and extracting device descriptions through text mining and generating a feature vector.•Using a support vector machine for classification and comparing algorithm performances.•Visualizing the results for actionable insights in cost management, budget planning, and investment decisions.",
+        "affiliation": "Department of Information Technology Management, King Mongkut's University of Technology North Bangkok, Bangkok, Thailand.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Decision support system",
+            "Support vector machine",
+            "Text Mining",
+            "Classification Model",
+            "Broadband Network",
+            "Decision Tree, Naïve Bayes, Bayesian Network, K-Nearest Neighbor, Support Vector Machine, And Deep Neural Network"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Unpaywall",
+              "url": "http://methods-x.com/article/S2215016123003424/pdf"
+            },
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.mex.2023.102346"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC10477059"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC10477059?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 0,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCreation": "2023-09-07",
+        "dateOfRevision": "2023-09-08",
+        "electronicPublicationDate": "2023-08-30",
+        "firstPublicationDate": "2023-08-30",
+        "firstIndexDate": "2023-09-07",
+        "fullTextReceivedDate": "2023-09-07",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "37025650",
+        "source": "MED",
+        "pmid": "37025650",
+        "pmcid": "PMC10070817",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC10070817"
+          ]
+        },
+        "doi": "10.1016/j.mex.2023.102145",
+        "title": "An original template solution for FAIR scientific text mining.",
+        "authorString": "Zondervan NA, Tolentino-Zondervan F.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Zondervan NA",
+              "lastName": "Zondervan",
+              "firstName": "Niels A",
+              "initials": "NA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Wallet Recovery NL, 6709TB Wageningen, the Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tolentino-Zondervan F",
+              "lastName": "Tolentino-Zondervan",
+              "firstName": "Frazen",
+              "initials": "F",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-3818-4031"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Amsterdam School of International Business (AMSIB), Amsterdam University of Applied Sciences, the Netherlands."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-3818-4031"
+            }
+          ]
+        },
+        "journalInfo": {
+          "volume": "10",
+          "journalIssueId": 3471207,
+          "dateOfPublication": "2023 ",
+          "monthOfPublication": 0,
+          "yearOfPublication": 2023,
+          "journal": {
+            "medlineAbbreviation": "MethodsX",
+            "title": "MethodsX",
+            "essn": "2215-0161",
+            "issn": "2215-0161",
+            "nlmid": "101639829",
+            "isoabbreviation": "MethodsX"
+          },
+          "printPublicationDate": "2023-01-01"
+        },
+        "pubYear": "2023",
+        "pageInfo": "102145",
+        "abstractText": "This method paper presents a template solution for text mining of scientific literature using the R <i>tm</i> package. Literature to be analyzed can be collected manually or automatically using the code provided with this paper. Once the literature is collected, the three steps for conducting text mining can be performed as outlined below: •loading and cleaning of text from articles,•processing, statistical analysis, and clustering, and•presentation of results using generalized and tailor-made visualizations. The text mining steps can be applied to a single, multiple, or time series groups of documents. References are provided to three published peer reviewed articles that use the presented text mining methodology. The main advantages of our method are: (1) Its suitability for both research and educational purposes, (2) Compliance with the Findable Accessible Interoperable and Reproducible (FAIR) principles, and (3) Code and example data are made available on GitHub under the open-source Apache V2 license.",
+        "affiliation": "Wallet Recovery NL, 6709TB Wageningen, the Netherlands.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Method",
+            "Solution",
+            "TM",
+            "Template",
+            "Open Source",
+            "Text Mining",
+            "Reproducible",
+            "Fair",
+            "R Code",
+            "Qualitative And Quantitative Text-Mining For Scientific Literature Analysis"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.mex.2023.102145"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC10070817"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC10070817?pdf=render"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.mex.2023.102145"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 0,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "N",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCreation": "2023-04-07",
+        "dateOfRevision": "2023-04-11",
+        "electronicPublicationDate": "2023-03-21",
+        "firstPublicationDate": "2023-03-21",
+        "firstIndexDate": "2023-04-08",
+        "fullTextReceivedDate": "2023-04-07",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "37025648",
+        "source": "MED",
+        "pmid": "37025648",
+        "pmcid": "PMC10070131",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC10070131"
+          ]
+        },
+        "doi": "10.1016/j.mex.2023.102156",
+        "title": "Argument-based QUalitative Analysis strategy (AQUA) for analyzing free-text responses in health sciences Delphi studies.",
+        "authorString": "Niederberger M, Homberg A.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Niederberger M",
+              "lastName": "Niederberger",
+              "firstName": "Marlen",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-4892-7222"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "School of Education, Institut of Health Sciences, Department Methods of health promotion and prevention, Oberbettringer Str. 200, 73525 Schwäbisch Gmünd, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Homberg A",
+              "lastName": "Homberg",
+              "firstName": "Angelika",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5585-1126"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Medical Faculty Mannheim, Heidelberg University, Division for Study and Teaching Development, Department of Medical Education Research, Theodor Kutzer-Ufer 1-3, 68167 Mannheim, Germany."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5585-1126"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-4892-7222"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "volume": "10",
+          "journalIssueId": 3471207,
+          "dateOfPublication": "2023 ",
+          "monthOfPublication": 0,
+          "yearOfPublication": 2023,
+          "journal": {
+            "medlineAbbreviation": "MethodsX",
+            "title": "MethodsX",
+            "essn": "2215-0161",
+            "issn": "2215-0161",
+            "nlmid": "101639829",
+            "isoabbreviation": "MethodsX"
+          },
+          "printPublicationDate": "2023-01-01"
+        },
+        "pubYear": "2023",
+        "pageInfo": "102156",
+        "abstractText": "Delphi methods are mostly used in the health sciences to reach agreement among experts on unclear issues. Generally, consensus is reached after several rounds of Delphi using standardized items. Additional open-ended questions offer respondents the opportunity to provide reasons for judgments. Although these free-text responses contribute substantially to the steering and result generation of the Delphi process, so far no analytical strategy has been established which takes into account the context and methodological principles of the Delphi procedure. Moreover, in already published Delphi studies the analysis of qualitative data is often not sufficiently disclosed.•We provide an overview of analytical strategies for free-text responses. We critically reflect on them with regard to their use and suitability in the context of Delphi procedures.•Following established qualitative methods of qualitative content analysis according to Mayring and thematic analysis according to Braun & Clarke, we developed the <b>A</b>rgument-based <b>QU</b>alitative <b>A</b>nalysis strategy (AQUA) for Delphi studies in the health sciences and presented it using a concrete project example.•This newly developed strategy can significantly support the rule-governed and intersubjective evaluation of free-text responses in Delphi processes, the integration of the results into the feedback design, and thereby also the quality of the results.",
+        "affiliation": "School of Education, Institut of Health Sciences, Department Methods of health promotion and prevention, Oberbettringer Str. 200, 73525 Schwäbisch Gmünd, Germany.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "Deutsche Forschungsgemeinschaft",
+              "grantId": "429572724",
+              "orderIn": 0
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Survey",
+            "Arguments",
+            "Health",
+            "Delphi Technique",
+            "Consensus",
+            "Triangulation",
+            "Delphi",
+            "Expert",
+            "Qualitative Analyses"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "doi",
+              "site": "Unpaywall",
+              "url": "https://doi.org/10.1016/j.mex.2023.102156"
+            },
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.mex.2023.102156"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC10070131"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC10070131?pdf=render"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.mex.2023.102156"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 11,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCreation": "2023-04-07",
+        "dateOfRevision": "2023-04-08",
+        "electronicPublicationDate": "2023-03-24",
+        "firstPublicationDate": "2023-03-24",
+        "firstIndexDate": "2023-04-08",
+        "fullTextReceivedDate": "2023-04-07",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

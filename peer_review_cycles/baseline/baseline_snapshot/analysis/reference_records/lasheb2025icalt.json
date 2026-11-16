@@ -1,0 +1,374 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        10,
+        14
+      ]
+    ],
+    "date-time": "2026-10-14T16:38:57Z",
+    "timestamp": 1791995937176,
+    "version": "4.4.0"
+  },
+  "reference-count": 18,
+  "publisher": "IEEE",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2025,
+            7,
+            14
+          ]
+        ],
+        "date-time": "2025-07-14T00:00:00Z",
+        "timestamp": 1752451200000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2025,
+            7,
+            14
+          ]
+        ],
+        "date-time": "2025-07-14T00:00:00Z",
+        "timestamp": 1752451200000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+    "date-parts": [
+      [
+        2025,
+        7,
+        14
+      ]
+    ]
+  },
+  "DOI": "10.1109/icalt64023.2025.00062",
+  "type": "proceedings-article",
+  "created": {
+    "date-parts": [
+      [
+        2025,
+        10,
+        17
+      ]
+    ],
+    "date-time": "2025-10-17T17:38:26Z",
+    "timestamp": 1760722706000
+  },
+  "page": "199-203",
+  "source": "Crossref",
+  "is-referenced-by-count": 2,
+  "title": [
+    "Extracting and Structuring Textbooks for Inclusive Education: A Computer Vision Approach"
+  ],
+  "prefix": "10.1109",
+  "author": [
+    {
+      "given": "Mohamed Amine",
+      "family": "Lasheb",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "CNAM,Cedric,Paris,France"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Olivier",
+      "family": "Pons",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "CNAM,Cedric,Paris,France"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mohammed",
+      "family": "Bekkouche",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Ecole Sup&#x00E9;rieure en Informatique,LabRI-SBA,Sidi Bel Abbes,Algeria"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Élise",
+      "family": "Lincker",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "CNAM,Cedric,Paris,France"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Isabelle",
+      "family": "Barbet",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "CNAM,Cedric,Paris,France"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Caroline",
+      "family": "Huron",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "University Paris Cit&#x00E9;,SEED Inserm,Paris,France"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "263",
+  "reference": [
+    {
+      "key": "ref1",
+      "article-title": "Convention on the rights of persons with disabilities (crpd)",
+      "volume-title": "United Nations",
+      "year": "2006"
+    },
+    {
+      "issue": "2",
+      "key": "ref2",
+      "first-page": "123",
+      "article-title": "Accessibility challenges of digital textbooks for students with disabilities",
+      "volume-title": "Journal of Inclusive Education",
+      "volume": "34",
+      "author": "Smith",
+      "year": "2020"
+    },
+    {
+      "key": "ref3",
+      "article-title": "Towards a pedagogical frame-work for designing and developing itextbooks",
+      "volume-title": "Proceedings of the 4th International Workshop on Intelligent Textbooks, 23rd International Conference on Artificial Intelligence in Education",
+      "author": "Ou",
+      "year": "2022"
+    },
+    {
+      "key": "ref4",
+      "first-page": "37",
+      "article-title": "Layout- and activity-based textbook modeling for automatic pdf textbook extraction",
+      "volume-title": "Proceedings of the Intelligent Textbooks Workshop at the 24th International Conference on Artificial Intelligence in Education (AIED), Available under a Creative Commons Attribution 4.0 International License, CEUR Workshop Proceedings",
+      "author": "Lincker",
+      "year": "2023"
+    },
+    {
+      "key": "ref5",
+      "article-title": "A unified model for text markup: Tei, docbook, and beyond",
+      "volume-title": "Proceedings of XML Europe",
+      "author": "Rahtz",
+      "year": "2004"
+    },
+    {
+      "key": "ref6",
+      "article-title": "Using tei for textbook research",
+      "volume-title": "Proceedings of the Workshop on Language Technology Resources and Tools for Digital Humanities (LT4DH)",
+      "author": "Stahn",
+      "year": "2016"
+    },
+    {
+      "key": "ref7",
+      "article-title": "Classification automatique de données déséquilibrées et bruitées: Application aux exercices de manuels scolaires",
+      "volume-title": "Actes de la 30e Conference sur le Traitement Automatique des Langues Naturelies",
+      "author": "Lincker",
+      "year": "2023"
+    },
+    {
+      "key": "ref8",
+      "article-title": "Page layout analysis of text-heavy historical documents: A comparison of textual and visual approaches",
+      "volume-title": "Proceedings of the Computational Humanities Research Conference 2022",
+      "author": "Najem-Meyer",
+      "year": "2022"
+    },
+    {
+      "key": "ref9",
+      "author": "Liu",
+      "year": "2019",
+      "journal-title": "Roberta: A robustly optimized bert pretraining approach"
+    },
+    {
+      "key": "ref10",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/CVPR.2016.91"
+    },
+    {
+      "key": "ref11",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3503161.3548112"
+    },
+    {
+      "key": "ref12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.18653/v1/2021.acl-long.201"
+    },
+    {
+      "key": "ref13",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCV48922.2021.00103"
+    },
+    {
+      "key": "ref14",
+      "article-title": "Vila: Improving structured document understanding with vision-language pretraining",
+      "author": "Shen",
+      "year": "2023",
+      "journal-title": "arXiv preprint"
+    },
+    {
+      "key": "ref15",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/CVPR52733.2024.01480"
+    },
+    {
+      "key": "ref16",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-030-86549-8_9"
+    },
+    {
+      "key": "ref17",
+      "article-title": "Rapidocr: A fast, multi-platform ocr tool",
+      "volume-title": "Proceedings of the 2020 International Conference on Computer Vision",
+      "author": "Team",
+      "year": "2020"
+    },
+    {
+      "key": "ref18",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSMC.1979.4310076"
+    }
+  ],
+  "event": {
+    "name": "2025 IEEE International Conference on Advanced Learning Technologies (ICALT)",
+    "location": "Changhua, Taiwan",
+    "start": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          14
+        ]
+      ]
+    },
+    "end": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          17
+        ]
+      ]
+    }
+  },
+  "container-title": [
+    "2025 IEEE International Conference on Advanced Learning Technologies (ICALT)"
+  ],
+  "original-title": [],
+  "link": [
+    {
+      "URL": "http://xplorestaging.ieee.org/ielx8/11194698/11194779/11194809.pdf?arnumber=11194809",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        10,
+        18
+      ]
+    ],
+    "date-time": "2025-10-18T04:59:51Z",
+    "timestamp": 1760763591000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://ieeexplore.ieee.org/document/11194809/"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2025,
+        7,
+        14
+      ]
+    ]
+  },
+  "references-count": 18,
+  "URL": "https://doi.org/10.1109/icalt64023.2025.00062",
+  "relation": {},
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2025,
+        7,
+        14
+      ]
+    ]
+  }
+}

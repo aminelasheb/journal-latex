@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.20)  9 NOV 2026 20:15
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.20)  16 NOV 2026 00:58
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -830,39 +830,37 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 \Hy@SectionHShift=\skip78
 )
 Package hyperref Info: Option `colorlinks' set `true' on input line 24.
-
-(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/patty_source_li
-nks.tex)
-LaTeX Font Info:    Trying to load font information for T1+lmr on input line 43
+LaTeX Font Info:    Trying to load font information for T1+lmr on input line 41
 .
- (C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmr.fd
+
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmr.fd
 File: t1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 (C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pd
 ftex.def
 File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count348
-) (C:\Users\lasheb\Documents\Malin Journal\journal-latex\build\main.aux)
+) (main.aux)
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 43.
-LaTeX Font Info:    ... okay on input line 43.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 43.
-LaTeX Font Info:    ... okay on input line 43.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 43.
-LaTeX Font Info:    ... okay on input line 43.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 43.
-LaTeX Font Info:    ... okay on input line 43.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 43.
-LaTeX Font Info:    ... okay on input line 43.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 43.
-LaTeX Font Info:    ... okay on input line 43.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 43.
-LaTeX Font Info:    ... okay on input line 43.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 43.
-LaTeX Font Info:    ... okay on input line 43.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 43.
-LaTeX Font Info:    ... okay on input line 43.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 41.
+LaTeX Font Info:    ... okay on input line 41.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 41.
+LaTeX Font Info:    ... okay on input line 41.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 41.
+LaTeX Font Info:    ... okay on input line 41.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 41.
+LaTeX Font Info:    ... okay on input line 41.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 41.
+LaTeX Font Info:    ... okay on input line 41.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 41.
+LaTeX Font Info:    ... okay on input line 41.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 41.
+LaTeX Font Info:    ... okay on input line 41.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 41.
+LaTeX Font Info:    ... okay on input line 41.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 41.
+LaTeX Font Info:    ... okay on input line 41.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -898,13 +896,13 @@ LaTeX Font Info:    ... okay on input line 43.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-LaTeX Info: Redefining \microtypecontext on input line 43.
-Package microtype Info: Applying patch `item' on input line 43.
-Package microtype Info: Applying patch `toc' on input line 43.
-Package microtype Info: Applying patch `eqnum' on input line 43.
-Package microtype Info: Applying patch `footnote' on input line 43.
-Package microtype Info: Applying patch `verbatim' on input line 43.
-LaTeX Info: Redefining \microtypesetup on input line 43.
+LaTeX Info: Redefining \microtypecontext on input line 41.
+Package microtype Info: Applying patch `item' on input line 41.
+Package microtype Info: Applying patch `toc' on input line 41.
+Package microtype Info: Applying patch `eqnum' on input line 41.
+Package microtype Info: Applying patch `footnote' on input line 41.
+Package microtype Info: Applying patch `verbatim' on input line 41.
+LaTeX Info: Redefining \microtypesetup on input line 41.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
@@ -947,64 +945,15 @@ File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: hyperref package is loaded.
 Package caption Info: End \AtBeginDocument code.
-Package hyperref Info: Link coloring ON on input line 43.
- (C:\Users\lasheb\Documents\Malin Journal\journal-latex\build\main.out)
-(C:\Users\lasheb\Documents\Malin Journal\journal-latex\build\main.out)
+Package hyperref Info: Link coloring ON on input line 41.
+ (main.out) (main.out)
 \@outlinefile=\write4
 \openout4 = `main.out'.
 
 
 (C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/frontmatter.tex
-LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 1
-0.
-(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\ot1lmr.fd
-File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-)
-LaTeX Font Info:    Trying to load font information for OML+lmm on input line 1
-0.
-
-(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\omllmm.fd
-File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-)
-LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 
-10.
-
-(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\omslmsy.fd
-File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-)
-LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 
-10.
-
-(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\omxlmex.fd
-File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-)
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10> on input line 10.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7> on input line 10.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5> on input line 10.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 10.
-
-
-(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
-File: umsa.fd 2013/01/14 v3.01 AMS symbols A
-)
-(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msa.cfg
-File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
-)
-LaTeX Font Info:    Trying to load font information for U+msb on input line 10.
-
-
-(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
-File: umsb.fd 2013/01/14 v3.01 AMS symbols B
-)
-(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msb.cfg
-File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
-)
-LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 2
+LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 1
 2.
-
 (C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\ts1lmr.fd
 File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
@@ -1019,81 +968,59 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `lmss' (encoding: T1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-) [1{C:/Users/lasheb/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users
-/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ec.enc}
+) (C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\ot1lmr.fd)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\omllmm.fd)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\omslmsy.fd)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\omxlmex.fd)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msa.cfg)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msb.cfg)
+[1{C:/Users/lasheb/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/l
+asheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ec.enc}
 
 {C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ts1.enc}])
 
-(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/background.tex
-[2])
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/background.tex)
+[2]
 (C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/review_design.t
 ex
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10.95> on input line 5.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <8> on input line 5.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6> on input line 5.
-)
-(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/evolution.tex
-[3]
-<figures/published_annotation_interface.pdf, id=232, 344.28625pt x 204.765pt>
-File: figures/published_annotation_interface.pdf Graphic file (type pdf)
-<use figures/published_annotation_interface.pdf>
-Package pdftex.def Info: figures/published_annotation_interface.pdf  used on in
-put line 19.
-(pdftex.def)             Requested size: 427.93057pt x 254.51521pt.
-<figures/published_extraction_json.pdf, id=233, 344.28625pt x 82.3075pt>
-File: figures/published_extraction_json.pdf Graphic file (type pdf)
-<use figures/published_extraction_json.pdf>
-Package pdftex.def Info: figures/published_extraction_json.pdf  used on input l
-ine 22.
-(pdftex.def)             Requested size: 427.93057pt x 102.30511pt.
-)
-(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/literature.tex
-[4] [5 <C:/Users/lasheb/Documents/Malin Journal/journal-latex/figures/published
-_annotation_interface.pdf> <C:/Users/lasheb/Documents/Malin Journal/journal-lat
-ex/figures/published_extraction_json.pdf>] [6])
-(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/components.tex
-(C:\Users\lasheb\Documents\Malin Journal\journal-latex\figures/hybrid_extractio
-n.tikz) [7{C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-
-mathsy.enc}{C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm
--mathit.enc}{C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/l
-m-rm.enc}]
-LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 2
-8.
-
-(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmtt.fd
+LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 5
+.
+ (C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmtt.fd
 File: t1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `lmtt' (encoding: T1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
- [8]
-[9] [10])
+)
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/literature.tex
+[3])
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/preparation.tex
+[4])
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/components.tex
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <10.95> on input line 8.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <8> on input line 8.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <6> on input line 8.
+
+[5{C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathsy.e
+nc}{C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathit.
+enc}{C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-rm.enc
+}]
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\figures/hybrid_extractio
+n.tikz)
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/latest_implemen
+tation.tex [6] [7]) [8] [9] [10])
 (C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/workflow.tex
 (C:\Users\lasheb\Documents\Malin Journal\journal-latex\figures/architecture.tik
 z)
 (C:\Users\lasheb\Documents\Malin Journal\journal-latex\figures/patty_software.t
-ikz) [11] [12] [13]
-<figures/published_original_exercise.pdf, id=515, 219.82124pt x 70.2625pt>
-File: figures/published_original_exercise.pdf Graphic file (type pdf)
-<use figures/published_original_exercise.pdf>
-Package pdftex.def Info: figures/published_original_exercise.pdf  used on input
- line 66.
-(pdftex.def)             Requested size: 259.49246pt x 82.94547pt.
-<figures/published_adapted_exercise.pdf, id=516, 151.56625pt x 71.26625pt>
-File: figures/published_adapted_exercise.pdf Graphic file (type pdf)
-<use figures/published_adapted_exercise.pdf>
-Package pdftex.def Info: figures/published_adapted_exercise.pdf  used on input 
-line 69.
-(pdftex.def)             Requested size: 182.09486pt x 85.62234pt.
-)
+ikz) [11] [12])
 (C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/evaluation.tex
-[14 <C:/Users/lasheb/Documents/Malin Journal/journal-latex/figures/published_or
-iginal_exercise.pdf> <C:/Users/lasheb/Documents/Malin Journal/journal-latex/fig
-ures/published_adapted_exercise.pdf>]
 Underfull \hbox (badness 1527) in paragraph at lines 18--18
 \T1/lmr/m/n/9 (+20) classes; strat-i-fied ex-er-cise
  []
@@ -1103,43 +1030,41 @@ Underfull \hbox (badness 1527) in paragraph at lines 18--18
 []|\T1/lmr/m/n/9 (+20) 2026 hy-brid ex-trac-
  []
 
-[15] [16] [17{C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/
-lm-mathex.enc}])
+[13] [14] [15] [16])
 (C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/discussion.tex
-[18] [19])
-(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/conclusion.tex)
-
+[17{C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathex.
+enc}] [18])
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/conclusion.tex
+[19])
 (C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/declarations.te
-x [20] [21])
-(C:\Users\lasheb\Documents\Malin Journal\journal-latex\build\main.bbl [22]
-Underfull \hbox (badness 10000) in paragraph at lines 153--160
+x) (main.bbl [20] [21]
+Underfull \hbox (badness 10000) in paragraph at lines 131--138
 \T1/lmr/m/n/10.95 (+20) URL [][]$https : / / openaccess . thecvf . com / conten
 t / CVPR2023 / papers / Cheng _ M6Doc _
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 153--160
+Underfull \hbox (badness 10000) in paragraph at lines 131--138
 \T1/lmr/m/n/10.95 (+20) A _ Large-[]Scale _ Multi-[]Format _ Multi-[]Type _ Mul
 ti-[]Layout _ Multi-[]Language _
  []
 
-[23]) [24]
-(C:\Users\lasheb\Documents\Malin Journal\journal-latex\build\main.aux)
+[22]) [23] (main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 60C586D521845F22CC330FCDAE24FF0F;11656.
+(rerunfilecheck)             Checksum: 5149765AF2C7E790C9F6C118EE301B8B;10063.
  ) 
 Here is how much of TeX's memory you used:
- 27200 strings out of 467871
- 507488 string characters out of 5417891
- 941462 words of memory out of 5000000
- 55214 multiletter control sequences out of 15000+600000
- 721476 words of font info for 222 fonts, out of 8000000 for 9000
+ 27089 strings out of 467871
+ 504638 string characters out of 5417891
+ 933330 words of memory out of 5000000
+ 55126 multiletter control sequences out of 15000+600000
+ 720386 words of font info for 213 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 84i,13n,104p,1745b,925s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 84i,13n,104p,1658b,925s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx10.p
 fb><C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx12.
 pfb><C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmex10
@@ -1155,10 +1080,9 @@ pfb><C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmss10
 x10.pfb><C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lm
 sy10.pfb><C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/l
 mtt10.pfb>
-Output written on "C:\Users\lasheb\Documents\Malin Journal\journal-latex\build\
-main.pdf" (24 pages, 1747197 bytes).
+Output written on main.pdf (23 pages, 474900 bytes).
 PDF statistics:
- 944 PDF objects out of 1000 (max. 8388607)
- 116 named destinations out of 1000 (max. 500000)
- 56681 words of extra memory for PDF output out of 61914 (max. 10000000)
+ 585 PDF objects out of 1000 (max. 8388607)
+ 109 named destinations out of 1000 (max. 500000)
+ 54597 words of extra memory for PDF output out of 61914 (max. 10000000)
 

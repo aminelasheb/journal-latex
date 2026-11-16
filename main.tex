@@ -1,5 +1,5 @@
-% Engine: pdfLaTeX. Working LaTeX rendition of the official MethodsX REVIEW headings.
-% This is a provisional methodological review, not a report of a newly validated system.
+% Engine: pdfLaTeX. Methodological review.
+% Authorship and submission declarations are maintained in the private submission checklist.
 \documentclass[11pt,a4paper]{article}
 \pdfminorversion=7
 \usepackage[T1]{fontenc}
@@ -21,9 +21,8 @@
 \usepackage{enumitem}
 \usepackage{caption}
 \usepackage{hyperref}
-\hypersetup{colorlinks=true,linkcolor=navy,citecolor=teal,urlcolor=teal,pdftitle={MALIN: From Multimodal Textbook Extraction to Human-Supervised Accessible Adaptation},pdfauthor={Authorship pending confirmation},pdfsubject={Provisional MethodsX methodological review}}
+\hypersetup{colorlinks=true,linkcolor=navy,citecolor=teal,urlcolor=teal,pdftitle={MALIN: From Multimodal Textbook Extraction to Human-Supervised Accessible Adaptation},pdfauthor={},pdfsubject={Multimodal textbook extraction and accessible adaptation}}
 \urlstyle{same}
-\input{sections/patty_source_links}
 \setlength{\emergencystretch}{2em}
 \setlength{\parskip}{4pt}
 \setlength{\parindent}{0pt}
@@ -35,9 +34,8 @@
 \renewcommand{\floatpagefraction}{0.8}
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\small\textcolor{navy}{MALIN: extraction to adaptation}}
-\fancyhead[R]{\small Working manuscript}
+\fancyhead[R]{\small MALIN}
 \fancyfoot[C]{\thepage}
-\newcommand{\todo}[1]{\par\smallskip\noindent\textcolor{amber}{\textbf{TODO: #1}}\par\smallskip}
 \newcommand{\status}[1]{\textit{#1}}
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
 \begin{document}
@@ -46,8 +44,8 @@
 \section{Method details}
 \label{sec:methods}
 \input{sections/review_design}
-\input{sections/evolution}
 \input{sections/literature}
+\input{sections/preparation}
 \input{sections/components}
 \input{sections/workflow}
 \input{sections/evaluation}

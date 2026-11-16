@@ -1,3 +1,11 @@
+# Current export-evidence integration — 16 November 2026
+
+Current deliverable: 25 pages. Verified export findings are now integrated in the adaptation, validation and provenance sections; see PATTY_EXPORT_MANUSCRIPT_INTEGRATION.md and PATTY_EXPORT_CLAIM_EVIDENCE_LEDGER.md. C2/C3 remain open; M4/M6 are partially strengthened; per-record human review (M7) remains unverified. Earlier status entries below are historical, not current counts or validation certification.
+
+# Revision du 15 novembre 2026
+
+Révision du récit méthodologique et audit séparé du dépôt extractionPipeline-TxtStyle ajoutés. Voir SCIENTIFIC_AUDIT_REPORT.md et MASTER_PROMPT_REMAINING.md. Les états antérieurs ci-dessous sont historiques et ne certifient pas cette nouvelle révision. Les cinq relectures et le benchmark complet restent à terminer après interruption des agents.
+
 # État scientifique du manuscrit MALIN
 
 **Révision : 9 novembre 2026. Niveau : manuscrit complet de travail, provisoire, non prêt à soumettre.**

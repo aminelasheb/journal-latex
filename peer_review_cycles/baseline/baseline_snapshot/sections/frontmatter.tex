@@ -1,0 +1,32 @@
+\begin{center}
+{\Large\bfseries\color{navy} MALIN: From Multimodal Textbook Extraction to Human-Supervised Accessible Adaptation\par}
+\end{center}
+
+\section*{Abstract}
+Transforming textbook exercises into accessible digital resources requires preservation of instructional content across extraction, classification and adaptation. This methodological review specifies the dependencies linking native text and visual evidence, semantic exercise fields, adaptation-category prediction, strategy selection, typed generation, human supervision and interactive delivery. Published MALIN studies provide component-level evidence; the hybrid extraction study reports content-text F1 of 0.897 on 791 exercises. Implementation analysis distinguishes the text--style extraction/classification route from the reference Patty adaptation architecture and defines preservation requirements for their interchange. Structural verification of 278 distinct exported adaptation bodies finds 225 compliant with a historical strict JSON Schema and all 278 accepted by the corresponding isolated permissive models in a separately specified validation environment. Parser acceptance therefore does not certify field preservation, renderability or pedagogical correctness. The methodological contribution is an evidence-qualified specification of stage contracts and failure boundaries, rather than a new extraction algorithm or validated cross-repository integration. A provenance-matched full-chain trace and learner-outcome evaluation remain outside the demonstrated scope. The specification supports version-aware reproduction and integration while keeping content fidelity, expert correction and accessibility evaluation distinct.
+
+\noindent\textbf{Keywords:} Textbooks; Accessibility; Multimodality; Extraction; Classification; Adaptation; Reproducibility.
+
+\section*{Highlights}
+\begin{itemize}
+\item Native text, visual regions and semantic structuring address complementary extraction failures.
+\item Adaptation categories connect recovered exercises to constrained interactive generation.
+\item Version-aware contracts distinguish output structure, source preservation and human approval.
+\end{itemize}
+
+\section*{Graphical abstract}
+\begin{center}\input{figures/graphical_abstract.tikz}\end{center}
+{\small Original synthesis of the extraction, classification and adaptation chain \cite{lincker2025thesis,lasheb2026hybrid,malinplatform}. The dashed arrow marks the unverified handoff from the independent extraction/classification repository to Patty. The lower line identifies validation requirements, not measured results. Diagram code was developed with OpenAI Codex assistance (model version not retained) and rendered with TikZ.}
+
+\section*{Specifications table}
+\begin{table}[htbp]\centering\small
+\caption{Scope of the MALIN workflow described here.}\label{tab:specifications}
+\begin{tabularx}{\linewidth}{@{}p{.26\linewidth}Y@{}}\toprule
+Subject area & Computer science; educational accessibility.\\
+Specific area & Multimodal textbook structuring and expert-supervised adaptation.\\
+Workflow & PDF acquisition; semantic extraction; adaptation-category prediction; adapted JSON; interactive HTML; expert review.\\
+Central question & How can extraction preserve the information that classification and accessible adaptation need downstream?\\
+Resources & Published studies, thesis, text--style extraction implementation, reference Patty release, interface observations and adaptation exports. Textbook material and derivatives require rights clearance.\\
+Validation boundary & Component experiments and documented integration; no new full-chain benchmark, correction-effort study or learner trial.\\\bottomrule
+\end{tabularx}\end{table}
+

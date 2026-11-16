@@ -1,0 +1,23 @@
+# Executive summary — real Patty adaptation exports
+
+- Four supplied ZIPs inspected, including two nested archives. Nested CE2 and Fantastic are exact copies of separately supplied archives. The two CM1 ZIPs carry the same 36 JSON contents.
+- **278 distinct exported JSON artifacts**, all binary/canonical hashes distinct globally after deduplication; **277 namespace/filename identities**, because CE2 P52Ex1 has two different contents. CM1 2019:36; CE2 2019:242; Fantastic:0. These are artifacts, not adjudicated unique source exercises.
+- **275 v1, 3 v2**. Five response-control kinds occur: freeTextInput, multipleChoicesInput, selectableInput, swappableInput, editableTextInput. splitWordInput does not occur. Passive/structural kinds include text, whitespace, formatted, arrow, choice, image and itemPlaceholder.
+- Syntax: **278/278 parse**. Historical generated JSON schema: **225/278 pass**, 53 fail. Actual isolated historical Pydantic models: **278/278 accept**. Extra-field ignoring and aliases explain why acceptance and strict-schema compliance differ; neither is pedagogical or accessibility validation.
+- Six image-bearing artifacts, 15 image nodes; no image assets or imagesUrls mappings, and no HTML members. Two multi-phase artifacts and one generated-statement artifact demonstrate structures whose navigation/materialization requires runtime evidence.
+- Four records have empty-container flags; ten empty/whitespace text nodes occur across the corpus. Empty optional fields or editable targets are not automatically errors. No expert correctness ratings were fabricated.
+- No per-record source PDF/import, classification, strategy/prompt/model, corrections or approval provenance was recovered. File timestamps are not generation/approval events.
+- CE2 P7Ex10 is not a verified match to the upstream candidate; its instruction differs, and source identifiers are absent. The 2025 textbook-2/adaptation1798 export is not supplied. The 2019 namespaces were never substituted for it.
+- **C2:** strengthened output/representation evidence, scientific novelty remains unresolved. **C3:** no provenance-matched complete latest-extraction→Patty→HTML chain recovered. **M4/M6:** concrete structural checks and repeatable audit now available, with missing runtime/provenance artifacts explicit. **M7:** no record-level approval inferred.
+- A focused manuscript addition is scientifically justified for the observed adaptation formats and bounded structural analysis, subject to author review and clear denominators. It is not justification for end-to-end accuracy, accessibility or learning-benefit claims. No manuscript change or compilation occurred.
+
+## Deliverables and reproducibility
+
+The ten companion reports/CSVs requested are at the project root. `analysis/patty_export_audit/audit_results.json` retains all member/record statistics, errors and hashes; `unique_record_manifest.csv` identifies the finite cohort. Run `audit_exports.py`, `finalize_cached_stats.py`, `validate_runtime_models.py`, then `write_reports.py` with the documented local Python and project-only dependencies. The aggregation stage reuses parsed records and preserves nested namespace identities. Duplicate filename reads always use content hashes/ZipInfo, not a name-only lookup. No full export content is written into reports.
+
+Schema SHA-256: `8fe9e048828472e1d35334bb634db5021f1e5e54d298a80b031925c2589b2ffb`. Runtime model source SHA-256: `79b693ad5a6c818b3898ee2094c2ef1d763b93e2c0a000c10c30e334192d1a04`. Patty source commit: `9bc8e7eaa673d884602ace49f1d1cdd4333c34c8`. Validator: jsonschema 4.26.0; Draft202012Validator; Pydantic 2.14.3; Python 3.12.14. Actual generating deployment is unknown. Rights for sharing the source exports remain unresolved; access to exact files is necessary for repetition. Dependency versions are captured in the install log, and are not represented as the production environment.
+
+All fifteen acceptance criteria were addressed within these boundaries: archives/nesting/duplicates/namespaces/versions/components checked; real schemas used; denominators explicit; no approval, source linkage, fidelity or benefit invented; no protected content inserted into the manuscript. Remaining source linkage, browser tests, human assessment and sharing authorization are explicitly missing evidence, not performed work.
+
+
+Audit performed locally, 16 November 2026. No manuscript/source-repository modification, compilation, rendering, model inference or external data upload. Rights to publish underlying textbook content remain unverified. Machine evidence and reproducible scripts: `analysis/patty_export_audit/`.

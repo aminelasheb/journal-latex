@@ -1,0 +1,247 @@
+[
+  {
+    "key": "anrmalin",
+    "type": "misc",
+    "author": "{Agence Nationale de la Recherche}",
+    "title": "{MAnuels scoLaires INclusifs (MALIN), ANR-21-CE38-0014}",
+    "year": "2021",
+    "url": "https://anr.fr/Projet-ANR-21-CE38-0014",
+    "note": "Project record, accessed 20 October 2026"
+  },
+  {
+    "key": "lincker2023model",
+    "type": "inproceedings",
+    "author": "Lincker, Élise and Pons, Olivier and Guinaudeau, Camille and Barbet, Isabelle and Dupire, Jérôme and Hudelot, Céline and Mousseau, Vincent and Huron, Caroline",
+    "title": "{Layout- and Activity-based Textbook Modeling for Automatic PDF Textbook Extraction}",
+    "booktitle": "Proceedings of the 5th International Workshop on Intelligent Textbooks (iTextbooks 2023)",
+    "series": "CEUR Workshop Proceedings",
+    "volume": "3444",
+    "pages": "37--53",
+    "year": "2023",
+    "url": "https://hal.science/hal-04184895",
+    "note": "HAL: hal-04184895; supplied PDF pp. 2--18"
+  },
+  {
+    "key": "lincker2023classification",
+    "type": "inproceedings",
+    "author": "Lincker, Elise and Guinaudeau, Camille and Pons, Olivier and Dupire, Jérôme and Hudelot, Céline and Mousseau, Vincent and Barbet, Isabelle and Huron, Caroline",
+    "title": "Noisy and Unbalanced Multimodal Document Classification: Textbook Exercises as a Use Case",
+    "year": "2023",
+    "doi": "10.1145/3617233.3617239",
+    "booktitle": "20th International Conference on Content-based Multimedia Indexing",
+    "pages": "71--78",
+    "publisher": "ACM"
+  },
+  {
+    "key": "lincker2025thesis",
+    "type": "phdthesis",
+    "author": "Lincker, Élise",
+    "title": "{Structuration, classification et génération automatiques pour l'accessibilité des manuels scolaires}",
+    "school": "Conservatoire national des arts et métiers",
+    "year": "2025",
+    "url": "https://theses.hal.science/tel-05625126",
+    "note": "NNT 2025CNAM0066; HAL deposit 18 May 2026; PDF pagination includes HAL cover; Doctoral dissertation"
+  },
+  {
+    "key": "yadav2025",
+    "type": "inproceedings",
+    "author": "Yadav, Saumya and Lincker, Élise and Huron, Caroline and Martin, Stéphanie and Guinaudeau, Camille and Satoh, Shin’ichi and Shukla, Jainendra",
+    "title": "Towards Inclusive Education: Multimodal Classification of Textbook Images for Accessibility",
+    "year": "2025",
+    "doi": "10.1007/978-981-96-2071-5_16",
+    "booktitle": "Lecture Notes in Computer Science",
+    "pages": "212--225",
+    "publisher": "Springer Nature Singapore"
+  },
+  {
+    "key": "lasheb2025inforsid",
+    "type": "inproceedings",
+    "author": "Lasheb, Mohamed Amine and Pons, Olivier and Bekkouche, Mohammed and Barbet, Isabelle and Huron, Caroline",
+    "title": "{De l'image à la représentation structurée: analyse et modélisation des manuels scolaires}",
+    "booktitle": "Actes du congrès INFORSID 2025",
+    "year": "2025",
+    "address": "Pau, France",
+    "url": "https://hal.science/hal-05106133",
+    "note": "HAL: hal-05106133; final proceedings pagination not established in supplied copy"
+  },
+  {
+    "key": "lasheb2025icalt",
+    "type": "inproceedings",
+    "author": "Lasheb, Mohamed Amine and Pons, Olivier and Bekkouche, Mohammed and Lincker, Élise and Barbet, Isabelle and Huron, Caroline",
+    "title": "Extracting and Structuring Textbooks for Inclusive Education: A Computer Vision Approach",
+    "year": "2025",
+    "doi": "10.1109/icalt64023.2025.00062",
+    "booktitle": "2025 IEEE International Conference on Advanced Learning Technologies (ICALT)",
+    "pages": "199--203",
+    "publisher": "IEEE"
+  },
+  {
+    "key": "lasheb2026hybrid",
+    "type": "inproceedings",
+    "author": "Lasheb, Mohamed Amine and Pons, Olivier and Barbet, Isabelle and Huron, Caroline",
+    "title": "{Hybrid Vision-Language Extraction for Inclusive and Accessible Educational Content}",
+    "booktitle": "Digital Business and Intelligent Systems (DB\\&IS 2026)",
+    "series": "Communications in Computer and Information Science",
+    "volume": "3085",
+    "pages": "234--248",
+    "year": "2026",
+    "publisher": "Springer Nature Switzerland",
+    "doi": "10.1007/978-3-032-30863-4_15",
+    "note": "Publisher conference record verified; HAL: hal-05676837"
+  },
+  {
+    "key": "malinplatform",
+    "type": "misc",
+    "author": "{MALIN project}",
+    "title": "{MALIN: working textbook extraction, classification and adaptation platform}",
+    "year": "2026",
+    "url": "https://malin.cahiersfantastiques.fr/",
+    "note": "Access-controlled web interface inspected read-only on 20 October 2026; no inference batch submitted. Interface observation, not an experimental publication"
+  },
+  {
+    "key": "pacini2025",
+    "type": "inproceedings",
+    "author": "Pacini, Léa and Dupire, Jérôme and Barbet, Isabelle and Pons, Olivier and Huron, Caroline",
+    "title": "{Modeling transcription process of educational documents for visually impaired students}",
+    "booktitle": "AAATE 2025",
+    "year": "2025",
+    "address": "Nicosia, Cyprus",
+    "url": "https://hal.science/hal-05042750",
+    "note": "HAL author manuscript; body heading uses ``task instead of ``process; final proceedings pagination not established"
+  },
+  {
+    "key": "pacini2023",
+    "type": "inproceedings",
+    "author": "Pacini, Léa and Dupire, Jérôme and Barbet, Isabelle and Pons, Olivier and Guinaudeau, Camille and Mousseau, Vincent and Hudelot, Céline and Huron, Caroline",
+    "title": "{Textbook's accessibility for children with dyspraxia and visual disability}",
+    "booktitle": "17th International Conference of the Association for the Advancement of Assistive Technology in Europe (AAATE 2023)",
+    "year": "2023",
+    "url": "https://hal.science/hal-04410340",
+    "note": "Extended abstract; HAL: hal-04410340"
+  },
+  {
+    "key": "gomez2020",
+    "type": "article",
+    "author": "Gomez, Alice and Huron, Caroline",
+    "title": "Subitizing and counting impairments in children with developmental coordination disorder",
+    "year": "2020",
+    "doi": "10.1016/j.ridd.2020.103717",
+    "journal": "Research in Developmental Disabilities",
+    "pages": "103717",
+    "volume": "104",
+    "publisher": "Elsevier BV"
+  },
+  {
+    "key": "cartable2022",
+    "type": "techreport",
+    "author": "{Le Cartable Fantastique}",
+    "title": "{Les Fantastiques Exercices de mathématiques cycles 2 et 3: rapport final}",
+    "institution": "Le Cartable Fantastique",
+    "number": "Dossier 00000809",
+    "year": "2022",
+    "month": "January",
+    "note": "CNSA final report supplied in the documentary corpus, PDF pp. 1--28"
+  },
+  {
+    "key": "layoutlmv3",
+    "type": "inproceedings",
+    "author": "Huang, Yupan and Lv, Tengchao and Cui, Lei and Lu, Yutong and Wei, Furu",
+    "title": "{LayoutLMv3: Pre-training for Document AI with Unified Text and Image Masking}",
+    "booktitle": "Proceedings of the 30th ACM International Conference on Multimedia",
+    "pages": "4083--4091",
+    "year": "2022",
+    "doi": "10.1145/3503161.3548112",
+    "note": "Conference metadata checked against DBLP and arXiv:2204.08387"
+  },
+  {
+    "key": "doclaynet",
+    "type": "inproceedings",
+    "author": "Pfitzmann, Birgit and Auer, Christoph and Dolfi, Michele and Nassar, Ahmed S. and Staar, Peter",
+    "title": "DocLayNet: A Large Human-Annotated Dataset for Document-Layout Segmentation",
+    "year": "2022",
+    "doi": "10.1145/3534678.3539043",
+    "booktitle": "Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+    "pages": "3743--3751",
+    "publisher": "ACM"
+  },
+  {
+    "key": "publaynet",
+    "type": "inproceedings",
+    "author": "Zhong, Xu and Tang, Jianbin and Jimeno Yepes, Antonio",
+    "title": "{PubLayNet: Largest Dataset Ever for Document Layout Analysis}",
+    "booktitle": "2019 International Conference on Document Analysis and Recognition (ICDAR)",
+    "pages": "1015--1022",
+    "year": "2019",
+    "doi": "10.1109/ICDAR.2019.00166",
+    "url": "https://arxiv.org/abs/1908.07836"
+  },
+  {
+    "key": "docbank",
+    "type": "inproceedings",
+    "author": "Li, Minghao and Xu, Yiheng and Cui, Lei and Huang, Shaohan and Wei, Furu and Li, Zhoujun and Zhou, Ming",
+    "title": "DocBank: A Benchmark Dataset for Document Layout Analysis",
+    "year": "2020",
+    "doi": "10.18653/v1/2020.coling-main.82",
+    "booktitle": "Proceedings of the 28th International Conference on Computational Linguistics",
+    "pages": "949--960",
+    "publisher": "International Committee on Computational Linguistics"
+  },
+  {
+    "key": "m6doc",
+    "type": "inproceedings",
+    "author": "Cheng, Huiyu and Zhang, Peirong and Wu, Sihang and Zhang, Jiaxin and Zhu, Qiyuan and Xie, Zecheng and Li, Jing and Ding, Kai and Jin, Lianwen",
+    "title": "{M6Doc: A Large-Scale Multi-Format, Multi-Type, Multi-Layout, Multi-Language, Multi-Annotation Category Dataset for Modern Document Layout Analysis}",
+    "booktitle": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "pages": "15138--15147",
+    "year": "2023",
+    "url": "https://openaccess.thecvf.com/content/CVPR2023/papers/Cheng_M6Doc_A_Large-Scale_Multi-Format_Multi-Type_Multi-Layout_Multi-Language_Multi-Annotation_Category_Dataset_CVPR_2023_paper.pdf"
+  },
+  {
+    "key": "omnidocbench",
+    "type": "inproceedings",
+    "author": "Ouyang, Linke and Qu, Yuan and Zhou, Hongbin and Zhu, Jiawei and Zhang, Rui and Lin, Qunshu and Wang, Bin and Zhao, Zhiyuan and Jiang, Man and Zhao, Xiaomeng and Shi, Jin and Wu, Fan and Chu, Pei and Liu, Minghao and Li, Zhenxiang and Xu, Chao and Zhang, Bo and Shi, Botian and Tu, Zhongying and He, Conghui",
+    "title": "{OmniDocBench: Benchmarking Diverse PDF Document Parsing with Comprehensive Annotations}",
+    "booktitle": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "pages": "24838--24848",
+    "year": "2025",
+    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Ouyang_OmniDocBench_Benchmarking_Diverse_PDF_Document_Parsing_with_Comprehensive_Annotations_CVPR_2025_paper.html"
+  },
+  {
+    "key": "docling",
+    "type": "misc",
+    "author": "Auer, Christoph and Lysak, Maksym and Nassar, Ahmed and Dolfi, Michele and Livathinos, Nikolaos and Vagenas, Panos and Ramis, Cesar Berrospi and Omenetti, Matteo and Lindlbauer, Fabian and Dinkla, Kasper and Weber, Valery and Morin, Lucas and Meijer, Ingmar and Kuropiatnyk, Viktor and Staar, Peter W. J.",
+    "title": "{Docling Technical Report}",
+    "year": "2024",
+    "doi": "10.48550/arXiv.2408.09869",
+    "url": "https://arxiv.org/abs/2408.09869",
+    "note": "arXiv preprint, version 1; not represented here as a peer-reviewed journal article"
+  },
+  {
+    "key": "mineru",
+    "type": "misc",
+    "author": "Niu, Junbo and Liu, Zheng and Gu, Zhuangcheng and Wang, Bin and Ouyang, Linke and Zhao, Zhiyuan and Chu, Tao and He, Tianyao and Wu, Fan and Zhang, Qintong and Jin, Zhenjiang and Liang, Guang and Zhang, Rui and Zhang, Wenzheng and Qu, Yuan and Ren, Zhifei and Sun, Yuefeng and Zheng, Yuanhong and Ma, Dongsheng and Tang, Zirui and Niu, Boyu and Miao, Ziyang and Dong, Hejun and Qian, Siyi and Zhang, Junyuan and Chen, Jingzhou and Wang, Fangdong and Zhao, Xiaomeng and Wei, Liqun and Li, Wei and Wang, Shasha and Xu, Ruiliang and Cao, Yuanyuan and Chen, Lu and Wu, Qianqian and Gu, Huaiyu and Lu, Lindong and Wang, Keming and Lin, Dechen and Shen, Guanlin and Zhou, Xuanhe and Zhang, Linfeng and Zang, Yuhang and Dong, Xiaoyi and Wang, Jiaqi and Zhang, Bo and Bai, Lei and Chu, Pei and Li, Weijia and Wu, Jiang and Wu, Lijun and Li, Zhenxiang and Wang, Guangyu and Tu, Zhongying and Xu, Chao and Chen, Kai and Qiao, Yu and Zhou, Bowen and Lin, Dahua and Zhang, Wentao and He, Conghui",
+    "title": "{MinerU2.5: A Decoupled Vision-Language Model for Efficient High-Resolution Document Parsing}",
+    "year": "2025",
+    "doi": "10.48550/arXiv.2509.22186",
+    "url": "https://arxiv.org/abs/2509.22186",
+    "note": "arXiv preprint, version 1; not represented here as a peer-reviewed journal article"
+  },
+  {
+    "key": "w3cimages",
+    "type": "misc",
+    "author": "{W3C Web Accessibility Initiative}",
+    "title": "{Images Tutorial}",
+    "year": "2026",
+    "url": "https://www.w3.org/WAI/tutorials/images/",
+    "note": "Updated 8 April 2026; accessed 20 October 2026"
+  },
+  {
+    "key": "pattyaudit",
+    "type": "misc",
+    "author": "Lincker, Elise and Lasheb, Mohamed Amine and Jacques, Vincent",
+    "title": "Patty: MALIN adaptation platform, release 20251015-152730",
+    "year": "2025",
+    "url": "https://github.com/jacquev6/Patty/tree/9bc8e7eaa673d884602ace49f1d1cdd4333c34c8",
+    "note": "Verified against local git object and README; direct remote access unavailable."
+  }
+]
