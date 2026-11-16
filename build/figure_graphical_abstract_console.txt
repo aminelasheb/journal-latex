@@ -186,12 +186,8 @@ kii
 (C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-
 base.sty
 (C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.
-cfg))
-(C:\Users\lasheb\Documents\Malin Journal\journal-latex\figures/graphical_abstra
-ct.tikz (C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmss.fd))
-
-Underfull \hbox (badness 10000) in paragraph at lines 1--8
-
+cfg)) (figures/graphical_abstract.tikz
+(C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmss.fd))
 (C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\ot1lmr.fd)
 (C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\omllmm.fd)
 (C:\Users\lasheb\AppData\Local\Programs\MiKTeX\tex/latex/lm\omslmsy.fd)
@@ -202,12 +198,11 @@ Non-PDF special ignored!
 {C:/Users/lasheb/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/las
 heb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ec.enc}]
 (C:\Users\lasheb\Documents\Malin Journal\journal-latex\build\figure_graphical_a
-bstract.aux) )
-(see the transcript file for additional information)<C:/Users/lasheb/AppData/Lo
-cal/Programs/MiKTeX/fonts/type1/public/lm/lmss9.pfb><C:/Users/lasheb/AppData/Lo
-cal/Programs/MiKTeX/fonts/type1/public/lm/lmssbx10.pfb>
+bstract.aux) )<C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/type1/public
+/lm/lmss9.pfb><C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/type1/public
+/lm/lmssbx10.pfb>
 Output written on "C:\Users\lasheb\Documents\Malin Journal\journal-latex\build\
-figure_graphical_abstract.pdf" (1 page, 49139 bytes).
+figure_graphical_abstract.pdf" (1 page, 49150 bytes).
 Transcript written on "C:\Users\lasheb\Documents\Malin Journal\journal-latex\bu
 ild\figure_graphical_abstract.log".
 pdflatex: major issue: So far, you have not checked for MiKTeX updates.

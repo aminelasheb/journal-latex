@@ -1,3 +1,5 @@
+> Mise à jour du 16 novembre 2026 : R1 et la récupération scientifique sont terminés ; R2 a été annulé à votre demande. Le PDF courant contient26pages. Les nouveaux résultats sont24contrôles synthétiques déterministes et la vérification ciblée des278artefacts avec Pydantic2.10.6. Il ne s’agit pas d’une validation de la chaîne de production. Voir recovery/MANUSCRIPT_REVISION_REPORT.md, FINAL_VERIFICATION.json et FINAL_SUBMISSION_BLOCKERS.md pour l’état actuel ; les notes suivantes conservent l’historique antérieur.
+
 # Current export-evidence integration — 16 November 2026
 
 Current deliverable: 25 pages. Verified export findings are now integrated in the adaptation, validation and provenance sections; see PATTY_EXPORT_MANUSCRIPT_INTEGRATION.md and PATTY_EXPORT_CLAIM_EVIDENCE_LEDGER.md. C2/C3 remain open; M4/M6 are partially strengthened; per-record human review (M7) remains unverified. Earlier status entries below are historical, not current counts or validation certification.

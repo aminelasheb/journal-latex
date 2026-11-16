@@ -12,7 +12,7 @@ Native PDF text offers a route to preserving characters, positions and style wit
 
 This principle is not unique to MALIN. The Docling technical report describes a PDF backend that retrieves programmatic text and coordinates, layout detection, table recognition and assembly into a typed document object \cite{docling}. It is a relevant reproducible parsing baseline, rather than evidence of a MALIN-compatible adaptation interface. MinerU2.5 separates global layout analysis from recognition on high-resolution crops \cite{mineru}. Its architectural relevance is the explicit separation of localization and recognition. Neither report establishes the quality of accessible transformations in French primary-school exercises.
 
-Recent vision--language parsing also weakens categorical claims that a VLM cannot return spatial information. Detector-provided crop identifiers make references testable against actual image files. Whether this strategy outperforms contemporary grounded VLMs on the target corpus remains a comparative question. The MALIN hybrid study evaluates several language-model configurations within its own pipeline; it does not supply a comprehensive current comparison against Docling, MinerU or all document VLMs \cite{lasheb2026hybrid}.
+Spatially structured outputs are available in contemporary parsing architectures; detector-provided crop identifiers additionally make references testable against actual image files. Whether this strategy outperforms contemporary grounded VLMs on the target corpus remains a comparative question. The MALIN hybrid study evaluates several language-model configurations within its own pipeline; it does not supply a comprehensive current comparison against Docling, MinerU or all document VLMs \cite{lasheb2026hybrid}.
 
 \subsubsection{Textbook parsing and evaluation granularity}
 The relevant novelty boundary is finer than the inclusion of textbook pages in a benchmark. OmniDocBench explicitly includes diverse document sources and supports end-to-end parsing as well as element- and attribute-level evaluation \cite{omnidocbench}. It provides a useful model for separating error categories and for avoiding a single misleading headline score. Its parsing targets still differ from selecting response widgets, preserving instructional intent and evaluating the resulting learner interaction.
@@ -21,3 +21,21 @@ For MALIN, an end-to-end evaluation unit should therefore be a complete adapted 
 
 \subsubsection{Image descriptions and accessible task equivalence}
 Web accessibility guidance treats text alternatives according to an image's purpose and context \cite{w3cimages}. In an exercise, that purpose includes what the learner is expected to infer. An alternative description can be factual yet invalidate the task if it supplies the target answer. Conversely, omitting an apparently decorative image may remove a cue that matters to a particular learner. The image-role classifier is thus a decision aid, whose predicted label requires contextual review \cite{yadav2025}.
+
+\subsubsection{Comparing preservation responsibilities}
+Image-to-structure methods remove some OCR pipeline boundaries but still regenerate characters. Donut serializes task-specific outputs as JSON; its documented conversion can treat malformed fields as lost \cite{donut}. Nougat targets scientific-page markup \cite{nougat}. Native anchoring in olmOCR similarly uses source evidence to condition recognition, rather than guaranteeing character identity \cite{olmocr}. None of these examined targets establishes pedagogical role preservation or exercise-specific interactive adaptation. These are differences in reported task scope, not evidence that the tools cannot be extended.
+
+\begin{table}[htbp]\centering\footnotesize
+\caption{Methodological responsibilities in selected primary sources. A: documented architecture; D: source-demonstrated mechanism; NR: not reported for the examined target; NA: not applicable. D is not independent replication. No performance ranking is implied. The full criterion matrix and versions are in S1.}\label{tab:comparison}
+\begin{tabularx}{\linewidth}{@{}p{.23\linewidth}Y Y@{}}\toprule
+Approach & Source/structure responsibility & Remaining exercise-level obligation\\\midrule
+Docling v1 \cite{docling} & A: native text/coordinates and typed assembly & NR: instructional-role and adaptation contract\\
+MinerU2.5 v1 \cite{mineru} & A: layout then crop recognition & NR: exact native-character and pedagogical preservation\\
+Donut \cite{donut} & D: image-to-sequence task JSON & NR: source-preserving exercise interaction\\
+Nougat \cite{nougat} & D: academic-page markup & NR: adaptation categories and learner controls\\
+olmOCR v1 \cite{olmocr} & A: document anchoring/linearization & NR: adaptation provenance and review release\\
+Grammar constraints \cite{geng2023} & D: grammatical output structure & NA: page parsing; NR: pedagogical correctness\\
+WCAG 2.2 \cite{wcag22} & D: normative web-access requirements & NR: equivalence of the educational operation\\\bottomrule
+\end{tabularx}\end{table}
+
+Grammar-constrained decoding restricts generation to a formal output language \cite{geng2023}; post-generation schema checks instead accept or reject an existing body. Neither mechanism alone establishes preservation of source characters, image ownership or instructional intent. Web accessibility requirements such as keyboard operation and programmatically identifiable controls address another responsibility \cite{wcag22}. The transferable assessment must therefore check content, representation and interaction separately, rather than choose one parser as a universal solution.

@@ -243,5 +243,30 @@
     "year": "2025",
     "url": "https://github.com/jacquev6/Patty/tree/9bc8e7eaa673d884602ace49f1d1cdd4333c34c8",
     "note": "Verified against local git object and README; direct remote access unavailable."
+  },
+  {
+    "key": "donut",
+    "title": "OCR-Free Document Understanding Transformer",
+    "metadata_verified": "Primary source consulted 16 November 2026; source URL in references.bib"
+  },
+  {
+    "key": "nougat",
+    "title": "Nougat: Neural Optical Understanding for Academic Documents",
+    "metadata_verified": "Primary source consulted 16 November 2026; source URL in references.bib"
+  },
+  {
+    "key": "olmocr",
+    "title": "olmOCR: Unlocking Trillions of Tokens in PDFs with Vision Language Models",
+    "metadata_verified": "Primary source consulted 16 November 2026; source URL in references.bib"
+  },
+  {
+    "key": "geng2023",
+    "title": "Grammar-Constrained Decoding for Structured NLP Tasks without Finetuning",
+    "metadata_verified": "Primary source consulted 16 November 2026; source URL in references.bib"
+  },
+  {
+    "key": "wcag22",
+    "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+    "metadata_verified": "Primary source consulted 16 November 2026; source URL in references.bib"
   }
 ]

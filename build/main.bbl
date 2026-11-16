@@ -102,6 +102,14 @@ J.~Niu, Z.~Liu, Z.~Gu, B.~Wang, L.~Ouyang, Z.~Zhao, T.~Chu, T.~He, F.~Wu,
   {\path{doi:10.48550/arXiv.2509.22186}}.
 \newline\urlprefix\url{https://arxiv.org/abs/2509.22186}
 
+\bibitem{olmocr}
+J.~Poznanski, J.~Borchardt, J.~Dunkelberger, R.~Huff, D.~Lin, A.~Rangapur,
+  C.~Wilhelm, K.~Lo, L.~Soldaini,
+  \href{https://arxiv.org/abs/2502.18443v1}{{olmOCR: Unlocking Trillions of
+  Tokens in PDFs with Vision Language Models}}, arXiv preprint 2502.18443,
+  version 1 (2025).
+\newline\urlprefix\url{https://arxiv.org/abs/2502.18443v1}
+
 \bibitem{publaynet}
 X.~Zhong, J.~Tang, A.~Jimeno~Yepes,
   \href{https://arxiv.org/abs/1908.07836}{{PubLayNet: Largest Dataset Ever for
@@ -167,6 +175,38 @@ S.~Yadav, {\'E}.~Lincker, C.~Huron, S.~Martin, C.~Guinaudeau, S.~Satoh,
   Nature Singapore, 2025, pp. 212--225.
 \newblock \href {https://doi.org/10.1007/978-981-96-2071-5_16}
   {\path{doi:10.1007/978-981-96-2071-5_16}}.
+
+\bibitem{donut}
+G.~Kim, T.~Hong, M.~Yim, J.~Nam, J.~Park, J.~Yim, W.~Hwang, S.~Yun, D.~Han,
+  S.~Park, {OCR-Free Document Understanding Transformer}, in: Computer Vision
+  -- ECCV 2022, Vol. 13688 of Lecture Notes in Computer Science, Springer,
+  2022, pp. 498--517.
+\newblock \href {https://doi.org/10.1007/978-3-031-19815-1_29}
+  {\path{doi:10.1007/978-3-031-19815-1_29}}.
+
+\bibitem{nougat}
+L.~Blecher, G.~Cucurull~Preixens, T.~Scialom, R.~Stojnic,
+  \href{https://proceedings.iclr.cc/paper_files/paper/2024/hash/a39a9aceda771cded859ae7560530e09-Abstract-Conference.html}{{Nougat:
+  Neural Optical Understanding for Academic Documents}}, in: The Twelfth
+  International Conference on Learning Representations, 2024.
+\newline\urlprefix\url{https://proceedings.iclr.cc/paper_files/paper/2024/hash/a39a9aceda771cded859ae7560530e09-Abstract-Conference.html}
+
+\bibitem{geng2023}
+S.~Geng, M.~Josifoski, M.~Peyrard, R.~West,
+  \href{https://aclanthology.org/2023.emnlp-main.674/}{Grammar-constrained
+  decoding for structured {NLP} tasks without finetuning}, in: Proceedings of
+  the 2023 Conference on Empirical Methods in Natural Language Processing,
+  Association for Computational Linguistics, 2023, pp. 10932--10952.
+\newblock \href {https://doi.org/10.18653/v1/2023.emnlp-main.674}
+  {\path{doi:10.18653/v1/2023.emnlp-main.674}}.
+\newline\urlprefix\url{https://aclanthology.org/2023.emnlp-main.674/}
+
+\bibitem{wcag22}
+{World Wide Web Consortium},
+  \href{https://www.w3.org/TR/2024/REC-WCAG22-20241212/}{{Web Content
+  Accessibility Guidelines (WCAG) 2.2}}, {W3C} Recommendation, 12 December 2024
+  (2024).
+\newline\urlprefix\url{https://www.w3.org/TR/2024/REC-WCAG22-20241212/}
 
 \bibitem{lasheb2025inforsid}
 M.~A. Lasheb, O.~Pons, M.~Bekkouche, I.~Barbet, C.~Huron,

@@ -18,5 +18,5 @@
 \draw[o] (r.west)-|(c.south);
 \draw[o] (r.east)-|(h.south);
 \node[anchor=west,align=left,font=\sffamily\scriptsize] at (0,-2.65)
-{Solid: recorded data path.\quad Dashed: optional stage, independent entry or operator feedback.};
+{Solid: implemented source path.\quad Dashed: optional stage, independent entry or operator feedback.};
 \end{tikzpicture}}

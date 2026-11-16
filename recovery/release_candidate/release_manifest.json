@@ -1,0 +1,110 @@
+[
+  {
+    "path": "archive_map.template.json",
+    "sha256": "5496efe81901445d96961aa96aff1807a58c9dc5f2a905033be3a92f99d5d4c3"
+  },
+  {
+    "path": "CLAIM_TO_CODE_EVIDENCE.md",
+    "sha256": "833d58f08a0a24222fd28acdcc72b6c33628fb655e9d446cc478843e4589793a"
+  },
+  {
+    "path": "cohort_manifest.json",
+    "sha256": "26ddde3ca88f27d1f46de2594592b2e9a6a81e73b5ca54a986e93fd1d060b036"
+  },
+  {
+    "path": "MALIN_documentary_inventory.csv",
+    "sha256": "736fe632539389a6a5da38ade40dbf0960f0c8664be9613082ca6bbdfb241f5c"
+  },
+  {
+    "path": "MALIN_method_comparison.csv",
+    "sha256": "f9694a5aff2766d55eef7973b37492da192358ec559eb6d7265adc92e7139e92"
+  },
+  {
+    "path": "MALIN_reproduction_specification.md",
+    "sha256": "b2051e011a7c2d2f2dd0bace5e12075ae15d76e80e011d5c4c152989587dd397"
+  },
+  {
+    "path": "MALIN_review_selection_protocol.md",
+    "sha256": "e7f0f7a28522d9158b9294e10262b53ce3dac01831ae8b65e9086f8dca46a204"
+  },
+  {
+    "path": "README.md",
+    "sha256": "48dd5883b3b749d8867637840855ebf1c5850af08e81413a08ca238e3737d13b"
+  },
+  {
+    "path": "recovery\\deep_schema_check.py",
+    "sha256": "26cb1b5a2f76bf8841bf83460f79d8cba0a6e16bc57bb99ae32e4c40f1220d1b"
+  },
+  {
+    "path": "recovery\\deep_schema_results.json",
+    "sha256": "f57cb88694c1332eb6313cb22eb6b8cbed7547461376ef7ce448d816492985b6"
+  },
+  {
+    "path": "recovery\\interface_validation\\converter_prototype\\converter.py",
+    "sha256": "c35fe79aa03a0b2246f3798d9a4d743b770d7913737a6f6fe06827ecfec771f0"
+  },
+  {
+    "path": "recovery\\interface_validation\\DETERMINISTIC_TEST_RESULTS.md",
+    "sha256": "0719a871a0953ddde6d13c5a69f7caf1dbabfc98e60f69a35b5dc4b4f35f5e88"
+  },
+  {
+    "path": "recovery\\interface_validation\\FIELD_PRESERVATION_RESULTS.md",
+    "sha256": "71875b484c8b758ba5f96b810c053bb0ad532e3baf5bfbd6e39e78b3be052d6e"
+  },
+  {
+    "path": "recovery\\interface_validation\\INTERFACE_CONVERSION_PROTOTYPE.md",
+    "sha256": "c3078ba359f88e3c2112f43be47bf622be8fa1fe2cb7ae5e4def25b6464f0c1c"
+  },
+  {
+    "path": "recovery\\interface_validation\\synthetic_exercise\\assets.json",
+    "sha256": "6da610c366a904174b9a69b393528909e7e4b53c8c5508dc60dce971d4d43d92"
+  },
+  {
+    "path": "recovery\\interface_validation\\synthetic_exercise\\context.json",
+    "sha256": "d11109f2d19fbf73f99e6b25f611d40f58d6d930005aab057defdba19f4e7019"
+  },
+  {
+    "path": "recovery\\interface_validation\\synthetic_exercise\\converted_envelope.json",
+    "sha256": "01ba67dbee4ffea7b745004035331599750c0ec4bef14d05234fcee0565c3b0e"
+  },
+  {
+    "path": "recovery\\interface_validation\\synthetic_exercise\\exercise.json",
+    "sha256": "4b1feeace6a48c4db60b29e186ba8ee0e25d1886e1fee0913e32be7ee12dc70b"
+  },
+  {
+    "path": "recovery\\interface_validation\\synthetic_exercise\\p1c0.svg",
+    "sha256": "f4f74a17831a866022a17e51f17bd9eac50f05e5a94d1e6d3a039b1a61d6085f"
+  },
+  {
+    "path": "recovery\\interface_validation\\synthetic_exercise\\type_only_native.json",
+    "sha256": "23a5748718f4c76e75748964f2c1cd18501c03376d363bc2bfce573f434af610"
+  },
+  {
+    "path": "recovery\\interface_validation\\SYNTHETIC_EXERCISE_SPECIFICATION.md",
+    "sha256": "10da39829985080fb9c07131a865556d0829b40f7d461526362eb97898282784"
+  },
+  {
+    "path": "recovery\\interface_validation\\tests\\results.json",
+    "sha256": "d0362f3a74610f9e1ae9807064e294fc47626620921083521d8b431d7a65c579"
+  },
+  {
+    "path": "recovery\\interface_validation\\tests\\run_tests.py",
+    "sha256": "807d5b4d2a575ff24c2d96737f04f70949e5d726fcb58282a7bd499dc60fb9e3"
+  },
+  {
+    "path": "RELEASE_APPROVAL_CHECKLIST.md",
+    "sha256": "edbf199f840ff9002ee16d91ed9771c31e79e17e80b21c61d9b09c59085f49aa"
+  },
+  {
+    "path": "requirements-structural.txt",
+    "sha256": "7089274278ed935e1614190cb9e4a18551c546b1a53815e7f4ac83a0fc403996"
+  },
+  {
+    "path": "requirements.txt",
+    "sha256": "5db373b8fa265323b27027b73568a14837f32867d52b285db7f7509ababa9990"
+  },
+  {
+    "path": "source_manifest.json",
+    "sha256": "01b0d9f6353f52dc6fe9b57c8c560f38686202cf4badd981ec3b3e04d6854cf0"
+  }
+]

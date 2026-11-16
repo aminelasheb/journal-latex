@@ -1,0 +1,2603 @@
+{
+  "pydantic_version": "2.10.6",
+  "python": "3.12.14",
+  "accepted": 278,
+  "total": 278,
+  "same_as_2_14_3_recordwise": true,
+  "source_file_sha256": "79b693ad5a6c818b3898ee2094c2ef1d763b93e2c0a000c10c30e334192d1a04",
+  "normalized_model_block_sha256": "561a3c3a0e14f40c24d5d0eb863d969c95007787741a8e130b5fd3e4b76667f1",
+  "properties": {
+    "reducedLineSpacing": {
+      "occurrences": 252,
+      "records": 42,
+      "v1_records": 42,
+      "v2_records": 0,
+      "absent_after_dump_occurrences": 252
+    },
+    "editable": {
+      "occurrences": 42,
+      "records": 4,
+      "v1_records": 4,
+      "v2_records": 0,
+      "absent_after_dump_occurrences": 42
+    },
+    "align": {
+      "occurrences": 15,
+      "records": 6,
+      "v1_records": 5,
+      "v2_records": 1,
+      "absent_after_dump_occurrences": 15
+    },
+    "height": {
+      "occurrences": 15,
+      "records": 6,
+      "v1_records": 5,
+      "v2_records": 1,
+      "absent_after_dump_occurrences": 15
+    }
+  },
+  "records": [
+    {
+      "namespace": "CM1_2019",
+      "member": "P6Ex2.json",
+      "canonical_sha256": "d257f3fa995ef2517bbf87303d7a9c3d9be586bdb05873fcb1cd974b9b6b2dd2",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P7Ex3.json",
+      "canonical_sha256": "5746e1ca3c17ad9a4e56314b9e9dfe43d08d9c4eae6fa3f03211789cc9d4d2d3",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P7Ex4.json",
+      "canonical_sha256": "5a4b8f7e8af957d273972709f3fbfd4119780276c9858303d0f9b5419546ae13",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P7Ex5.json",
+      "canonical_sha256": "713fccd519a2cb7131d3d844cbd1026153355cf410f40da03bcc8bcc964de26f",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P7Ex6.json",
+      "canonical_sha256": "1d8c7c7deb81d2a740132f2881c34430730818a0659b8510956130af9a7195d6",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P7Ex7.json",
+      "canonical_sha256": "d81a3cd748d8eec153776ac3552e3e1818f0c0919b7564cd2a7b136e035535e0",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P7Ex8.json",
+      "canonical_sha256": "bba69bc3d9fd66565119fc581a4f3412fcce07a83d2ba7a1ba3cb7351420ac08",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P9Ex1.json",
+      "canonical_sha256": "1a4236b6567db9a7bcfedaab6dd5891e3c4227db616144ab3584a21d7b065c66",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P9Ex2.json",
+      "canonical_sha256": "04e43aa496981f0e60de2868b4debd8c1e77d7dd844019e596058abb9e88f8e9",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P9Ex5.json",
+      "canonical_sha256": "0488f7b42a623db41ea066d847421357c1b6ab51c675ef12c774ccb84e43f987",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P11Ex1.json",
+      "canonical_sha256": "7153041718166619a1c101ed6f3a40490efb83d7f8694b75877b677787683d01",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P11Ex3.json",
+      "canonical_sha256": "cde9267eb9452787008861131f82d9426de2440c3ba5b2d6a2437437c3cc4d91",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P11Ex4.json",
+      "canonical_sha256": "40f53bc062d29a16bc87b0d480bfb4b742f2592ee3f38ac869a8d61d3260397d",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P11Ex5.json",
+      "canonical_sha256": "8b4ee4a315a4b520d4149e75d0004d89789385c91b5f60c720a173e862815aaa",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P11Ex6.json",
+      "canonical_sha256": "f7775ad2c998a9d4f10b356d4a824a5c13efa5eb6c9ba8ba42c30e76f3b0508f",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P11Ex7.json",
+      "canonical_sha256": "132cdbbd4b46dd71c1938336af62687faafcbb004f2c3b1957da23a92582b8a1",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P11Ex8.json",
+      "canonical_sha256": "490426786f92768f1710ed3685fdc557ff34907df3c4160fcf46702af284c1a4",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P11Ex9.json",
+      "canonical_sha256": "54518f2726e5cd6eec5bfc3f16a9186181f91cc094afc73905aac80eeb70f5f2",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P12Ex1.json",
+      "canonical_sha256": "aa7188f03c210852f611b932cd3cdc5f920702fb6c1ade2ac777e96e5494e5fe",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P13Ex2.json",
+      "canonical_sha256": "71880384f855a3533c6739f3db483aad9dc50bae07df9201c68072fbdf68abba",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P13Ex3.json",
+      "canonical_sha256": "df04d71dd911c4f7112536a127cc7951a0311c33f3ad88e7d01dc50015f63b05",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P13Ex4.json",
+      "canonical_sha256": "608a422490d343c9286601fa1ced8c267505147320fd91671c7ebc8cc1ef6cc4",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P13Ex5.json",
+      "canonical_sha256": "533e3a6379bc73a96b8dbf8ac88017e77ce5e229ccb21de4d9c67d7daccc92d6",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P13Ex6.json",
+      "canonical_sha256": "c77c90615cce04af0dfcad091ca1c5c5e43abd7547cf2c83143d81fb34248711",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P13Ex7.json",
+      "canonical_sha256": "1c236036a2301e1bc1e86d7d6e79e80c54435c336cfe62671dd1286bb98731c6",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P13Ex8.json",
+      "canonical_sha256": "f45bd4a8cb4f388d7ef19704d0b584189de514479d22cbff117c46d31fa024c6",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P13Ex9.json",
+      "canonical_sha256": "eb3130da778d817803816e758bc424ec8b690e62884a0bb04627c2cf12bf5c07",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P14Ex1.json",
+      "canonical_sha256": "674bd74cd0e9e9310d9109f3a8dbd89ce4db82254a203a0b62a3e0ad0784a8c4",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P14Ex4.json",
+      "canonical_sha256": "d852e2b5622735485992c117e9284bbf64534513cbf5ee74b6744c147ceb2ea9",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P14Ex5.json",
+      "canonical_sha256": "0bb59fa5717e75f33d1e0bc9ac2742166208db6aa6e2779351c5dee91aa115ca",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P14Ex6.json",
+      "canonical_sha256": "26e5ef9e30305bc72b97a78ed9f4d08e0b894122f80fbaaa3c595ecde7083f85",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P15Ex9.json",
+      "canonical_sha256": "170ad2d91bb398f7f602744ef34df216226da05480118638fcf7290c94eaafaf",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P15Ex11.json",
+      "canonical_sha256": "5b70cc0f2c9854746cc533b458a38208acf2feb18c351c26c29c29fcd87eb8c0",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P15Ex13.json",
+      "canonical_sha256": "aab28493468943afbed983b9af25d480b95d1e6c4077045000065b82c16af350",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P15Ex14.json",
+      "canonical_sha256": "3f0bec49444dc14109ae1744bc9cae2cb9726f5e6823751132e3a1299a889e81",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CM1_2019",
+      "member": "P15Ex15.json",
+      "canonical_sha256": "c5093dc79c4f34d1c6ba59849c7690c4fc1088022d0801de1c3d23df3290191d",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P7Ex5.json",
+      "canonical_sha256": "cee870a9071d9e34b5d22e6c872369469b78b9aa03d28738d1a0678fb070896e",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P7Ex9.json",
+      "canonical_sha256": "47ac4714123374716ea2518c203727f46c97cfa1af293401933892399a2c3d4b",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P7Ex10.json",
+      "canonical_sha256": "5c179448ca9feec4326e1214b37052a3f71df050ca58bb9fed09efb846920fb0",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P7Ex11.json",
+      "canonical_sha256": "81fda9e4519d514fd7a0ba80993ef1f6121da50eeda91cd02f82f2f370b696d1",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P7Ex12.json",
+      "canonical_sha256": "e072408e70704f86cc4c6281fe60f01fced0f1025538cae3896ffd42a5563b8c",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P7Ex13.json",
+      "canonical_sha256": "a06f6ac628ce210595a725a60f5012e3c346bb8938670677fe92edf4178c1ef2",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P7Ex14.json",
+      "canonical_sha256": "8c5b7c72e4f89312e13bb95748a3db36f34fada8a11df8848c917a664f7447d7",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P8Ex1.json",
+      "canonical_sha256": "b283ef41acf103aff1353f235a5999d239824fae58f1e13ab380852777aec622",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P9Ex3.json",
+      "canonical_sha256": "320080951c42421667f80aaf1100519403a4d20dce1b46bd714322ecedaa6b52",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P9Ex4.json",
+      "canonical_sha256": "affe848e4abb3e36e746c97f2a04476e1360246e912b60531ff618d7d45f102d",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P9Ex5.json",
+      "canonical_sha256": "885454b1c55bb0b29d40868858c62fa36abe4d7c6cb8624c325ea90cd3095256",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P9Ex6.json",
+      "canonical_sha256": "451a944593a7c340511fa34e3ce28e9007f109fa32a10d049eba50cf8b566238",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P9Ex7.json",
+      "canonical_sha256": "38bddc15a61db6dda5cd58fb9383704147a6e9d97d331cbce5be1b177618cc21",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P9Ex9.json",
+      "canonical_sha256": "635c92f1f3cf1267d0e47e02de04b93ada181b339b88ad1c00b0c9e657df75a0",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P13Ex2.json",
+      "canonical_sha256": "09c3dc5509d987454eac706714eab9c40059229c3c6c532f6c13804fa84a4999",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P13Ex4.json",
+      "canonical_sha256": "8ca1f3d11402891238ad0a0f3206e3525b1c092d85a6984cf525a3c487acdc45",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P13Ex5.json",
+      "canonical_sha256": "076c20ab9ea228be740168bf05ef10a804afb8fc100ce00372bd218919d46a43",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P13Ex8.json",
+      "canonical_sha256": "2164ef80ced71ef5d852f3d8e908f8f6a04e84b8de085cef129008bf5081656a",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P14Ex1.json",
+      "canonical_sha256": "7b164457ed1824f63a266735c268ddf2c5061c7ef2827ce4e1115a87b96f3bd6",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P14Ex2.json",
+      "canonical_sha256": "77090da066f98368a34af23502f60bfd82a19652123c5f2aa1da4889c8388112",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P15Ex3.json",
+      "canonical_sha256": "6dec84888b4c04d7d9005770218faf45cd6c3382791d3257e347795d4e823b27",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P15Ex4.json",
+      "canonical_sha256": "d46f2ed9027b9fd9d520c9c3d497f0ec217ef0479ae5a730cebb7f861f04a909",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P15Ex5.json",
+      "canonical_sha256": "46d868b74dad4f4f74bdaaa5e9cb6c44bfcfc17ba4fca681d1f8e6846964afdd",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P15Ex6.json",
+      "canonical_sha256": "8b0ceb52add4598af6874defe9327813facab9195effb570911375fbbc207e74",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P15Ex7.json",
+      "canonical_sha256": "9bd43e6389dc34d4ebdf74e1ecb7d6b1bdf12ade0671555372fc811bf4c17312",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P15Ex8.json",
+      "canonical_sha256": "70ca30d5d241f59b585c657fde976e0cb1e1b3a85255b50d0cbab1848397bdc6",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P15Ex9.json",
+      "canonical_sha256": "5d8ed68a5ab881c3122790c694abd606b3559f80c4453b6142312828a4e12e5b",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P18Ex2.json",
+      "canonical_sha256": "ad34f14170609dbd25d4d279ce06d10fbf2369e447d8946bd6a725cb64358b3e",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P18Ex3.json",
+      "canonical_sha256": "475e7cee274ea133401856e2ad77b32b0f491e882e7d661d8a260f194c0244f7",
+      "format": "v2",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P18Ex4.json",
+      "canonical_sha256": "86fc91b449948384ffac794d4122880f0139afe60971ce94522b7f2423eab83e",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P18Ex5.json",
+      "canonical_sha256": "11e622891ce125bbdd65df7320307a182f68e21742ea783389638f34f3b6fde1",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P18Ex7.json",
+      "canonical_sha256": "fab3f9afd1a275d3e1c0b3e601442c9946e69a04b8937f54428f5c6bb301abb0",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P18Ex8.json",
+      "canonical_sha256": "5e26b469e5d288b63a332415ca6812cd50ca1a00b86658caf9c15fb529605300",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P18Ex9.json",
+      "canonical_sha256": "38b5f1581e82826865562bdcacc09055027962677ad9db22f5573fa21200a69e",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P18Ex10.json",
+      "canonical_sha256": "99ac99284c7c0bfee46f814bb97979167abf57121a9d9263aef1f80411b7714d",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P18Ex11.json",
+      "canonical_sha256": "895e26ba449ae9af51b07a72a80128ae16958bbc80f398617eb3446ae2878462",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P21Ex2.json",
+      "canonical_sha256": "1feb342687fa6831ea908ae7878585e5ae31170858747a4a24367f246ef95391",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P21Ex3.json",
+      "canonical_sha256": "e476df62440ea61e39577eee6bc633608fd3a7e2c5ec398053954512da093506",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P21Ex4.json",
+      "canonical_sha256": "5eb9d6d911ce913c66a87f94c606daf87a4a52f9df0989962f11fd2bcfea0d8a",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P21Ex5.json",
+      "canonical_sha256": "8aee17a0c0dd03fb9a5891fb8b28a908bea30fef326dbcc3e3831c26575a8727",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P21Ex6.json",
+      "canonical_sha256": "cb9016511de731c6d2874e7dbc07f0698ec2b4cfd4d5c90150d8931e56197a01",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P21Ex7.json",
+      "canonical_sha256": "b5772e39284456c01d5057178603bb7c31eb2290343a9356d6233f70603e95dd",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P21Ex8.json",
+      "canonical_sha256": "753a53400b5b901750f71ad5cebacc1e61e7fff7e6fa654a40108ccbaaa0c1de",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P21Ex10.json",
+      "canonical_sha256": "759f054013915f2877c4dad3797455e44590589460c694be200db2b7cf7fce46",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P23Ex4.json",
+      "canonical_sha256": "94a9324b622e392de1cca329ebebdbd1ba07d0dc0f0c0179731c5bdce06fe9c9",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P23Ex5.json",
+      "canonical_sha256": "486151bd46383011db320cc0232ceefcf71e619da277608f5c057df5c74c756a",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P23Ex6.json",
+      "canonical_sha256": "9c9c8d280f2e0def275b81f179b9af3c19c4d5845ec7eba7579a47de164fd3f4",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P23Ex8.json",
+      "canonical_sha256": "359cba5d824664b7fb95d00607bf6bfdb1a459f697c1efd418d183064bfeb096",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P23Ex9.json",
+      "canonical_sha256": "23e42946c3eb2e07f2496fd4ac990ef9c1ecf36ae9468be43294f65335e7113e",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P23Ex10.json",
+      "canonical_sha256": "26912935520ec98b1a6273d1807170ee9aae2b9d1f5318aaa574f4d05a285504",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P23Ex11.json",
+      "canonical_sha256": "7d327e20d99b2a561a741a21cc352f8e044f8cf50e3ee9a7d51fd9be23ed9c52",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P29Ex3.json",
+      "canonical_sha256": "95a292180b3a867f4f30d03be2005a630b5847a3d63c58b7d1525c85851d5737",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P29Ex4.json",
+      "canonical_sha256": "a1f9555473a5e8f4e5ee59d01479a3593e588707888a9d1f44e42160c8a1126c",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P29Ex5.json",
+      "canonical_sha256": "1e1507831df1493b17fc51d93e142c3d63b0236c0523d8cd2837f9a57a9573aa",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P29Ex7.json",
+      "canonical_sha256": "2c9441afe837f1c50376c98bb5af23315793f62b7b7ca556cac67b92b17b0d66",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P29Ex8.json",
+      "canonical_sha256": "4b85cd877497509609bb190fbbbd4d959742b5da48c96e3efa4fd53994545c3b",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P29Ex9.json",
+      "canonical_sha256": "073d6ae60dbc665dbc8cb5207a872c0f99687d431f34299d528c65f1ba8e0b91",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P29Ex10.json",
+      "canonical_sha256": "24607c3cec3c14f5b69de9eab69c9335dd010a5905a62cc0bf7c01161bb2d7e6",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P29Ex11.json",
+      "canonical_sha256": "9fc959ca1c96d0a809ff2c6cb4c5a667bab7b96b87f8e9cd4d8ff1ba155fd371",
+      "format": "v2",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P30Ex1.json",
+      "canonical_sha256": "39695b70d3e96db756bf41b8d52a304ca3ff9ee54e05e6ac07fb27c6f1967d0f",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P31Ex3.json",
+      "canonical_sha256": "fb74cbc15b6154b12174737c4637cf7d08cd6d728b2f800ea1c160bf94409a41",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P31Ex4.json",
+      "canonical_sha256": "36296d8a2cb7e7128028d28f9094707df125235df3418504a3128cda9de9277f",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P31Ex5.json",
+      "canonical_sha256": "c555b0ebe53fa5ea489b090ac8613d1d9a3ff0d2c7648c7cfb6365fdb65fd686",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P31Ex6.json",
+      "canonical_sha256": "85bfe8876c6fbcdb6c4423ab2d2853cbad88cbea0756fd28ea3f5faa70730445",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P31Ex7.json",
+      "canonical_sha256": "23bf088efae9dffa4fa9414ecd0cb63d026184c34f5262a0b01b9e8f34639628",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P31Ex8.json",
+      "canonical_sha256": "ac13c8e475c2da814224eacdf9d764cd4cb212101c43188e7abcb7e9f046aa3d",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P31Ex9.json",
+      "canonical_sha256": "531b015b8f3b63c16fa1bba8bd22c5d0223ada66b65c0cbac04165417509e624",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P32Ex1.json",
+      "canonical_sha256": "3d9d9709f92e45cfc71ef4a198c147ca04f06b68e95d1c583d5033e0424bfa4d",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P33Ex2.json",
+      "canonical_sha256": "ac3b6653e448b46a282edc8a5dc4347987a15f60c1bb343d29a4df1ad52a1a73",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P33Ex3.json",
+      "canonical_sha256": "e358891cba865cd523e9f9f62a83a18131dc75d03bcff17701105348f6c53f4a",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P33Ex4.json",
+      "canonical_sha256": "ad86576b7bae92594406b973a8d1c5c44482173cdaf55c156e29584812e6c270",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P33Ex5.json",
+      "canonical_sha256": "0b653b7cbdf3bc686c847ef8de6d6a89f7d5b08adc7d2b2d737e62006125983b",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P33Ex6.json",
+      "canonical_sha256": "6ee3266da63b8f0733629521650eed373a9284c2fdb29b266fc2aa0a9605e301",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P33Ex7.json",
+      "canonical_sha256": "e7cb4939c42eb3a4f95df48ff556495d7a1775c2977ca8c3bccec673e75e6933",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P33Ex8.json",
+      "canonical_sha256": "8ef15972afe429c6ea714512f3c7044c4d586d06b26e3a24f5d6205b14ac489f",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P34Ex1.json",
+      "canonical_sha256": "b91cae5f1b556db560f87bc849052cb2455976ac132980714a65ebc9412690af",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P34Ex2.json",
+      "canonical_sha256": "4eeb69a79c3adfe65f9e49dcaa510c185fb9716378803e78a5bb8be4693d69c9",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P35Ex3.json",
+      "canonical_sha256": "59e0ebb015f5f4a079d446f2042383777a6a2606f6efd24b7a8d7476b610b280",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P35Ex5.json",
+      "canonical_sha256": "69d10bdcc6826992831602cad40e0846658de95c259e853d04180c06a3742c8d",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P35Ex6.json",
+      "canonical_sha256": "e7eae177f9d98c58df87ac8468ce7c1a8763afcc7d27ea4106bb125f2c607005",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P35Ex7.json",
+      "canonical_sha256": "4a529431d94a03b29321ccbe2ff2992657b8a35acbacca372fad290823bd39bc",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P35Ex10.json",
+      "canonical_sha256": "c38e4650e335b8b60b71095844ea747bcf9bd1ad16606c4c4a84005ef51e6b14",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P36Ex1.json",
+      "canonical_sha256": "6bd17349c737fce93119a37ecb2dcc6d027905583c9beb20660c8e8d032ecd88",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P36Ex2.json",
+      "canonical_sha256": "3d0a9a349ca6e09317630420494266de003eab032e0b2da65f716b8cb70c69ac",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P37Ex3.json",
+      "canonical_sha256": "cae8741134dca9f21a9cf380de1b81d06b40f03b9cac2bde1083637040f5a881",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P37Ex4.json",
+      "canonical_sha256": "23213d1a5493ecd6ee56208b3c21f597faceb6143616c3e6a8d8d3f635909aa0",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P37Ex5.json",
+      "canonical_sha256": "8cc046fa1e1e01b564038dd8f74597560e39001b554b22905f8769d01a77bbb0",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P37Ex6.json",
+      "canonical_sha256": "5eb2486dd73b52404a61356dcda2094b9cb8618e0478a0307a8b041afb5c0240",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P37Ex7.json",
+      "canonical_sha256": "fdc98e0872ab945e5ab98de01b8d1741d60052e7ef4400a56767b1cfe7ba0aeb",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P37Ex8.json",
+      "canonical_sha256": "ba9da029d5a5b483cc1b7258fd9ccec4c961bd027cd4b7e9efb9a067e40aab54",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P37Ex9.json",
+      "canonical_sha256": "1983b9273485e5b45680724ed678e589cf6a36692867463cd9b92254056dc32b",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P37Ex10.json",
+      "canonical_sha256": "e0328dce928a2687372a4fc531a86ff537b97da611ca27716e1266391dbec45c",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P37Ex11.json",
+      "canonical_sha256": "91c63f7a4bd2f6ebf1b25e245a243d5dd00f7a1b75afbebddfea6d629ad92550",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P38Ex1.json",
+      "canonical_sha256": "4dc86228871d7f6654bb9ee72aebc23c683e5a3eab2447ab4dfc61340f484b85",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P38Ex2.json",
+      "canonical_sha256": "899f8b440d6609d1f9839e1e0e7164b0687bc443cb53b3a90f958f53b03bd793",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P38Ex3.json",
+      "canonical_sha256": "c219b6ec597af84af372d6eb287c295b1bc135bae3d0433e8f185f495fa217d6",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P38Ex4.json",
+      "canonical_sha256": "7191eb4eb4171c7aaec56853fc670596276fbf9087b334f7542cd7440376d2e9",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P38Ex5.json",
+      "canonical_sha256": "3d8d839ee5eeaeb81cc39ed872937310c7496408b3d0fd49514262505f4595ac",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P38Ex7.json",
+      "canonical_sha256": "bb2ba8a888d240a3ee96ab0162a5542d0e1ee1e979e09fe316c8d1cbfd0b2e04",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P39Ex8.json",
+      "canonical_sha256": "df9ebb662204cb87d775bd1c5d120ca780baa46430f4dbd212a1781369ba7489",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P39Ex9.json",
+      "canonical_sha256": "6883785822824a7dfaf278d42b9bf61ff1867c2fb2792c3f22f64f59f96dd26e",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P39Ex10.json",
+      "canonical_sha256": "d1e9ef22b7e6f3e6b71b07e7c0b4c4f9912874f8f1d7c3522931044854a144c5",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P39Ex11.json",
+      "canonical_sha256": "bc4250931a78e19fdea72b44282140c336acfc9c8749604599e64fcf2a0f3dd9",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P39Ex13.json",
+      "canonical_sha256": "74c2b876a825908b2f74503f3bef3c0b23352a554512266a83eee42a7f324c0b",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P45Ex16.json",
+      "canonical_sha256": "521577ac622fd2f39ff280cffc2973f93b1d7bd143d1dd5cab1801bbc18a3c1e",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P45Ex17.json",
+      "canonical_sha256": "472fec8362e18148b18b769ba5f90b27047e4a81e0abe9f32c3f1267cf5309ea",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P45Ex18.json",
+      "canonical_sha256": "abcc0312acddd1288a1abc2b1c7450565b5a118ccac6ee00c6ad1ee27b1cce6c",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P45Ex19.json",
+      "canonical_sha256": "695e7891ee5d32df1d858c86293c8bdab0cb0b4d7ae850cef58d404e7104a771",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P45Ex20.json",
+      "canonical_sha256": "2f7dd6707440ae3bfe334b487ed0409e725e8febbc0e98740bff412a283b1b3c",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P45Ex21.json",
+      "canonical_sha256": "516786473fa52502346cefba1efbd8ec9a128403143dae7a6548f5e18b643f22",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P46Ex1.json",
+      "canonical_sha256": "be9ecaa4f686c44fc26e1a0fe657d97f6599cabd94eb16bd8f413e1a4e1a0029",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P46Ex3.json",
+      "canonical_sha256": "e4fafdcf20f90c44f1e1998396048e711f25bd2964d3880b586787b0573691e7",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P46Ex5.json",
+      "canonical_sha256": "7c9e1bb0ff3c6860162078d67ed61137607bb26896ec6691ad68aa9c748c8519",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P47Ex7.json",
+      "canonical_sha256": "eb3ba09d1c3ecf6fcc9787085f4a044bc72933db8c32572c4e5f8342986dba9f",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P47Ex8.json",
+      "canonical_sha256": "186876137272a03da6c7d2890a53b95805b17faa0562a66e6c7528ceba19a34d",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P47Ex10.json",
+      "canonical_sha256": "d27275377e570aa70e960905d34ec84ff87e998a66e7e44034141c17334667c4",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P47Ex12.json",
+      "canonical_sha256": "4c65c14e0b84613bc38c9119cca9e7d6a017e10f362512d0426f4333c39ee45a",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P49Ex6.json",
+      "canonical_sha256": "25cf737fade9e4f27530b1418246483028a3f4d92e7438eec3863f15a0f0a64b",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P49Ex7.json",
+      "canonical_sha256": "b324bbb0ee5aeb0f61d1ff2b5186666ee5888e34804740430195bf89adf67399",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P49Ex8.json",
+      "canonical_sha256": "05e798341fc5e28bc949888f7e995a854c50c2bdef0ecd86e46ec2245617df04",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P49Ex9.json",
+      "canonical_sha256": "262850ff58a5df842891acd88492910c738a3e96986c4afb54b0ae0393291a3e",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P50Ex1.json",
+      "canonical_sha256": "9e5b7974a903236f3f25e0cd2f320edee671caa066fcfec282353b1c772ab6ce",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P50Ex2.json",
+      "canonical_sha256": "8f7449c0d693e051405ec3280af686916542b6e0617439e9a49aed415390fc4f",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P51Ex5.json",
+      "canonical_sha256": "20093492c6a380f700e26f102f72f1384a98baca389ba9c8de521f1b628ec322",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P51Ex6.json",
+      "canonical_sha256": "3390bf3750a35165a21c686122c772244ea5c3db73d4b7867d557adb9af8871d",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P51Ex9.json",
+      "canonical_sha256": "9ebc19067368d102777fba096496505c614a8aaeb4a50ec2cf2b8f2aba683e0c",
+      "format": "v2",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P52Ex1.json",
+      "canonical_sha256": "0f74e401fb0d4b08c2d421bdea9eba729d74595b7d3d83918530173efec1220c",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P52Ex1.json",
+      "canonical_sha256": "ed527a2da61a2e5481a5e14cb16a63d97bcffad2e2aa460b0553f943091c6731",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P52Ex2.json",
+      "canonical_sha256": "bd297496196344edff4f1e7668f32ef272034f4efa786374b6f0387307325fd5",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P52Ex4.json",
+      "canonical_sha256": "47bf9385cd7b2be5846b2a4307bda93f0dcb9a78368b2983e25b5598ebe4f35f",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P53Ex4.json",
+      "canonical_sha256": "0b16ef33f011c4c6868f99889e2e405909c9e06b78cd7ae6436fa6fa3540c212",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P53Ex5.json",
+      "canonical_sha256": "0b4c4d0b8c1ecf34810fbad63bdc08803d3acc1e1eae8a65c9174b16e59b956e",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P53Ex6.json",
+      "canonical_sha256": "59f779a80a9c387410b0ba3c9dbce6116bc2934410a0382adee68f57b0710e90",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P53Ex7.json",
+      "canonical_sha256": "244a21ab482bfabd0126d9a716790ebb60b0e4c550dfb3ce27c7e8566d752c02",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P53Ex8.json",
+      "canonical_sha256": "188f6cf0d7041626b22de407351b278d7fe541b10caa14f68656f82a3664e9ca",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P53Ex10.json",
+      "canonical_sha256": "600bf05c064f550a2df6d83af458b63a8557ce01b5af4842c53ae892b968d99e",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P64Ex1.json",
+      "canonical_sha256": "1d6accdfd07fc81969e4f9d5fc8155aac67e0a86699c083db6464065d53c409b",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P65Ex2.json",
+      "canonical_sha256": "0bd9232d5fae2da46011c101522fbceb282331646a3e7cbaac90cba03acf4885",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P65Ex3.json",
+      "canonical_sha256": "24f96128f60d2240a809eb32d77253a6783b17432d561ceef1a486f1e221053e",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P65Ex4.json",
+      "canonical_sha256": "afcb1d33e654491dfa7c57b739d4be54842d7c98cec90659a38a97a02dcc6796",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P65Ex5.json",
+      "canonical_sha256": "f1fc6d76b0a7e52622f639476bb31f582a5299edae1333b76e38f8ff6e4538ec",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P65Ex6.json",
+      "canonical_sha256": "57889ea811cfc72bd7bb567b30f5f1a9d91df7988938c62742611f4d2641e630",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P65Ex7.json",
+      "canonical_sha256": "d996128456be187461739d07e9df0844abe53dd23c8e7a36619cf5f4663d27ab",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P65Ex8.json",
+      "canonical_sha256": "da843bef95bd7ef5eeb28fc7e742fde47a77ed7faba3a259c994ec9c673614e4",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P65Ex9.json",
+      "canonical_sha256": "2c06799ab43708a46f4f21af50454f7e5066f000ba8a757fa0683c570909ed5e",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P66Ex1.json",
+      "canonical_sha256": "0ff0a15683d8bb3324f01a7a9d8d8fac22874f11f4a9e2e3c3f3dc4bcfb2ae7b",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P66Ex2.json",
+      "canonical_sha256": "543a46180a38e1d019868c4d02a886facaccb6afb35aa3b49227249b7a7cbf54",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P66Ex3.json",
+      "canonical_sha256": "c7eba9e503c09c66a52b77886d67f0e8e048c100e9ac0ceeb7af6ea8edeca0ac",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P66Ex4.json",
+      "canonical_sha256": "5db5fc7fd9269bbbaa369e5f3b37f642754d139e0630bffd0219698269a2a8b4",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P66Ex5.json",
+      "canonical_sha256": "9b5806863855d7c3fbb95461f7e3a5d0ae512ac274310ae295751d11553a79df",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P66Ex6.json",
+      "canonical_sha256": "a1b8eba831d9f4b0a4b29f50883ff021c3d970499e5efb46219914d788c5527a",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P116Ex1.json",
+      "canonical_sha256": "bcc3449acd54235c91ee25fd93f49d4d5b583b1f6396ed8300cf8d6f0a443345",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P116Ex2.json",
+      "canonical_sha256": "2040a50a3417a9d7d40721bab519b63de9510581610c29a2f647afde38fdc26e",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P117Ex3.json",
+      "canonical_sha256": "5744c5ce90266868729636e748234130a671d8867f36600e8e16955bcc5f837c",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P117Ex4.json",
+      "canonical_sha256": "b2d32f09aa21509947d0eca51491a739d35c629db5278ff7f48bdcca66df9cfc",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P117Ex5.json",
+      "canonical_sha256": "ae044fe6541511c7793e40235ac36d3aa15e9c976125e829b4b0e93411f36a1e",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P117Ex8.json",
+      "canonical_sha256": "e4cb467239e8d8c4e6b68b041f4d0429c3ade83371cf3e973a1b88598ba54d94",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P117Ex9.json",
+      "canonical_sha256": "497b726b2ace56e5bfac9e7ff5e574ee53626a9b41a3e76e3861ba7f2e029a73",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P117Ex10.json",
+      "canonical_sha256": "39ac4f68cf42f95cb4d6fe3a4674e9e00612424b747f4858f0441bac8afba699",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P117Ex11.json",
+      "canonical_sha256": "7c1f7bb414835bc3d5725363dfc27c6a94936d8f8b49e436e5ee5e18d9f08191",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P120Ex1.json",
+      "canonical_sha256": "cb005dc392cfb330579455086a1c92c1f5771e70cf56b4fd71a772275fc39277",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P120Ex2.json",
+      "canonical_sha256": "047afe4da68165bce49d60863ab77940e536ecc672f2871d5dfe73bc5f0035fe",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P120Ex3.json",
+      "canonical_sha256": "db3584765b0dd8dbb6778cfe98be750c4684695fc789cb23700a6322f54ca7c0",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P120Ex4.json",
+      "canonical_sha256": "8369b987e639b4b3131c0950c10268f052530e0b218a42d2d9b33e92eff91a39",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P120Ex5.json",
+      "canonical_sha256": "99d1d2a867213fdc106e43a649aae2ca6b396d69f3e26b67b4a659ed0ce4cd74",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P120Ex7.json",
+      "canonical_sha256": "3eb25be8a311251f67e55129a5f8cf2d54e2fc0af3b8a25acc4f0ac1abc1fb3c",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P120Ex8.json",
+      "canonical_sha256": "5bd96a7b72e661bbd90d7cb832a706e383bbc69ce5aca4c263bef8918dfb95bc",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P121Ex11.json",
+      "canonical_sha256": "ce39397ab622cb666809f6bbf0ff811b7332b0f53b6956b3fb4f72b9357c3f35",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P121Ex13.json",
+      "canonical_sha256": "ecd8ebadeaa859518ac2ea409de672f9d8aeaa81a8f7bbc93b7aaf9f1f7308bc",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P121Ex14.json",
+      "canonical_sha256": "b37176670cc825403468e9a6a74cee8112b1cde9b7a96dec5eccf0ede022190e",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P121Ex15.json",
+      "canonical_sha256": "7e12123886aaa6454110d1b71bdc85bc7ef81f4dde87f95c5537b9bcaa80603e",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P121Ex16.json",
+      "canonical_sha256": "f8468b2c2a98b23f80be343a9074455ffc4dc8acda89870578bfa7398d4bf30e",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P121Ex17.json",
+      "canonical_sha256": "1a3c7d2b1499342c70357aadadd0a9d672357bee7d44e8d257aa746e3ab28259",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P121Ex18.json",
+      "canonical_sha256": "f936f31307d802cca76d50699ea3a5afb017c8526f65c67a45d2b4cfc3ee40e7",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P122Ex1.json",
+      "canonical_sha256": "e92b29974831385574797d7b1ac55c2ad3b5cc3591f9cb34556629eaf8ad505f",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P122Ex2.json",
+      "canonical_sha256": "44e908cd1503aa4885d3781d22c459157efd89034520e2e7c296bc246c7d7b7e",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P125Ex3.json",
+      "canonical_sha256": "373e4c39e59799f8d876f973ab646d07da8276d22c979da3710049723155d549",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P125Ex5.json",
+      "canonical_sha256": "f592baa3645b9763f57187fe5c790f21af68837fb57fab8d4d3246639dd3b954",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P125Ex6.json",
+      "canonical_sha256": "646eaaa6eace3828f1ea78f4144811ccf7b65d0c9d0604d277f4380384a0cfa9",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P125Ex7.json",
+      "canonical_sha256": "9976878d2ff7edc3510c84b567d84d32144a166edc3aa23238c288fc2593c0aa",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P125Ex8.json",
+      "canonical_sha256": "41b22d5812a0679fe3be7c2610282d0b8ae3c071a2312f420a87a327d9ba04b9",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P125Ex9.json",
+      "canonical_sha256": "0b884765b6f33865cbdc0fbccf687b94fe77159c29cfdad476d019d2bf93a71e",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P125Ex10.json",
+      "canonical_sha256": "e191a8283e8a47d402596299a05842d033379eeb6dc812c5a511a4cb7a8d1552",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P125Ex11.json",
+      "canonical_sha256": "0f5d16febc4f58259fc24e240108d940adae9859492f7db4a189e08aa597b026",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P126Ex1.json",
+      "canonical_sha256": "f51ca4d970aa74daf6789bac62ee84f10aa450b6629e254f86f9781742761b38",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P126Ex2.json",
+      "canonical_sha256": "74df49d1d5eec61758023c6d2e0b510166bef5cba10e2ace85944087faeb8ed6",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P126Ex3.json",
+      "canonical_sha256": "9d40b4e35d9a2f423cedb571cc68a21cb361b839b2fd08eac716b63de50f837b",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P126Ex4.json",
+      "canonical_sha256": "107fe7f2a045a52568b8a673df649a6a8a32640a57374013c93b80aea85bdd6e",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P128Ex1.json",
+      "canonical_sha256": "5c6a0f762787e5da6a37827abd8b9e8a07b0bf2010ec6e22c9eae72b764d57f8",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P128Ex2.json",
+      "canonical_sha256": "0f94e090c920eec820a4b4190748145e08b45a404e82603353044ffb6c8cbad0",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P129Ex3.json",
+      "canonical_sha256": "d8fca63301be271fcdef623aa53e3e9cf7f859f1d7f85bc08d6f1090655f65d7",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P129Ex4.json",
+      "canonical_sha256": "7da1536d9961d7b13438bd72b210571a369cfb8809edc5695f13b73a78be9ddd",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P129Ex5.json",
+      "canonical_sha256": "483d2bebdbd3f0c95554335fc32241147e4d63b6ce779e7b6fa3fd27238f7308",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P129Ex6.json",
+      "canonical_sha256": "f71e0ed7573c398bbc1e138d03bf36317ea38e95939d90e7424f99cf78d7e945",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P129Ex7.json",
+      "canonical_sha256": "10fdab56af14bfa86895c5e45143e8ecf981650de66e4769e28de883b589ca58",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P129Ex8.json",
+      "canonical_sha256": "24dbc04ed95571df3271297674503cd969208f1b5553407899f8c62cde169fd2",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P129Ex9.json",
+      "canonical_sha256": "e37f314d44b011616327fee703f22194d68d17fdb98f5f2eb6a29dfc7c95cbee",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P129Ex10.json",
+      "canonical_sha256": "220367e237f5a96dc75e7e78fbe3679149118ac052b317ca171f2d8c68eaeaf7",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P130Ex1.json",
+      "canonical_sha256": "fa65274a07d6bdbd1bc8e2381fccb0988d5bae6c185e713873add5e2ecb6fc10",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P130Ex2.json",
+      "canonical_sha256": "9e8c0de01fadc4977906e682098a16d256b1b4faa6fac17663fe2faa1c826274",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P141Ex2.json",
+      "canonical_sha256": "879fd2094fa9332df9b1095ff024119e0cb8d597eaa213f98ca9a92d4445ae02",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P141Ex3.json",
+      "canonical_sha256": "eb730585d076691134b9e1917ef037d940375fad5b493d9bfcc76f34c1829de8",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P141Ex4.json",
+      "canonical_sha256": "34ad0bac703845c557a2d017e498eb3dc2af711b5aa55caeb3cc1b607a821a19",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P141Ex5.json",
+      "canonical_sha256": "985d2f92eecfbb3fc438f80f7d32836f1b2b34e5909157581dac862015eaadbc",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P141Ex6.json",
+      "canonical_sha256": "80bced7c4fcc3087bf2115f3c9ec022b6b6d15c5d9240085e4441689096cfd9d",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P141Ex7.json",
+      "canonical_sha256": "aeaf95478e4665b6d649945c5fa2d96e48ba401022bca8502292b876549bcc7a",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P141Ex9.json",
+      "canonical_sha256": "22f4f864a2009f2ce3df7040768e65069cd26b2cb84cc7592a40ace01542b97c",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P141Ex10.json",
+      "canonical_sha256": "e7d517cd1c231d0f3c97c0a1062e11ce166ff12f2ca213e9ae60e0106983563d",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P142Ex1.json",
+      "canonical_sha256": "e12b39ab176faaf1beda11b334d7bb7ab9b9656c0603c4336752d71ef3f25b6f",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P142Ex2.json",
+      "canonical_sha256": "5fb2a3694f2979fd989e5fbcd0ba49cd6ad55f2d96f1520874e7eb37ea334b13",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P142Ex3.json",
+      "canonical_sha256": "5f410a956eeb84c8a372faf51b1e10f73ceaebf2f1f9e0e0bfe1c46671afcd98",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P143Ex4.json",
+      "canonical_sha256": "0eb5505e1f07f31bdf9eddf01bfb1eadd8cf2665c31a041d80d20ac53ea9b605",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P143Ex5.json",
+      "canonical_sha256": "d9bd375a4777db591a9aead5d2f75f399b97066a45678910641e0c63199444c5",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P143Ex6.json",
+      "canonical_sha256": "f33d119fd4032f265ca313f98cf142e73362284c2bf44661139ee3646f14bb40",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P143Ex7.json",
+      "canonical_sha256": "95167f4c4937b8d5281fe20031d987669753a3119a133ab755d9d1143e73bd08",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P143Ex8.json",
+      "canonical_sha256": "39fcab4236334ca94d874424c3bf374237eaf255722aa644e044afe7a47bdeb8",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P143Ex9.json",
+      "canonical_sha256": "38425d7639d024caa5690d0df5f976e6748720f76467889353d86a80f2c9fb29",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P146Ex1.json",
+      "canonical_sha256": "35df1f58c8031a1bb7777834e5eefa69b381e2c7c89ac2aac821e9523f8bd48b",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P146Ex2.json",
+      "canonical_sha256": "2eca9ecb74df19d76202ae64624bf8eae1148b784b34f5b9d9978b5cbc245b60",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P146Ex3.json",
+      "canonical_sha256": "de56f883b8717e2827795b7b8daa217e055aee0c8e81c6f652e9bc9963199910",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P148Ex2.json",
+      "canonical_sha256": "53ff1f1e4bcb669a334da16fc4a6905fccc90a322137ad7abbeff0e1131e6eb6",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P149Ex3.json",
+      "canonical_sha256": "1ba6b18ce61352173aadea0cb859ffb4bb7cf79f40b91bd15b2aa46aee720911",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P149Ex4.json",
+      "canonical_sha256": "94912d6f61a6089d91e3dbda34fe284c9e373258e8b62c67532b701b1597d7cd",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P149Ex5.json",
+      "canonical_sha256": "6f4596f5ea0f9e1b322b9494f410eee59d73903e3d77891d4e84a56cdfd0d723",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P149Ex6.json",
+      "canonical_sha256": "54bb185216d685b23f3752d32144d42e2d85b4556a3de7760bb2ba567d92d75d",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P149Ex7.json",
+      "canonical_sha256": "593dbb4f6a2b7c2526d36daa5f95106b8438e191e0631b01afab935725de9428",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P149Ex8.json",
+      "canonical_sha256": "8c7d2e95c2ad94d0493accfe3b10cc9b1ca67ad2893d19111733392eee623286",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P149Ex9.json",
+      "canonical_sha256": "d0898b330deb3793a2d5e1efa31149dca0fbb8bb52aaa84e0ebda46a70b59f57",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P150Ex2.json",
+      "canonical_sha256": "0273957884e574a82221d87772b7482cefd38b90fcc9a9bd63b787461c277d7c",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P150Ex3.json",
+      "canonical_sha256": "920add9d17cce312edcde991aec46555eadcdb5650141f7942cc7c606d9e8963",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P150Ex4.json",
+      "canonical_sha256": "48a128e4ff9ce2386dc2c68465618ab3b0f96790d0ffb5f7fe1064f8671bdba3",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P150Ex6.json",
+      "canonical_sha256": "102bbea64a1d4e5a5e0810b10668efdc467f64fa3630a7fe86c350014752af70",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P150Ex7.json",
+      "canonical_sha256": "5f6cffcce03168acb1addaabf916db593fb402d9a021b8fd485b2a0aef31c8e5",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P150Ex8.json",
+      "canonical_sha256": "c9d74eb6dca7f3712ae372ec00d35f6b8fba069077a4f05f2e2aaa034187c106",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P151Ex9.json",
+      "canonical_sha256": "6d031c24f1c3a4d80e253fc61207eebc1f0dd3e1e89846f3bd2026d52c33d376",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P151Ex11.json",
+      "canonical_sha256": "d513d60316ca1dffac223a74a8be1aa825083faaae7f6b2de4a13188c6f8ef2f",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P151Ex12.json",
+      "canonical_sha256": "3bf2d4bddf16ecc87fe7d9aacabcd847ba6f7bdacc7857f1e55df580d1cc55b6",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P151Ex13.json",
+      "canonical_sha256": "540241dada2e99505011d3e8b4d0c685daaaa8a65e510c263c4d3e76c99a8fc2",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P151Ex14.json",
+      "canonical_sha256": "29378c40d4a0a3042f85de705f6105cb2961fe6d6bcdfbbe9e79cde662c43685",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P151Ex15.json",
+      "canonical_sha256": "5b0f9e442390efaba635acb3299d12e49864d83d694041ee8a463e416c070249",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P151Ex16.json",
+      "canonical_sha256": "99e2993ad4828934f5463c9a1d32a32a37deca16531f377b5761c8d40d9c70b6",
+      "format": "v1",
+      "strict_schema_valid": false,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    },
+    {
+      "namespace": "CE2_2019",
+      "member": "P151Ex17.json",
+      "canonical_sha256": "81fd4ea039f4f0fb4d03c755af4beb41bd0b6e7545f6d4c9bc6210d8872b75fd",
+      "format": "v1",
+      "strict_schema_valid": true,
+      "pydantic_2_14_3": true,
+      "pydantic_2_10_6": true
+    }
+  ],
+  "duplicate_filename_variants": [
+    {
+      "canonical_sha256": "0f74e401fb0d4b08c2d421bdea9eba729d74595b7d3d83918530173efec1220c",
+      "format": "v1",
+      "controls": {
+        "freeTextInput": 3
+      },
+      "text_nodes": 20,
+      "schema_valid": true,
+      "native_model_accepted": true
+    },
+    {
+      "canonical_sha256": "ed527a2da61a2e5481a5e14cb16a63d97bcffad2e2aa460b0553f943091c6731",
+      "format": "v1",
+      "controls": {
+        "selectableInput": 24
+      },
+      "text_nodes": 31,
+      "schema_valid": true,
+      "native_model_accepted": true
+    }
+  ],
+  "duplicate_filename_difference_paths": [
+    "/instruction/lines [length]",
+    "/instruction/lines/0/contents [length]",
+    "/instruction/lines/0/contents/0/text [value]",
+    "/instruction/lines/0/contents/2/text [value]",
+    "/instruction/lines/0/contents/4/text [value]",
+    "/instruction/lines/0/contents/5/text [presence]",
+    "/instruction/lines/0/contents/5/kind [value]",
+    "/statement/pages/0/lines [length]",
+    "/statement/pages/0/lines/0/contents [length]",
+    "/statement/pages/0/lines/0/contents/0/boxed [presence]",
+    "/statement/pages/0/lines/0/contents/0/text [presence]",
+    "/statement/pages/0/lines/0/contents/0/contents [presence]",
+    "/statement/pages/0/lines/0/contents/0/colors [presence]",
+    "/statement/pages/0/lines/0/contents/0/kind [value]",
+    "/statement/pages/0/lines/0/contents/2/boxed [presence]",
+    "/statement/pages/0/lines/0/contents/2/text [presence]",
+    "/statement/pages/0/lines/0/contents/2/contents [presence]",
+    "/statement/pages/0/lines/0/contents/2/colors [presence]",
+    "/statement/pages/0/lines/0/contents/2/kind [value]",
+    "/statement/pages/0/lines/0/contents/4/boxed [presence]",
+    "/statement/pages/0/lines/0/contents/4/text [presence]",
+    "/statement/pages/0/lines/0/contents/4/contents [presence]",
+    "/statement/pages/0/lines/0/contents/4/colors [presence]",
+    "/statement/pages/0/lines/0/contents/4/kind [value]",
+    "/statement/pages/0/lines/0/contents/6/boxed [presence]",
+    "/statement/pages/0/lines/0/contents/6/text [presence]",
+    "/statement/pages/0/lines/0/contents/6/contents [presence]",
+    "/statement/pages/0/lines/0/contents/6/colors [presence]",
+    "/statement/pages/0/lines/0/contents/6/kind [value]",
+    "/statement/pages/0/lines/0/contents/8/boxed [presence]",
+    "/statement/pages/0/lines/0/contents/8/colors [presence]",
+    "/statement/pages/0/lines/0/contents/8/contents [presence]",
+    "/statement/pages/0/lines/0/contents/8/kind [value]"
+  ],
+  "v2_count": 3,
+  "rendering_executed": false,
+  "scope": "Validation and model serialization only; no provider, database or exported HTML execution."
+}

@@ -1,0 +1,45 @@
+{
+  "hybrid": [
+    {
+      "model": "Gemini 2.5 Flash",
+      "recomputed": 0.9315880000000001,
+      "reported": 0.931,
+      "difference": 0.0005880000000000329
+    },
+    {
+      "model": "Llama 4",
+      "recomputed": 0.7851935000000001,
+      "reported": 0.785,
+      "difference": 0.00019350000000006862
+    },
+    {
+      "model": "Qwen 2.5VL",
+      "recomputed": 0.773376,
+      "reported": 0.773,
+      "difference": 0.00037599999999993194
+    },
+    {
+      "model": "Llama 3.2-V",
+      "recomputed": 0.234821,
+      "reported": 0.235,
+      "difference": -0.00017899999999998473
+    }
+  ],
+  "icalt": [
+    {
+      "precision": 0.9,
+      "recall": 0.8,
+      "reported_f1": 0.93,
+      "harmonic": 0.8470588235294118,
+      "max_harmonic_with_two_decimal_rounding": 0.8520760233918129
+    },
+    {
+      "precision": 0.95,
+      "recall": 0.8,
+      "reported_f1": 0.98,
+      "harmonic": 0.8685714285714285,
+      "max_harmonic_with_two_decimal_rounding": 0.8736079545454545
+    }
+  ],
+  "majority": 0.5368852459016393
+}

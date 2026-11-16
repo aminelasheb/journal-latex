@@ -1,0 +1,10 @@
+# Locally prepared supporting artifact â€” not publicly deposited
+
+S1: documentary inventory, truthful targeted selection protocol and comparison matrix. S2: original synthetic exercise, converter source, pre-specified tests/results, source identity/locator records and structural-check procedure.
+
+Install Python3.12 and requirements.txt in an isolated environment. Obtain permitted frozen source files with the hashes in source_manifest.json, arranged under latest/ and patty/. Set MALIN_SOURCE_SNAPSHOT to that directory. Run `python recovery/interface_validation/tests/run_tests.py` from this package. Only the actual extraction model and latest input-building function are loaded, without model checkpoints or services. Test outputs are written inside this package.
+
+Third-party application source, weights, prompts, protected textbooks and original adaptation exports are excluded. No public access or source-license grant is asserted. Author review/permissions and an actual deposit/link are required before representing this as public supplementary material. The full original export cohort cannot be reproduced without its permitted archives/manifests; its exact algorithm and source identities are specified, not represented as a newly released public dataset.
+
+## Structural checker with authorized archives
+Use a separate environment with requirements-structural.txt. Set MALIN_SOURCE_SNAPSHOT to the permitted frozen source tree; MALIN_AUDIT_RECORDS to cohort_manifest.json; MALIN_ARCHIVE_MAP to a completed copy of archive_map.template.json. Run `python recovery/deep_schema_check.py`. The code checks pinned model acceptance/serialization using exact member byte identities and includes duplicate ZIP-name handling. Strict historical-schema counts in the manifest are cached original results; the precise independent strict-validation recipe is specified in MALIN_reproduction_specification.md, not rebranded as newly recomputed by this checker. The included manifests contain no protected exercise text and grant no access to original archives.
