@@ -1,0 +1,36 @@
+\section*{Article information}
+\begin{center}
+{\Large\bfseries\color{navy} MALIN: Preserving Textbook Exercises across Extraction, Classification and Review-Enabled Adaptation\par}
+\end{center}
+
+\section*{Abstract}
+Transforming textbook exercises into accessible interactions requires preservation of source content, instructional roles and transformation provenance. This targeted methodological Review compares document-parsing approaches against these requirements and synthesizes MALIN's extraction, classification, adaptation and review mechanisms. Previously published hybrid extraction reports content-text F1 of 0.897 on 791 exercises; this is a component result, not whole-chain performance. New deterministic evidence uses one original French exercise and mutations to test an isolated interface-conversion prototype against actual frozen consumer/model code. All 24 pre-specified checks pass: translating only the type discriminator exposes ignored English properties, while explicit field mapping and a necessary sidecar permit exact envelope round-trip recovery. Asset-manifest errors and unsupported conditions are rejected; historical and latest classifier inputs remain different. Supporting analysis of 278 exported bodies separates strict-schema compatibility from permissive parsing and observes removal of additional properties during model serialization. The contribution is a transferable preservation framework with bounded executable examples, rather than a deployed converter or validated accessibility intervention. Human-review controls are documented, but mandatory review of exported outputs is not established. Production integration, pedagogical fidelity and learner outcomes require separate evidence.
+
+\noindent\textbf{Keywords:} Textbooks; Accessibility; Multimodality; Extraction; Classification; Adaptation; Reproducibility.
+
+\section*{Review Highlights}
+\begin{itemize}
+\item Native text, visual regions and semantic structuring address complementary extraction failures.
+\item Adaptation categories connect recovered exercises to constrained interactive generation.
+\item A synthetic interface test distinguishes native model acceptance from field and provenance preservation.
+\end{itemize}
+
+\begin{minipage}{\linewidth}
+\section*{Graphical abstract}
+\begin{center}\input{figures/graphical_abstract.tikz}\end{center}
+{\small Original synthesis of the extraction, classification and adaptation chain \cite{lincker2025thesis,lasheb2026hybrid,malinplatform}. The dashed arrow marks the unverified handoff from the independent extraction/classification repository to Patty. The lower line identifies validation requirements, not measured results. Diagram code was developed with OpenAI Codex assistance (model version not retained) and rendered with TikZ.}
+
+\end{minipage}
+
+\section*{Specifications table}
+\begin{table}[htbp]\centering\small
+\caption{Scope of the MALIN workflow described here.}\label{tab:specifications}
+\begin{tabularx}{\linewidth}{@{}p{.26\linewidth}Y@{}}\toprule
+Subject area & Computer science.\\
+More specific subject area & Multimodal textbook processing and educational accessibility.\\
+Name of the reviewed methodology & MALIN exercise extraction, classification and review-enabled adaptation.\\
+Keywords & Source preservation; semantic roles; interface conversion; accessible interaction.\\
+Resource availability & Published component studies; reference Patty source; privately frozen text--style source; restricted adaptation exports. Content-free supporting protocols and examples accompany the analysis.\\
+Review question & What information must survive each transformation, which interfaces are implemented, and what evidence distinguishes compatibility from faithful accessible use?\\\bottomrule
+\end{tabularx}\end{table}
+

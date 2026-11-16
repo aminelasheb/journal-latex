@@ -1,0 +1,3 @@
+# Local release approval checklist
+
+Do not publish this directory automatically. The release_manifest.json is the content allowlist; exclude incidental bytecode/cache files. Author-review original code/tests/documentation, third-party source licensing/access, cohort-manifest permission and archive access route. No third-party source, protected exercise body, model weights or credentials is intentionally distributed here. Review the original fixture's educational wording; it is a technical counterexample, not a learner-validated task. Confirm final scientific/AI declarations and choose an actual permitted deposit/link if releasing. No DOI or public access is represented as already existing.

@@ -1,0 +1,151 @@
+{
+  "baseline_pdf_sha256": "c4b0843cc38f0013eb1eb247e00d10396cce12746028cfbf23446a4bb74dab5e",
+  "final_pdf_sha256": "0c746fdc75559dab950753bb0677c95a928b33cb3cab22fea2ec1773c3fcd75d",
+  "pages": 27,
+  "frozen_source_files_verified": [
+    {
+      "path": "latest/classification/src/exercise_classifier.py",
+      "hash_match": true
+    },
+    {
+      "path": "latest/classify_extractions.py",
+      "hash_match": true
+    },
+    {
+      "path": "latest/cropImages.py",
+      "hash_match": true
+    },
+    {
+      "path": "latest/detectImages.py",
+      "hash_match": true
+    },
+    {
+      "path": "latest/drawBoxes.py",
+      "hash_match": true
+    },
+    {
+      "path": "latest/extraction-gemini-vision.py",
+      "hash_match": true
+    },
+    {
+      "path": "latest/extraction_service/app.py",
+      "hash_match": true
+    },
+    {
+      "path": "latest/pdfToImages.py",
+      "hash_match": true
+    },
+    {
+      "path": "latest/pdfToTxtStyle.py",
+      "hash_match": true
+    },
+    {
+      "path": "latest/pipeline.py",
+      "hash_match": true
+    },
+    {
+      "path": "latest/postprocessing.py",
+      "hash_match": true
+    },
+    {
+      "path": "latest/prompt.txt",
+      "hash_match": true
+    },
+    {
+      "path": "latest/promptStyle.txt",
+      "hash_match": true
+    },
+    {
+      "path": "latest/requirements.txt",
+      "hash_match": true
+    },
+    {
+      "path": "latest/tests/test_classify_extractions.py",
+      "hash_match": true
+    },
+    {
+      "path": "latest/tests/test_extraction_api.py",
+      "hash_match": true
+    },
+    {
+      "path": "latest/tests/test_pipeline.py",
+      "hash_match": true
+    },
+    {
+      "path": "patty/backend/generated/adapted-exercise-schema.json",
+      "hash_match": true
+    },
+    {
+      "path": "patty/backend/generated/extracted-exercise-schema.json",
+      "hash_match": true
+    },
+    {
+      "path": "patty/backend/patty/adaptation/adapted.py",
+      "hash_match": true
+    },
+    {
+      "path": "patty/backend/patty/adaptation/orm_models.py",
+      "hash_match": true
+    },
+    {
+      "path": "patty/backend/patty/adaptation/strategy.py",
+      "hash_match": true
+    },
+    {
+      "path": "patty/backend/patty/adaptation/submission.py",
+      "hash_match": true
+    },
+    {
+      "path": "patty/backend/patty/api_router/adaptations.py",
+      "hash_match": true
+    },
+    {
+      "path": "patty/backend/patty/api_router/export.py",
+      "hash_match": true
+    },
+    {
+      "path": "patty/backend/patty/classification/submission.py",
+      "hash_match": true
+    },
+    {
+      "path": "patty/backend/patty/extraction/extracted.py",
+      "hash_match": true
+    },
+    {
+      "path": "patty/backend/patty/extraction/llm/base.py",
+      "hash_match": true
+    },
+    {
+      "path": "patty/backend/patty/extraction/submission.py",
+      "hash_match": true
+    },
+    {
+      "path": "patty/backend/requirements-20-main.txt",
+      "hash_match": true
+    },
+    {
+      "path": "patty/frontend/package-lock.json",
+      "hash_match": true
+    },
+    {
+      "path": "patty/frontend/package.json",
+      "hash_match": true
+    },
+    {
+      "path": "patty/frontend/src/adapted-exercise/AdaptedExerciseRenderer.vue",
+      "hash_match": true
+    }
+  ],
+  "published_tables_unchanged": true,
+  "evaluation_equations_unchanged": true,
+  "references_bib_unchanged": true,
+  "main_tex_unchanged": true,
+  "all_28_original_pdfs_unchanged": true,
+  "rendered_links_checked": 118,
+  "rendered_link_errors": [],
+  "overfull_boxes": [],
+  "unresolved_citations": false,
+  "visual_review": "All27 rendered pages viewed via five contact sheets; all PDF text including captions/equations/references read in complete page batches.",
+  "build": "Established build/compile.ps1, clean intermediate archive, BibTeX then stable LaTeX passes",
+  "stopped_after_focused_R2": true
+}

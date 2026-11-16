@@ -1,0 +1,3 @@
+# R2 targeted correction checkpoint
+
+Original26-page PDF and101files preserved before edits. Both reviewer counterexamples reproduced on version1. Version2 corrects native/sidecar/source word-bank consistency and validates/restricts image syntax across accepted fields. 24/24 original assertions and 16/16 focused regressions pass. Actual independent reconstruction reproduces278/225/278 from556member occurrences; canonical cohort and recordwise outcomes match old cache only in posthoc comparison. Seven original fixture expectations pass. No manuscript modification yet; decision procedure/source locators/packaging and targeted manuscript edits next. No reviewer panel/R3.

@@ -1,0 +1,15 @@
+{
+  "id": "p1_ex1",
+  "type": "exercice",
+  "images": true,
+  "type_images": "none",
+  "properties": {
+    "numero": null,
+    "consignes": [],
+    "enonce": null,
+    "conseil": null,
+    "exemple": null,
+    "references": "Fiche originale de démonstration.",
+    "autre": null
+  }
+}

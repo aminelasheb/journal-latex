@@ -45,3 +45,8 @@ Depuis ce dossier, exécuter `build/compile.ps1` dans PowerShell. Il utilise pdf
 ## Limite essentielle
 
 Le PDF est un **manuscrit complet et provisoire**, pas un article prêt à soumettre. L’implémentation de la chaîne est documentée; son efficacité globale, l’économie d’effort expert et les bénéfices pour les élèves ne sont pas démontrés par les résultats disponibles. L’interface actuelle n’a pas été exécutée sur un nouveau document. Le format Review de MethodsX est un choix de travail fondé sur les politiques consultées; un article Method demanderait une contribution distincte et des preuves supplémentaires. Les auteurs doivent valider le contenu, les chiffres, les déclarations et la cible éditoriale.
+
+
+## Focused R2 correction — 16 November 2026
+
+Version courante : MALIN_Journal_R2.pdf (27 pages), identique au MALIN_Journal.pdf recompilé. Les deux contre-exemples ont été reproduits puis corrigés dans le prototype isolé2 :40/40 assertions (24 initiales+16 régressions) ; recalcul direct des archives :278 artefacts,225 conformes au schéma strict,278 acceptés par le modèle2.10.6 ;7/7 attentes sur les fixtures originales du vérificateur. La procédure de décision comporte huit responsabilités. Voir R2_CORRECTION_REPORT.md et R2_REVIEWER_RESPONSE_MATRIX.md ; état antérieur conservé dans r2_corrections/baseline. L'article reste une Review ciblée ; autorisations/contact de diffusion et déclarations des auteurs restent à valider. Aucune nouvelle revue ni R3 exécutée.

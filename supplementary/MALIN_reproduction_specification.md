@@ -1,27 +1,36 @@
-# MALIN structural-verification reproduction specification
+# Independent structural reproduction — R2 correction
 
-This accompanying specification contains no textbook content. It does not grant access to the original exports or redistribute third-party software. It is prepared for sharing subject to author review; no public deposit is asserted.
+The procedure consumes authorized ZIP archives directly. No cached record list, UUID, schema verdict or prior acceptance flag is passed into cohort selection or either validator. Root paths/namespaces are acquisition configuration; expected totals are evaluated only after computation.
 
-## Reference objects
-- Patty commit: 9bc8e7eaa673d884602ace49f1d1cdd4333c34c8.
-- Schema: backend/generated/adapted-exercise-schema.json; SHA-256 8fe9e048828472e1d35334bb634db5021f1e5e54d298a80b031925c2589b2ffb.
-- Full `backend/patty/adaptation/adapted.py` byte SHA-256: `79b693ad5a6c818b3898ee2094c2ef1d763b93e2c0a000c10c30e334192d1a04`. Isolated block (read_text newline normalization, marker split, UTF-8 encoding) SHA-256: `561a3c3a0e14f40c24d5d0eb863d969c95007787741a8e130b5fd3e4b76667f1`. Markers are `# patty_json_to_html.py begin` and `# patty_json_to_html.py end` inside adapted.py, not a separate source module.
-- Validation environment: Python 3.12.14, jsonschema 4.26.0, Pydantic 2.14.3. The historical application requirements specify Pydantic 2.10.6; the structural result is not a deployment test.
+## Actual execution
 
-## Finite-cohort procedure
-1. Obtain permission to process the four project-provided archives. Treat this as a convenience collection, without random sampling or an expected-source-exercise denominator.
-2. Inspect nested ZIP members using bounded recursion and safe paths; do not execute archive content. Record archive/member SHA-256 identifiers.
-3. Parse every JSON body without correction. Identify repeated members by hashes; identify equivalent parsed bodies by canonical JSON content. Keep textbook namespace in the identity. Preserve distinct content sharing a filename.
-4. The expected retained cohort is 36 CM1 2019 and 242 CE2 2019 bodies. The Fantastic collection is empty. The two CM1 archives repeat bodies; nested CE2/Fantastic archives repeat the standalone archives. CE2 P52Ex1.json has two distinct bodies and must not be collapsed by name.
-5. Separately record JSON parsing, Draft 2020-12 validation against the exact historical schema, and Exercise.model_validate acceptance using the isolated historical models. Do not silently repair content. Record validation errors separately from accepted bodies and do not write ignored-field behavior back into source exports.
-6. Expected results: JSON 36/36 and 242/242; strict schema 31/36 and 194/242; runtime acceptance 36/36 and 242/242. Combined strict schema: 225/278; runtime acceptance: 278/278.
-7. Characterize extra properties and aliases, schema version, and image references. Expected versions: 275 v1 and three v2; six bodies have 15 image nodes. Missing assets and image-URL mappings prevent a rendering test from these bodies alone.
+Python 3.12.14; Pydantic 2.10.6; jsonschema 4.26.0; actual frozen historical schema and marker-isolated model source checked by hashes.
 
-## Interpretation and further reproduction requirements
-Neither parser acceptance nor schema rejection measures educational quality. Permissive models can ignore fields. This protocol does not regenerate adaptations, run a renderer, reconstruct classifier decisions or establish a trace from the text--style extraction implementation. Full reproduction additionally requires authorized source identities, release-linked settings/prompts/checkpoints, input-to-output mappings, correction/approval history, complete omission denominators and source assets. Private member manifests and original content remain access-controlled; they are not represented as public supplementary data.
+| Quantity | Newly recomputed | Previously reported comparison |
+|---|---:|---:|
+| JSON member occurrences, including duplicates | 556 | 556 |
+| Namespace/canonical-content artifacts | 278 | 278 |
+| JSON parsing passes | 278 | 278 |
+| Strict Draft2020-12 schema passes | 225 | 225 |
+| Isolated pinned-model passes | 278 | 278 |
+| Namespace/filename identities | 277 | 277 |
 
+CM1:36/36 parse,31/36 strict,36/36 pinned-model; CE2:242/242 parse,194/242 strict,242/242 pinned-model. Versions275v1/3v2. Two different CE2 P52Ex1 contents remain distinct. The recomputed canonical identity set and per-artifact strict/model outcomes agree with the old cache in a separate posthoc comparison. No cached verdict serves as a newly measured result.
 
-## Exact former cohort procedure
-Recursion depth at most3; at most10,000 members per archive; individual uncompressed member at most32MiB; cumulative uncompressed budget256MiB; compression ratio at most1,000. Unsafe paths/symlinks are not processed and archive content is never executed. UTF-8 with BOM tolerance; reject nonstandard numeric constants; duplicate object keys were recorded (0 in the finite cohort), not repaired. Canonical identity is SHA256(json.dumps(parsed,sort_keys=True,ensure_ascii=False,separators=(',',':'),allow_nan=False).encode('utf-8')); deduplication key is (textbook namespace, canonical hash). Keep distinct content sharing a filename; select duplicate ZIP members by exact body SHA256. Alias errors and extra-field occurrences are not independent record counts.
+## Exact selection and checking
 
-Load the exact marker block from the named source into a registered types.ModuleType; prepend future annotations, Any/Iterable/Literal, typing and pydantic.alias_generators imports. Call Exercise.model_rebuild(_types_namespace=module.__dict__) then Exercise.model_validate(parsed), without serialization/repair for acceptance. The new pinned2.10.6 follow-up additionally calls model_dump(by_alias=True) specifically to inspect field retention. Its serializer result is separate from acceptance. Exact source and input access remain permission-dependent. Publicly regenerating the finite cohort is not claimed.
+reproduce.py bounds recursion at3,10,000members/archive,32MiB/member,256MiB cumulative uncompressed bytes and ratio1,000. Unsafe traversal/absolute/drive/control-character/symlink members fail closed. Nothing is extracted or executed from archives. Nested textbook namespaces are explicit filename-based acquisition labels; they are not source-exercise provenance. UTF-8/BOM parsing rejects duplicate keys and nonstandard constants. Parsed objects are canonicalized with sort_keys=True, ensure_ascii=False, separators comma/colon, allow_nan=False, UTF-8. Deduplication uses namespace plus canonical SHA256, not filename. Invalid JSON has a separate namespace/raw-digest identity and remains a failed artifact, rather than being silently dropped. Duplicate ZipInfo entries are read individually. Actual Draft202012Validator and historical Exercise.model_validate run on each selected body. Results contain metadata/errors without protected text values.
+
+## Copyright-free route
+
+structural_validation/check_fixtures.py creates original valid, strict-extra-property-invalid and unsupported-version bodies. An original nested ZIP includes equivalent serializations and distinct content sharing a filename. Seven expectation checks pass:5occurrences→4artifacts,4parsepasses,2strictpasses,3pinned-modelpasses,3namespace/filenameidentities, and unsafe-path rejection. This tests checker mechanics, not real adaptation quality. Fixture expectations are encoded before execution.
+
+## Replay and access
+
+Install Python3.12, pydantic==2.10.6 and jsonschema==4.26.0 in an isolated environment. Obtain the two historical source files at their stated hashes and the authorized four archives. Complete archives_config.template.json with paths/namespaces. Run `python reproduce.py --archives-config CONFIG --snapshot SNAPSHOT --output RESULTS` (optional --deps locations for existing packages). With --expect, comparison occurs after results are computed and never changes them. An expected-count mismatch exits unsuccessfully while retaining actual results. Local data-free package contains code/config templates/fixtures; protected exports and third-party sources are excluded. Controlled-access procedure is prepared, not represented as an approved public service. No DOI or release is claimed.
+
+This reproduces finite structural checks, not generation provenance, renderer behavior, pedagogy, accessibility or production integration.
+
+## Distribution and source access
+
+Versioned local candidate: r2_corrections/release_candidate. CONTROLLED_ACCESS.md lists exact source requests, hash verification and permissions/contact decisions. Separate interface and structural environments are required. Old deep_schema_check.py cached flags are not inputs to the independent route. All original evidence is preserved. Public distribution is pending author/rights-holder approval.

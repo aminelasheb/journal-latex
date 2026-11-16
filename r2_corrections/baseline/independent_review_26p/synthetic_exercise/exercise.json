@@ -1,0 +1,19 @@
+{
+  "id": "p1_ex1",
+  "type": "exercise",
+  "classification": "CliqueEcrire",
+  "images": true,
+  "image_type": "single",
+  "properties": {
+    "number": "1",
+    "instruction": "Complète sans corriger les erreurs.",
+    "labels": [
+      "été",
+      "école"
+    ],
+    "statement": "À l’___, Léa écrit : « il son ici ! » \\image{p1c0}",
+    "hint": "Conserve les accents et la ponctuation.",
+    "example": "Exemple : un ___ → un mot.",
+    "references": "Fiche originale de démonstration."
+  }
+}

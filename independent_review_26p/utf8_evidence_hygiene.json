@@ -1,0 +1,29 @@
+{
+  "purpose": "Evidence hygiene correction; no new review or manuscript results",
+  "previous_execution_issue": "Earlier source read used the platform default text encoding; this could transcode Unicode literals. That earlier replay is superseded by this explicit UTF-8 replay.",
+  "original_test_source": "C:\\Users\\lasheb\\Documents\\Malin Journal\\journal-latex\\recovery\\release_candidate\\recovery\\interface_validation\\tests\\run_tests.py",
+  "original_test_source_sha256": "807d5b4d2a575ff24c2d96737f04f70949e5d726fcb58282a7bd499dc60fb9e3",
+  "decoding": "UTF-8 explicit",
+  "only_changed_source_line": "O/R/output and converter import path setup",
+  "all_assertions_and_fixture_literals_unchanged": true,
+  "passed": 24,
+  "total": 24,
+  "replayed_fixture_sha256": "4b1feeace6a48c4db60b29e186ba8ee0e25d1886e1fee0913e32be7ee12dc70b",
+  "released_fixture_sha256": "4b1feeace6a48c4db60b29e186ba8ee0e25d1886e1fee0913e32be7ee12dc70b",
+  "fixture_byte_identical_to_release": true,
+  "word_bank_codepoints": [
+    [
+      "U+00E9",
+      "U+0074",
+      "U+00E9"
+    ],
+    [
+      "U+00E9",
+      "U+0063",
+      "U+006F",
+      "U+006C",
+      "U+0065"
+    ]
+  ],
+  "conclusions_changed": false
+}

@@ -1,0 +1,15 @@
+# Focused R2 response matrix
+
+Current PDF pagination:27 pages. Reviewer refers to the frozen26-page baseline. No new review panel was executed.
+
+| Reviewer finding | Response and verification | Current manuscript | Status / remaining work |
+|---|---|---|---|
+| Major1: make framework operational | D1–D8 give all seven decision fields, concrete checks, pass/fail/undetermined and claim ceilings; original example applied without inventing downstream execution. S1 CSV/MD and primary-source locators/inspection depth added. | §2.3 pp5–7; §2.8.4 pp17–18 | Implemented; procedure remains normative, not externally validated. |
+| Major2A: autre corruption survives reverse | Reproduced on original code before edits. Native-bank/list consistency plus fixed source reconstruction check; R25/R26/R40 reject mutations; T24 collision retained. | §2.4.3 p10; §2.8.4 p18 | Corrected in isolated prototype2; no general integrity/authentication guarantee. |
+| Major2B: missing image in labels accepted | Reproduced before edits. Reject label image syntax including known IDs; scan all five scalar text fields; reject metadata/malformed forms; validate manifest/reverse coverage and declared ownership. R27–R39. | §2.4.3 p10; §2.8.4 p18 | Corrected within explicitly supported syntax. Semantic association untested. |
+| Major3: cached verdicts and unattainable support | New ZIP→cohort→actual schema/pinned-model route, independent278/225/278 calculation; expectations/cache only posthoc. Original valid/invalid/nested/unsafe fixtures7/7. Candidate replay40/40+7/7. Exact minimal source/hash requests and controlled access steps prepared. | §2.8.5 pp18–19; availability pp24–25 | Executable recomputation complete; actual external release/contact and rights approval pending authors. No public availability claimed. |
+| Minor4: missing metadata/declarations | Explicit author/submission checklist retained in correction report and controlled-access candidate. | Article information p1 and end matter pp24–25 unchanged where facts unconfirmed | Author-dependent: names/affiliations/correspondence, CRediT, interests, human verification. No fabricated declarations. |
+| Minor5:24 checks are not independent examples | Report40 overlapping assertions,24 original+16 targeted; coverage by obligation. T23 statement-only, T21 null, R37 absence. | Abstract p1; §2.8.4 pp17–18; conclusion pp23–24 | Corrected; one authored exercise plus mutations. |
+| Minor6: preserve attribution/arithmetic | Original published tables/equations/bibliography unchanged; arithmetic inputs/expression in S2 published_composite_arithmetic.json; old cached analysis and fresh recomputation identified separately. | §§2.8.1–2.8.2 pp16–17; §2.8.5 pp18–19; §2.8.6 pp19–20 | Addressed within available evidence; unresolved published prediction/definition issues remain clearly bounded. |
+
+No new learner study, production benchmark or general parser ranking is claimed or required for these bounded Review corrections. A production trace remains necessary only for claims about that stronger integrated chain.

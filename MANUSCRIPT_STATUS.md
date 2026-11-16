@@ -59,3 +59,8 @@ Le format de travail reste **Review**, avec un exposé centré sur la méthode e
 ## Vérifications de livraison
 
 PDF compilé avec MiKTeX existant; toutes les pages rendues; citations résolues et marges contrôlées; schémas inspectés visuellement et exportés séparément. Les contrôles machine sont dans `quality_checks.json` et `bibliography_audit.json`; ils vérifient la cohérence technique, pas la vérité de chaque affirmation. Les empreintes des 28 originaux sont inchangées. La relecture scientifique humaine et les points de `TODO_SCIENTIFIC.md` conditionnent toute soumission.
+
+
+## Focused R2 correction — 16 November 2026
+
+Version courante : MALIN_Journal_R2.pdf (27 pages), identique au MALIN_Journal.pdf recompilé. Les deux contre-exemples ont été reproduits puis corrigés dans le prototype isolé2 :40/40 assertions (24 initiales+16 régressions) ; recalcul direct des archives :278 artefacts,225 conformes au schéma strict,278 acceptés par le modèle2.10.6 ;7/7 attentes sur les fixtures originales du vérificateur. La procédure de décision comporte huit responsabilités. Voir R2_CORRECTION_REPORT.md et R2_REVIEWER_RESPONSE_MATRIX.md ; état antérieur conservé dans r2_corrections/baseline. L'article reste une Review ciblée ; autorisations/contact de diffusion et déclarations des auteurs restent à valider. Aucune nouvelle revue ni R3 exécutée.

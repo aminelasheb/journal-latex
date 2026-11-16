@@ -1,0 +1,46 @@
+{
+  "scope": "Arithmetic from source-reported displayed values, not rerun of original predictions",
+  "expression": "Rid*(0.40*Ftext+0.25*Sjson+0.20*Rimg+0.15*Slabels)",
+  "models": {
+    "Gemini 2.5 Flash": {
+      "inputs_Rid_Ftext_Sjson_Rimg_Slabels": [
+        0.98,
+        0.897,
+        0.998,
+        0.978,
+        0.978
+      ],
+      "recomputed": 0.9315880000000001
+    },
+    "Llama 4": {
+      "inputs_Rid_Ftext_Sjson_Rimg_Slabels": [
+        0.91,
+        0.767,
+        0.996,
+        0.894,
+        0.855
+      ],
+      "recomputed": 0.7851935000000001
+    },
+    "Qwen 2.5VL": {
+      "inputs_Rid_Ftext_Sjson_Rimg_Slabels": [
+        0.96,
+        0.725,
+        0.97,
+        0.746,
+        0.826
+      ],
+      "recomputed": 0.773376
+    },
+    "Llama 3.2-V": {
+      "inputs_Rid_Ftext_Sjson_Rimg_Slabels": [
+        0.38,
+        0.612,
+        0.917,
+        0.148,
+        0.762
+      ],
+      "recomputed": 0.234821
+    }
+  }
+}
