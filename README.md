@@ -1,52 +1,38 @@
-> Mise à jour du 16 novembre 2026 : R1 et la récupération scientifique sont terminés ; R2 a été annulé à votre demande. Le PDF courant contient26pages. Les nouveaux résultats sont24contrôles synthétiques déterministes et la vérification ciblée des278artefacts avec Pydantic2.10.6. Il ne s’agit pas d’une validation de la chaîne de production. Voir recovery/MANUSCRIPT_REVISION_REPORT.md, FINAL_VERIFICATION.json et FINAL_SUBMISSION_BLOCKERS.md pour l’état actuel ; les notes suivantes conservent l’historique antérieur.
+# MALIN — manuscrit MethodsX
 
-# Revision du 15 novembre 2026
+**Document à ouvrir : [MALIN_Journal.pdf](MALIN_Journal.pdf)** — version R2 corrigée, 27 pages.
 
-Révision du récit méthodologique et audit séparé du dépôt extractionPipeline-TxtStyle ajoutés. Voir SCIENTIFIC_AUDIT_REPORT.md et MASTER_PROMPT_REMAINING.md. Les états antérieurs ci-dessous sont historiques et ne certifient pas cette nouvelle révision. Les cinq relectures et le benchmark complet restent à terminer après interruption des agents.
+Titre : *MALIN: Preserving Textbook Exercises across Extraction, Classification and Review-Enabled Adaptation*.
 
-# MALIN — manuscrit scientifique de travail
+## Fichiers essentiels
 
-Ouvrir **MALIN_Journal.pdf** dans ce dossier. Source principale : **main.tex**. Bibliographie : **references.bib**.
+- `main.tex`, `sections/` : sources du manuscrit.
+- `references.bib` : bibliographie ; `figures/` : figures.
+- `MANUSCRIPT_STATUS.md`, `TODO_SCIENTIFIC.md` : état scientifique et points à valider.
+- `R2_CORRECTION_REPORT.md`, `R2_REVIEWER_RESPONSE_MATRIX.md` : dernière correction et réponses à la relecture.
+- Les autres fichiers `R2_*` à la racine documentent les tests, la reproduction, les décisions méthodologiques et les modifications.
 
-Titre : **MALIN: From Multimodal Textbook Extraction to Human-Supervised Accessible Adaptation**.
+## Organisation
 
-Révision du 9 novembre 2026 : audit du code Patty intégré au manuscrit MethodsX. Les figures issues des publications sont conservées. La nouvelle section décrit la chaîne à partir du commit historique, la distingue du site actuel et précise les limites de l’export et de la validation.
-
-## Ce qui a été réalisé
-
-- Inventaire de 28 PDF, 556 pages; extraction page par page et rendus conservés. OCR ajouté pour le guide et le poster sans texte exploitable. L’inventaire explicite la portée de lecture et les limites de l’analyse automatisée.
-- Analyse des méthodes, jeux de données, résultats et limites, avec pages justificatives; distinction des variantes d’une même étude et des documents contextuels.
-- Vérification de références et de la politique officielle MethodsX; les fichiers de contrôle et modèles officiels sont conservés.
-- Inspection autorisée, en lecture seule, de la plateforme MALIN : formulaires, options de suivi entre étapes et exemple JSON/rendu. Aucune inférence soumise ni donnée téléversée. Aucun mot de passe dans les livrables.
-- Réécriture autour des dépendances scientifiques entre étapes. La dernière extraction publiée est présentée avec son meilleur modèle **dans son propre protocole**; aucune supériorité globale entre articles n’est inventée.
-- Cinq schémas originaux et quatre panneaux réels extraits de P10/P16, intégrés en deux figures avec attribution, pages sources et mention de la licence CC BY4.0 constatée dans les PDF. L’exemple inventé précédent est remplacé par la paire publiée originale/adaptée. Les droits des contenus pédagogiques tiers restent à confirmer avant soumission; les éléments de P13 tous droits réservés ne sont pas reproduits.
-- Compilation avec l’installation MiKTeX existante, vérification des citations et contrôle visuel des pages. Aucun PDF original modifié.
-
-## Fichiers à consulter
-
-- `MANUSCRIPT_STATUS.md` : état scientifique et éditorial réel.
-- `TODO_SCIENTIFIC.md` : preuves et décisions nécessaires avant soumission.
-- `analysis/papers_inventory.md`, `literature_matrix.csv` : les 28 sources et leurs usages.
-- `analysis/research_evolution.md`, `technical_results.md`, `limitations_and_gaps.md` : développement des recherches et réserves.
-- `analysis/contribution_audit.md`, `integration_edges.csv`, `claim_source_ledger.csv` : statut des contributions et liens justifiés.
-- `analysis/platform_inspection.md` : observations de l’interface finale et leurs limites.
-- `analysis/journal_suitability.md`, `external_literature.md`, `verified_references.csv` : revue cible et sources complémentaires.
-- `analysis/figure_review_and_rights.md` : illustrations et droits; `quality_checks.json`, `bibliography_audit.json` : vérifications finales.
-- `figures/` : cinq schémas TikZ inclus et leurs PDF séparés, quatre crops PDF/PNG issus des publications; l’ancien exemple TikZ non inclus est conservé pour traçabilité. `sections/` : texte anglais modulaire.
-- `extracted_figures/` : rendus et capture réservés à l’examen. Leur présence ne donne pas de droit de publication.
-- `build/` : sorties de compilation, rendus de contrôle et outils intermédiaires. Tout travail temporaire reste dans ce dossier de projet.
-
-Les nouveaux livrables sont [l’architecture](PLATFORM_ARCHITECTURE.md), [les preuves dans le code](PLATFORM_CODE_EVIDENCE.md), [le workflow](IMPLEMENTATION_WORKFLOW.md), [la reproductibilité](PLATFORM_REPRODUCIBILITY.md), [les capacités vérifiées](PLATFORM_CAPABILITIES.md) et [le journal des modifications](MANUSCRIPT_CHANGELOG.md).
+- `reports/` : rapports antérieurs regroupés par thème ; voir [l’index](reports/INDEX.md).
+- `analysis/` : analyses documentaires et preuves intermédiaires.
+- `supplementary/` : documents scientifiques complémentaires.
+- `r2_corrections/` : prototype corrigé, résultats, sauvegarde avant R2 et dossier S1/S2 destiné à une diffusion autorisée.
+- `r2_corrections/deliverables/` : copie de livraison nommée R2, identique au PDF principal au moment du rangement.
+- `recovery/`, `peer_review_cycles/`, `independent_review_26p/` : historiques de récupération et de relecture, conservés.
+- `extracted_figures/` : illustrations examinées ; leur présence ne vaut pas autorisation de reproduction.
+- `build/` : scripts, dépendances et fichiers générés. `build/main.pdf` est une sortie technique de compilation.
+- `submission/` : documents de préparation à la soumission.
 
 ## Recompiler
 
-Depuis ce dossier, exécuter `build/compile.ps1` dans PowerShell. Il utilise pdfLaTeX et BibTeX de MiKTeX, effectue les passes nécessaires et copie le résultat vers `MALIN_Journal.pdf`. Les diagrammes TikZ sont inclus directement. `build/export_figures.py` exporte leurs PDF séparés avec le Python disponible; les chemins des outils sont documentés dans les scripts. Aucune installation LaTeX supplémentaire n’est nécessaire pour la version livrée.
+Depuis ce dossier, dans PowerShell : `./build/compile.ps1`.
+Le script utilise MiKTeX et met à jour **MALIN_Journal.pdf**, seul PDF principal à la racine.
 
-## Limite essentielle
+## État réel
 
-Le PDF est un **manuscrit complet et provisoire**, pas un article prêt à soumettre. L’implémentation de la chaîne est documentée; son efficacité globale, l’économie d’effort expert et les bénéfices pour les élèves ne sont pas démontrés par les résultats disponibles. L’interface actuelle n’a pas été exécutée sur un nouveau document. Le format Review de MethodsX est un choix de travail fondé sur les politiques consultées; un article Method demanderait une contribution distincte et des preuves supplémentaires. Les auteurs doivent valider le contenu, les chiffres, les déclarations et la cible éditoriale.
+L’article reste une **Review méthodologique ciblée et provisoire**. Les 40 assertions déterministes concernent un exemple original et ses mutations ; le recalcul indépendant porte sur 278 artefacts, dont 225 conformes au schéma strict et 278 acceptés par le modèle historique. Ces résultats ne valident pas une chaîne de production complète ni les bénéfices pédagogiques ou l’accessibilité des adaptations.
 
+Les auteurs doivent encore confirmer les déclarations, la validation humaine et les modalités autorisées de diffusion. Les textes anciens conservés dans les historiques décrivent leurs versions respectives ; ils ne remplacent pas les rapports R2 courants.
 
-## Focused R2 correction — 16 November 2026
-
-Version courante : MALIN_Journal_R2.pdf (27 pages), identique au MALIN_Journal.pdf recompilé. Les deux contre-exemples ont été reproduits puis corrigés dans le prototype isolé2 :40/40 assertions (24 initiales+16 régressions) ; recalcul direct des archives :278 artefacts,225 conformes au schéma strict,278 acceptés par le modèle2.10.6 ;7/7 attentes sur les fixtures originales du vérificateur. La procédure de décision comporte huit responsabilités. Voir R2_CORRECTION_REPORT.md et R2_REVIEWER_RESPONSE_MATRIX.md ; état antérieur conservé dans r2_corrections/baseline. L'article reste une Review ciblée ; autorisations/contact de diffusion et déclarations des auteurs restent à valider. Aucune nouvelle revue ni R3 exécutée.
+Le rangement n’a modifié ni le manuscrit, ni ses résultats, ni les PDF documentaires d’origine. Aucun fichier de preuve n’a été supprimé. Les anciens chemins et les sauvegardes sont répertoriés dans `reports/organization/`.

@@ -1,0 +1,245 @@
+﻿cohort,metric,value,denominator,unit
+ALL,kind_node_occurrences:arrow,403,28161,JSON kind nodes
+ALL,records_with_control:arrow,0,278,unique exported JSON artifacts
+CM1_2019,kind_node_occurrences:arrow,46,3957,JSON kind nodes
+CM1_2019,records_with_control:arrow,0,36,unique exported JSON artifacts
+CE2_2019,kind_node_occurrences:arrow,357,24204,JSON kind nodes
+CE2_2019,records_with_control:arrow,0,242,unique exported JSON artifacts
+ALL,kind_node_occurrences:choice,55,28161,JSON kind nodes
+ALL,records_with_control:choice,0,278,unique exported JSON artifacts
+CM1_2019,kind_node_occurrences:choice,2,3957,JSON kind nodes
+CM1_2019,records_with_control:choice,0,36,unique exported JSON artifacts
+CE2_2019,kind_node_occurrences:choice,53,24204,JSON kind nodes
+CE2_2019,records_with_control:choice,0,242,unique exported JSON artifacts
+ALL,kind_node_occurrences:editableTextInput,167,28161,JSON kind nodes
+ALL,records_with_control:editableTextInput,38,278,unique exported JSON artifacts
+CM1_2019,kind_node_occurrences:editableTextInput,35,3957,JSON kind nodes
+CM1_2019,records_with_control:editableTextInput,9,36,unique exported JSON artifacts
+CE2_2019,kind_node_occurrences:editableTextInput,132,24204,JSON kind nodes
+CE2_2019,records_with_control:editableTextInput,29,242,unique exported JSON artifacts
+ALL,kind_node_occurrences:formatted,78,28161,JSON kind nodes
+ALL,records_with_control:formatted,0,278,unique exported JSON artifacts
+CM1_2019,kind_node_occurrences:formatted,8,3957,JSON kind nodes
+CM1_2019,records_with_control:formatted,0,36,unique exported JSON artifacts
+CE2_2019,kind_node_occurrences:formatted,70,24204,JSON kind nodes
+CE2_2019,records_with_control:formatted,0,242,unique exported JSON artifacts
+ALL,kind_node_occurrences:freeTextInput,546,28161,JSON kind nodes
+ALL,records_with_control:freeTextInput,114,278,unique exported JSON artifacts
+CM1_2019,kind_node_occurrences:freeTextInput,56,3957,JSON kind nodes
+CM1_2019,records_with_control:freeTextInput,13,36,unique exported JSON artifacts
+CE2_2019,kind_node_occurrences:freeTextInput,490,24204,JSON kind nodes
+CE2_2019,records_with_control:freeTextInput,101,242,unique exported JSON artifacts
+ALL,kind_node_occurrences:image,15,28161,JSON kind nodes
+ALL,records_with_control:image,0,278,unique exported JSON artifacts
+CM1_2019,kind_node_occurrences:image,0,3957,JSON kind nodes
+CM1_2019,records_with_control:image,0,36,unique exported JSON artifacts
+CE2_2019,kind_node_occurrences:image,15,24204,JSON kind nodes
+CE2_2019,records_with_control:image,0,242,unique exported JSON artifacts
+ALL,kind_node_occurrences:itemPlaceholder,1,28161,JSON kind nodes
+ALL,records_with_control:itemPlaceholder,0,278,unique exported JSON artifacts
+CM1_2019,kind_node_occurrences:itemPlaceholder,0,3957,JSON kind nodes
+CM1_2019,records_with_control:itemPlaceholder,0,36,unique exported JSON artifacts
+CE2_2019,kind_node_occurrences:itemPlaceholder,1,24204,JSON kind nodes
+CE2_2019,records_with_control:itemPlaceholder,0,242,unique exported JSON artifacts
+ALL,kind_node_occurrences:multipleChoicesInput,252,28161,JSON kind nodes
+ALL,records_with_control:multipleChoicesInput,42,278,unique exported JSON artifacts
+CM1_2019,kind_node_occurrences:multipleChoicesInput,28,3957,JSON kind nodes
+CM1_2019,records_with_control:multipleChoicesInput,5,36,unique exported JSON artifacts
+CE2_2019,kind_node_occurrences:multipleChoicesInput,224,24204,JSON kind nodes
+CE2_2019,records_with_control:multipleChoicesInput,37,242,unique exported JSON artifacts
+ALL,kind_node_occurrences:selectableInput,1741,28161,JSON kind nodes
+ALL,records_with_control:selectableInput,80,278,unique exported JSON artifacts
+CM1_2019,kind_node_occurrences:selectableInput,115,3957,JSON kind nodes
+CM1_2019,records_with_control:selectableInput,9,36,unique exported JSON artifacts
+CE2_2019,kind_node_occurrences:selectableInput,1626,24204,JSON kind nodes
+CE2_2019,records_with_control:selectableInput,71,242,unique exported JSON artifacts
+ALL,kind_node_occurrences:swappableInput,42,28161,JSON kind nodes
+ALL,records_with_control:swappableInput,4,278,unique exported JSON artifacts
+CM1_2019,kind_node_occurrences:swappableInput,0,3957,JSON kind nodes
+CM1_2019,records_with_control:swappableInput,0,36,unique exported JSON artifacts
+CE2_2019,kind_node_occurrences:swappableInput,42,24204,JSON kind nodes
+CE2_2019,records_with_control:swappableInput,4,242,unique exported JSON artifacts
+ALL,kind_node_occurrences:text,14252,28161,JSON kind nodes
+ALL,records_with_control:text,0,278,unique exported JSON artifacts
+CM1_2019,kind_node_occurrences:text,2115,3957,JSON kind nodes
+CM1_2019,records_with_control:text,0,36,unique exported JSON artifacts
+CE2_2019,kind_node_occurrences:text,12137,24204,JSON kind nodes
+CE2_2019,records_with_control:text,0,242,unique exported JSON artifacts
+ALL,kind_node_occurrences:whitespace,10609,28161,JSON kind nodes
+ALL,records_with_control:whitespace,0,278,unique exported JSON artifacts
+CM1_2019,kind_node_occurrences:whitespace,1552,3957,JSON kind nodes
+CM1_2019,records_with_control:whitespace,0,36,unique exported JSON artifacts
+CE2_2019,kind_node_occurrences:whitespace,9057,24204,JSON kind nodes
+CE2_2019,records_with_control:whitespace,0,242,unique exported JSON artifacts
+ALL,artifacts,278,278,unique exported JSON artifacts
+ALL,strict_schema_valid,225,278,unique exported JSON artifacts
+ALL,runtime_model_accepted,278,278,unique exported JSON artifacts
+ALL,image_bearing,6,278,unique exported JSON artifacts
+ALL,multiphase,2,278,unique exported JSON artifacts
+ALL,multiple_explicit_statement_pages,197,278,unique exported JSON artifacts
+ALL,no_configured_controls,1,278,unique exported JSON artifacts
+ALL,flags,4,278,unique exported JSON artifacts
+ALL,empty_instruction_text_direct,1,278,unique exported JSON artifacts
+ALL,format:v1,275,278,unique exported JSON artifacts
+ALL,format:v2,3,278,unique exported JSON artifacts
+ALL,configured_control_nodes:selectableInput:v1,1687,275,nodes per indicated version cohort; not a percentage
+ALL,configured_control_nodes:selectableInput:v2,53,3,nodes per indicated version cohort; not a percentage
+ALL,configured_control_nodes:editableTextInput:v1,167,275,nodes per indicated version cohort; not a percentage
+ALL,configured_control_nodes:editableTextInput:v2,0,3,nodes per indicated version cohort; not a percentage
+ALL,configured_control_nodes:multipleChoicesInput:v1,252,275,nodes per indicated version cohort; not a percentage
+ALL,configured_control_nodes:multipleChoicesInput:v2,0,3,nodes per indicated version cohort; not a percentage
+ALL,configured_control_nodes:freeTextInput:v1,544,275,nodes per indicated version cohort; not a percentage
+ALL,configured_control_nodes:freeTextInput:v2,2,3,nodes per indicated version cohort; not a percentage
+ALL,configured_control_nodes:swappableInput:v1,42,275,nodes per indicated version cohort; not a percentage
+ALL,configured_control_nodes:swappableInput:v2,0,3,nodes per indicated version cohort; not a percentage
+ALL,filename_page:6,1,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:7,13,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:8,1,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:9,9,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:11,8,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:12,1,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:13,12,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:14,6,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:15,12,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:18,9,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:21,8,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:23,7,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:29,8,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:30,1,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:31,7,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:32,1,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:33,7,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:34,2,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:35,5,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:36,2,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:37,9,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:38,6,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:39,5,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:45,6,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:46,3,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:47,4,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:49,4,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:50,2,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:51,3,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:52,4,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:53,6,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:64,1,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:65,8,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:66,6,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:116,2,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:117,7,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:120,7,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:121,7,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:122,2,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:125,8,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:126,4,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:128,2,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:129,8,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:130,2,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:141,8,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:142,3,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:143,6,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:146,3,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:148,1,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:149,7,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:150,6,278,"artifacts; page is filename-inferred, not source-PDF index"
+ALL,filename_page:151,8,278,"artifacts; page is filename-inferred, not source-PDF index"
+CM1_2019,artifacts,36,36,unique exported JSON artifacts
+CM1_2019,strict_schema_valid,31,36,unique exported JSON artifacts
+CM1_2019,runtime_model_accepted,36,36,unique exported JSON artifacts
+CM1_2019,image_bearing,0,36,unique exported JSON artifacts
+CM1_2019,multiphase,0,36,unique exported JSON artifacts
+CM1_2019,multiple_explicit_statement_pages,24,36,unique exported JSON artifacts
+CM1_2019,no_configured_controls,0,36,unique exported JSON artifacts
+CM1_2019,flags,2,36,unique exported JSON artifacts
+CM1_2019,empty_instruction_text_direct,0,36,unique exported JSON artifacts
+CM1_2019,format:v1,36,36,unique exported JSON artifacts
+CM1_2019,format:v2,0,36,unique exported JSON artifacts
+CM1_2019,configured_control_nodes:selectableInput:v1,115,36,nodes per indicated version cohort; not a percentage
+CM1_2019,configured_control_nodes:selectableInput:v2,0,0,nodes per indicated version cohort; not a percentage
+CM1_2019,configured_control_nodes:editableTextInput:v1,35,36,nodes per indicated version cohort; not a percentage
+CM1_2019,configured_control_nodes:editableTextInput:v2,0,0,nodes per indicated version cohort; not a percentage
+CM1_2019,configured_control_nodes:multipleChoicesInput:v1,28,36,nodes per indicated version cohort; not a percentage
+CM1_2019,configured_control_nodes:multipleChoicesInput:v2,0,0,nodes per indicated version cohort; not a percentage
+CM1_2019,configured_control_nodes:freeTextInput:v1,56,36,nodes per indicated version cohort; not a percentage
+CM1_2019,configured_control_nodes:freeTextInput:v2,0,0,nodes per indicated version cohort; not a percentage
+CM1_2019,configured_control_nodes:swappableInput:v1,0,36,nodes per indicated version cohort; not a percentage
+CM1_2019,configured_control_nodes:swappableInput:v2,0,0,nodes per indicated version cohort; not a percentage
+CM1_2019,filename_page:6,1,36,"artifacts; page is filename-inferred, not source-PDF index"
+CM1_2019,filename_page:7,6,36,"artifacts; page is filename-inferred, not source-PDF index"
+CM1_2019,filename_page:9,3,36,"artifacts; page is filename-inferred, not source-PDF index"
+CM1_2019,filename_page:11,8,36,"artifacts; page is filename-inferred, not source-PDF index"
+CM1_2019,filename_page:12,1,36,"artifacts; page is filename-inferred, not source-PDF index"
+CM1_2019,filename_page:13,8,36,"artifacts; page is filename-inferred, not source-PDF index"
+CM1_2019,filename_page:14,4,36,"artifacts; page is filename-inferred, not source-PDF index"
+CM1_2019,filename_page:15,5,36,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,artifacts,242,242,unique exported JSON artifacts
+CE2_2019,strict_schema_valid,194,242,unique exported JSON artifacts
+CE2_2019,runtime_model_accepted,242,242,unique exported JSON artifacts
+CE2_2019,image_bearing,6,242,unique exported JSON artifacts
+CE2_2019,multiphase,2,242,unique exported JSON artifacts
+CE2_2019,multiple_explicit_statement_pages,173,242,unique exported JSON artifacts
+CE2_2019,no_configured_controls,1,242,unique exported JSON artifacts
+CE2_2019,flags,2,242,unique exported JSON artifacts
+CE2_2019,empty_instruction_text_direct,1,242,unique exported JSON artifacts
+CE2_2019,format:v1,239,242,unique exported JSON artifacts
+CE2_2019,format:v2,3,242,unique exported JSON artifacts
+CE2_2019,configured_control_nodes:selectableInput:v1,1572,239,nodes per indicated version cohort; not a percentage
+CE2_2019,configured_control_nodes:selectableInput:v2,53,3,nodes per indicated version cohort; not a percentage
+CE2_2019,configured_control_nodes:editableTextInput:v1,132,239,nodes per indicated version cohort; not a percentage
+CE2_2019,configured_control_nodes:editableTextInput:v2,0,3,nodes per indicated version cohort; not a percentage
+CE2_2019,configured_control_nodes:multipleChoicesInput:v1,224,239,nodes per indicated version cohort; not a percentage
+CE2_2019,configured_control_nodes:multipleChoicesInput:v2,0,3,nodes per indicated version cohort; not a percentage
+CE2_2019,configured_control_nodes:freeTextInput:v1,488,239,nodes per indicated version cohort; not a percentage
+CE2_2019,configured_control_nodes:freeTextInput:v2,2,3,nodes per indicated version cohort; not a percentage
+CE2_2019,configured_control_nodes:swappableInput:v1,42,239,nodes per indicated version cohort; not a percentage
+CE2_2019,configured_control_nodes:swappableInput:v2,0,3,nodes per indicated version cohort; not a percentage
+CE2_2019,filename_page:7,7,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:8,1,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:9,6,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:13,4,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:14,2,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:15,7,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:18,9,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:21,8,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:23,7,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:29,8,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:30,1,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:31,7,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:32,1,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:33,7,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:34,2,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:35,5,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:36,2,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:37,9,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:38,6,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:39,5,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:45,6,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:46,3,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:47,4,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:49,4,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:50,2,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:51,3,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:52,4,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:53,6,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:64,1,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:65,8,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:66,6,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:116,2,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:117,7,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:120,7,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:121,7,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:122,2,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:125,8,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:126,4,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:128,2,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:129,8,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:130,2,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:141,8,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:142,3,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:143,6,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:146,3,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:148,1,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:149,7,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:150,6,242,"artifacts; page is filename-inferred, not source-PDF index"
+CE2_2019,filename_page:151,8,242,"artifacts; page is filename-inferred, not source-PDF index"

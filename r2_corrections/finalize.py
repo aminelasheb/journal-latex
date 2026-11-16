@@ -1,6 +1,6 @@
 from pathlib import Path
 import hashlib,json,shutil,difflib,re,subprocess,zipfile
-R=Path(__file__).resolve().parents[1];O=R/'r2_corrections';B=O/'baseline'
+R=Path(__file__).resolve().parents[1];O=R/'r2_corrections';B=O/'baseline';(O/'deliverables').mkdir(exist_ok=True)
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def put(p,t):
  p=R/p;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(t.strip()+'\n',encoding='utf-8')
@@ -19,9 +19,9 @@ quality=json.loads((R/'analysis/quality_checks.json').read_text(encoding='utf-8'
 cit=json.loads((O/'verification.json').read_text(encoding='utf-8'))
 assert not quality['boundary_issues'] and not quality['overfull_boxes'] and not quality['unresolved_citations'] and not cit['rendered_link_errors']
 assert sha(R/'MALIN_Journal.pdf')==cit['pdf_sha256']
-shutil.copy2(R/'MALIN_Journal.pdf',R/'MALIN_Journal_R2.pdf')
-assert sha(R/'build/main.pdf')==sha(R/'MALIN_Journal_R2.pdf')
-final={'baseline_pdf_sha256':sha(B/'MALIN_Journal.pdf'),'final_pdf_sha256':sha(R/'MALIN_Journal_R2.pdf'),'pages':quality['pdf_pages'],'frozen_source_files_verified':sourcecheck,'published_tables_unchanged':True,'evaluation_equations_unchanged':True,'references_bib_unchanged':True,'main_tex_unchanged':True,'all_28_original_pdfs_unchanged':all(x['unchanged'] for x in quality['source_hashes']),'rendered_links_checked':cit['rendered_links_checked'],'rendered_link_errors':cit['rendered_link_errors'],'overfull_boxes':quality['overfull_boxes'],'unresolved_citations':quality['unresolved_citations'],'visual_review':'All27 rendered pages viewed via five contact sheets; all PDF text including captions/equations/references read in complete page batches.','build':'Established build/compile.ps1, clean intermediate archive, BibTeX then stable LaTeX passes','stopped_after_focused_R2':True}
+shutil.copy2(R/'MALIN_Journal.pdf',O/'deliverables/MALIN_Journal_R2.pdf')
+assert sha(R/'build/main.pdf')==sha(O/'deliverables/MALIN_Journal_R2.pdf')
+final={'baseline_pdf_sha256':sha(B/'MALIN_Journal.pdf'),'final_pdf_sha256':sha(O/'deliverables/MALIN_Journal_R2.pdf'),'pages':quality['pdf_pages'],'frozen_source_files_verified':sourcecheck,'published_tables_unchanged':True,'evaluation_equations_unchanged':True,'references_bib_unchanged':True,'main_tex_unchanged':True,'all_28_original_pdfs_unchanged':all(x['unchanged'] for x in quality['source_hashes']),'rendered_links_checked':cit['rendered_links_checked'],'rendered_link_errors':cit['rendered_link_errors'],'overfull_boxes':quality['overfull_boxes'],'unresolved_citations':quality['unresolved_citations'],'visual_review':'All27 rendered pages viewed via five contact sheets; all PDF text including captions/equations/references read in complete page batches.','build':'Established build/compile.ps1, clean intermediate archive, BibTeX then stable LaTeX passes','stopped_after_focused_R2':True}
 put('r2_corrections/final_verification.json',json.dumps(final,indent=2))
 put('R2_CORRECTION_REPORT.md',f'''# Focused R2 scientific corrections
 
