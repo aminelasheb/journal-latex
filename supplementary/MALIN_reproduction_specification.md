@@ -1,36 +1,35 @@
-# Independent structural reproduction — R2 correction
+# Reproduction commands and actual access tiers
 
-The procedure consumes authorized ZIP archives directly. No cached record list, UUID, schema verdict or prior acceptance flag is passed into cohort selection or either validator. Root paths/namespaces are acquisition configuration; expected totals are evaluated only after computation.
+Extract MALIN_S1_S2_Final_Candidate.zip into a fresh directory. Run from that directory. Python3.12.14 was used locally. No source checkout is bundled. No absolute development path is needed: supply explicit paths for authorized inputs. Two isolated environments avoid conflating Pydantic versions.
 
-## Actual execution
+## Tier1 — entirely original material, standard library only
+`python standalone_checks.py`
+Eight helper assertions check exact code-point/space/line-break distinctions, null/absence, explicit bank entries and strict duplicate-key rejection. These are original utility tests, not execution of the historical model or real-cohort validation.
 
-Python 3.12.14; Pydantic 2.10.6; jsonschema 4.26.0; actual frozen historical schema and marker-isolated model source checked by hashes.
+## Tier2 — exact authorized source contracts
+Create a Python3.12 environment and install requirements-interface.txt (Pydantic2.14.3 and pinned transitive requirements). Set MALIN_SOURCE_SNAPSHOT to a directory containing the exact source layout and hashes in S2/source_manifest.json. The interface route needs only patty/backend/patty/extraction/extracted.py and latest/classification/src/exercise_classifier.py.
+`python authorized_edge_checks.py`
+This executes the existing40 model/consumer assertions and six precise content/type checks, with separate outputs. It does not infer46 independent exercises. No model provider, weights, database or browser is invoked.
 
-| Quantity | Newly recomputed | Previously reported comparison |
-|---|---:|---:|
-| JSON member occurrences, including duplicates | 556 | 556 |
-| Namespace/canonical-content artifacts | 278 | 278 |
-| JSON parsing passes | 278 | 278 |
-| Strict Draft2020-12 schema passes | 225 | 225 |
-| Isolated pinned-model passes | 278 | 278 |
-| Namespace/filename identities | 277 | 277 |
+For original counterexamples: `python reproduce_counterexamples.py` (same source requirement). Both behaviors must return true; this executes the retained illustrative version1, not the corrected converter.
 
-CM1:36/36 parse,31/36 strict,36/36 pinned-model; CE2:242/242 parse,194/242 strict,242/242 pinned-model. Versions275v1/3v2. Two different CE2 P52Ex1 contents remain distinct. The recomputed canonical identity set and per-artifact strict/model outcomes agree with the old cache in a separate posthoc comparison. No cached verdict serves as a newly measured result.
+## Tier2 — historical schema fixtures
+Use a separate environment with requirements-structural.txt (Pydantic2.10.6/jsonschema4.26.0 plus pinned transitive requirements). The exact schema and adapted.py hashes are in the source manifest. Set MALIN_SOURCE_SNAPSHOT.
+`python r2_corrections/structural_validation/check_fixtures.py`
+Expected7/7 literal expectations; original JSON/ZIP fixtures contain no textbook content. The actual historical schema/model still require authorized access. The test is not entirely self-contained without those two files.
 
-## Exact selection and checking
+## Tier3 — protected export archives
+Obtain the four permitted source ZIPs at the hashes in S2/strict_schema_failure_causes.json / original independent_results.json. Fill r2_corrections/structural_validation/archives_config.template.json with local paths; original protected archives are not bundled.
+`python r2_corrections/structural_validation/reproduce.py --archives-config CONFIG --snapshot SNAPSHOT --output results.json --expect r2_corrections/structural_validation/expected_previous_counts.json`
+Expected totals are compared after calculation; no cached verdict is an input. For cause accounting:
+`python failure_accounting.py --config CONFIG --snapshot SNAPSHOT --output causes`
+Both scripts use standard installed packages; optional --deps paths are local convenience only. The latter recomputes every full-schema verdict and diagnostic cause from source bytes, never from S2 verdict tables.
 
-reproduce.py bounds recursion at3,10,000members/archive,32MiB/member,256MiB cumulative uncompressed bytes and ratio1,000. Unsafe traversal/absolute/drive/control-character/symlink members fail closed. Nothing is extracted or executed from archives. Nested textbook namespaces are explicit filename-based acquisition labels; they are not source-exercise provenance. UTF-8/BOM parsing rejects duplicate keys and nonstandard constants. Parsed objects are canonicalized with sort_keys=True, ensure_ascii=False, separators comma/colon, allow_nan=False, UTF-8. Deduplication uses namespace plus canonical SHA256, not filename. Invalid JSON has a separate namespace/raw-digest identity and remains a failed artifact, rather than being silently dropped. Duplicate ZipInfo entries are read individually. Actual Draft202012Validator and historical Exercise.model_validate run on each selected body. Results contain metadata/errors without protected text values.
+## Tier4 — presently unreproducible stronger claims
+No supplied reproduction demonstrates a matched production extraction→classification→adaptation→HTML trace, deployed rendering/approval, learner access or pedagogical equivalence. Historical metric inconsistencies require original predictions not supplied here.
 
-## Copyright-free route
+## Actual fresh replay
+tests/fresh_replay.json records local fresh-directory replay:8/8 original utility assertions,40/40 historical-contract assertions plus6/6 content/type edges,7/7 historical-schema fixture expectations. Real archives were recomputed once for the new accounting question, yielding278/225/278. The first edge-test draft removed the fixture's required image marker while keeping images=true and correctly failed the image invariant; the corrected CRLF fixture retains the marker. This fixture construction mistake is not a converter defect. No external independent team execution is claimed.
 
-structural_validation/check_fixtures.py creates original valid, strict-extra-property-invalid and unsupported-version bodies. An original nested ZIP includes equivalent serializations and distinct content sharing a filename. Seven expectation checks pass:5occurrences→4artifacts,4parsepasses,2strictpasses,3pinned-modelpasses,3namespace/filenameidentities, and unsafe-path rejection. This tests checker mechanics, not real adaptation quality. Fixture expectations are encoded before execution.
 
-## Replay and access
-
-Install Python3.12, pydantic==2.10.6 and jsonschema==4.26.0 in an isolated environment. Obtain the two historical source files at their stated hashes and the authorized four archives. Complete archives_config.template.json with paths/namespaces. Run `python reproduce.py --archives-config CONFIG --snapshot SNAPSHOT --output RESULTS` (optional --deps locations for existing packages). With --expect, comparison occurs after results are computed and never changes them. An expected-count mismatch exits unsuccessfully while retaining actual results. Local data-free package contains code/config templates/fixtures; protected exports and third-party sources are excluded. Controlled-access procedure is prepared, not represented as an approved public service. No DOI or release is claimed.
-
-This reproduces finite structural checks, not generation provenance, renderer behavior, pedagogy, accessibility or production integration.
-
-## Distribution and source access
-
-Versioned local candidate: r2_corrections/release_candidate. CONTROLLED_ACCESS.md lists exact source requests, hash verification and permissions/contact decisions. Separate interface and structural environments are required. Old deep_schema_check.py cached flags are not inputs to the independent route. All original evidence is preserved. Public distribution is pending author/rights-holder approval.
+The versioned local bundle is final_reviewer_corrections/MALIN_S1_S2_Final_Candidate.zip. Access/rights matrix and controlled-input instructions are inside; no public deposit exists.

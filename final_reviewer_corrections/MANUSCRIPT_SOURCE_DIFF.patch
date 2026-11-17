@@ -1,0 +1,1014 @@
+--- a/main.tex
++++ b/main.tex
+@@ -43,11 +43,14 @@
+ \input{sections/background}
+ \section{Method details}
+ \label{sec:methods}
++\subsection{Review design and comparative methods}
+ \input{sections/review_design}
+ \input{sections/literature}
++\subsection{Preservation decisions and implementation evidence}
+ \input{sections/preparation}
+ \input{sections/components}
+ \input{sections/workflow}
++\subsection{Verification and methodological implications}
+ \input{sections/evaluation}
+ \input{sections/discussion}
+ \input{sections/conclusion}
+--- a/MANUSCRIPT_STATUS.md
++++ b/MANUSCRIPT_STATUS.md
+@@ -1,3 +1,5 @@
++> État courant17novembre2026 : `MALIN_Journal.pdf`,28pages. Rapport et vérification dans `final_reviewer_corrections/`. Les notes R2 ci-dessous sont historiques ; la disponibilité publique et la conformité finale du résumé graphique ne sont pas établies.
++
+ > Repère courant après rangement : ouvrir `MALIN_Journal.pdf` (R2, 27 pages). La copie nommée R2 est conservée dans `r2_corrections/deliverables/`. Les anciens rapports cités ci-dessous sont localisés dans `reports/INDEX.md`. Les notes historiques sont conservées.
+ 
+ > Mise à jour du 16 novembre 2026 : R1 et la récupération scientifique sont terminés ; R2 a été annulé à votre demande. Le PDF courant contient26pages. Les nouveaux résultats sont24contrôles synthétiques déterministes et la vérification ciblée des278artefacts avec Pydantic2.10.6. Il ne s’agit pas d’une validation de la chaîne de production. Voir recovery/MANUSCRIPT_REVISION_REPORT.md, FINAL_VERIFICATION.json et FINAL_SUBMISSION_BLOCKERS.md pour l’état actuel ; les notes suivantes conservent l’historique antérieur.
+--- a/README.md
++++ b/README.md
+@@ -1,6 +1,6 @@
+ # MALIN — manuscrit MethodsX
+ 
+-**Document à ouvrir : [MALIN_Journal.pdf](MALIN_Journal.pdf)** — version R2 corrigée, 27 pages.
++**Document à ouvrir : [MALIN_Journal.pdf](MALIN_Journal.pdf)** — version corrigée après les reviews, 28 pages.
+ 
+ Titre : *MALIN: Preserving Textbook Exercises across Extraction, Classification and Review-Enabled Adaptation*.
+ 
+@@ -36,3 +36,6 @@
+ Les auteurs doivent encore confirmer les déclarations, la validation humaine et les modalités autorisées de diffusion. Les textes anciens conservés dans les historiques décrivent leurs versions respectives ; ils ne remplacent pas les rapports R2 courants.
+ 
+ Le rangement n’a modifié ni le manuscrit, ni ses résultats, ni les PDF documentaires d’origine. Aucun fichier de preuve n’a été supprimé. Les anciens chemins et les sauvegardes sont répertoriés dans `reports/organization/`.
++
++
++Dernière correction du17novembre2026 : voir `final_reviewer_corrections/SCIENTIFIC_REVISION_REPORT.md` et `REMAINING_HUMAN_ACTIONS.md`. Les53 échecs sont expliqués, les tests ciblés passent et S1/S2 sont préparés localement. La diffusion, les déclarations et le résumé graphique restent à valider par les auteurs.
+--- a/references.bib
++++ b/references.bib
+@@ -247,3 +247,18 @@
+  author={{World Wide Web Consortium}},title={{Web Content Accessibility Guidelines (WCAG) 2.2}},year={2024},
+  url={https://www.w3.org/TR/2024/REC-WCAG22-20241212/},note={{W3C} Recommendation, 12 December 2024}
+ }
++
++@techreport{qti3,
++ author={{1EdTech Consortium}}, title={{Question \& Test Interoperability (QTI) 3.0 Best Practices and Implementation Guide}}, institution={1EdTech Consortium}, year={2024}, note={Specification version 3.0.1; document version 2.0, 1 October 2024}, url={https://www.imsglobal.org/spec/qti/v3p0/impl}}
++@misc{h5pspec,
++ author={{H5P}}, title={{The .h5p Specification}}, note={Official developer documentation, accessed 17 November 2026}, url={https://h5p.org/documentation/developers/h5p-specification}}
++@techreport{provo,
++ author={Lebo, Timothy and Sahoo, Satya and McGuinness, Deborah}, title={{PROV-O: The PROV Ontology}}, institution={World Wide Web Consortium}, year={2013}, note={W3C Recommendation, 30 April 2013; editors}, url={https://www.w3.org/TR/2013/REC-prov-o-20130430/}}
++@techreport{epuba11y,
++ author={{World Wide Web Consortium}}, title={{EPUB Accessibility 1.1: Conformance and Discoverability Requirements for EPUB Publications}}, institution={W3C}, year={2024}, note={W3C Recommendation, 17 October 2024}, url={https://www.w3.org/TR/2024/REC-epub-a11y-11-20241017/}}
++@misc{olmocr2,
++ author={Poznanski, Jake and Soldaini, Luca and Lo, Kyle}, title={{olmOCR 2: Unit Test Rewards for Document OCR}}, year={2025}, note={arXiv preprint 2510.19817, version 1, 22 October 2025}, url={https://arxiv.org/abs/2510.19817v1}}
++@techreport{jsonschemaval,
++ author={Wright, Austin and Andrews, Henry and Hutton, Ben}, title={{JSON Schema Validation: A Vocabulary for Structural Validation of JSON}}, institution={JSON Schema}, year={2022}, note={draft-bhutton-json-schema-validation-01, 16 June 2022; Internet-Draft, not an RFC}, url={https://json-schema.org/draft/2020-12/json-schema-validation}}
++
++@misc{daisyepub, author={{DAISY Consortium}}, title={{EPUB}}, note={Official standard overview, Purpose and Features; accessed 17 November 2026}, url={https://daisy.org/activities/standards/epub/}}
+--- a/sections/components.tex
++++ b/sections/components.tex
+@@ -1,6 +1,6 @@
+-\subsection{Extraction: from PDF evidence to a structured exercise}
++\subsubsection{Extraction: from PDF evidence to a structured exercise}
+ \label{sec:components}
+-\subsubsection{Inputs and complementary processing branches}
++\paragraph{Inputs and complementary processing branches}
+ 
+ The DB\&IS method processes a page through two complementary branches \cite[Sec.~3; PDF pp.~8--12]{lasheb2026hybrid}. Native text is extracted with typographic information, including font family, size, color, dominant style and local overrides. The visual branch detects exercise-related illustrations with YOLOv11x, produces crops, and annotates the page with bounding boxes and identifiers. The Gemini configuration generates structured exercises in one multimodal request from the annotated page and, when available, the text--style map. The local Llama/Qwen configurations instead use sequential textual/semantic extraction and visual crop-association requests, followed by deterministic merging. Their comparison therefore changes prompting and orchestration as well as the VLM.
+ 
+@@ -9,7 +9,7 @@
+ \forall k\in\Gamma(Y),\quad \pi(k)\in\mathcal F,
+ \label{eq:crop}
+ \end{equation}
+-where $Y$ is the structured output, $\Gamma(Y)$ its referenced crop identifiers, and $\mathcal F$ the set of extracted image files. Equation~\ref{eq:crop} restates the source's crop-existence constraint; it does not establish that a referenced crop belongs to the correct exercise.
++where $Y$ is the structured output, $\Gamma(Y)$ its referenced crop identifiers, and $\mathcal F$ the set of extracted image files; $\pi$ maps a referenced crop identifier to its extracted file. Equation~\ref{eq:crop} restates the source's crop-existence constraint; it does not establish that a referenced crop belongs to the correct exercise.
+ 
+ The source presents a consistency-penalized decoding formulation but operationalizes it through output validation and regular-expression corrections. This is post-generation consistency checking rather than jointly trained constrained decoding. A later alignment step uses regular expressions and sequence matching to restore style metadata from the original text--style map. This separation helps identify distinct responsibilities, but style reconstruction should not be interpreted as a mathematical guarantee of textual fidelity. Token substitutions, repeated phrases and ambiguous alignments still require assessment.
+ 
+@@ -20,7 +20,7 @@
+ \caption{Original technical reconstruction of the latest published extraction method \cite[Secs.~3--4]{lasheb2026hybrid}. Native text and styles anchor content; the rendered page and identified crops support visual organization. Crop validation establishes file existence, not correct pedagogical ownership. The no-native-text route has a distinct fidelity condition. This diagram represents the published method, not an executable description of the text--style working tree: the latter uses PyMuPDF and does not establish the illustrated crop validation or alignment-based style restoration. Diagram code: OpenAI Codex assistance (model version not retained); TikZ rendering.}
+ \label{fig:hybridarchitecture}\end{figure}
+ 
+-\subsubsection{Semantic representation and preservation}
++\paragraph{Semantic representation and preservation}
+ The output is useful downstream because its fields have operational meanings. The instruction describes the action; the statement contains the items on which to act; an example demonstrates the expected transformation; hints and labels supply auxiliary information. Their separation permits classification and adaptation to consume different views of the same exercise. A crop identifier links a visual asset to the generated structure without embedding an untraceable description in place of the image.
+ 
+ Text and style have different preservation obligations. The source text is protected evidence: blanks, punctuation, accents and deliberately abnormal forms may be the subject of the exercise. Styles help recover grouping and pedagogical emphasis, but should not be treated as sufficient semantic labels. A color can encode a response target in one book and decoration in another. Consequently, well-formed JSON, valid crop paths and plausible typography are necessary checks, but cannot establish complete exercise correctness.
+@@ -29,9 +29,9 @@
+ 
+ \input{sections/latest_implementation}
+ 
+-\subsection{Classification: converting exercise content into an adaptation decision}
++\subsubsection{Classification: converting exercise content into an adaptation decision}
+ \label{sec:classification}
+-\subsubsection{Prediction target and published evidence}
++\paragraph{Prediction target and published evidence}
+ 
+ The international classification study constructs 2,566 single-label exercises from three French textbooks, retaining 32 adaptation classes \cite{lincker2023classification}. Its data are noisy both because extraction can fail and because educational statements intentionally contain fragments, blanks or abnormal language. A language model that automatically ``corrects'' such content can remove the very feature the exercise teaches the learner to analyze.
+ 
+@@ -40,7 +40,7 @@
+ The main result, accuracy 0.802 and macro-F1 0.714, must be read with the minority-class subset accuracy of 0.583 \cite[Table~1]{lincker2023classification}. Focal loss and undersampling do not consistently solve the difficulty in this setting. This discourages treating a single imbalance technique as a sufficient methodological fix. At application time, the presence of poorly supported classes motivates review, abstention and explicit handling of atypical or multiple-operation exercises. Such application safeguards are recommendations here, unless their implementation is specifically documented.
+ 
+ 
+-\subsubsection{The interface to adaptation}
++\paragraph{The interface to adaptation}
+ Adaptation categories have a different purpose from subject labels. They describe how the activity can be presented and answered. A word-selection task, a constrained completion and an open written response may require different controls even when they concern the same grammatical concept. Classification therefore provides a routing decision between semantic extraction and generation; it does not itself produce an accessible resource or infer an individual learner's needs.
+ 
+ The platform's separate classification form makes this interface concrete \cite{malinplatform}. It accepts page/exercise identifiers, a combined \texttt{instruction\_hint\_example} field and a \texttt{statement} field, or a TSV containing these fields. It displays a vocabulary of adaptation categories and offers an option to run adaptations after classification. These observations support an explicit transition between stages. They do not identify the exact deployed checkpoint, ensemble configuration or mapping from the 2023/2025 label inventories to the current vocabulary. That mapping must be versioned before published classifier scores can be assigned to the deployed service.
+@@ -53,9 +53,9 @@
+ The latest consumer constructs a different pair: nonempty instruction, hint and example are joined by spaces; word-bank labels, in their original order, precede the statement with newline separators. Null text becomes an empty string. Original structured fields remain alongside the derived inputs and appended \texttt{classification}. Thus identical routing vocabularies do not imply identical classifier inputs, checkpoints or a verified import of decisions into Patty. The published 32-class study and the 29-name textual route have no recovered checkpoint-to-label correspondence; a speculative class mapping would not justify transferring their scores.
+ 
+ 
+-\subsection{Adaptation: from category to interactive learning resource}
++\subsubsection{Adaptation: from category to interactive learning resource}
+ \label{sec:adaptation}
+-\subsubsection{Constrained generation and rendering}
++\paragraph{Constrained generation and rendering}
+ 
+ The thesis describes cross-component adaptation \cite[Sec.~7.2; PDF pp.~165--167]{lincker2025thesis}. A structured and classified exercise selects a category-specific prompt. A language model produces an adapted JSON representation containing text and response controls, including \texttt{freeTextInput}, \texttt{selectableInput} and \texttt{multipleChoiceInput}. The output is converted into interactive HTML. The platform allows users to correct, modify and validate the outputs of extraction, classification and adaptation.
+ 
+@@ -68,7 +68,7 @@
+ 
+ The exact component names also show why representation versions matter. The thesis uses names such as \texttt{multipleChoiceInput}, whereas the inspected interface exposes \texttt{multipleChoicesInput}. The names belong to distinct representation versions. The implemented schema version and conversion rules must be stated for a reproducible experiment.
+ 
+-\subsubsection{Generation, constraints and operator review}
++\paragraph{Generation, constraints and operator review}
+ The worker sends stored exercise full text with the system prompt for the chosen class. A direct sandbox batch can instead accept typed or imported text, including text entries inside ZIP files. Settings can have parent versions; each adaptation links to its specific settings and provider/model instead of resolving the current settings at read time. Historical options include \texttt{gemini-2.0-flash}, \texttt{gpt-4o-2024-08-06} and \texttt{mistral-medium-2505}, not performance comparisons. The adapter can request JSON in text, a JSON object, or a schema-constrained response. OpenAI and Mistral implement structured requests; the reference Gemini adapter falls back from provider schema to JSON object mode. Local Pydantic validation remains in the response path.
+ 
+ Generation is LLM-based, with typed validation and deterministic rendering. Version~1 defines one exercise layout; version~2 can represent several phases. In schema mode the operator can constrain which components appear in each field (Table~\ref{tab:pattycontrols}). Syntax and schema do not ensure preservation of instructional content, absence of answer leakage, or correct crop linkage. Operators can inspect previews, reclassify, request conversational adjustments, edit typed JSON, remove the last adjustment, and approve or unapprove; changing an adjustment or manual edit clears the approval marker.
+@@ -86,9 +86,9 @@
+ \texttt{splitWordInput} & Select a division within a supplied word.\\\bottomrule
+ \end{tabularx}\end{table}
+ 
+-The actual exported representations make this generation-to-rendering contract concrete. In the 2019 textbook export cohort, v1 organizes instruction, example, hint and statement pages in one body; v2 places these fields inside phases and can specify generated statement pages. Five response-control kinds occur in those bodies: \texttt{freeTextInput}, \texttt{multipleChoicesInput}, \texttt{selectableInput}, \texttt{swappableInput} and \texttt{editableTextInput}. Across the 278 bodies, record-level counts are 114 for free text, 42 for multiple choice, 80 for selection, four for swapping and 38 for editable text. Generator descriptors are excluded from these counts. The supported \texttt{splitWordInput} type was not observed. Generator descriptors and template nodes are not equivalent to already materialized learner controls. These distinctions require a versioned output contract before rendering; newer serialization alone does not establish a better adaptation. The corresponding finite-cohort checks are reported in Section~\ref{sec:exportverification}.
++The actual exported representations make this generation-to-rendering contract concrete. In the 2019 textbook export cohort, v1 organizes instruction, example, hint and statement pages in one body; v2 places these fields inside phases and can specify generated statement pages. Five response-control kinds occur in those bodies: \texttt{freeTextInput}, \texttt{multipleChoicesInput}, \texttt{selectableInput}, \texttt{swappableInput} and \texttt{editableTextInput}. Across the 278 bodies, record-level counts are 114 for free text, 42 for multiple choice, 80 for selection, four for swapping and 38 for editable text. The unit is presence of a materialized control kind in a distinct JSON body, counted at most once per kind; generator descriptors are excluded. One body contains both free-text and selection controls and one has no materialized controls, so the sum of counts equaling 278 is coincidental. The supported \texttt{splitWordInput} type was not observed. Generator descriptors and template nodes are not equivalent to already materialized learner controls. These distinctions require a versioned output contract before rendering; newer serialization alone does not establish a better adaptation. The corresponding finite-cohort checks are reported in Section~\ref{sec:exportverification}.
+ 
+-\subsubsection{Visual information and the limits of automatic adaptation}
++\paragraph{Visual information and the limits of automatic adaptation}
+ 
+ The illustration study uses 652 image--text pairs from three French textbooks, including 408 training/validation pairs and 244 pairs from an unseen publisher for testing \cite{yadav2025}. Experts define three roles: essential images are needed to understand or solve an activity; informative images provide supplementary information; decorative images are not needed for the target activity. These are contextual roles, not intrinsic visual categories.
+ 
+--- a/sections/conclusion.tex
++++ b/sections/conclusion.tex
+@@ -1,6 +1,6 @@
+ \section{Conclusion}
+ Accessible textbook transformation depends on preserving the exercise across successive representations. Native text and visual evidence support extraction; semantic fields supply adaptation-category prediction; the category and concrete settings constrain generation; typed output supports rendering and expert correction. A routing label or schema-valid body alone cannot preserve instructional purpose.
+ 
+-The review identifies three transferable requirements. Source characters and instructional roles must remain recoverable alongside derived classifier inputs. Interface conversion must report unsupported information, as demonstrated by the synthetic rejection/default counterexample and the 40-assertion prototype suite on one exercise and controlled mutations. Finally, validation must distinguish native acceptance, serialized-field preservation, educational judgments and functional access. Independent archive-to-verdict recomputation shows 225/278 historical strict-schema compatibility and 278/278 isolated-model acceptance, including the pinned Pydantic version; these are descriptive artifact results, not whole-chain adaptation accuracy.
++The review identifies three transferable requirements. Source characters and instructional roles must remain recoverable alongside derived classifier inputs. Interface conversion must report unsupported information, as demonstrated by the synthetic rejection/default counterexample and selected interface assertions and exact-character/type checks on one exercise and controlled mutations. Finally, validation must distinguish native acceptance, serialized-field preservation, educational judgments and functional access. Independent archive-to-verdict recomputation shows 225/278 historical strict-schema compatibility and 278/278 isolated-model acceptance, including the pinned Pydantic version; these are descriptive artifact results, not whole-chain adaptation accuracy.
+ 
+ A verified interchange trace between the latest extraction/classification implementation and Patty adaptation remains absent. The preservation framework and isolated prototype provide a basis for such integration, without establishing a production bridge or a new end-to-end algorithm. Future evaluation should follow the complete exercise, including source evidence, required visual information, response action and review history, to determine whether automation preserves instructional intent and supports accessible use.
+--- a/sections/declarations.tex
++++ b/sections/declarations.tex
+@@ -2,7 +2,7 @@
+ No new human or animal experiment or participant-level dataset is reported. Participant studies are discussed as described in the cited sources. Their approvals do not extend automatically to future integrated-system or learner evaluations.
+ 
+ \section*{Data and code availability}
+-The analysis uses cited literature, privately frozen selected source files and a restricted convenience collection of adaptation exports. S1 contains the documentary inventory, targeted selection protocol and comparison matrix. S2 contains the original synthetic fixture, experimental converter, test expectations/results, exact source-hash/locator records and reproduction procedures. The versioned local S1/S2 package includes an access procedure and hash manifest. Original scripts and synthetic fixtures can be reviewed separately; exact third-party source files and export ZIPs are provided only after rights-holder authorization, with identity verified against the manifest. The procedure specifies a minimal source request, input-hash matching and independent replay, but release approval and a durable distribution contact remain to be supplied by the authors. No public deposit or granted access is asserted. Third-party source redistribution and access to original textbooks/exports require rights clearance. The reference Patty commit is \texttt{9bc8e7e} \cite{pattyaudit}; source snapshots do not establish deployment identity. Original predictions needed to resolve published numerical inconsistencies and generation/review provenance for the export cohort remain unavailable.
++S1 contains the documentary inventory, criterion comparison, operational specification and worked decision record. S2 contains the original fixture/SVG, converter, expectations/results, strict input decoder, archive and failure-accounting scripts, content-free per-body verdicts, source hashes and reproduction commands. A versioned local candidate separates three access tiers: original utility checks requiring no source checkout; model/schema-linked tests requiring four specified frozen source files; and real-cohort replay additionally requiring four protected ZIPs. No third-party source or textbook-derived body is redistributed in the candidate, and no public deposit or granted access is asserted. The access matrix specifies exact file/hash requests and rights-review steps. External distribution arrangements and a responsible institutional contact are not established. Historical predictions and generation/review provenance remain unavailable. The reference source is identified by commit \texttt{9bc8e7e} \cite{pattyaudit}, without assuming the external repository link currently grants access.
+ 
+ \section*{Declaration of generative AI and AI-assisted technologies in the manuscript preparation process}
+ OpenAI Codex assisted documentary extraction and analysis, bibliographic checking, English drafting, LaTeX preparation and explanatory vector-diagram code. The diagrams are conceptual syntheses, not experimental images; no textbook screenshots or exercise panels are reproduced. Responsibility for scientific interpretation, accuracy and the final text rests with the human authors.
+@@ -11,4 +11,4 @@
+ The underlying MALIN project was supported by the French Agence Nationale de la Recherche under grant ANR-21-CE38-0014 \cite{anrmalin}.
+ 
+ \section*{Supplementary material and/or additional information}
+-S1: documentary inventory, targeted Review selection, criterion-based comparison with primary locators and the preservation decision records. S2: revised original synthetic interface example, 40 assertion results, archive-to-cohort/schema/model verification, copyright-free checker fixtures, source evidence identifiers and access procedures. Protected textbook pages and adapted bodies are excluded. Third-party source access remains permission-dependent.
++S1: documentary inventory, targeted Review selection, criterion-based comparison with primary locators and the preservation decision records. S2: original synthetic interface example and finite assertion results; exact-character/type and strict-decoding checks; archive-to-cohort/schema/model and complete cause accounting; content-free verdicts; original fixtures, source identifiers, dependency pins and access-tier commands. Protected textbook pages and adapted bodies are excluded. Third-party source access remains permission-dependent.
+--- a/sections/discussion.tex
++++ b/sections/discussion.tex
+@@ -1,13 +1,13 @@
+-\subsection{Discussion}
++\subsubsection{Methodological implications and limits}
+ \label{sec:discussion}
+-\subsubsection{Methodological implications}
++\paragraph{Methodological implications}
+ The strongest combined finding is a convergence of requirements and technical mechanisms. Activity-based modeling provides semantic units; classification connects exercises to adaptation choices; visual extraction handles page regions; hybrid extraction explicitly associates text and image assets; and the thesis documents an implemented pathway to interactive output \cite{lincker2023model,lincker2023classification,lasheb2026hybrid,lincker2025thesis}. The resulting dependency is reusable: preserving instructional roles supports classifier inputs, and the category plus concrete settings determines the generation request. The contract table makes those dependencies inspectable across versions without equating the implementations.
+ 
+ The research also provides negative or qualified findings that should shape the workflow. High in-collection token scores can fall under a collection shift. Minority categories remain difficult despite respectable overall accuracy. Image-role classification does not automatically improve when image features are added. Generative extraction can lose characters while producing plausible structure. These observations favor task-specific component selection, content-preservation checks and expert supervision over a uniform assumption that a larger multimodal model solves every stage.
+ 
+ The thesis documents connected processing and correction operations, and platform observations corroborate stage options and rendered outputs \cite{lincker2025thesis,malinplatform}. Implementation and validation nevertheless remain distinct. In the reference source, approval is recorded without gating export, and an unsuccessful selected output can be omitted \cite{pattyaudit}. Consequently, export availability cannot establish completeness or acceptance. Deployment-level quality requires a release-linked trace and measurements before human correction.
+ 
+-\subsubsection{Pedagogical fidelity as a non-negotiable target}
++\paragraph{Pedagogical fidelity as a non-negotiable target}
+ Faithful adaptation is not always literal copying. Instructions may change when a handwriting action is replaced by a selection or keyboard response. However, the information and reasoning demanded of the learner should remain controlled. The task objective determines which modifications are legitimate. Automatic grammatical correction of a deliberately faulty sentence, restoration of missing punctuation or an explanatory description that gives away the answer can make a superficially polished output scientifically and pedagogically invalid.
+ 
+ This requirement complicates both generation and evaluation. A single reference adaptation may be insufficient because multiple interfaces can preserve the same learning objective. Conversely, semantic similarity to a reference may tolerate an omission that changes the task. A suitable assessment must therefore combine exact checks on protected source content with expert criteria for authorized changes. Visual descriptions need the same distinction between supplying necessary perceptual access and supplying the inference the learner should make \cite{lincker2025thesis}.
+@@ -17,23 +17,23 @@
+ 
+ The diversity of learner profiles further limits a universal adaptation rule. A digital manipulation may reduce a motor barrier for one learner while adding navigation demands for another. The contextual cognitive studies and expert transcription observations support careful requirement analysis, not a fixed profile inferred from a diagnostic label \cite{gomez2020,pacini2025}. User configuration should be documented as a decision with evidence and review, rather than represented as automatically personalized treatment.
+ 
+-\subsubsection{Generalization and sampling}
++\paragraph{Generalization and sampling}
+ The available computational studies are concentrated on French primary-school language material. Different school subjects change both the page grammar and the relationship between source content and response action. Mathematics adds quantities, spatial arrangements, symbols and geometric constructions; history and science may add linked documents or complex diagrams. The core workflow described here has not been shown to cover those demands across the curriculum.
+ 
+ The corpus size available to a project is not the same as the sample used to validate a detector. Likewise, hundreds of exercises from a few books can contain less independent layout diversity than their count suggests. Future evaluations should report both exercise counts and the number of books, collections and publishers. Confidence intervals and comparisons should account for clustering within documents. Repeated seeds are useful for small imbalanced classification sets, but do not replace evaluation on genuinely held-out collections.
+ 
+ Claims about cross-language or cross-script transfer should be distinguished from exploratory checks. A few successful pages can motivate a larger study without establishing a quantified international generalization result. A method's ability to accept an image also does not prove equivalent handling of scans, handwriting, low resolution or mixed text directions. These conditions should be designed into the test matrix rather than summarized by a single generality statement.
+ 
+-\subsubsection{Reproducibility under source restrictions}
++\paragraph{Reproducibility under source restrictions}
+ Copyright restrictions recur throughout the MALIN literature. They constrain redistribution of original pages and can hinder independent replication. They do not eliminate the possibility of releasing schemas, label definitions, split identifiers where permissible, synthetic or openly licensed examples, prompts, scoring code and versioned model configurations. Such releases would separate reproducibility of the method from public redistribution of protected source content.
+ 
+ The reviewed repositories provide evidence of development, but a link alone does not establish that all dependencies, weights and configuration files required for reproduction are available and consistent. Cloud model names can also denote changing services. Each evaluation should preserve exact model identifiers, dates, generation settings and raw outputs, together with a statement of which artefacts can be shared. Backend performance cannot be inferred from repository availability.
+ 
+-The real export cohort further distinguishes an adaptation body from a reproducible transformation record. Its v1/v2 structures and strict-versus-permissive validation results provide direct technical evidence for version-aware interchange. A parser may accept additional display parameters without certifying their preservation, and a structurally accepted image node still requires its source asset and mapping. Reproducibility consequently needs both the body and the versioned context that interprets it. The structural analysis is repeatable with permitted access to the archived inputs; it does not reconstruct their generation or certify their use by the deployed renderer.
++The real export cohort further distinguishes an adaptation body from a reproducible transformation record. Its v1/v2 structures and strict-versus-permissive validation results illustrate divergence between a historical strict comparator and permissive acceptance. A parser may accept additional display parameters without certifying their preservation, and a structurally accepted image node still requires its source asset and mapping. Reproducibility consequently needs both the body and the versioned context that interprets it. The structural analysis is repeatable with permitted access to the archived inputs; it does not reconstruct their generation or certify their use by the deployed renderer.
+ 
+-\subsubsection{Scope and scientific contribution}
++\paragraph{Scope and scientific contribution}
+ The documentary selection is project-centred, so selection bias is possible. The complementary literature search is targeted and does not justify claims of exhaustive coverage or universal novelty. The documents also vary in publication status and reporting detail. Posters and project summaries supply contextual or architectural information but weaker experimental evidence. The thesis is central to integration evidence, while its component results often overlap earlier papers and cannot be treated as additional independent studies.
+ 
+ The algorithms and component experiments are already published. The contribution of this synthesis is to specify stage dependencies, compare publication and implementation representations, and examine structural compatibility of real adapted bodies. These analyses identify where information is transformed, recomputed or potentially lost. The preservation decision procedure conditions component choices on evidence, checks and permitted downstream claims. The isolated prototype demonstrates selected mappings, rejections, native/sidecar consistency and envelope round-trip recovery on synthetic data; retained context is not authenticated provenance. It does not provide a production converter, general losslessness guarantee or new end-to-end algorithm.
+ 
+-The 278-body structural analysis strengthens evidence for version-aware output handling, while leaving integration effectiveness unresolved. A frozen implementation and an authorized matched exercise trace would support a reproducible processing demonstration. Demonstrating quality, reduced correction effort or accessible use would additionally require their respective evaluations.+The 278-body analysis is descriptive evidence about those stored representations and chosen validators; it does not establish that version-aware handling improves integration effectiveness. A frozen implementation and an authorized matched exercise trace would support a reproducible processing demonstration. Demonstrating quality, reduced correction effort or accessible use would additionally require their respective evaluations.--- a/sections/evaluation.tex
++++ b/sections/evaluation.tex
+@@ -1,6 +1,6 @@
+-\subsection{Technical evidence and validation boundaries}
++\subsubsection{Technical evidence and validation boundaries}
+ \label{sec:evaluation}
+-\subsubsection{Component-level evidence}
++\paragraph{Component-level evidence}
+ Table~\ref{tab:evidence} summarizes selected results using their original task units. Its rows are not a leaderboard. Some concern tokens or detected regions, others adaptation labels, image roles or extracted exercise content. Training material may also overlap across publications. Multiplying or averaging the numbers would imply a common population and a shared error model that the studies do not establish.
+ 
+ \begin{table}[htbp]
+@@ -18,9 +18,9 @@
+ \end{tabularx}
+ \end{table}
+ 
+-The thesis provides a useful caution about detection and content correctness. On a small 11-page, 69-exercise comparison, component-identification measures are high, yet whole-exercise exact match differs substantially between methods \cite[Tables~3.6--3.7; PDF pp.~70--71]{lincker2025thesis}. It reports exact match of 0.957 for LayoutLMv2, 0.797 for YOLOv10x and 0.652 for Gemini~2.0 Flash under that protocol. The first two recover text from native PDFs, whereas the VLM regenerates it from the page image. This is evidence for examining input conditions and text fidelity separately. It is not a controlled demonstration that one method dominates all scanned or heterogeneous documents.
++The thesis provides a useful caution about detection and content correctness. On a small 11-page, 69-exercise comparison, component-identification measures are high, yet whole-exercise exact match differs numerically between methods \cite[Tables~3.6--3.7; PDF pp.~70--71]{lincker2025thesis}. It reports exact match of 0.957 for LayoutLMv2, 0.797 for YOLOv10x and 0.652 for Gemini~2.0 Flash under that protocol. The first two recover text from native PDFs, whereas the VLM regenerates it from the page image. This is evidence for examining input conditions and text fidelity separately. It is not a controlled demonstration that one method dominates all scanned or heterogeneous documents.
+ 
+-\subsubsection{Hybrid extraction results}
++\paragraph{Hybrid extraction results}
+ The hybrid study compares complete model-and-prompt configurations on 100 pages and 791 annotated exercises from five publishers (Table~\ref{tab:hybrid}) \cite{lasheb2026hybrid}. Gemini uses one multimodal request; local Llama/Qwen use sequential semantic extraction and visual association with merging. These source-reported results do not isolate model architecture under identical prompting. Content F1 is syntax-sensitive source-defined fidelity, not whole-exercise exact match. Image recall concerns reported spatial alignment; it is separate from crop-file existence and correct exercise ownership. Exact matching/tokenization, image thresholds, missed/spurious-exercise denominators, source modality composition, overlap with training/prompt development and full configuration parity are not recoverable from the available description. Those unknowns limit reproduction and interpretation of the within-study ranking as well as comparisons with other parsers.
+ 
+ \begin{table}[htbp]
+@@ -44,31 +44,32 @@
+ G=R_{\mathrm{id}}\left(0.40F_{\mathrm{text}}+0.25S_{\mathrm{JSON}}+0.20R_{\mathrm{img}}+0.15S_{\mathrm{labels}}\right).
+ \label{eq:globalscore}
+ \end{equation}
+-The weights are explicitly described as heuristic \cite{lasheb2026hybrid}. They express priorities within extraction, not an empirically calibrated accessibility utility. A valid schema may receive a high score even when a pedagogically important character is wrong; a wrong image association can remain possible despite file existence. For comparison with general parsers, the component definitions, matching code and normalization rules must be available. Recomputation from displayed components gives 0.931588, 0.7851935, 0.773376 and 0.234821, differing from the reported composites by less than 0.0006; these differences are compatible with rounding. Full precision is needed for exact reconstruction, not to establish a substantive contradiction. ID recall multiplies the whole score, substantially penalizing the configuration with recall 0.380.
++Here $R_{\mathrm{id}}$, $F_{\mathrm{text}}$, $S_{\mathrm{JSON}}$, $R_{\mathrm{img}}$ and $S_{\mathrm{labels}}$ correspond respectively to the exercise-ID recall, content-text F1, JSON-structure, image-recall and labels rows of Table~\ref{tab:hybrid}. The weights are explicitly described as heuristic \cite{lasheb2026hybrid}. They express priorities within extraction, not an empirically calibrated accessibility utility. A valid schema may receive a high score even when a pedagogically important character is wrong; a wrong image association can remain possible despite file existence. For comparison with general parsers, the component definitions, matching code and normalization rules must be available. Recomputation from displayed components gives 0.931588, 0.7851935, 0.773376 and 0.234821, differing from the reported composites by less than 0.0006; these differences are compatible with propagated input rounding. For component uncertainty of $0.0005$, a conservative bound on the product is $0.00100025$ before rounding the displayed global score; S2 gives per-configuration arithmetic. This does not recover the unavailable underlying predictions. Full precision is needed for exact reconstruction, not to establish a substantive contradiction. ID recall multiplies the whole score, substantially penalizing the configuration with recall 0.380.
+ 
+-\subsubsection{Deterministic parser behavior}
++\paragraph{Deterministic parser behavior}
+ An isolated check used the reference release's deterministic image-exercise test adapters \cite{pattyaudit}. Extraction returned five crop placeholders; the valid v2 adaptation referenced three, each followed by a free-text control. The extraction parser distinguished non-JSON, wrong-shaped JSON, an exception and a valid empty list. This fixture checks parser and contract behavior, rather than semantic loss. It does not execute YOLO, CamemBERT, provider inference, persistence or browser rendering. The repository's wider Cypress classification-to-HTML test was examined but not executed.
+ 
+ 
+-\subsubsection{Executed synthetic interface-preservation example}
++\paragraph{Executed synthetic interface-preservation example}
+ \label{sec:interfacevalidation}
+ An original French exercise includes an instruction, statement, hint, example, two-word bank, references, an intentional blank, accents/punctuation and an original SVG asset. Source identity, page and schema identifiers are separate prototype context; \texttt{CliqueEcrire} is explicitly manually assigned, not predicted. The JSON follows the latest prompt/consumer fields. The source snapshot and actual historical extraction model are isolated from inference, persistence and rendering. Expected outcomes were encoded as literal assertions before execution.
+ 
+-The raw English record is rejected by the historical model because \texttt{type=exercise} conflicts with \texttt{exercice}. Changing only that discriminator permits model validation while the seven English source properties become ignored/default fields. Explicit mapping preserves six scalar text/number fields in native properties; word-bank strings enter \texttt{autre}, while their list structure and role remain in the sidecar. Exact envelope round-trip succeeds without storing a complete duplicate source object. Two different allowed label lists, two separate words versus one newline-containing string, produce the same native word-bank text but distinct sidecars; both envelope round trips succeed. This executed collision shows that native text alone does not uniquely encode the original list. Classification provenance and source/asset context likewise remain outside the native model.
++The raw English record is rejected by the historical model because \texttt{type=exercise} conflicts with \texttt{exercice}. Changing only that discriminator permits model validation while the seven English source properties become ignored/default fields. Explicit mapping preserves six scalar text/number fields in Patty properties; word-bank strings enter \texttt{autre}, while their list structure and role remain in the sidecar. Exact envelope round-trip succeeds without storing a complete duplicate source object. Two different allowed label lists, two separate words versus one newline-containing string, produce the same Patty word-bank text but distinct sidecars; both envelope round trips succeed. This executed collision shows that Patty bank text alone does not uniquely encode the original list. Classification provenance and source/asset context likewise remain outside the Patty model.
+ 
+-The revised prototype passes 40 deterministic assertions: all 24 original checks and 16 focused regressions, using Python~3.12.14/Pydantic~2.14.3. These are overlapping assertions on one exercise and controlled mutations, not independent replications. Coverage is grouped by obligation: source-field recoverability and optional-key state; native/sidecar word-bank consistency; supported asset references and declared ownership; retained class/context metadata; and explicit rejection of unsupported inputs. The original changed-text assertion T23 checks the native statement, not arbitrary target integrity; T21 checks explicit null, while the added absent-key check tests absence separately. S2 maps every assertion to its expectation and outcome.
++Forty deterministic interface assertions pass on one exercise and controlled mutations using Python~3.12.14/Pydantic~2.14.3. They cover source-field recovery, null and absent-key states, target/sidecar word-bank consistency, supported asset references and declared ownership, class/context retention and unsupported-input rejection. The changed-text assertion checks the target statement, not arbitrary payload integrity. Six additional targeted checks preserve NFD text, CRLF, nonbreaking spaces, empty/whitespace-only labels and leading-zero number strings, and reject integer exercise numbers rather than coercing them. Eight standard-library helper assertions separately check canonicalization and strict decoding, including duplicate-key rejection. These overlapping checks are not independent exercise trials.
+ 
+-Two additional counterexamples exposed limits of the initial prototype: corrupting native \texttt{autre} could leave sidecar-only recovery unchanged, and image syntax in labels bypassed scalar-field scanning. Both behaviors were reproduced before correction. The revised consistency invariant rejects native-bank and sidecar-label mutations, including a coordinated bank/list change against the fixed source digest. Label image syntax is now rejected even when an asset exists, since that channel is unsupported; missing references in each supported scalar field are rejected. The native word-bank serialization collision remains reproducible and both legitimate envelopes still round-trip exactly. These checks distinguish source recoverability, native/sidecar consistency, asset validity and retained provenance. They do not authenticate provenance or establish general losslessness.
++Two counterexamples explain the verification boundary. Recovery from a sidecar can succeed even when target word-bank text is corrupted; therefore the target text must equal the declared list join before reconstruction. Image syntax placed in labels can evade scalar-field scanning; the supported subset consequently rejects it there, even for an existing asset. The marker grammar is the declared \texttt{\textbackslash image\{ID\}} form in five scalar text fields, not a general HTML/Markdown image parser. Other markup is not claimed as resolved image syntax. Patty word-bank serialization collisions remain possible while distinct envelopes round-trip exactly. A self-stored record digest detects specified inconsistencies, not coordinated replacement of record and digest.
+ 
+-Applied to the decision procedure in Section~\ref{sec:decisions}, the example demonstrates selected role/character copying, word-bank consistency, declared asset checks and manually supplied class retention. Native PDF/OCR recovery is untested: the source is authored JSON and its document digest identifies worksheet text, not PDF bytes. Adapted generation, browser interaction and approval/release remain unexecuted. Historical classifier assembly still differs from the latest word-bank-prefixed input. S2 provides code, literal expectations and per-test outputs; no production compatibility or accessible-use conclusion follows.
++S1 applies all eight decisions to the same fixture. Exact character/field copying and declared-asset/class retention have passing technical subchecks. PDF/OCR recovery, role inference, typography/style overrides, multipart/table/math structure, pedagogical authorization, adaptation generation, browser interaction and approval/release are unexecuted or undetermined. Historical classifier assembly differs from the actual latest consumer input. S2 gives executable code, literal expectations, outcomes and the precise source-access tiers; no population accuracy or inter-rater agreement is estimated.
+ 
+-\subsubsection{Structural verification of exported adaptation bodies}
++\paragraph{Structural verification of exported adaptation bodies}
+ \label{sec:exportverification}
+ The adapted-output analysis uses four ZIP exports provided by the project. Archive names identify CM1~2019 and CE2~2019 namespaces and an empty Fantastic-exercises export; they do not establish every original exercise identity. Nested CE2 and Fantastic archives duplicate the separately provided ZIPs, and the two CM1 archives contain the same adapted bodies. Bounded recursive inspection, member hashes and canonical-content hashes yielded 278 distinct JSON artifacts: 36 in CM1 and 242 in CE2. Two different CE2 bodies share \texttt{P52Ex1.json}; both were retained by content identity. Both pass the strict schema, but one contains three free-text controls and the other 24 selectable controls; the names do not establish that they are revisions of one source exercise. This is a finite convenience collection, not a representative random sample or an expected-exercise manifest.
+ 
+-An independently recomputed route reads the authorized ZIP bytes directly, without cached member lists or verdicts as validation inputs. Bounded recursive inspection retains duplicate filenames by namespace and canonical JSON content; 556 member occurrences yield the same 278 distinct artifacts. Every body is parsed without repair, checked by Draft~2020-12 against the exact historical schema, and passed to the corresponding isolated \texttt{Exercise.model\_validate} models \cite{pattyaudit}. The environment is Python~3.12.14, jsonschema~4.26.0 and the historically pinned Pydantic~2.10.6. Fresh results are 278 parseable, 225 strict-schema compliant and 278 model-accepted bodies (Table~\ref{tab:exportchecks}). Only after computation are expected totals compared; a separate post-hoc comparison confirms cohort identity and recordwise agreement with the earlier cached analysis. Seven pre-specified expectations on original valid/invalid bodies, duplicate-name variants, nested namespaces and an unsafe-path fixture also pass. They exercise the checker without textbook content.
++An independently recomputed route reads the authorized ZIP bytes directly, without cached member lists or verdicts as validation inputs. Bounded recursive inspection retains duplicate filenames by namespace and canonical JSON content; 556 member occurrences yield the same 278 distinct artifacts. Every body is parsed without repair, checked by Draft~2020-12 against the exact historical schema, and passed to the corresponding isolated \texttt{Exercise.model\_validate} models \cite{pattyaudit}. The environment is Python~3.12.14, jsonschema~4.26.0 and the historically pinned Pydantic~2.10.6. Observed results are 278 parseable, 225 strict-schema compliant and 278 model-accepted bodies (Table~\ref{tab:exportchecks}). Expected totals are compared only after computation; stored verdicts never drive cohort selection or validation. Seven pre-specified expectations on original valid/invalid bodies, duplicate-name variants, nested namespaces and an unsafe-path fixture also pass. They exercise the checker without textbook content.
+ 
+-The earlier analysis used Pydantic~2.14.3; its cached acceptance and the separate pinned-version serialization follow-up are distinguished from this new archive-to-verdict recomputation. All are isolated checks, not deployed-backend tests. S2 includes the executable route, safe-inspection limits, canonicalization, source hashes, original fixtures and versioned dependency requirements. Exact input access remains permission-dependent. The cohort concerns textbook editions labelled 2019, not verified generation dates.
++A separate serialization check uses Pydantic~2.10.6 to compare retained fields; acceptance agrees with the isolated 2.14.3 check. These are distinct from archive-to-schema recomputation. S2 supplies safe-inspection bounds, canonicalization, exact source hashes, commands and original checker fixtures; authorized model/schema files are still required. The cohort labels denote textbook editions, not verified generation dates.
++
+ \begin{table}[htbp]\centering\small
+ \caption{Bounded structural checks on distinct exported JSON artifacts. Denominators are the retained export cohorts, not source exercises or successful adaptations.}
+ \label{tab:exportchecks}
+@@ -77,20 +78,33 @@
+ JSON parsing & 36/36 & 242/242 & 278/278\\
+ Historical strict JSON Schema & 31/36 & 194/242 & 225/278\\
+ Isolated historical model acceptance & 36/36 & 242/242 & 278/278\\\bottomrule
+-\end{tabularx}\end{table}
++\end{tabularx}\par\smallskip
++\begin{tabularx}{\linewidth}{@{}Yrr@{}}\toprule
++Exclusive strict-failure cause & Bodies & Version\\\midrule
++\texttt{reducedLineSpacing} & 42 & v1\\
++\texttt{editable} & 4 & v1\\
++\texttt{align} and \texttt{height} together & 6 & 5 v1; 1 v2\\
++Generator snake\_case keys instead of required camelCase & 1 & v2\\\midrule
++All failing bodies (disjoint groups) & 53 & 51 v1; 2 v2\\\bottomrule
++\end{tabularx}
++\end{table}
+ 
+-The cohort contains 275 v1 and three v2 bodies. The contrast in Table~\ref{tab:exportchecks} arises from additional fields and naming aliases: observed properties such as \texttt{reducedLineSpacing}, \texttt{editable}, \texttt{align} and \texttt{height} are outside the strict historical schema, while the Pydantic base model permits extra-field ignoring. A v2 generator also uses camelCase names accepted as aliases by the runtime model. Thus 53 bodies are incompatible with that strict schema, rather than demonstrated failed adaptations. Syntax, strict-schema compliance, runtime parser acceptance, preservation of declared fields, rendering and pedagogical correctness are separate checks. Targeted serialization with 2.10.6 removes the observed additional properties: reducedLineSpacing occurs 252 times in 42 v1 records; editable 42 times in four v1 records; align and height each 15 times in six records (five v1, one v2). Record sets overlap, so these counts do not sum to 53. The reference renderer consumes generator aliases itemsPerPage/colorIndex, while the four additional property names are not identified as typed display inputs in the inspected source. Model serialization loss is observed; browser rendering loss was not measured. With only three v2 bodies, version-specific observations remain descriptive.
++The cohort contains 275 v1 and three v2 bodies. The failure groups in Table~\ref{tab:exportchecks} are disjoint: $42+4+6+1=53$. Within the six-body group, \texttt{align} and \texttt{height} occur together; they are not twelve failures. The remaining v2 body supplies \texttt{items\_per\_page} and \texttt{color\_index}, whereas the schema requires \texttt{itemsPerPage} and \texttt{colorIndex}: two unexpected and two missing keys describe one body. These naming forms are accepted by the isolated model. This completes the accounting without assuming the historical schema was the intended producing schema.
+ 
+-Six of the 278 bodies contain 15 image nodes, but the ZIPs provide neither accompanying image assets nor identifier-to-URL mappings. No standalone HTML is included. The analysis therefore establishes reference structures, not correct visual ownership or renderability of those bodies. Their missing source/import, classification, generation and review provenance also prevents assigning them to the independent extraction job or to a separately observed 2025-edition platform adaptation. These structural observations are separate from the source-reported extraction/classification experiments and the earlier dummy-parser check. They do not measure coverage, accessibility, pedagogical fidelity, expert effort or end-to-end accuracy.
++Full validation yields 53 root \texttt{anyOf} errors. Error trees also include deliberately nonmatching version/type branches; S2 separates these from applicable-branch diagnostics. The latter contain 313 validation-error nodes and 328 offending/missing-key occurrences, not 328 distinct bodies. For the display properties, observed occurrences are 252 for \texttt{reducedLineSpacing}, 42 for \texttt{editable}, and 15 each for \texttt{align}/\texttt{height}. An in-memory diagnostic removing only those four names leaves one failing body; additionally renaming the two generator keys leaves none. Original exported bodies are never repaired or overwritten.
+ 
+-\subsubsection{Reporting discrepancies and unresolved definitions}
+-The 2025 ICALT paper displays exercise-detection precision 0.90 and recall 0.80 alongside F1 0.93, and column precision 0.95 and recall 0.80 alongside F1 0.98 \cite[Table~II; PDF p.~5]{lasheb2025icalt}. If those are the same predictions, threshold and aggregation, the harmonic means would be approximately 0.847 and 0.869. For a common population and common weights, concavity of the harmonic mean bounds averaged per-class F1 by the harmonic of averaged precision/recall; averaging alone cannot explain these excesses, including two-decimal rounding. Different runs, definitions or populations are unverified alternatives. Original predictions and aggregation definitions are needed to identify a correction. Its F1 values are consequently not used as validated comparable measures in this account.
++The serialization check observes removal of the four additional display properties; the reference renderer consumes the generator aliases but does not identify those four names as typed display inputs. Rendering impact was not measured. The result illustrates the difference between a selected strict-schema comparator and permissive model acceptance; it does not measure pedagogical failure, interchange effectiveness or necessary visual loss. With three v2 bodies, version-specific findings remain descriptive.
++
++Six of the 278 bodies contain 15 image nodes, but the ZIPs provide neither accompanying image assets nor identifier-to-URL mappings. No standalone HTML is included. The analysis therefore establishes reference structures, not correct visual ownership or renderability of those bodies. Their missing source/import, classification, generation and review provenance also prevents assigning them to the independent extraction job or to a separately observed 2025-edition platform adaptation. These structural observations are separate from the source-reported extraction/classification experiments and the separate deterministic parser fixture. They do not measure coverage, accessibility, pedagogical fidelity, expert effort or end-to-end accuracy.
++
++\paragraph{Reporting discrepancies and unresolved definitions}
++The 2025 ICALT paper displays exercise-detection precision 0.90 and recall 0.80 alongside F1 0.93, and column precision 0.95 and recall 0.80 alongside F1 0.98 \cite[Table~II; PDF p.~5]{lasheb2025icalt}. For a single precision/recall pair, F1 cannot exceed their maximum, already below those displayed F1 values. If those are the same predictions, threshold and aggregation, the harmonic means would be approximately 0.847 and 0.869. For a common population and common weights, concavity of the harmonic mean bounds averaged per-class F1 by the harmonic of averaged precision/recall; averaging alone cannot explain these excesses, including two-decimal rounding. Different runs, definitions or populations are unverified alternatives. Original predictions and aggregation definitions are needed to identify a correction. Its F1 values are consequently not used as validated comparable measures in this account.
+ 
+ The illustration paper's displayed test counts are 131 essential, 75 informative and 38 decorative pairs. A majority-class accuracy derived from that table is $131/244\approx0.537$, which does not match the printed 0.727 baseline \cite[Tables~2,4]{yadav2025}. This discrepancy does not, by itself, refute the reported best classifier result. It does prevent using that baseline to quantify a trustworthy improvement until the exact evaluation subset or calculation is clarified.
+ 
+ The thesis also reports 2,578 retained adaptation examples in one location and 2,579 in the double-task summary \cite[PDF pp.~82,108]{lincker2025thesis}. These counts describe an unresolved dataset-version discrepancy. Likewise, the illustration detector in the thesis is YOLOv10x, whereas the 2026 hybrid paper specifies YOLOv11x, with different annotation counts. Shared page counts do not establish identical checkpoints or splits.
+ 
+-\subsubsection{Proposed end-to-end evaluation}
++\paragraph{Proposed end-to-end evaluation}
+ The thesis proposes comparing adapted content and reformulated instructions against 918 manually adapted exercises from a CM1 textbook excluded from model training \cite[PDF pp.~166--167]{lincker2025thesis}. Completed results are not reported. The present validation scope comprises published component measurements, isolated interface/parser checks and structural output verification \cite{pattyaudit}. It excludes deployment-level accuracy, operational failure rates, correction effort and learner outcomes: the exports lack a matched latest-extraction-to-adaptation trace, rejected-output ledger, independently adjudicated labels and complete source denominators \cite{lincker2025thesis,malinplatform}.
+ 
+ We propose evaluating the automatic output before human correction and the accepted output after correction as separate conditions. Each reference exercise should retain its page, publisher, collection, source modality, operation and adaptation category. Splits should hold out complete books or collections where possible, with explicit checks for overlap in training and prompt development. Native, scanned and mixed pages should be separate strata. A single French-language textbook can support a focused evaluation, but cannot establish generalization to mathematics or other scripts.
+--- a/sections/frontmatter.tex
++++ b/sections/frontmatter.tex
+@@ -4,15 +4,15 @@
+ \end{center}
+ 
+ \section*{Abstract}
+-Transforming textbook exercises into accessible interactions requires preservation of source content, instructional roles and transformation provenance. This targeted methodological Review compares document-parsing approaches against these requirements and synthesizes MALIN's extraction, classification, adaptation and review mechanisms. Previously published hybrid extraction reports content-text F1 of 0.897 on 791 exercises; this is a component result, not whole-chain performance. New deterministic evidence uses one original French exercise and mutations to test an isolated interface-conversion prototype against actual frozen consumer/model code. All 24 original assertions and 16 targeted regressions pass on that example. Explicit mapping supports exact envelope recovery and native/sidecar word-bank consistency; supported asset references are checked and unsupported syntax is rejected. Retained provenance is not authenticated, and classifier inputs remain different. Independent recomputation from authorized archives separates strict-schema compatibility from permissive acceptance for 278 exported bodies; earlier serialization checks observe additional-property removal. The contribution is a transferable preservation decision procedure with bounded executable examples, rather than a deployed converter or validated accessibility intervention. Human-review controls are documented, but mandatory review of exported outputs is not established. Production integration, pedagogical fidelity and learner outcomes require separate evidence.
++Transforming textbook exercises into accessible interactions requires more than accurate parsing: source characters, instructional roles and the learner's task must survive successive representations. This targeted methodological Review compares MALIN's extraction, classification and adaptation methods with document parsers, educational interchange, provenance and accessibility standards. It develops eight preservation responsibilities with explicit comparators, normalization policies and pass/fail/undetermined decisions. Established interchange and provenance mechanisms are distinguished from the application-specific synthesis. Bounded executable evidence uses one original French exercise and controlled mutations, without PDF recognition, adaptation generation or browser execution. Forty interface assertions and six targeted character/type checks pass; these are overlapping checks, not independent exercises. Explicit field mapping and separately retained metadata preserve selected fields while exposing word-bank serialization collisions and differing classifier inputs. Independent structural analysis of 278 exported JSON bodies finds 225 strict-schema passes and 278 isolated-model acceptances. All 53 strict failures are accounted for by three disjoint display-property groups and one generator-key naming mismatch. These are compatibility observations against a historical comparator, with unmeasured rendering impact. The procedure is illustrated on the synthetic case; its cross-project usability, pedagogical validity and production integration remain untested.
+ 
+ \noindent\textbf{Keywords:} Textbooks; Accessibility; Multimodality; Extraction; Classification; Adaptation; Reproducibility.
+ 
+ \section*{Review Highlights}
+ \begin{itemize}
+-\item Native text, visual regions and semantic structuring address complementary extraction failures.
+-\item Adaptation categories connect recovered exercises to constrained interactive generation.
+-\item A synthetic interface test distinguishes native model acceptance from field and provenance preservation.
++\item Source characters and instructional roles need separate preservation checks.
++\item Item interchange and provenance standards inform exercise-level decisions.
++\item One synthetic case separates model acceptance from selected-field preservation.
+ \end{itemize}
+ 
+ \begin{minipage}{\linewidth}
+@@ -23,14 +23,14 @@
+ \end{minipage}
+ 
+ \section*{Specifications table}
+-\begin{table}[htbp]\centering\small
++\begin{table}[htbp]\centering\small\renewcommand{\arraystretch}{1.15}
+ \caption{Scope of the MALIN workflow described here.}\label{tab:specifications}
+-\begin{tabularx}{\linewidth}{@{}p{.26\linewidth}Y@{}}\toprule
++\begin{tabularx}{\linewidth}{@{}p{.32\linewidth}Y@{}}\toprule
+ Subject area & Computer science.\\
+ More specific subject area & Multimodal textbook processing and educational accessibility.\\
+ Name of the reviewed methodology & MALIN exercise extraction, classification and review-enabled adaptation.\\
+-Keywords & Source preservation; semantic roles; interface conversion; accessible interaction.\\
+-Resource availability & Published component studies; reference Patty source; privately frozen text--style source; restricted adaptation exports. Content-free supporting protocols and examples accompany the analysis.\\
++Keywords & Textbooks; Accessibility; Multimodality; Extraction; Classification; Adaptation; Reproducibility.\\
++Resource availability & Published studies and a local S1/S2 candidate; exact source contracts and textbook-derived archives require authorized access. No public deposit is claimed.\\
+ Review question & What information must survive each transformation, which interfaces are implemented, and what evidence distinguishes compatibility from faithful accessible use?\\\bottomrule
+ \end{tabularx}\end{table}
+ 
+--- a/sections/latest_implementation.tex
++++ b/sections/latest_implementation.tex
+@@ -1,4 +1,4 @@
+-\subsubsection{Implementation and structured-output compatibility}
++\paragraph{Implementation compatibility}
+ \label{sec:latestcode}
+ The \texttt{extractionPipeline-TxtStyle} source selection extends base commit \texttt{c3bfe81}. Modified and additional source files are individually identified in the frozen manifest, rather than assumed to belong to that commit. This permits checking the analyzed mechanisms against exact bytes; it does not establish correspondence with the configuration evaluated in the hybrid publication \cite{lasheb2026hybrid}. The source selection and dependencies are preserved privately; external access and redistribution require authorization.
+ 
+@@ -11,6 +11,6 @@
+ 
+ 
+ \paragraph{Handoff to the next stage.}
+-Both representations describe an exercise, but differ in field names, classifier inputs and assets. The text--style consumer requires \texttt{type=exercise} and English properties; Patty expects \texttt{type=exercice}, with \texttt{consignes} as a list and \texttt{enonce} as statement. After translating only the type discriminator, its parser can ignore the remaining English fields and supply defaults, as the isolated example demonstrates. Table~\ref{tab:pattycontracts} specifies preservation requirements for source/page identity, textual fields, word banks, styles and crop-to-asset links. A production bridge satisfying all of these requirements and a matched extraction-to-HTML trace remain unverified; the isolated prototype below tests a selected subset.
++Both representations describe an exercise, but differ in field names, classifier inputs and assets. The text--style consumer requires \texttt{type=exercise} and English properties; Patty expects \texttt{type=exercice}, with \texttt{consignes} as a list and \texttt{enonce} as statement. After translating only the type discriminator, its parser can ignore the remaining English fields and supply defaults, as the isolated example demonstrates. Table~\ref{tab:pattycontracts} specifies operational preservation decisions; S2 retains the historical field concordance. Typography, font/color overrides and structured multipart/table/math content are requirements outside the flat-field prototype, which neither maps nor tests those channels. A production bridge satisfying all of these requirements and a matched extraction-to-HTML trace remain unverified; the isolated prototype below tests a selected subset.
+ \paragraph{Isolated preservation procedure.}
+-An experimental converter implements a strict numbered-exercise subset without changing either application. It maps instruction to a single \texttt{consignes} entry, statement to \texttt{enonce}, hint/example/references to their native counterparts, and word-bank strings to \texttt{autre}. A separate sidecar retains the structured word-bank role, source/page context, imported-class provenance, asset mapping and original key presence. These are prototype metadata, not added Patty schema fields. The converter rejects unsupported fields, versions, class names, duplicate identities and inconsistent asset manifests. The native payload is validated with the actual historical \texttt{Exercise} model; the latest input pair is computed with its actual \texttt{exercise\_inputs} function. Reverse mapping first requires native \texttt{autre} to equal the newline-joined sidecar labels, then reconstructs source fields and compares their canonical-content digest. Every supported image marker in instruction, statement, hint, example and references is resolved against the asset manifest; image syntax in labels and identity/number metadata is explicitly rejected. Malformed markers, missing reverse mappings and inconsistent asset ownership are rejected. The sidecar retains supplied context rather than independently verifying its origin. Its self-stored digest detects specified inconsistencies; an attacker who replaces both data and digest is outside this check, which supplies no cryptographic authentication. Historical adaptation text assembly is transcribed from source; its database-bound function is not executed. Figure~\ref{fig:architecture}(b) distinguishes this isolated procedure from the historical application. Tests and limitations are reported in Section~\ref{sec:interfacevalidation}.
++An isolated converter implements a strict numbered-exercise subset without changing either application. It maps instruction to a single \texttt{consignes} entry, statement to \texttt{enonce}, hint/example/references to their Patty counterparts, and word-bank strings to \texttt{autre}. A separate sidecar retains the structured word-bank role, source/page context, imported-class provenance, asset mapping and original key presence. These are prototype metadata, not added Patty schema fields. The converter rejects unsupported fields, versions, class names, duplicate identities and inconsistent asset manifests. The Patty payload is validated with the actual historical \texttt{Exercise} model; the latest input pair is computed with its actual \texttt{exercise\_inputs} function. Here the source exercise record is the pre-conversion JSON object, the Patty payload is the French-field target, and the envelope combines that payload with separately retained sidecar metadata. Reverse mapping first requires Patty \texttt{autre} to equal the newline-joined sidecar labels, then reconstructs source fields and compares their record digest. It hashes the pre-conversion JSON record serialized with sorted object keys, original string code points/list order, UTF-8 without ASCII escaping, and compact comma/colon separators; nonstandard numbers are rejected. This serialization does not normalize text or identify the original textbook PDF. Every supported image marker in instruction, statement, hint, example and references is resolved against the asset manifest; image syntax in labels and identity/number metadata is explicitly rejected. Malformed markers, missing reverse mappings and inconsistent asset ownership are rejected. The sidecar retains supplied context rather than independently verifying its origin. Its self-stored digest detects specified inconsistencies; an attacker who replaces both data and digest is outside this check, which supplies no cryptographic authentication. Historical adaptation text assembly is transcribed from source; its database-bound function is not executed. Figure~\ref{fig:architecture}(b) distinguishes this isolated procedure from the historical application. Tests and limitations are reported in Section~\ref{sec:interfacevalidation}.
+--- a/sections/literature.tex
++++ b/sections/literature.tex
+@@ -1,41 +1,48 @@
+-\subsection{Positioning against document understanding and accessibility methods}
++\subsubsection{Positioning against document understanding and accessibility methods}
+ \label{sec:related}
+-\subsubsection{Layout categories and instructional roles}
++\paragraph{Layout categories and instructional roles}
+ Public layout datasets provide different forms of supervision. PubLayNet derives annotations by matching scientific PDFs and their XML representations; DocBank offers large-scale token-level annotations; DocLayNet adds human annotations and broader layout variation \cite{publaynet,docbank,doclaynet}. M6Doc broadens document formats, types, layouts, languages and annotation categories \cite{m6doc}. These resources are relevant for region detection and document representation, but their labels and evaluation targets should not be presumed equivalent to adaptation roles.
+ 
+ The distinction concerns the information required downstream. A region labeled as text may contain a directive, the data on which to operate, a worked example or an intentionally erroneous sequence. A generic table can be an information source, a response grid or a matching structure. MALIN's activity-based model makes these differences explicit \cite{lincker2023model}. The methodological issue is therefore how to align layout and content with instructional function, rather than whether generic layout analysis is useful. A parser trained on a broad dataset could supply an upstream component; its suitability for accessible exercise transformation still requires task-specific assessment.
+ 
+ LayoutLMv3 combines textual and visual pretraining through unified masking and a word--patch alignment objective \cite{layoutlmv3}. Such architectures support multimodal document learning, but their existence does not demonstrate automatic recovery of the pedagogical categories needed by MALIN. Nor does the MALIN literature establish that every newer document model is inferior to its chosen detector. Comparisons must be restricted to the models, annotations and test conditions actually evaluated.
+ 
+-\subsubsection{Native text, visual parsing and hybrid architectures}
++\paragraph{Native text, visual parsing and hybrid architectures}
+ Native PDF text offers a route to preserving characters, positions and style without recognizing them again from pixels. It is not inherently a semantic representation: reading order, font encoding and the grouping of dispersed content may still be incorrect. MALIN's early extraction uses pdfalto and MuPDF, while its later hybrid approach uses a PDFMiner text--style map together with detected image regions \cite{lincker2023model,lasheb2026hybrid}. Keeping the original text as a reference is particularly relevant for exercises containing blanks, missing accents or ungrammatical sequences.
+ 
+ This principle is not unique to MALIN. The Docling technical report describes a PDF backend that retrieves programmatic text and coordinates, layout detection, table recognition and assembly into a typed document object \cite[Sections~3.1--3.3]{docling}. It is a relevant reproducible parsing baseline, rather than evidence of a MALIN-compatible adaptation interface. MinerU2.5 separates global layout analysis from recognition on high-resolution crops \cite[Section~3.2]{mineru}. Its architectural relevance is the explicit separation of localization and recognition. Neither report establishes the quality of accessible transformations in French primary-school exercises.
+ 
+ Spatially structured outputs are available in contemporary parsing architectures; detector-provided crop identifiers additionally make references testable against actual image files. Whether this strategy outperforms contemporary grounded VLMs on the target corpus remains a comparative question. The MALIN hybrid study evaluates several language-model configurations within its own pipeline; it does not supply a comprehensive current comparison against Docling, MinerU or all document VLMs \cite{lasheb2026hybrid}.
+ 
+-\subsubsection{Textbook parsing and evaluation granularity}
++\paragraph{Textbook parsing and evaluation granularity}
+ The relevant novelty boundary is finer than the inclusion of textbook pages in a benchmark. OmniDocBench explicitly includes diverse document sources and supports end-to-end parsing as well as element- and attribute-level evaluation \cite{omnidocbench}. It provides a useful model for separating error categories and for avoiding a single misleading headline score. Its parsing targets still differ from selecting response widgets, preserving instructional intent and evaluating the resulting learner interaction.
+ 
+ For MALIN, an end-to-end evaluation unit should therefore be a complete adapted exercise with its source references, pedagogical operation, response structure and necessary visual information. Native-text accuracy and valid JSON are contributing measurements. They are not substitutes for the exercise-level target. This distinction supports comparison with general parsers without claiming that benchmark coverage alone resolves the accessibility problem.
+ 
+-\subsubsection{Image descriptions and accessible task equivalence}
++\paragraph{Image descriptions and accessible task equivalence}
+ Web accessibility guidance treats text alternatives according to an image's purpose and context \cite{w3cimages}. In an exercise, that purpose includes what the learner is expected to infer. An alternative description can be factual yet invalidate the task if it supplies the target answer. Conversely, omitting an apparently decorative image may remove a cue that matters to a particular learner. The image-role classifier is thus a decision aid, whose predicted label requires contextual review \cite{yadav2025}.
+ 
+-\subsubsection{Comparing preservation responsibilities}
++\paragraph{Comparing preservation responsibilities}
+ Image-to-structure methods remove some OCR pipeline boundaries but still regenerate characters. Donut serializes task-specific outputs as JSON; its documented conversion can treat malformed fields as lost \cite[Section~2.2]{donut}. Nougat targets scientific-page markup \cite{nougat}. Native anchoring in olmOCR similarly uses source evidence to condition recognition, rather than guaranteeing character identity \cite[Section~2]{olmocr}. None of these examined targets establishes pedagogical role preservation or exercise-specific interactive adaptation. These are differences in reported task scope, not evidence that the tools cannot be extended.
+ 
++Existing educational interchange already addresses structured items. QTI~3 represents interactions, response processing and composite items and integrates accommodation mechanisms developed in APIP; its accessibility provisions still require content authoring and delivery-system checks \cite{qti3}. H5P packages media, content parameters and library/semantics definitions for runnable interactions \cite{h5pspec}. Neither establishes a demonstrated mapping from Patty's v1/v2 JSON. PROV-O supplies entities, activities, agents and derivation relations for transformation records \cite{provo}; retaining such assertions does not authenticate them. EPUB Accessibility~1.1 specifies publication conformance and discoverability metadata, while DAISY's publishing guidance situates EPUB packaging and text/audio access \cite{epuba11y,daisyepub}. These are established mechanisms, not new MALIN inventions. The review's contribution is to connect them to protected exercise content, authorized task changes and concrete evidence obligations.
++
++Version freezes delimit the architectural comparison. Docling's 2024 v1 report is retained for its explicit backend/assembly description, not as a claim about current 2.x software. The MinerU2.5 report version is likewise distinct from later software releases and the 2026 Pro model; S1 records these dates. olmOCR~2 predates the search update: its October 2025 report describes binary text, reading-order, table and formula checks and synthetic test generation \cite[Sections~2--3]{olmocr2}. It is relevant prior art for property-level document verification, but its OCR targets do not establish preservation of a learner's operation. No new comparative parser performance is inferred.
++
+ \begin{table}[htbp]\centering\footnotesize
+-\caption{Methodological responsibilities in selected primary sources. A: documented architecture; D: source-demonstrated mechanism; NR: not reported for the examined target; NA: not applicable. D is not independent replication. No performance ranking is implied. The full criterion matrix and versions are in S1.}\label{tab:comparison}
++\caption{Methodological responsibilities in selected primary sources. A: documented architecture; D: mechanism demonstrated in its source; NR: not documented for the examined target; NA: outside that method's task. D is not independent replication; NR does not imply inability. No performance ranking is implied. The full criterion matrix and versions are in S1.}\label{tab:comparison}
+ \begin{tabularx}{\linewidth}{@{}p{.23\linewidth}Y Y@{}}\toprule
+ Approach & Source/structure responsibility & Remaining exercise-level obligation\\\midrule
+ Docling v1 \cite{docling} & A: native text/coordinates and typed assembly & NR: instructional-role and adaptation contract\\
+ MinerU2.5 v1 \cite{mineru} & A: layout then crop recognition & NR: exact native-character and pedagogical preservation\\
+ Donut \cite{donut} & D: image-to-sequence task JSON & NR: source-preserving exercise interaction\\
+ Nougat \cite{nougat} & D: academic-page markup & NR: adaptation categories and learner controls\\
+-olmOCR v1 \cite{olmocr} & A: document anchoring/linearization & NR: adaptation provenance and review release\\
++olmOCR v1/2 \cite{olmocr,olmocr2} & A: anchoring; D: binary document checks & NR: exercise-task equivalence\\
++QTI 3 / H5P \cite{qti3,h5pspec} & A: item/interaction interchange and packaging & NR: a validated Patty mapping\\
++PROV-O \cite{provo} & A: transformation/agent provenance model & NA: pedagogical verification; NR: authentication\\
++EPUB Accessibility \cite{epuba11y} & A: publication conformance/metadata & NR: learning-demand equivalence\\
+ Grammar constraints \cite{geng2023} & D: grammatical output structure & NA: page parsing; NR: pedagogical correctness\\
+ WCAG 2.2 \cite{wcag22} & D: normative web-access requirements & NR: equivalence of the educational operation\\\bottomrule
+ \end{tabularx}\end{table}
+ 
+-Grammar-constrained decoding restricts generation to a formal output language \cite{geng2023}; post-generation schema checks instead accept or reject an existing body. Neither mechanism alone establishes preservation of source characters, image ownership or instructional intent. Web accessibility requirements such as keyboard operation and programmatically identifiable controls address another responsibility \cite{wcag22}. The transferable assessment must therefore check content, representation and interaction separately, rather than choose one parser as a universal solution.
++Grammar-constrained decoding restricts generation to a formal output language \cite{geng2023}; post-generation schema checks instead accept or reject an existing body. Neither mechanism alone establishes preservation of source characters, image ownership or instructional intent. Web accessibility requirements such as keyboard operation and programmatically identifiable controls address another responsibility \cite{wcag22}. The transferable assessment must therefore check content, representation and interaction separately, rather than choose one parser as a universal solution. Versioned schemas and explicit validation vocabularies supply structural assertions, while migration and retained-field checks require a separate mapping contract \cite{jsonschemaval}.
+--- a/sections/preparation.tex
++++ b/sections/preparation.tex
+@@ -1,4 +1,4 @@
+-\subsection{Source preparation and the exercise preservation contract}
++\subsubsection{Source preparation and the exercise preservation contract}
+ \label{sec:decisions}
+ The processing unit is an exercise anchored to a source document and page. Before extraction, operators must establish permitted processing and reuse, the PDF page interval, and its correspondence to printed textbook pages. Patty registers PDF bytes by SHA-256 and maps ranges to textbook locations; the separate extraction service accepts a page interval in a submitted PDF. These are different registration mechanisms, not evidence of a shared job identifier \cite{pattyaudit}.
+ 
+@@ -9,16 +9,24 @@
+ Conceptually, the same exercise is followed through eight boundaries: registration, multimodal extraction, semantic representation, category prediction, strategy selection, adapted JSON, interactive rendering and correction/export. The text--style extraction implementation covers preparation through classification. The reference Patty path connects its own historical extraction and classification to adaptation and export. The shared forward sequence specifies their methodological relationship; it does not establish a shared job, common crop store or deployed handoff. For a future interchange, the source-document identity, requested PDF index and printed-page mapping must remain recoverable alongside the exercise identifier.
+ 
+ 
+-\paragraph{A preservation decision procedure.}
+-For each exercise and boundary, record seven items: the evidence-bearing artifact and version, the input condition, the candidate mechanism, the required transformation, the verification operation, a pass/fail/undetermined outcome with reasons, and the claims still unsupported. A failure blocks the affected use; an undetermined result requests missing evidence or expert adjudication. The following decisions make component selection conditional rather than ranking unlike task scores. S1 supplies the complete decision records and their application to the synthetic example.
+-\begin{enumerate}
+-\item \textbf{Native characters.} Inspect the PDF text stream against its rendered page. Use native anchoring when characters are usable; select recognition for scans or unusable encodings. Retain recognized text separately and compare protected characters and reading order. Neither modality alone verifies instructional roles.
+-\item \textbf{Instructional roles.} Associate source regions with instruction, statement, example, hint and references; map these explicitly, then check reconstructed fields and key presence. Ambiguous assignment remains undetermined even if copying succeeds.
+-\item \textbf{Word banks and intentional errors.} Preserve the ordered list and protected blanks/punctuation. Check consistency of native bank text with the retained list before reverse mapping. Reject unsupported label syntax; do not infer grammatical correction is authorized.
+-\item \textbf{Visual assets.} Resolve every supported reference to bytes and declared document/page/owner; verify identifiers and digests. A consistent manifest still needs source-based ownership adjudication and a task-appropriate alternative.
+-\item \textbf{Classification.} Record vocabulary/version and manual, imported or predicted origin. Check membership and the actual input representation; require run evidence for a prediction claim. A retained class does not validate a strategy.
+-\item \textbf{Structured output.} Freeze schema/model and environment; parse without repair and check strict compliance and model acceptance separately. Compare serialized fields when preservation is claimed. Neither check establishes instructional fidelity.
+-\item \textbf{Interaction.} With JSON, assets and renderer available, exercise controls, keyboard/focus order and state, and compare the learner operation with the source. Missing rendering evidence is undetermined, not a structural pass extrapolated to access.
+-\item \textbf{Approval and release.} Bind expert approval to the exact corrected version and compare the export to that version. A control or approval flag without an enforced gate and event record cannot establish supervised release.
+-\end{enumerate}
+-These are normative obligations informed by inspected mechanisms; execution evidence covers only the subset identified in Section~\ref{sec:interfacevalidation}. The selected comparative families cover native retrieval, recognition, spatial decomposition, output-language constraints and web interaction (Table~\ref{tab:comparison}), not every available parser. Their reported scope guides which responsibility to test; an NR entry does not imply an unavailable capability.
++\paragraph{Operational decisions.}
++Each record retains source identity/version, input condition, chosen mechanism, transformation, reference comparator, normalization policy, outcome and unsupported claims. Table~\ref{tab:pattycontracts} gives the eight decision rules; S1 specifies their full evidence records and worked application. Fail blocks the affected use; missing evidence yields undetermined, rather than a presumed pass. D2 owns authorization of pedagogical changes and D7 checks their rendered realization.
++
++The default is exact Unicode code-point, list-order and key-presence equality: NFC/NFD, spaces/nonbreaking spaces, CRLF/LF, French punctuation, intentional blanks/errors, ligatures and hyphenation remain distinct. A separately logged matching copy may normalize only for alignment; it never authorizes overwriting learner-visible content. Defective PDF text layers, ambiguous reading order and missing/duplicate characters require comparison with page evidence and adjudication. No numerical fidelity tolerance is validated here.
++
++\begin{table}[htbp]\centering\footnotesize\renewcommand{\arraystretch}{1.16}
++\caption{Operational preservation decisions. P/F/U: pass/fail/undetermined. Comparison is against an identified source or authorized task record, not plausibility. Only flat-field, word-bank and declared-asset subchecks are executed by the prototype; typography/style overrides, multipart/table/math mappings and all rendered or expert judgments remain outside it. Full rules and the historical L/H field concordance are in S1/S2.}
++\label{tab:pattycontracts}
++\begin{tabularx}{\linewidth}{@{}p{.14\linewidth}p{.25\linewidth}Y@{}}\toprule
++Responsibility & Input and comparator & Verification, policy and outcome\\\midrule
++D1 Characters & PDF text/page; ordered source transcription & Compare protected code points and region order without normalization. P: reference equality; F: adjudicated mismatch; U: unresolved source/encoding/order.\\[3pt]
++D2 Roles/task & Role/part tree, cells/spans, math and task objective & Map each required unit and authorized reformulation. P: correspondence and operation retained; F: lost unit, changed demand or solution disclosure; U: missing task/expert comparator.\\[3pt]
++D3 Word bank & Ordered list, target bank text, retained metadata & Require exact list recovery and target text equal to declared join. Preserve blank/error entries; reject unsupported marker syntax. U if reference metadata is absent.\\[3pt]
++D4 Assets & Crop bytes/IDs and source/page/owner map & Resolve supported references and compare bytes/digests; assess ownership and task-aware alternatives separately. F: bad link/owner or answer disclosure; U: absent source adjudication.\\[3pt]
++D5 Class & Vocabulary/version and decision-origin record & Separate prediction, import and override. P: identity/vocabulary/origin agree; F: unsupported/unattributed class; U: missing run or label map.\\[3pt]
++D6 Structure & JSON bytes, exact schema/model/version & Reject duplicate keys; compare strict, model and serialized-field results separately. F: validator violation; U: unknown intended generating schema. Syntax is not task fidelity.\\[3pt]
++D7 Interaction & Output/renderer and D2 task authorization & Test controls, focus/state and source response demands. F: broken operation, answer leakage or unauthorized recall-to-recognition change; U: missing renderer/expert evidence.\\[3pt]
++D8 Release & Approved revision, reviewer authority and export & Compare exact approved and released versions; retain omissions. F: stale/unapproved release under declared policy; U: missing events/gate evidence.\\\bottomrule
++\end{tabularx}\end{table}
++
++These responsibilities guide selection of complementary mechanisms, rather than a parser ranking. QTI and publishing/provenance standards supply established representations; the decisions determine what source- and task-specific evidence a concrete transformation must retain. Their cross-project actionability and expert agreement have not been evaluated.
+--- a/sections/review_design.tex
++++ b/sections/review_design.tex
+@@ -1,9 +1,11 @@
+-\subsection{Scope and evidence supporting the workflow}
++\subsubsection{Scope and evidence supporting the workflow}
+ \label{sec:reviewdesign}
+ The evidence base comprises 28 documents (556 physical PDF pages), including the MALIN thesis, extraction and classification studies, accessibility research and practitioner material. Conference papers, posters and thesis accounts of the same experiment are treated as overlapping reports, rather than independent replications. Contextual accessibility studies inform requirements; their procedures are not assumed to be implemented processing components.
+ 
+-The initial targeted literature search was conducted on 20 October 2026 using publisher/proceedings records, repositories, Crossref and official project sources. A focused update on 16 November 2026 added image-to-structure parsing, constrained decoding and accessibility standards. Inclusion required a relevant input channel, semantic representation, structural constraint or accessibility-assessment responsibility; unrelated project activities were excluded. Supplementary material S1 provides the actual search strings, item-level documentary inventory, overlap treatment and comparison matrix. Search-result totals were not retained, so no systematic screening denominator or exhaustive-coverage claim is made. Docling, MinerU and the examined olmOCR version remain identified as technical preprints \cite{docling,mineru,olmocr}.
++The initial targeted literature search was conducted on 20 October 2026 using publisher/proceedings records, repositories, Crossref and official project sources. Focused updates on 16--17 November 2026 added image-to-structure parsing, constrained decoding, item interchange, provenance and accessibility standards. Inclusion required a relevant input channel, semantic representation, structural constraint or accessibility-assessment responsibility; unrelated project activities were excluded. Supplementary material S1 provides the actual search strings, item-level documentary inventory, overlap treatment and comparison matrix. Search-result totals were not retained, so no systematic screening denominator or exhaustive-coverage claim is made. Docling, MinerU and the examined olmOCR version remain identified as technical preprints \cite{docling,mineru,olmocr}.
+ 
+ Evidence is organized as published experiment, implementation mechanism, interface observation, executed isolated check or proposed requirement. The analysis compares responsibilities rather than pooling scores from different tasks. Earlier paper/thesis accounts of the same experiment form one overlapping evidence family. The software evidence is a privately frozen, content-addressed selection of 33 files, covering the latest text--style implementation and Patty release \texttt{20251015-152730}, commit \texttt{9bc8e7e} \cite{pattyaudit}. All eleven files in the prior extraction inspection manifest match the frozen bytes. Supplementary material S2 identifies hashes, scope, claim/function locators and executable examples; it does not identify the selected files as a complete deployed release. Platform observations corroborate visible controls only \cite{malinplatform}.
+ 
+-A finite collection of adapted-exercise ZIP exports provides a separate output-level evidence cohort. Textbook namespaces, member hashes and canonical-content hashes identify artifacts; these identifiers do not establish their original exercises or generation runs. Section~\ref{sec:exportverification} describes deduplication and structural verification. These checks are not pooled with component experiments.+A finite collection of adapted-exercise ZIP exports provides a separate output-level evidence cohort. Textbook namespaces, member hashes and canonical-content hashes identify artifacts; these identifiers do not establish their original exercises or generation runs. Section~\ref{sec:exportverification} describes deduplication and structural verification. These checks are not pooled with component experiments.
++\paragraph{Common evidence boundary.}
++The preservation procedure is a normative synthesis illustrated by one authored record and controlled mutations. Executed checks concern representation and validation, not recovered PDF reading order, style metadata, multipart/table/mathematical structure, classifier inference, generated adaptation, browser behavior or expert approval. The latest extraction/classification route has no matched trace into Patty adaptation. Reported component scores retain their original populations and implementations; source manifests and self-stored digests identify supplied bytes, not authenticated provenance. These boundaries apply throughout the review.
+--- a/sections/workflow.tex
++++ b/sections/workflow.tex
+@@ -1,11 +1,11 @@
+-\subsection{Human supervision and delivery}
++\subsubsection{Human supervision and delivery}
+ \label{sec:workflow}
+-\subsubsection{Implementation scope}
++\paragraph{Implementation scope}
+ Patty organizes textbook transformation through an operator interface, API, worker, persistent records and export renderers \cite{pattyaudit}. The implementation described here is release \texttt{20251015-152730}, commit \texttt{9bc8e7e}. Sandbox routes support operator experiments; standalone exports provide learner-facing interactions. Their availability establishes software functionality, not classroom deployment or educational benefit.
+ 
+ Source-level mechanisms and platform observations have different provenance. The deployed interface displays rendered adaptations and approval state, whereas the finite 2019 textbook export cohort contains machine-readable adaptation bodies. Neither identifies a producing release shared with the analyzed source. The exports therefore support output-structure analysis without establishing their relationship to the observed 2025 textbook record or to the independent text--style extraction route.
+ 
+-\subsubsection{Architecture and persistence}
++\paragraph{Architecture and persistence}
+ A Vue/TypeScript operator interface communicates with FastAPI; a separate Python worker processes persistent stage records in PostgreSQL. File storage holds PDF bytes, crops and attachments; database records identify book/page ranges, exercise locations, settings and responses \cite{pattyaudit}. Figure~\ref{fig:architecture}(a) summarizes the historical processing dependencies. This organization supports traceable operations but does not identify the deployed release or establish source linkage for downloaded bodies.
+ 
+ Source registration uses PDF SHA-256 and explicit PDF-to-book page ranges. Per-page work records the extraction model/settings; subsequent adaptation records retain concrete strategy settings and provider/model identities. These records are distinct from the exported representation. Exact data-model and source locators are provided in S2.
+@@ -19,22 +19,11 @@
+ \caption{(a) Historical Patty processing dependencies \cite{pattyaudit}: sandbox inputs may bypass stages; approval is recorded but does not gate export. (b) New isolated converter and sidecar, tested on an original synthetic exercise. The sidecar is necessary for the stated preservation obligations and is not a native Patty import format. Neither panel establishes latest-extraction-to-deployment interchange. Diagram code: OpenAI Codex assistance (model version not retained); TikZ rendering.}
+ \label{fig:architecture}\end{figure}
+ 
+-\begin{table}[htbp]\centering\footnotesize
+-\caption{Stage contracts across the independent extraction working tree (L) and reference Patty (H). R denotes a compatibility requirement; a selected subset is tested by the isolated prototype (Section~\ref{sec:interfacevalidation}), not a production bridge.}
+-\label{tab:pattycontracts}
+-\begin{tabularx}{\linewidth}{@{}p{.18\linewidth}Y Y@{}}\toprule
+-Boundary & Implemented input/output & Preservation or conversion requirement (R)\\\midrule
+-Source identity & L: PDF interval and page files. H: SHA-256 PDF, mapped range, exercise location. & Retain document/run identity and PDF-to-printed-page mapping; local IDs alone are insufficient.\\
+-Exercise fields & L: instruction, hint, example, labels, statement. H: consignes, conseil, exemple, enonce; references and autre in full text. & Preserve each source field; explicitly map word banks and styles rather than relying on ignored extra fields.\\
+-Visual assets & L: named crop files. H: local crop identifiers plus stored image IDs; exports embed data URLs. & Map crop to destination asset with source/run identity and verify ownership.\\
+-Classification & L: label added to source JSON. H: two text inputs; predicted or overridden class record. & Record whether a decision is recomputed or imported as an attributed override; TSV does not import class\_name as such.\\
+-Strategy/output & H: class settings and model produce a concrete adaptation record and typed v1/v2 JSON. & Preserve exact settings/prompt, class vocabulary, checkpoint and schema/renderer versions.\\
+-Review/export & H: manual edit, else last adjustment, else initial response; approval recorded separately. & Reconcile selected/omitted outputs and release approval; current export does not enforce approval.\\\bottomrule
+-\end{tabularx}\end{table}
+ 
+ 
+ 
+-\subsubsection{Execution, failures and export selection}
++
++\paragraph{Execution, failures and export selection}
+ The worker prioritizes extraction, classification and adaptation in that order and commits by phase. Caught non-JSON, schema-invalid and unknown errors are terminal for the pending selector; failures outside the covered call may be selected again. A valid empty extraction is distinct from failure. No bounded retry/backoff guarantee follows from this loop. Detailed source locators are retained in S2.
+ 
+ Export selects a manual edit when present, otherwise the last adjustment or initial response. An unsuccessful selected result is omitted; book export also skips removed exercises. Approval does not gate these reference export routes \cite{pattyaudit}. Consequently, delivery must reconcile expected exercises with selected, rejected, omitted and unresolved outputs. In the proposed release procedure, an educational reviewer records the source identity, selected output revision, protected-field checks, asset state, decision and omission reason before authorizing learner delivery. Any failed or undetermined requirement blocks release under this proposed policy. This is a manual protocol, not an implemented application gate or evidence that all existing exports were reviewed.
+@@ -45,7 +34,7 @@
+ 
+ 
+ 
+-\subsubsection{Reproducibility requirements}
++\paragraph{Reproducibility requirements}
+ The reference release declares Python~3.12, Node~22, PostgreSQL~15 in preview, versioned Python requirements and an npm lockfile \cite{pattyaudit}. It also contains generated schemas and tests. Reproduction requires the code SHA, container image digests, migration tree, permitted prompts or their hashes, checkpoint digests, configuration, authorized inputs and expected outputs. The release and redistribution terms of the deployed service are not established by these source-level descriptions.
+ 
+ The stage contracts distinguish implemented representations from proposed conversion obligations (Table~\ref{tab:pattycontracts}). They provide a specification for preserving exercise information across heterogeneous implementations. Demonstrating interchange requires a matched release and exercise trace; component performance remains attributable to the configuration originally evaluated.--- a/supplementary/MALIN_method_comparison.csv
++++ b/supplementary/MALIN_method_comparison.csv
+@@ -1,6 +1,6 @@
+ approach,native_text_preservation,instructional_roles,layout_illustration_grounding,structured_output,schema_version_management,source_provenance,exercise_adaptation,interactive_generation,human_review,artifact_availability,source,primary_locator,inspection_depth
+-Docling report v1,A: native text/coordinates; fidelity not guaranteed,NR,A: layout/table assembly,A: typed document,NR: interchange migrations,A: document coordinates; no stage trace established,NR,NR,NR,A: technical software report,https://arxiv.org/abs/2408.09869v1,§3.1 PDF backends; §3.2 AI models; §3.3 Assembly,Targeted full method-section reading
+-MinerU2.5 v1,NR: exact native-character retention,NR,A: layout then crop recognition,A: structured document parsing,NR,NR: cross-stage trace,NR,NR,NR,A: technical preprint/resources,https://arxiv.org/abs/2509.22186v1,"§3.2 Two-Stage Parsing Strategy, Stage I/II",Targeted full method-section reading
++Docling report v1,A: native text/coordinates; fidelity not guaranteed,NR,A: layout/table assembly,A: typed document,NR: interchange migrations,A: document coordinates; no stage trace established,NR,NR,NR,A: technical software report,https://arxiv.org/abs/2408.09869v1,§3.1 PDF backends; §3.2 AI models; §3.3 Assembly,"Targeted full method-section reading; historical architecture freeze, not current2.x release"
++MinerU2.5 v1,NR: exact native-character retention,NR,A: layout then crop recognition,A: structured document parsing,NR,NR: cross-stage trace,NR,NR,NR,A: technical preprint/resources,https://arxiv.org/abs/2509.22186v1,"§3.2 Two-Stage Parsing Strategy, Stage I/II",Targeted full method-section reading; report version distinct from software and2026Pro
+ Donut ECCV2022,NA: image-to-sequence route,NR: educational roles,A: image features; crop ownership NR,D: task JSON serialization; malformed fields can be lost,NR,NR,NR,NR,NR,A: paper links code/model/data,https://doi.org/10.1007/978-3-031-19815-1_29,"§2.2 Output Conversion, PDF p5",Targeted method-subsection reading
+ Nougat ICLR2024,NA: page-image route,NR,A: visual scientific-page parsing,D: academic markup,NR,NR,NR,NR,NR,A: released model/code,https://proceedings.iclr.cc/paper_files/paper/2024/hash/a39a9aceda771cded859ae7560530e09-Abstract-Conference.html,Architecture/training target in previously inspected paper; no new detailed source audit,Earlier paper review; cells restricted to documented target
+ olmOCR preprint v1,A: document anchoring; exact retention not guaranteed,NR,A: image/text anchoring,A: JSON/text linearization,NR,NR: adaptation trace,NR,NR,NR,A: weights/data/code links,https://arxiv.org/html/2502.18443v1,§2 Approach/Implementation; §4.2 Prompt format,Targeted method-section reading
+@@ -10,3 +10,7 @@
+ EPUB Accessibility1.1,NA,NR: exercise-level equivalence,NA,NA,A: publication conformance standard,NA,A: publication-accessibility requirements,NA,NR: specific pipeline review,D: public standard,https://www.w3.org/TR/epub-a11y-11/,Conformance section; publication-level scope,Official standard scope/conformance reading
+ MALIN published components + historical Patty,A: source-anchored branch; code versions differ,D: activity-role model,A: crop IDs; ownership separate,D: typed output mechanisms,A: v1/v2; observed validator drift,A: stored stage records; export trace absent,"D: implemented category/prompt route, efficacy unmeasured",D: documented HTML renderer,D: controls; mandatory export gate absent,U: private frozen sources/input permissions,Original MALIN papers and frozen source manifest,S2 CLAIM_TO_CODE_EVIDENCE.md and source_manifest.json; original publications,Previously inspected frozen source; bounded executions identified separately
+ Revised synthetic interface POC2,D: selected field exact round trip in envelope,A: explicit source-field mapping,D: supplied manifest/digest/owner checks,D: actual isolated target model acceptance,D: unsupported versions reject in tested subset,D: separate source context/class provenance,NA: no generated adaptation,NA,NA: proposed release policy only,D: local original fixture/tests; third-party source release pending,r2_corrections/interface_validation/tests/results.json,converter.py: word_bank/image_references/convert/reverse; tests/results.json,"Executed original24+16 regressions, one fixture"
++QTI3 / APIP,NA,A: composite items/interactions,A: image alternatives/MathML,A: item/test/results representation,A: versioned specification,NR: full extraction trace,A: accommodation mechanisms; no task-equivalence proof,A: delivery-system responsibilities,A: author/delivery review responsibilities,D: public standard,https://www.imsglobal.org/spec/qti/v3p0/impl,§§3.3–3.4; official accessibility version table,"Official specification subsections,17Nov2026"
++PROV-O,NA,NA,NA,A: ontology assertions,A: derivation/revision representation,A: entity/activity/agent and qualified derivation,NA,NA,A: responsibility assertions; not enforced release,D: W3C Recommendation,https://www.w3.org/TR/2013/REC-prov-o-20130430/,§§3.1–3.3,Normative specification subsections
++H5P,NA,A: content-type semantics; educational inference NR,A: packaged media,A: content.json plus semantics/library definitions,A: library dependencies/version metadata,NR: source-extraction provenance,A: interaction content types; no demonstrated MALIN converter,A: runnable libraries,NR: enforced approval,D: official specification,https://h5p.org/documentation/developers/h5p-specification,Five components/file structure/library and semantics definitions,Official technical documentation
++olmOCR2 v1,NA: recognition route,NR: protected pedagogical roles,D: table/formula/order unit checks,D: OCR/linearized text,NR: MALIN schema migration,NR: adaptation/review provenance,NR,NR,NR,A: code/data/model links in report,https://arxiv.org/html/2510.19817v1,§2 Why Unit Tests;§3 synthetic tests/RL,Primary method-section reading; no new inference
+--- a/supplementary/MALIN_method_decision_procedure.md
++++ b/supplementary/MALIN_method_decision_procedure.md
+@@ -1,151 +1,217 @@
+-# Preservation decision procedure
+-
+-This is a normative decision record, not a validated production method. For each exercise and boundary, record source identity/version, condition, chosen mechanism, transformation, check and evidence, status (pass/fail/undetermined) and remaining claim limits. A pass authorizes only the scoped downstream use; fail blocks that use; undetermined requires missing evidence or explicit review. Independent responsibilities cannot compensate for one another. Source inspection, executed synthetic results and proposed operations remain distinct.
++# Operational preservation specification
++
++Eight responsibilities are retained; D2 owns authorization of pedagogical transformations and structured task representation, and D7 checks their rendered realization. The matrix gives input evidence, preconditions, representation/mechanism/transformation, comparator, exact normalization, outcomes and retained evidence. It distinguishes normative obligations from inspected mechanisms and executed subchecks.
++
++Default preservation is exact Unicode code-point equality and exact list/key/structure identity. NFC and NFD are different; ordinary/nonbreaking spaces, line breaks, French punctuation, intentional blanks/errors, ligatures and hyphenation are not silently normalized. PDF text-layer defects (including ToUnicode problems), missing/duplicated characters and ambiguous reading order require a visual/source comparator and adjudication. An alignment-only copy may have an explicitly declared matching normalization, but it cannot authorize changing learner-visible content. No tolerance threshold is validated or proposed as an acceptance score.
++
++Source exercise record means the pre-conversion JSON object. Patty model payload means the French-field target consumed by the inspected model, not text embedded in a PDF. Sidecar means separately retained list structure/context. Envelope means target payload plus sidecar and record digest. Record digest is SHA256(json.dumps(record,sort_keys=True,ensure_ascii=False,separators=(',',':'),allow_nan=False).encode('utf-8')); it preserves string code points and distinguishes missing/null. It identifies that record, not the textbook PDF, the legitimacy of the supplied context, or an authenticated sender. A separate document digest is supplied context and in the synthetic fixture identifies authored worksheet text, not PDF bytes.
++
++Structured multipart items, table coordinates/spans, math notation, typography/font/color/local style overrides and reading-order recovery require their own reference maps under D1/D2. The isolated flat-field converter implements none of those channels and rejects unknown fields. No typed schema can certify an image description does not reveal an answer; that is an expert judgment about the source objective, protected information, learner operation, authorized change, response requirements and essential context.
+ 
+ ## D1 Native characters
+ 
+-**Source evidence:** Source PDF bytes/native stream and rendered page; frozen parser version.
+-
+-**Input condition:** Usable native characters exist; otherwise scan/OCR branch.
+-
+-**Candidate mechanism:** Native extraction and visual grouping (Docling §3.1–3.3); recognition for scans (MinerU §3.2); anchoring (olmOCR §2).
+-
+-**Required transformation:** Retain source characters with role/page offsets; record recognized text separately.
+-
+-**Verification:** Compare protected characters and reading order against source; record modality and disagreements.
+-
+-**Failure or undetermined:** Fail on a protected-character change; undetermined if source/encoding cannot be inspected.
+-
+-**Claims not established:** Neither correct roles nor accessible interaction follows.
+-
+-**Existing synthetic application:** Original authored JSON/worksheet only, not a parsed PDF. Unicode and blanks retained (T05–T06); actual PDF/OCR recovery undetermined.
++**source evidence:** Source PDF bytes/native stream and rendered page; frozen parser version.
++
++**input condition:** Usable native characters exist; otherwise scan/OCR branch.
++
++**candidate mechanism:** Native extraction and visual grouping (Docling §3.1–3.3); recognition for scans (MinerU §3.2); anchoring (olmOCR §2).
++
++**required transformation:** Retain source characters with role/page offsets; record recognized text separately.
++
++**verification:** Compare protected characters and reading order against source; record modality and disagreements.
++
++**failure or undetermined:** Fail on a protected-character change; undetermined if source/encoding cannot be inspected.
++
++**claims not established:** Neither correct roles nor accessible interaction follows.
++
++**existing synthetic application:** Original authored JSON/worksheet only, not a parsed PDF. Unicode and blanks retained (T05–T06); actual PDF/OCR recovery undetermined.
++
++**comparator:** Exact source code points + ordered region/line ledger; visual transcription if PDF stream is defective.
++
++**normalization policy:** No normalization for preserved content. NFC/NFD, NBSP/space, CRLF/LF, ligature, hyphen and missing/duplicate characters remain distinct. A separately logged alignment copy may normalize only for matching; never write it over source.
++
++**pass fail undetermined:** PASS: all protected sequences and order equal reference; FAIL: adjudicated mismatch; UNDETERMINED: source stream/visual reference disagree without adjudication.
++
++**evidence retained:** Input/visual reference identifiers, raw strings or permitted hashes, code-point diff, ordered region IDs, modality and authorized matching policy.
+ 
+ ## D2 Instructional roles
+ 
+-**Source evidence:** Instruction, statement, hint, example, references and page evidence.
+-
+-**Input condition:** Role-bearing fields or regions can be associated with a source exercise.
+-
+-**Candidate mechanism:** Activity model and explicit role mapping rather than generic text labels.
+-
+-**Required transformation:** Map role to named target field, preserve missing/null distinctions and unsupported-field policy.
+-
+-**Verification:** Compare each reconstructed field and key presence against source envelope.
+-
+-**Failure or undetermined:** Reject unknown roles/fields; undetermined if source role assignment is ambiguous.
+-
+-**Claims not established:** Exact field copying does not establish correct pedagogical role assignment.
+-
+-**Existing synthetic application:** Explicit mapping and exact envelope equality (T07); null (T21) and absence (R37) are separate assertions. Roles are author-specified, not inferred.
++**source evidence:** Instruction, statement, hint, example, references and page evidence.
++
++**input condition:** Role-bearing fields or regions can be associated with a source exercise.
++
++**candidate mechanism:** Activity model and explicit role mapping rather than generic text labels.
++
++**required transformation:** Map role to named target field, preserve missing/null distinctions and unsupported-field policy.
++
++**verification:** Compare each reconstructed field and key presence against source envelope.
++
++**failure or undetermined:** Reject unknown roles/fields; undetermined if source role assignment is ambiguous.
++
++**claims not established:** Exact field copying does not establish correct pedagogical role assignment.
++
++**existing synthetic application:** Explicit mapping and exact envelope equality (T07); null (T21) and absence (R37) are separate assertions. Roles are author-specified, not inferred.
++
++**comparator:** Source role tree, part IDs, table row/column coordinates/spans, math strings and expert task specification.
++
++**normalization policy:** Exact structure/key presence and role identity; no scalar flattening of multipart/table/math structures. Role changes require explicit authority.
++
++**pass fail undetermined:** PASS: mapped role/part/cell/formula correspondence and authorized operation recorded; FAIL: lost/merged/reordered required unit, disclosed solution or changed task without authorization; UNDETERMINED: absent source/expert comparator.
++
++**evidence retained:** Role/part/cell map; source objective, protected information, intended learner operation, permitted reformulation and expert reasons. D2 owns pedagogical authorization; D7 verifies its rendered realization.
+ 
+ ## D3 Word banks and intentional errors
+ 
+-**Source evidence:** Ordered source labels and original punctuation, blanks and intentional errors.
+-
+-**Input condition:** Bank consists of strings; embedded image syntax in labels is outside this prototype subset.
+-
+-**Candidate mechanism:** Structured sidecar plus native text, with explicit consistency invariant.
+-
+-**Required transformation:** Join labels with newline into native autre; retain original list; perform no spelling correction.
+-
+-**Verification:** Require native autre == newline(sidecar.labels); reconstruct and compare fixed source digest.
+-
+-**Failure or undetermined:** Reject bank/sidecar mismatch or unsupported image markup; newline collision prevents native-only inversion.
+-
+-**Claims not established:** Self-stored digest provides no authentication against coordinated alteration.
+-
+-**Existing synthetic application:** T04/T24 show retention and collision; R25/R26/R40 reject inconsistencies; R27/R28 reject image syntax in labels.
++**source evidence:** Ordered source labels and original punctuation, blanks and intentional errors.
++
++**input condition:** Bank consists of strings; embedded image syntax in labels is outside this prototype subset.
++
++**candidate mechanism:** Structured sidecar plus native text, with explicit consistency invariant.
++
++**required transformation:** Join labels with newline into native autre; retain original list; perform no spelling correction.
++
++**verification:** Require native autre == newline(sidecar.labels); reconstruct and compare fixed source digest.
++
++**failure or undetermined:** Reject bank/sidecar mismatch or unsupported image markup; newline collision prevents native-only inversion.
++
++**claims not established:** Self-stored digest provides no authentication against coordinated alteration.
++
++**existing synthetic application:** T04/T24 show retention and collision; R25/R26/R40 reject inconsistencies; R27/R28 reject image syntax in labels.
++
++**comparator:** Original ordered label list and protected blanks, punctuation and intentionally incorrect spelling.
++
++**normalization policy:** Exact code points/order/list boundaries; empty and whitespace-only entries preserved as supplied, not trimmed; newline join is a derived Patty text field only.
++
++**pass fail undetermined:** PASS: native text equals explicit join, list reconstructed exactly with fixed record digest; FAIL: mismatch/unsupported marker; UNDETERMINED: missing reference/sidecar.
++
++**evidence retained:** Original/list hash, target text hash, sidecar and comparison outcome. No claim that the supplied words are pedagogically correct.
+ 
+ ## D4 Visual identity and ownership
+ 
+-**Source evidence:** Crop ID, bytes/hash, source document/page and owning exercise.
+-
+-**Input condition:** Image syntax appears in one of five supported scalar text fields; other accepted channels are typed or rejected.
+-
+-**Candidate mechanism:** Explicit crop-to-target mapping and file/digest/owner checks.
+-
+-**Required transformation:** Translate supported references; retain reverse mapping and document/page/owner context.
+-
+-**Verification:** Resolve every accepted reference to actual bytes; compare digest/declared ownership; inspect semantic association separately.
+-
+-**Failure or undetermined:** Reject missing, malformed, wrong-owner/digest references; semantic relevance undetermined without source adjudication.
+-
+-**Claims not established:** Manifest consistency is neither independent provenance authentication nor visual accessibility.
+-
+-**Existing synthetic application:** Original SVG supplied; existing asset tests and R29–R39 cover scoped rejection/metadata checks. No semantic-image or browser test.
++**source evidence:** Crop ID, bytes/hash, source document/page and owning exercise.
++
++**input condition:** Image syntax appears in one of five supported scalar text fields; other accepted channels are typed or rejected.
++
++**candidate mechanism:** Explicit crop-to-target mapping and file/digest/owner checks.
++
++**required transformation:** Translate supported references; retain reverse mapping and document/page/owner context.
++
++**verification:** Resolve every accepted reference to actual bytes; compare digest/declared ownership; inspect semantic association separately.
++
++**failure or undetermined:** Reject missing, malformed, wrong-owner/digest references; semantic relevance undetermined without source adjudication.
++
++**claims not established:** Manifest consistency is neither independent provenance authentication nor visual accessibility.
++
++**existing synthetic application:** Original SVG supplied; existing asset tests and R29–R39 cover scoped rejection/metadata checks. No semantic-image or browser test.
++
++**comparator:** Asset bytes, map, source/page/owner ledger and task-aware image comparator.
++
++**normalization policy:** No silent image substitution, crop remapping or descriptive answer disclosure. Only declared marker grammar is transformed.
++
++**pass fail undetermined:** PASS: bytes/hash/IDs and independently adjudicated source ownership agree; FAIL: unresolved/wrong bytes/owner or answer-giving alternative; UNDETERMINED: missing source adjudication.
++
++**evidence retained:** Crop and destination IDs, bytes digest, geometric/source evidence and expert alternative-description decision. Manifest checks alone pass only technical subchecks.
+ 
+ ## D5 Classification provenance
+ 
+-**Source evidence:** Class label, vocabulary/version and manual/imported/predicted origin with run record if predicted.
+-
+-**Input condition:** A supplied class belongs to fixed vocabulary; its origin is recorded.
+-
+-**Candidate mechanism:** Versioned category routing and explicit provenance retention.
+-
+-**Required transformation:** Retain source class and origin separately from classifier input strings.
+-
+-**Verification:** Check membership/origin; inspect actual consumer input construction and compare versions.
+-
+-**Failure or undetermined:** Reject unknown/unattributed class; prediction quality undetermined without predictions and labels.
+-
+-**Claims not established:** Retaining an imported label does not validate a prediction or strategy suitability.
+-
+-**Existing synthetic application:** CliqueEcrire is synthetic-manual; T13/T16–T18/T22 (vocabulary, provenance and actual consumer inputs). No classifier inference or strategy execution.
++**source evidence:** Class label, vocabulary/version and manual/imported/predicted origin with run record if predicted.
++
++**input condition:** A supplied class belongs to fixed vocabulary; its origin is recorded.
++
++**candidate mechanism:** Versioned category routing and explicit provenance retention.
++
++**required transformation:** Retain source class and origin separately from classifier input strings.
++
++**verification:** Check membership/origin; inspect actual consumer input construction and compare versions.
++
++**failure or undetermined:** Reject unknown/unattributed class; prediction quality undetermined without predictions and labels.
++
++**claims not established:** Retaining an imported label does not validate a prediction or strategy suitability.
++
++**existing synthetic application:** CliqueEcrire is synthetic-manual; T13/T16–T18/T22 (vocabulary, provenance and actual consumer inputs). No classifier inference or strategy execution.
++
++**comparator:** Vocabulary/version, supplied label, manual/imported/predicted origin and prediction/override record.
++
++**normalization policy:** No silent relabelling or vocabulary migration. Number strings retain leading zeros.
++
++**pass fail undetermined:** PASS: identity/vocabulary/origin match recorded decision; FAIL: unsupported or unattributed label; UNDETERMINED: missing checkpoint/label map for performance attribution.
++
++**evidence retained:** Derived consumer inputs, checkpoint/vocabulary hashes where available, prediction vs override and explicit manual fixture origin.
+ 
+ ## D6 Structured output
+ 
+-**Source evidence:** Exact schema/model bytes, JSON body, version and validation environment.
+-
+-**Input condition:** Output type/version and validator identity are known.
+-
+-**Candidate mechanism:** Grammar constraints during generation or independent post-generation strict/model checks.
+-
+-**Required transformation:** Parse without repairing, validate strict schema and model separately; compare before/after serialization if claimed.
+-
+-**Verification:** Recompute per-body verdicts from authorized ZIP inputs; retain content identity and duplicate filenames.
+-
+-**Failure or undetermined:** Fail unsupported version or invalid structure; unknown generating release remains undetermined.
+-
+-**Claims not established:** Parser acceptance does not establish retained fields, correct content or renderability.
+-
+-**Existing synthetic application:** Actual extraction model validates mapped native payload; separate original schema fixtures pass seven expectations. No adapted body is generated from this synthetic source.
++**source evidence:** Exact schema/model bytes, JSON body, version and validation environment.
++
++**input condition:** Output type/version and validator identity are known.
++
++**candidate mechanism:** Grammar constraints during generation or independent post-generation strict/model checks.
++
++**required transformation:** Parse without repairing, validate strict schema and model separately; compare before/after serialization if claimed.
++
++**verification:** Recompute per-body verdicts from authorized ZIP inputs; retain content identity and duplicate filenames.
++
++**failure or undetermined:** Fail unsupported version or invalid structure; unknown generating release remains undetermined.
++
++**claims not established:** Parser acceptance does not establish retained fields, correct content or renderability.
++
++**existing synthetic application:** Actual extraction model validates mapped native payload; separate original schema fixtures pass seven expectations. No adapted body is generated from this synthetic source.
++
++**comparator:** Original JSON bytes, declared version, exact schema/model and dependency environment.
++
++**normalization policy:** Reject duplicate object keys/nonstandard numbers; no repair/coercion of source record. Canonical JSON sorts keys, keeps string code points/order, UTF-8 without ASCII escaping; this is serialization, not text normalization.
++
++**pass fail undetermined:** PASS separately for parse/strict/model/preserved fields; FAIL per actual validator; UNDETERMINED for intended generating schema when release unknown.
++
++**evidence retained:** Raw/canonical hashes, exact validators, per-body verdicts, active cause sets and full content-free error-tree metadata.
+ 
+ ## D7 Interactive rendering
+ 
+-**Source evidence:** Adapted JSON, asset URLs, exact renderer/browser and interaction/access configuration.
+-
+-**Input condition:** A complete renderable output and assets are available.
+-
+-**Candidate mechanism:** Typed controls and rendering; WCAG2.2 criteria 1.1.1, 2.1.1, 2.4.3, 4.1.2.
+-
+-**Required transformation:** Resolve assets, construct controls and preserve authorized learner operation.
+-
+-**Verification:** Exercise keyboard/focus/state behavior and inspect pedagogical equivalence against source.
+-
+-**Failure or undetermined:** Fail missing/broken controls; undetermined without renderer/assets or expert task judgment.
+-
+-**Claims not established:** JSON acceptance does not establish WCAG conformance, usability or learning benefit.
+-
+-**Existing synthetic application:** Undetermined: isolated converter does not produce adapted JSON/HTML or execute a browser.
++**source evidence:** Adapted JSON, asset URLs, exact renderer/browser and interaction/access configuration.
++
++**input condition:** A complete renderable output and assets are available.
++
++**candidate mechanism:** Typed controls and rendering; WCAG2.2 criteria 1.1.1, 2.1.1, 2.4.3, 4.1.2.
++
++**required transformation:** Resolve assets, construct controls and preserve authorized learner operation.
++
++**verification:** Exercise keyboard/focus/state behavior and inspect pedagogical equivalence against source.
++
++**failure or undetermined:** Fail missing/broken controls; undetermined without renderer/assets or expert task judgment.
++
++**claims not established:** JSON acceptance does not establish WCAG conformance, usability or learning benefit.
++
++**existing synthetic application:** Undetermined: isolated converter does not produce adapted JSON/HTML or execute a browser.
++
++**comparator:** Source task specification from D2, output controls/options/instructions/alternatives, assets and renderer/browser.
++
++**normalization policy:** Only expert-authorized changes; compare required response action and available information before/after, not only text similarity.
++
++**pass fail undetermined:** PASS: functional controls/focus/state and expert-authorized task retained without solution leakage; FAIL: exposed answer, reduced recall to recognition without permission, broken controls or lost context; UNDETERMINED: no renderer/source task/expert decision.
++
++**evidence retained:** Browser/config, action/focus log, before/after response-information inventory and adjudication. This is a proposed rubric, not established inter-rater reliability.
+ 
+ ## D8 Approval and release
+ 
+-**Source evidence:** Review events, reviewer identity/authority, exact approved output hash and export event.
+-
+-**Input condition:** Release policy and responsible reviewer are identified.
+-
+-**Candidate mechanism:** Version-linked approval gate; distinguish observed UI controls from enforced release.
+-
+-**Required transformation:** Bind approval to exact corrected version; retain omissions and rejection reasons in release ledger.
+-
+-**Verification:** Check exported version against approved version and attempt policy-defined unapproved release.
+-
+-**Failure or undetermined:** Fail release/approval mismatch; undetermined without ledger or executable gate.
+-
+-**Claims not established:** Approval records do not establish expert reliability, accessibility or learning effects.
+-
+-**Existing synthetic application:** Not executed. Historical source records approval without enforcing export gate; synthetic context supplies no approval event.
+-
+-## Worked decision
+-
+-For the original synthetic exercise, D2–D5 provide scoped representation checks; D1 checks character copying only after authoring, not PDF recovery; D6 checks the mapped extraction model, not generated adaptation. D7 and D8 are undetermined/not executed. Therefore release as an accessible exercise is not authorized by this example. Forty assertions are overlapping checks on one exercise and controlled mutations, not forty independent exercises. The document digest identifies original worksheet text, not PDF bytes. The sidecar is supplied metadata, not authenticated provenance.
++**source evidence:** Review events, reviewer identity/authority, exact approved output hash and export event.
++
++**input condition:** Release policy and responsible reviewer are identified.
++
++**candidate mechanism:** Version-linked approval gate; distinguish observed UI controls from enforced release.
++
++**required transformation:** Bind approval to exact corrected version; retain omissions and rejection reasons in release ledger.
++
++**verification:** Check exported version against approved version and attempt policy-defined unapproved release.
++
++**failure or undetermined:** Fail release/approval mismatch; undetermined without ledger or executable gate.
++
++**claims not established:** Approval records do not establish expert reliability, accessibility or learning effects.
++
++**existing synthetic application:** Not executed. Historical source records approval without enforcing export gate; synthetic context supplies no approval event.
++
++**comparator:** Exact selected output/version, review event with authorized identity, omissions and release policy.
++
++**normalization policy:** No approval inheritance after content mutation; approval tied to exact output.
++
++**pass fail undetermined:** PASS: authorized review version equals release and omission ledger complete; FAIL: stale/missing approval under declared policy; UNDETERMINED: absent events or enforceable policy evidence.
++
++**evidence retained:** Approval/output hashes, correction and release events, reviewer authority and omission reasons. Not authentication unless a separately specified trusted mechanism exists.
+--- a/supplementary/MALIN_preservation_decisions.csv
++++ b/supplementary/MALIN_preservation_decisions.csv
+@@ -1,9 +1,9 @@
+-id_and_responsibility,source_evidence,input_condition,candidate_mechanism,required_transformation,verification,failure_or_undetermined,claims_not_established,existing_synthetic_application
+-D1 Native characters,Source PDF bytes/native stream and rendered page; frozen parser version.,Usable native characters exist; otherwise scan/OCR branch.,Native extraction and visual grouping (Docling §3.1–3.3); recognition for scans (MinerU §3.2); anchoring (olmOCR §2).,Retain source characters with role/page offsets; record recognized text separately.,Compare protected characters and reading order against source; record modality and disagreements.,Fail on a protected-character change; undetermined if source/encoding cannot be inspected.,Neither correct roles nor accessible interaction follows.,"Original authored JSON/worksheet only, not a parsed PDF. Unicode and blanks retained (T05–T06); actual PDF/OCR recovery undetermined."
+-D2 Instructional roles,"Instruction, statement, hint, example, references and page evidence.",Role-bearing fields or regions can be associated with a source exercise.,Activity model and explicit role mapping rather than generic text labels.,"Map role to named target field, preserve missing/null distinctions and unsupported-field policy.",Compare each reconstructed field and key presence against source envelope.,Reject unknown roles/fields; undetermined if source role assignment is ambiguous.,Exact field copying does not establish correct pedagogical role assignment.,"Explicit mapping and exact envelope equality (T07); null (T21) and absence (R37) are separate assertions. Roles are author-specified, not inferred."
+-D3 Word banks and intentional errors,"Ordered source labels and original punctuation, blanks and intentional errors.",Bank consists of strings; embedded image syntax in labels is outside this prototype subset.,"Structured sidecar plus native text, with explicit consistency invariant.",Join labels with newline into native autre; retain original list; perform no spelling correction.,Require native autre == newline(sidecar.labels); reconstruct and compare fixed source digest.,Reject bank/sidecar mismatch or unsupported image markup; newline collision prevents native-only inversion.,Self-stored digest provides no authentication against coordinated alteration.,T04/T24 show retention and collision; R25/R26/R40 reject inconsistencies; R27/R28 reject image syntax in labels.
+-D4 Visual identity and ownership,"Crop ID, bytes/hash, source document/page and owning exercise.",Image syntax appears in one of five supported scalar text fields; other accepted channels are typed or rejected.,Explicit crop-to-target mapping and file/digest/owner checks.,Translate supported references; retain reverse mapping and document/page/owner context.,Resolve every accepted reference to actual bytes; compare digest/declared ownership; inspect semantic association separately.,"Reject missing, malformed, wrong-owner/digest references; semantic relevance undetermined without source adjudication.",Manifest consistency is neither independent provenance authentication nor visual accessibility.,Original SVG supplied; existing asset tests and R29–R39 cover scoped rejection/metadata checks. No semantic-image or browser test.
+-D5 Classification provenance,"Class label, vocabulary/version and manual/imported/predicted origin with run record if predicted.",A supplied class belongs to fixed vocabulary; its origin is recorded.,Versioned category routing and explicit provenance retention.,Retain source class and origin separately from classifier input strings.,Check membership/origin; inspect actual consumer input construction and compare versions.,Reject unknown/unattributed class; prediction quality undetermined without predictions and labels.,Retaining an imported label does not validate a prediction or strategy suitability.,CliqueEcrire is synthetic-manual; T13/T16–T18/T22 (vocabulary, provenance and actual consumer inputs). No classifier inference or strategy execution.
+-D6 Structured output,"Exact schema/model bytes, JSON body, version and validation environment.",Output type/version and validator identity are known.,Grammar constraints during generation or independent post-generation strict/model checks.,"Parse without repairing, validate strict schema and model separately; compare before/after serialization if claimed.",Recompute per-body verdicts from authorized ZIP inputs; retain content identity and duplicate filenames.,Fail unsupported version or invalid structure; unknown generating release remains undetermined.,"Parser acceptance does not establish retained fields, correct content or renderability.",Actual extraction model validates mapped native payload; separate original schema fixtures pass seven expectations. No adapted body is generated from this synthetic source.
+-D7 Interactive rendering,"Adapted JSON, asset URLs, exact renderer/browser and interaction/access configuration.",A complete renderable output and assets are available.,"Typed controls and rendering; WCAG2.2 criteria 1.1.1, 2.1.1, 2.4.3, 4.1.2.","Resolve assets, construct controls and preserve authorized learner operation.",Exercise keyboard/focus/state behavior and inspect pedagogical equivalence against source.,Fail missing/broken controls; undetermined without renderer/assets or expert task judgment.,"JSON acceptance does not establish WCAG conformance, usability or learning benefit.",Undetermined: isolated converter does not produce adapted JSON/HTML or execute a browser.
+-D8 Approval and release,"Review events, reviewer identity/authority, exact approved output hash and export event.",Release policy and responsible reviewer are identified.,Version-linked approval gate; distinguish observed UI controls from enforced release.,Bind approval to exact corrected version; retain omissions and rejection reasons in release ledger.,Check exported version against approved version and attempt policy-defined unapproved release.,Fail release/approval mismatch; undetermined without ledger or executable gate.,"Approval records do not establish expert reliability, accessibility or learning effects.",Not executed. Historical source records approval without enforcing export gate; synthetic context supplies no approval event.
++id_and_responsibility,source_evidence,input_condition,candidate_mechanism,required_transformation,verification,failure_or_undetermined,claims_not_established,existing_synthetic_application,comparator,normalization_policy,pass_fail_undetermined,evidence_retained
++D1 Native characters,Source PDF bytes/native stream and rendered page; frozen parser version.,Usable native characters exist; otherwise scan/OCR branch.,Native extraction and visual grouping (Docling §3.1–3.3); recognition for scans (MinerU §3.2); anchoring (olmOCR §2).,Retain source characters with role/page offsets; record recognized text separately.,Compare protected characters and reading order against source; record modality and disagreements.,Fail on a protected-character change; undetermined if source/encoding cannot be inspected.,Neither correct roles nor accessible interaction follows.,"Original authored JSON/worksheet only, not a parsed PDF. Unicode and blanks retained (T05–T06); actual PDF/OCR recovery undetermined.",Exact source code points + ordered region/line ledger; visual transcription if PDF stream is defective.,"No normalization for preserved content. NFC/NFD, NBSP/space, CRLF/LF, ligature, hyphen and missing/duplicate characters remain distinct. A separately logged alignment copy may normalize only for matching; never write it over source.",PASS: all protected sequences and order equal reference; FAIL: adjudicated mismatch; UNDETERMINED: source stream/visual reference disagree without adjudication.,"Input/visual reference identifiers, raw strings or permitted hashes, code-point diff, ordered region IDs, modality and authorized matching policy."
++D2 Instructional roles,"Instruction, statement, hint, example, references and page evidence.",Role-bearing fields or regions can be associated with a source exercise.,Activity model and explicit role mapping rather than generic text labels.,"Map role to named target field, preserve missing/null distinctions and unsupported-field policy.",Compare each reconstructed field and key presence against source envelope.,Reject unknown roles/fields; undetermined if source role assignment is ambiguous.,Exact field copying does not establish correct pedagogical role assignment.,"Explicit mapping and exact envelope equality (T07); null (T21) and absence (R37) are separate assertions. Roles are author-specified, not inferred.","Source role tree, part IDs, table row/column coordinates/spans, math strings and expert task specification.",Exact structure/key presence and role identity; no scalar flattening of multipart/table/math structures. Role changes require explicit authority.,"PASS: mapped role/part/cell/formula correspondence and authorized operation recorded; FAIL: lost/merged/reordered required unit, disclosed solution or changed task without authorization; UNDETERMINED: absent source/expert comparator.","Role/part/cell map; source objective, protected information, intended learner operation, permitted reformulation and expert reasons. D2 owns pedagogical authorization; D7 verifies its rendered realization."
++D3 Word banks and intentional errors,"Ordered source labels and original punctuation, blanks and intentional errors.",Bank consists of strings; embedded image syntax in labels is outside this prototype subset.,"Structured sidecar plus native text, with explicit consistency invariant.",Join labels with newline into native autre; retain original list; perform no spelling correction.,Require native autre == newline(sidecar.labels); reconstruct and compare fixed source digest.,Reject bank/sidecar mismatch or unsupported image markup; newline collision prevents native-only inversion.,Self-stored digest provides no authentication against coordinated alteration.,T04/T24 show retention and collision; R25/R26/R40 reject inconsistencies; R27/R28 reject image syntax in labels.,"Original ordered label list and protected blanks, punctuation and intentionally incorrect spelling.","Exact code points/order/list boundaries; empty and whitespace-only entries preserved as supplied, not trimmed; newline join is a derived Patty text field only.","PASS: native text equals explicit join, list reconstructed exactly with fixed record digest; FAIL: mismatch/unsupported marker; UNDETERMINED: missing reference/sidecar.","Original/list hash, target text hash, sidecar and comparison outcome. No claim that the supplied words are pedagogically correct."
++D4 Visual identity and ownership,"Crop ID, bytes/hash, source document/page and owning exercise.",Image syntax appears in one of five supported scalar text fields; other accepted channels are typed or rejected.,Explicit crop-to-target mapping and file/digest/owner checks.,Translate supported references; retain reverse mapping and document/page/owner context.,Resolve every accepted reference to actual bytes; compare digest/declared ownership; inspect semantic association separately.,"Reject missing, malformed, wrong-owner/digest references; semantic relevance undetermined without source adjudication.",Manifest consistency is neither independent provenance authentication nor visual accessibility.,Original SVG supplied; existing asset tests and R29–R39 cover scoped rejection/metadata checks. No semantic-image or browser test.,"Asset bytes, map, source/page/owner ledger and task-aware image comparator.","No silent image substitution, crop remapping or descriptive answer disclosure. Only declared marker grammar is transformed.",PASS: bytes/hash/IDs and independently adjudicated source ownership agree; FAIL: unresolved/wrong bytes/owner or answer-giving alternative; UNDETERMINED: missing source adjudication.,"Crop and destination IDs, bytes digest, geometric/source evidence and expert alternative-description decision. Manifest checks alone pass only technical subchecks."
++D5 Classification provenance,"Class label, vocabulary/version and manual/imported/predicted origin with run record if predicted.",A supplied class belongs to fixed vocabulary; its origin is recorded.,Versioned category routing and explicit provenance retention.,Retain source class and origin separately from classifier input strings.,Check membership/origin; inspect actual consumer input construction and compare versions.,Reject unknown/unattributed class; prediction quality undetermined without predictions and labels.,Retaining an imported label does not validate a prediction or strategy suitability.,"CliqueEcrire is synthetic-manual; T13/T16–T18/T22 (vocabulary, provenance and actual consumer inputs). No classifier inference or strategy execution.","Vocabulary/version, supplied label, manual/imported/predicted origin and prediction/override record.",No silent relabelling or vocabulary migration. Number strings retain leading zeros.,PASS: identity/vocabulary/origin match recorded decision; FAIL: unsupported or unattributed label; UNDETERMINED: missing checkpoint/label map for performance attribution.,"Derived consumer inputs, checkpoint/vocabulary hashes where available, prediction vs override and explicit manual fixture origin."
++D6 Structured output,"Exact schema/model bytes, JSON body, version and validation environment.",Output type/version and validator identity are known.,Grammar constraints during generation or independent post-generation strict/model checks.,"Parse without repairing, validate strict schema and model separately; compare before/after serialization if claimed.",Recompute per-body verdicts from authorized ZIP inputs; retain content identity and duplicate filenames.,Fail unsupported version or invalid structure; unknown generating release remains undetermined.,"Parser acceptance does not establish retained fields, correct content or renderability.",Actual extraction model validates mapped native payload; separate original schema fixtures pass seven expectations. No adapted body is generated from this synthetic source.,"Original JSON bytes, declared version, exact schema/model and dependency environment.","Reject duplicate object keys/nonstandard numbers; no repair/coercion of source record. Canonical JSON sorts keys, keeps string code points/order, UTF-8 without ASCII escaping; this is serialization, not text normalization.",PASS separately for parse/strict/model/preserved fields; FAIL per actual validator; UNDETERMINED for intended generating schema when release unknown.,"Raw/canonical hashes, exact validators, per-body verdicts, active cause sets and full content-free error-tree metadata."
++D7 Interactive rendering,"Adapted JSON, asset URLs, exact renderer/browser and interaction/access configuration.",A complete renderable output and assets are available.,"Typed controls and rendering; WCAG2.2 criteria 1.1.1, 2.1.1, 2.4.3, 4.1.2.","Resolve assets, construct controls and preserve authorized learner operation.",Exercise keyboard/focus/state behavior and inspect pedagogical equivalence against source.,Fail missing/broken controls; undetermined without renderer/assets or expert task judgment.,"JSON acceptance does not establish WCAG conformance, usability or learning benefit.",Undetermined: isolated converter does not produce adapted JSON/HTML or execute a browser.,"Source task specification from D2, output controls/options/instructions/alternatives, assets and renderer/browser.","Only expert-authorized changes; compare required response action and available information before/after, not only text similarity.","PASS: functional controls/focus/state and expert-authorized task retained without solution leakage; FAIL: exposed answer, reduced recall to recognition without permission, broken controls or lost context; UNDETERMINED: no renderer/source task/expert decision.","Browser/config, action/focus log, before/after response-information inventory and adjudication. This is a proposed rubric, not established inter-rater reliability."
++D8 Approval and release,"Review events, reviewer identity/authority, exact approved output hash and export event.",Release policy and responsible reviewer are identified.,Version-linked approval gate; distinguish observed UI controls from enforced release.,Bind approval to exact corrected version; retain omissions and rejection reasons in release ledger.,Check exported version against approved version and attempt policy-defined unapproved release.,Fail release/approval mismatch; undetermined without ledger or executable gate.,"Approval records do not establish expert reliability, accessibility or learning effects.",Not executed. Historical source records approval without enforcing export gate; synthetic context supplies no approval event.,"Exact selected output/version, review event with authorized identity, omissions and release policy.",No approval inheritance after content mutation; approval tied to exact output.,PASS: authorized review version equals release and omission ledger complete; FAIL: stale/missing approval under declared policy; UNDETERMINED: absent events or enforceable policy evidence.,"Approval/output hashes, correction and release events, reviewer authority and omission reasons. Not authentication unless a separately specified trusted mechanism exists."
+--- a/supplementary/MALIN_reproduction_specification.md
++++ b/supplementary/MALIN_reproduction_specification.md
+@@ -1,36 +1,35 @@
+-# Independent structural reproduction — R2 correction
++# Reproduction commands and actual access tiers
+ 
+-The procedure consumes authorized ZIP archives directly. No cached record list, UUID, schema verdict or prior acceptance flag is passed into cohort selection or either validator. Root paths/namespaces are acquisition configuration; expected totals are evaluated only after computation.
++Extract MALIN_S1_S2_Final_Candidate.zip into a fresh directory. Run from that directory. Python3.12.14 was used locally. No source checkout is bundled. No absolute development path is needed: supply explicit paths for authorized inputs. Two isolated environments avoid conflating Pydantic versions.
+ 
+-## Actual execution
++## Tier1 — entirely original material, standard library only
++`python standalone_checks.py`
++Eight helper assertions check exact code-point/space/line-break distinctions, null/absence, explicit bank entries and strict duplicate-key rejection. These are original utility tests, not execution of the historical model or real-cohort validation.
+ 
+-Python 3.12.14; Pydantic 2.10.6; jsonschema 4.26.0; actual frozen historical schema and marker-isolated model source checked by hashes.
++## Tier2 — exact authorized source contracts
++Create a Python3.12 environment and install requirements-interface.txt (Pydantic2.14.3 and pinned transitive requirements). Set MALIN_SOURCE_SNAPSHOT to a directory containing the exact source layout and hashes in S2/source_manifest.json. The interface route needs only patty/backend/patty/extraction/extracted.py and latest/classification/src/exercise_classifier.py.
++`python authorized_edge_checks.py`
++This executes the existing40 model/consumer assertions and six precise content/type checks, with separate outputs. It does not infer46 independent exercises. No model provider, weights, database or browser is invoked.
+ 
+-| Quantity | Newly recomputed | Previously reported comparison |
+-|---|---:|---:|
+-| JSON member occurrences, including duplicates | 556 | 556 |
+-| Namespace/canonical-content artifacts | 278 | 278 |
+-| JSON parsing passes | 278 | 278 |
+-| Strict Draft2020-12 schema passes | 225 | 225 |
+-| Isolated pinned-model passes | 278 | 278 |
+-| Namespace/filename identities | 277 | 277 |
++For original counterexamples: `python reproduce_counterexamples.py` (same source requirement). Both behaviors must return true; this executes the retained illustrative version1, not the corrected converter.
+ 
+-CM1:36/36 parse,31/36 strict,36/36 pinned-model; CE2:242/242 parse,194/242 strict,242/242 pinned-model. Versions275v1/3v2. Two different CE2 P52Ex1 contents remain distinct. The recomputed canonical identity set and per-artifact strict/model outcomes agree with the old cache in a separate posthoc comparison. No cached verdict serves as a newly measured result.
++## Tier2 — historical schema fixtures
++Use a separate environment with requirements-structural.txt (Pydantic2.10.6/jsonschema4.26.0 plus pinned transitive requirements). The exact schema and adapted.py hashes are in the source manifest. Set MALIN_SOURCE_SNAPSHOT.
++`python r2_corrections/structural_validation/check_fixtures.py`
++Expected7/7 literal expectations; original JSON/ZIP fixtures contain no textbook content. The actual historical schema/model still require authorized access. The test is not entirely self-contained without those two files.
+ 
+-## Exact selection and checking
++## Tier3 — protected export archives
++Obtain the four permitted source ZIPs at the hashes in S2/strict_schema_failure_causes.json / original independent_results.json. Fill r2_corrections/structural_validation/archives_config.template.json with local paths; original protected archives are not bundled.
++`python r2_corrections/structural_validation/reproduce.py --archives-config CONFIG --snapshot SNAPSHOT --output results.json --expect r2_corrections/structural_validation/expected_previous_counts.json`
++Expected totals are compared after calculation; no cached verdict is an input. For cause accounting:
++`python failure_accounting.py --config CONFIG --snapshot SNAPSHOT --output causes`
++Both scripts use standard installed packages; optional --deps paths are local convenience only. The latter recomputes every full-schema verdict and diagnostic cause from source bytes, never from S2 verdict tables.
+ 
+-reproduce.py bounds recursion at3,10,000members/archive,32MiB/member,256MiB cumulative uncompressed bytes and ratio1,000. Unsafe traversal/absolute/drive/control-character/symlink members fail closed. Nothing is extracted or executed from archives. Nested textbook namespaces are explicit filename-based acquisition labels; they are not source-exercise provenance. UTF-8/BOM parsing rejects duplicate keys and nonstandard constants. Parsed objects are canonicalized with sort_keys=True, ensure_ascii=False, separators comma/colon, allow_nan=False, UTF-8. Deduplication uses namespace plus canonical SHA256, not filename. Invalid JSON has a separate namespace/raw-digest identity and remains a failed artifact, rather than being silently dropped. Duplicate ZipInfo entries are read individually. Actual Draft202012Validator and historical Exercise.model_validate run on each selected body. Results contain metadata/errors without protected text values.
++## Tier4 — presently unreproducible stronger claims
++No supplied reproduction demonstrates a matched production extraction→classification→adaptation→HTML trace, deployed rendering/approval, learner access or pedagogical equivalence. Historical metric inconsistencies require original predictions not supplied here.
+ 
+-## Copyright-free route
++## Actual fresh replay
++tests/fresh_replay.json records local fresh-directory replay:8/8 original utility assertions,40/40 historical-contract assertions plus6/6 content/type edges,7/7 historical-schema fixture expectations. Real archives were recomputed once for the new accounting question, yielding278/225/278. The first edge-test draft removed the fixture's required image marker while keeping images=true and correctly failed the image invariant; the corrected CRLF fixture retains the marker. This fixture construction mistake is not a converter defect. No external independent team execution is claimed.
+ 
+-structural_validation/check_fixtures.py creates original valid, strict-extra-property-invalid and unsupported-version bodies. An original nested ZIP includes equivalent serializations and distinct content sharing a filename. Seven expectation checks pass:5occurrences→4artifacts,4parsepasses,2strictpasses,3pinned-modelpasses,3namespace/filenameidentities, and unsafe-path rejection. This tests checker mechanics, not real adaptation quality. Fixture expectations are encoded before execution.
+ 
+-## Replay and access
+-
+-Install Python3.12, pydantic==2.10.6 and jsonschema==4.26.0 in an isolated environment. Obtain the two historical source files at their stated hashes and the authorized four archives. Complete archives_config.template.json with paths/namespaces. Run `python reproduce.py --archives-config CONFIG --snapshot SNAPSHOT --output RESULTS` (optional --deps locations for existing packages). With --expect, comparison occurs after results are computed and never changes them. An expected-count mismatch exits unsuccessfully while retaining actual results. Local data-free package contains code/config templates/fixtures; protected exports and third-party sources are excluded. Controlled-access procedure is prepared, not represented as an approved public service. No DOI or release is claimed.
+-
+-This reproduces finite structural checks, not generation provenance, renderer behavior, pedagogy, accessibility or production integration.
+-
+-## Distribution and source access
+-
+-Versioned local candidate: r2_corrections/release_candidate. CONTROLLED_ACCESS.md lists exact source requests, hash verification and permissions/contact decisions. Separate interface and structural environments are required. Old deep_schema_check.py cached flags are not inputs to the independent route. All original evidence is preserved. Public distribution is pending author/rights-holder approval.
++The versioned local bundle is final_reviewer_corrections/MALIN_S1_S2_Final_Candidate.zip. Access/rights matrix and controlled-input instructions are inside; no public deposit exists.
+--- a/TODO_SCIENTIFIC.md
++++ b/TODO_SCIENTIFIC.md
+@@ -1,3 +1,5 @@
++> Liste courante des décisions humaines : `final_reviewer_corrections/REMAINING_HUMAN_ACTIONS.md`. Les listes suivantes conservent les demandes des versions antérieures.
++
+ > Mise à jour du 16 novembre 2026 : R1 et la récupération scientifique sont terminés ; R2 a été annulé à votre demande. Le PDF courant contient26pages. Les nouveaux résultats sont24contrôles synthétiques déterministes et la vérification ciblée des278artefacts avec Pydantic2.10.6. Il ne s’agit pas d’une validation de la chaîne de production. Voir recovery/MANUSCRIPT_REVISION_REPORT.md, FINAL_VERIFICATION.json et FINAL_SUBMISSION_BLOCKERS.md pour l’état actuel ; les notes suivantes conservent l’historique antérieur.
+ 
+ # Revision du 15 novembre 2026

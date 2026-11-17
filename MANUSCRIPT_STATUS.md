@@ -1,3 +1,5 @@
+> État courant17novembre2026 : `MALIN_Journal.pdf`,28pages. Rapport et vérification dans `final_reviewer_corrections/`. Les notes R2 ci-dessous sont historiques ; la disponibilité publique et la conformité finale du résumé graphique ne sont pas établies.
+
 > Repère courant après rangement : ouvrir `MALIN_Journal.pdf` (R2, 27 pages). La copie nommée R2 est conservée dans `r2_corrections/deliverables/`. Les anciens rapports cités ci-dessous sont localisés dans `reports/INDEX.md`. Les notes historiques sont conservées.
 
 > Mise à jour du 16 novembre 2026 : R1 et la récupération scientifique sont terminés ; R2 a été annulé à votre demande. Le PDF courant contient26pages. Les nouveaux résultats sont24contrôles synthétiques déterministes et la vérification ciblée des278artefacts avec Pydantic2.10.6. Il ne s’agit pas d’une validation de la chaîne de production. Voir recovery/MANUSCRIPT_REVISION_REPORT.md, FINAL_VERIFICATION.json et FINAL_SUBMISSION_BLOCKERS.md pour l’état actuel ; les notes suivantes conservent l’historique antérieur.

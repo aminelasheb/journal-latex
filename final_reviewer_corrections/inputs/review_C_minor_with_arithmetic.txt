@@ -1,0 +1,260 @@
+```python
+# Verify Equation 2: G = R_id * (0.40 * F_text + 0.25 * S_JSON + 0.20 * R_img + 0.15 * S_labels)
+configs = {
+    "Gemini 2.5 Flash": (0.980, 0.998, 0.978, 0.897, 0.978, 0.931),
+    "Llama 4 128x17B": (0.910, 0.996, 0.855, 0.767, 0.894, 0.785),
+    "Qwen 2.5VL 72B": (0.960, 0.970, 0.826, 0.725, 0.746, 0.773),
+    "Llama 3.2-V 90B": (0.380, 0.917, 0.762, 0.612, 0.148, 0.235),
+}
+
+for name, (r_id, s_json, s_labels, f_text, r_img, rep_g) in configs.items():
+    g = r_id * (0.40 * f_text + 0.25 * s_json + 0.20 * r_img + 0.15 * s_labels)
+    print(f"{name}: computed={g:.7f}, reported={rep_g}, diff={abs(g - rep_g):.7f}")
+
+# Check ICALT 2025 F1 discrepancies mentioned on p. 19
+def f1(p, r):
+    return 2 * p * r / (p + r)
+
+print("ICALT exercise F1 from P=0.90, R=0.80:", round(f1(0.90, 0.80), 4))
+print("ICALT column F1 from P=0.95, R=0.80:", round(f1(0.95, 0.80), 4))
+
+# Check Illustration majority class baseline p. 19-20
+print("Majority class 131/244:", round(131/244, 4))
+
+# Check Table 7 sums
+print("Table 7 JSON parsing:", 36 + 242, "/", 36 + 242)
+print("Table 7 Strict JSON Schema:", 31 + 194, "/", 36 + 242)
+print("Table 7 Model acceptance:", 36 + 242, "/", 36 + 242)
+
+
+```
+
+```text
+Gemini 2.5 Flash: computed=0.9315880, reported=0.931, diff=0.0005880
+Llama 4 128x17B: computed=0.7851935, reported=0.785, diff=0.0001935
+Qwen 2.5VL 72B: computed=0.7733760, reported=0.773, diff=0.0003760
+Llama 3.2-V 90B: computed=0.2348210, reported=0.235, diff=0.0001790
+ICALT exercise F1 from P=0.90, R=0.80: 0.8471
+ICALT column F1 from P=0.95, R=0.80: 0.8686
+Majority class 131/244: 0.5369
+Table 7 JSON parsing: 278 / 278
+Table 7 Strict JSON Schema: 225 / 278
+Table 7 Model acceptance: 278 / 278
+
+
+```
+
+### Editorial Guidelines Verification Note
+
+Live external retrieval of the online Elsevier *MethodsX* Guide for Authors and `MethodsX-Review-Template.docx` was not performed during this review session due to external web-access restrictions. Accordingly, compliance is evaluated against established *MethodsX* Review Article editorial expectations: transparent methodological synthesis, structured metadata (Specifications Table, Graphical Abstract, Review Highlights), explicit review scope and research questions, critical cross-method comparison, verifiable reproducibility pathways, and standard Elsevier ethics, data/code availability, and generative-AI declarations. Method Article requirements (such as a novel machine-learning algorithm or end-to-end production deployment) are not imposed where the manuscript's claims do not require them.
+
+---
+
+### PART I — Scientific summary
+
+This manuscript presents a targeted methodological Review of **MALIN** (*MAnuels scolaires INclusifs*), an automated workflow designed to transform printed French primary-school textbook exercises into accessible digital interactions for learners with developmental coordination disorder or visual impairment. Addressing the risk that upstream extraction or formatting errors silently alter pedagogical tasks, the authors synthesize 28 project and literature documents alongside a privately frozen 33-file code selection (`extractionPipeline-TxtStyle` and `Patty` commit `9bc8e7e`) and four restricted export archives.
+
+Methodologically, the paper contrasts general document-parsing paradigms (Docling, MinerU2.5, Donut, Nougat, olmOCR), grammar-constrained decoding, and WCAG 2.2 accessibility criteria against exercise-level preservation obligations. It formalizes an eight-boundary preservation contract and an eight-step decision procedure requiring explicit verification of source characters, instructional roles, word banks, intentional errors, visual asset ownership, classification provenance, structured-output fidelity, interactive behavior, and human release gating.
+
+Empirically, the authors audit prior component benchmarks—identifying mathematical reporting inconsistencies in earlier MALIN papers—and contribute two bounded deterministic checks. First, an isolated interface-conversion prototype tested with 40 assertions on one synthetic French exercise and controlled mutations shows that naive type-discriminator translation drops seven English fields under Pydantic's default extra-field ignoring, whereas explicit mapping with a metadata sidecar preserves field and word-bank structure. Second, independent recomputation on 278 deduplicated exported adaptation JSON files separates JSON syntax validity ($278/278$) and permissive Pydantic acceptance ($278/278$) from strict Draft 2020-12 schema compliance ($225/278$), exposing silent stripping of extra display fields during serialization. Overall, the work offers a disciplined, reusable preservation framework while candidly acknowledging that a verified end-to-end production trace and learner-efficacy evidence remain absent.
+
+---
+
+### PART II — Overall assessment
+
+*Note: Scores below represent qualitative reviewer judgments on a 10-point scale to indicate relative strengths and weaknesses; they are not a journal scoring formula or a statistical predictor of acceptance.*
+
+| Criterion | Score /10 | Justification |
+| --- | --- | --- |
+| **Scientific significance** | 8.0 | Addresses a critical blind spot in Document AI for education: syntactic validity (valid JSON or high token F1) does not guarantee preservation of pedagogical intent, intentional errors, or visual task dependencies. |
+| **Originality** | 7.5 | Moves meaningfully beyond summarizing prior MALIN component papers by uncovering cross-stage representation mismatches, defining a transferable 8-boundary preservation decision procedure, and providing concrete counterexamples. |
+| **Methodological rigor** | 8.0 | Exceptionally disciplined separation of published component scores, implementation inspection, isolated synthetic tests, output-cohort audits, and unverified normative requirements. |
+| **Technical validation** | 7.0 | Deterministic prototype assertions (40 checks) and 278-artifact schema/model recomputations are exact within their stated boundaries, though restricted to $N=1$ synthetic exercise and disconnected historical exports without an end-to-end trace. |
+| **Reproducibility** | 6.0 | Strong hash/version discipline in prose, but severely weakened in the current submission package because Supplementary Materials S1 and S2 are omitted and the Data/Code Availability statement contains an incomplete release/contact placeholder. |
+| **Transferability** | 8.5 | The 8-boundary preservation contract, tri-state (`pass`/`fail`/`undetermined`) decision procedure, and strict-vs.-permissive validation separation apply directly to any high-stakes Document-AI-to-interactive-workflow pipeline. |
+| **Literature synthesis** | 8.0 | Accurate, fair, and well-targeted comparison across layout datasets, hybrid/VLM parsers, constrained decoding, and WCAG 2.2, appropriately distinguishing *not reported* (`NR`) from *technically unsupported*. |
+| **Academic writing** | 7.5 | Clear, precise, and refreshingly free of exaggeration, though noticeable cross-section repetition and a monolithic 20-page `2 Method details` hierarchy reduce narrative flow. |
+| **MethodsX Review suitability** | 8.0 | Well aligned with *MethodsX* Review objectives as a transparent methodological synthesis and validation protocol, requiring only packaging of S1/S2, minor framework refinements, and structural tightening. |
+
+---
+
+### PART III — Strongest contributions
+
+1. **Formalization of Cross-Stage Exercise Preservation Obligations (Section 2.3, Table 4, pp. 5–7, 15):**
+Rather than treating textbook digitization as generic OCR or layout parsing, the manuscript defines what must survive across eight explicit transformation boundaries—specifically protecting intentional grammatical/spelling errors, blank placeholders, word-bank ordering, and image-to-exercise ownership. The tri-state decision procedure (`pass` / `fail` / `undetermined`, where `undetermined` blocks automated release) provides a concrete, transferable governance template for high-stakes human-in-the-loop Document AI systems.
+2. **Forensic Reconciliation of Published Methods vs. Frozen Codebases (Sections 2.4.3, 2.5.2, 2.7.3, pp. 9–11, 15):**
+By auditing actual source snapshots (`extractionPipeline-TxtStyle` and `Patty` commit `9bc8e7e`) against published papers, the authors uncover crucial discrepancies that external readers could never infer from publications alone: the working extraction tree uses PyMuPDF rather than PDFMiner, omits sequence-alignment style restoration and crop-existence validation, feeds different classifier input concatenations across versions, and records an operator `approval` flag in `Patty` that does not actually gate export delivery. This level of implementation honesty is rare and scientifically valuable.
+3. **Demonstration of Silent Information Loss in Schema/Model Interfaces (Sections 2.4.3 & 2.8.4, pp. 10, 17–18):**
+Using the actual historical `Exercise` Pydantic model and `exercise_inputs` function, the isolated prototype demonstrates two subtle failure modes: (a) translating only the `type` discriminator (`exercise` $\rightarrow$ `exercice`) passes model validation while silently dropping seven English source fields via Pydantic's extra-field ignoring; and (b) joining word-bank lists into a newline-delimited scalar string (`autre`) creates an irreversible serialization collision (`["w1", "w2"]` vs. `["w1\nw2"]`), proving why sidecar metadata is structurally required.
+4. **Empirical Separation of Syntax, Strict Schema, and Permissive Model Acceptance (Section 2.8.5, Table 7, pp. 18–19):**
+Recomputing validation across 278 deduplicated JSON exports (from 556 archive members) exposes a clear gap between permissive runtime acceptance ($278/278$) and strict Draft 2020-12 schema compliance ($225/278$), while quantifying how historical Pydantic `2.10.6` serialization strips 53 records' extra layout/display attributes (`reducedLineSpacing`, `editable`, `align`, `height`). This provides concrete empirical evidence against equating runtime parser acceptance with lossless data preservation.
+5. **Non-Compensatory Prospective End-to-End Evaluation Protocol (Section 2.8.7, Equation 3, pp. 20–21):**
+The proposed four-level evaluation framework and conjunctive exercise-level acceptance endpoint ($A_{\text{exercise}} = \frac{1}{N}\sum 1\{C_i \wedge P_i \wedge I_i \wedge V_i\}$) prevent high schema validity or text F1 from compensating for a missing essential illustration or an altered cognitive demand, while explicitly separating `undetermined` cases from confirmed passes.
+
+---
+
+### PART IV — Major concerns
+
+*(Note: No Critical scientific flaw invalidating the manuscript's findings was found. Four Major methodological and reproducibility deficiencies require resolution prior to publication.)*
+
+* **Finding ID:** MC-1
+* **Severity:** Major
+* **Exact PDF page and section:** Page 3 (Section 1), Page 18 (Section 2.8.4), Page 24 (Data and code availability), and Page 25 (Supplementary material).
+* **Specific scientific problem:** Omission of Supplementary Materials S1 and S2 from the review submission package, paired with an incomplete governance/contact placeholder in the Data and code availability statement.
+* **Evidence supporting the criticism:** Throughout the manuscript, the authors rely on S1 for the search strings, full criterion comparison matrix, and preservation decision records (pp. 3, 6, 25), and on S2 for the prototype converter source code, literal expectations/outputs for all 40 assertions, archive-verification scripts, and exact file hashes (pp. 10, 18, 19, 25). However, neither S1 nor S2 is included in the submitted files. Furthermore, Page 24 explicitly states: *"The procedure specifies a minimal source request, input-hash matching and independent replay, but release approval and a durable distribution contact remain to be supplied by the authors."*
+* **Consequences for validity or publication:** Because *MethodsX* emphasizes transparent, repeatable methods and protocols, reviewers and readers cannot inspect the decision records, prototype implementation, or validation scripts cited as core evidence, and the manuscript cannot be published with an unresolved *"remain to be supplied"* governance placeholder.
+* **Minimum defensible correction:** Attach the copyright-free S1 and S2 packages (which, as stated on p. 25, exclude all protected textbook pages and third-party source code) directly to the submission and/or deposit them in a persistent public archive (e.g., Zenodo/HAL with a citable DOI), and replace the placeholder text on Page 24 with an finalized institutional contact and governance procedure for controlled-access third-party artifacts.
+* **Whether new experiments are truly necessary:** No.
+
+---
+
+* **Finding ID:** MC-2
+* **Severity:** Major
+* **Exact PDF page and section:** Pages 6–7 (Section 2.3, *A preservation decision procedure*, Items 1–8).
+* **Specific scientific problem:** Omission of two core domain-specific obligations from the formal 8-step preservation decision procedure: (a) **answer-leakage / solution-suppression checking**, and (b) **structured multi-part, tabular, and mathematical notation preservation**.
+* **Evidence supporting the criticism:** In Section 1 (p. 3), Section 2.2.4 (p. 5), and Section 2.9.2 (p. 22), the authors identify preventing the LLM or image alt-text from solving the exercise (*"turn that category into suitable response controls without solving the exercise"*; *"supplies the target answer"*) as a non-negotiable pedagogical requirement. Similarly, Section 2.2.1 (p. 4) and Section 2.9.3 (p. 22) highlight tables (information source vs. response grid vs. matching structure) and mathematical symbols/constructions as key structural challenges. Yet neither obligation appears in the normative 8-item preservation decision procedure on pages 6–7 (Items 1–8 cover native characters, flat instructional roles, word banks, visual assets, classification, structured output, interaction, and approval).
+* **Consequences for validity or publication:** As presented, the decision procedure has a logical gap between the pedagogical failure modes diagnosed in the narrative and the operational verification rules prescribed for reuse by other researchers.
+* **Minimum defensible correction:** Expand or refine the preservation decision procedure in Section 2.3 to include explicit input/verification/failure rules for (1) **solution/answer non-leakage** across generated response controls, reformulated instructions, and image descriptions, and (2) **structural alignment of multi-part items, tables, and mathematical notation** (explicitly noting that the current prototype covers only flat scalar fields and single word-bank lists).
+* **Whether new experiments are truly necessary:** No.
+
+---
+
+* **Finding ID:** MC-3
+* **Severity:** Major
+* **Exact PDF page and section:** Page 10 (Section 2.4.3), Page 15 (Table 4, Row 2), and Page 18 (Section 2.8.4).
+* **Specific scientific problem:** Unacknowledged discrepancy between the cross-stage preservation requirements specified in Table 4 and the actual scope of the isolated interface-conversion prototype.
+* **Evidence supporting the criticism:** Table 4 (p. 15, Row `Exercise fields`, Column `Preservation or conversion requirement (R)`) states: *"Preserve each source field; explicitly map word banks and styles rather than relying on ignored extra fields."* However, the isolated prototype described on Page 10 and evaluated in Section 2.8.4 (p. 18) maps only six scalar text/number fields, word-bank strings (`autre`), and image markers—it does not ingest, map, or preserve typographic style annotations (`pdfToTxtStyle` fonts, colors, or local overrides), nor does Section 2.8.4 list style preservation among the untested/unimplemented obligations of the prototype.
+* **Consequences for validity or publication:** Claiming that the prototype tests the conversion requirements of Table 4 without flagging that typographic style preservation was omitted overstates alignment between the specification table and the executable check.
+* **Minimum defensible correction:** Explicitly note in Table 4's caption, Section 2.4.3, and Section 2.8.4 that typographic style metadata (`pdfToTxtStyle` overrides) is specified as a requirement in Table 4 but is not yet mapped or tested in the isolated prototype.
+* **Whether new experiments are truly necessary:** No.
+
+---
+
+* **Finding ID:** MC-4
+* **Severity:** Major
+* **Exact PDF page and section:** Pages 3–23 (Section 2 hierarchy) and across Sections 1, 2.3, 2.4.3, 2.7.3, 2.8.4, 2.8.5, 2.9.5, and 3.
+* **Specific scientific problem:** Structural mismatch with *MethodsX* Review Article organization and substantial cross-section repetition.
+* **Evidence supporting the criticism:** Twenty of the manuscript's 27 pages (pp. 3–23) are nested under a single top-level heading (`2 Method details`, borrowed from the *MethodsX* Method Article template) with 9 subsections (`2.1`–`2.9`). Simultaneously, the exact same bounded findings—the absence of a matched extraction-to-adaptation trace, the $225/278$ vs. $278/278$ schema/model split, the 40 assertions on one synthetic exercise, the un-gated `Patty` approval flag, and the unauthenticated self-stored digest—are restated nearly verbatim five to seven times across Sections 1, 2.3, 2.4.3, 2.7.3, 2.8.4, 2.8.5, 2.9.5, and 3.
+* **Consequences for validity or publication:** While the scientific content is sound, the monolithic section nesting and repetitive summaries obscure the narrative arc and detract from the readability expected of a published Review Article.
+* **Minimum defensible correction:** Reorganize Section 2 into 3–4 logical top-level Review headings (e.g., *2. Review scope and comparative landscape*, *3. Cross-stage preservation framework*, *4. Implementation audit and bounded verification*, *5. Evaluation protocol and methodological implications*) and consolidate repeated caveats so each finding is stated once in full and referenced concisely elsewhere.
+* **Whether new experiments are truly necessary:** No.
+
+---
+
+### PART V — Minor comments
+
+1. **Review Highlights Length (Page 1, lines 22–25):** All three Review Highlights exceed Elsevier's standard 85-character-per-bullet limit (including spaces): Bullet 1 is 93 characters, Bullet 2 is 88 characters, and Bullet 3 is 104 characters. Shorten each bullet to $\le 85$ characters.
+2. **Specifications Table Layout (Page 2, Table 1):** Column 1 text wraps awkwardly (`Name of the reviewed` / `methodology`), and the `Resource availability` value visually bleeds across the `Keywords` and `Review question` rows. Adjust column widths and row alignment for clean rendering.
+3. **Educational Assessment & Accessibility Standards in SOTA Comparison (Page 6, Section 2.2.5 & Table 2):** While WCAG 2.2 is appropriately included, Section 2.2 would be strengthened by briefly situating MALIN's custom `v1/v2` adaptation JSON schema (`freeTextInput`, `multipleChoicesInput`, etc.) relative to established educational interoperability and accessible textbook standards such as **IMS QTI** (Question and Test Interoperability) and **EPUB 3** accessibility specifications.
+4. **Typographical Errors in Component and Model Names (Page 12, Section 2.6.1 & 2.6.2):**
+* Line 19: `multipleChoices Input` contains an extraneous space before `Input` (cf. `multipleChoicesInput` on line 36 and in Table 3).
+* Line 23: `gpt-40-2024-08-06` contains a zero (`40`) instead of the letter `o` (`gpt-4o-2024-08-06`).
+
+
+5. **Table 4 Column Alignment Glitch (Page 15, Table 4):** In the PDF layout, `enonce; references and autre in full text.` wraps visually into the `Visual assets` row instead of remaining cleanly inside the `Exercise fields` row. Fix the LaTeX tabular row padding/alignment.
+6. **Typo in LaTeX Math Group (Page 23, Section 3, line 32):** `${}225/278$` contains an empty brace group `{}` before `225/278`.
+7. **Incomplete URL Path in Reference [19] (Page 27, Ref. [19]):** The CVF OpenAccess URL for Ouyang et al. (2025) omits the first-author surname prefix (`.../html/Benchmarking_Diverse...` instead of `.../html/Ouyang_Benchmarking_Diverse...`). Verify and correct the URL or cite the canonical DOI/arXiv identifier.
+
+---
+
+### PART VI — Verification of executable evidence
+
+* **Files actually inspected:** Only the 27-page manuscript PDF (`MALIN_Journal.pdf`) was attached to the review submission package. Supplementary Materials `S1` and `S2`, the 33 frozen repository files (`extractionPipeline-TxtStyle` and `Patty` commit `9bc8e7e`), and the four adaptation export ZIP archives were **not** provided in the submission package. Consequently, direct verification is limited to documentary assessment of the manuscript and independent arithmetic verification of formulas and summary counts printed in the text.
+* **Tests actually executed & Results reproduced (arithmetic verification only):**
+* **Equation 2 composite scores (Table 6, pp. 16–17):** Recomputing $G = R_{\text{id}}(0.40 F_{\text{text}} + 0.25 S_{\text{JSON}} + 0.20 R_{\text{img}} + 0.15 S_{\text{labels}})$ from the displayed table values yields `0.9315880` (Gemini 2.5 Flash; reported `.931`), `0.7851935` (Llama 4 128×17B; reported `.785`), `0.7733760` (Qwen 2.5VL 72B; reported `.773`), and `0.2348210` (Llama 3.2-V 90B; reported `.235`), confirming the authors' statement that all discrepancies are $< 0.0006$ and consistent with intermediate rounding.
+* **Prior paper internal consistency checks (Section 2.8.6, pp. 19–20):** Confirmed that $2 \times 0.90 \times 0.80 / (0.90 + 0.80) \approx 0.8471$ (vs. reported `0.93` in [27]), $2 \times 0.95 \times 0.80 / (0.95 + 0.80) \approx 0.8686$ (vs. reported `0.98` in [27]), and majority-class accuracy $131/244 \approx 0.5369$ (vs. reported `0.727` baseline in [21]), validating the authors' decision to exclude those discrepant figures from comparative baselines.
+* **Table 7 cohort sums (p. 19):** Confirmed $36 + 242 = 278$ parseable/model-accepted artifacts and $31 + 194 = 225$ strict-schema compliant artifacts.
+
+
+* **Additional counterexamples attempted / Newly discovered failures:** None executed due to the absence of attached source code (`S2`) and test fixtures in the review package. (Note: Documentary inspection of Table 4 vs. Section 2.8.4 identified an unstated scope omission regarding typographic style preservation; see MC-3.)
+* **Important checks not executed and why:**
+* Replay of the 40 deterministic assertions (`24` original + `16` regressions) on the isolated interface-conversion prototype (`S2`) was not executed because `S2` was omitted from the submission package.
+* Replay of the Draft 2020-12 JSON Schema (`jsonschema 4.26.0`) and Pydantic `2.10.6` validation across the 278 exported JSON bodies (and the 7 synthetic checker fixtures in `S2`) was not executed because neither `S2` nor the restricted ZIP archives were attached.
+
+
+
+---
+
+### PART VII — MethodsX suitability
+
+1. **Is the contribution scientifically appropriate for a MethodsX Review?**
+**Yes.** *MethodsX* Review Articles are designed to synthesize methodological workflows, compare competing technical mechanisms, surface practical failure modes, and establish reproducible protocols. Auditing how pedagogical content, semantic roles, visual assets, and provenance survive (or degrade) across an extraction–classification–adaptation–review chain fits the journal's scope well.
+2. **Is the methodological synthesis sufficiently original?**
+**Yes.** While the underlying ML algorithms and component experiments are published elsewhere, the cross-stage preservation contract, the 8-step tri-state decision procedure, the code-vs.-paper discrepancy audit, and the empirical separation of strict-schema vs. permissive model validation represent original, transferable methodological knowledge that does not appear in prior MALIN publications.
+3. **Does the executable evidence adequately support the limited claims?**
+**Yes, within the manuscript's explicitly bounded claims—provided S1/S2 are supplied.** The authors never claim general converter completeness, production deployment, or learner efficacy. Their deterministic prototype assertions and 278-body structural checks are properly scoped to prove specific interface failure modes (silent field loss, list-serialization collisions, strict-vs.-permissive schema divergence). However, S1 and S2 must be attached so reviewers can inspect those artifacts directly.
+4. **Is the reproducibility pathway defensible?**
+**Partially—defensible in design, incomplete in current packaging.** Separating copyright-free scripts, synthetic fixtures, schemas, and decision records (`S1`/`S2`) from copyright-restricted French textbooks and third-party source snapshots is a sound, realistic strategy. However, omitting `S1`/`S2` from the submission and leaving a *"remain to be supplied"* placeholder in the Data and code availability section must be corrected before acceptance.
+5. **What would a competent journal reviewer consider the strongest reason for rejection?**
+The combination of (a) having **zero matched end-to-end traces** of a real textbook exercise flowing from the latest extraction pipeline through classification into `Patty` adaptation and rendered HTML (relying instead on $N=1$ synthetic exercise and disconnected 2019 exports), and (b) omitting Supplementary Materials `S1`/`S2` while stating that release approval and a distribution contact remain to be supplied.
+6. **Would new experiments be scientifically necessary, or would clarification and supporting materials suffice?**
+**Clarification, structural/framework refinement, and attaching the existing S1/S2 supporting materials suffice.** Because the manuscript is explicitly framed as a methodological Review rather than a new end-to-end production system paper, demanding new ML training, production integration, or learner trials would impose Method/Research Article requirements beyond the article's declared scope.
+
+---
+
+### PART VIII — Editorial recommendation
+
+**MINOR REVISION**
+
+**Justification:**
+No fundamental scientific error, invalid mathematical claim, or overstated empirical conclusion undermines this manuscript. On the contrary, the paper is unusually rigorous in bounding its claims, exposing internal implementation discrepancies, and separating structural schema compatibility from pedagogical fidelity. All remaining deficiencies—(1) attaching the already-prepared copyright-free `S1` and `S2` packages and finalizing the Data/Code Availability governance contact, (2) incorporating answer-leakage and structured multi-part/tabular obligations into the 8-step preservation decision procedure, (3) reconciling Table 4's style-mapping requirement with the isolated prototype's actual scope, (4) briefly situating the schema relative to IMS QTI / EPUB 3, and (5) reorganizing the monolithic `2 Method details` hierarchy while trimming repetitive prose and minor typos—are bounded, non-experimental improvements that can be completed cleanly without new experiments.
+
+---
+
+### PART IX — Prioritized actions
+
+1. **Supply Supplementary Materials S1 and S2 and Finalize Data/Code Availability Governance (MC-1)**
+* **Problem:** `S1` and `S2` are cited as primary evidence for decision records, comparison matrices, prototype assertions, and archive checks, but are omitted from the submission; Page 24 contains an uncompleted *"remain to be supplied"* release/contact statement.
+* **Required correction:** Attach `S1` and `S2` (copyright-free artifacts) to the resubmission, deposit them in a persistent public archive with a DOI if permitted, and replace the placeholder on Page 24 with a finalized institutional contact and access procedure.
+* **Evidence needed:** Attached `S1`/`S2` files and updated Data and code availability text on Page 24.
+* **Expected scientific benefit:** Restores full verifiability and reproducibility of the decision procedure, synthetic assertions, and archive-validation scripts.
+* **Can be completed without new experiments?** Yes.
+
+
+2. **Add Answer Non-Leakage and Structured Multi-Part/Tabular Rules to the Preservation Decision Procedure (MC-2)**
+* **Problem:** Section 2.3's 8-step decision procedure omits verification rules for answer non-leakage and structured multi-part/tabular/mathematical content despite highlighting both as critical pedagogical requirements in Sections 1, 2.2, and 2.9.2.
+* **Required correction:** Integrate explicit verification and failure conditions for solution/answer non-leakage (across controls, reformulated instructions, and image descriptions) and structured item/table/math alignment into Section 2.3.
+* **Evidence needed:** Updated decision procedure items in Section 2.3 (pp. 6–7) and corresponding entries in `S1`.
+* **Expected scientific benefit:** Aligns the normative preservation procedure with the pedagogical failure modes identified throughout the review.
+* **Can be completed without new experiments?** Yes.
+
+
+3. **Reconcile Table 4 Style-Preservation Requirements with Prototype Scope (MC-3)**
+* **Problem:** Table 4 (p. 15) requires mapping typographic styles across the L $\rightarrow$ H boundary, whereas the isolated prototype (Sections 2.4.3 & 2.8.4) does not map or test style metadata.
+* **Required correction:** Explicitly document in Table 4's caption, Section 2.4.3, and Section 2.8.4 that typographic style preservation is a specified requirement not yet exercised by the isolated prototype.
+* **Evidence needed:** Revised text in Table 4 caption (p. 15), Section 2.4.3 (p. 10), and Section 2.8.4 (p. 18).
+* **Expected scientific benefit:** Eliminates an internal specification-vs.-validation inconsistency and sharpens the exact boundary of what the prototype tests.
+* **Can be completed without new experiments?** Yes.
+
+
+4. **Restructure Monolithic Section 2 into *MethodsX* Review Headings and Trim Repetition (MC-4)**
+* **Problem:** Twenty pages (pp. 3–23) sit under a single `2 Method details` heading, and identical caveats are repeated 5–7 times across sections.
+* **Required correction:** Split Section 2 into 3–4 top-level thematic Review headings, consolidate duplicated summaries across Sections 1, 2, and 3, and fix the minor typographical/table glitches listed in Part V (including Review Highlight character counts $\le 85$ characters and `gpt-4o-2024-08-06`).
+* **Evidence needed:** Revised section hierarchy and tightened prose across pp. 1–24.
+* **Expected scientific benefit:** Substantially improves readability, *MethodsX* Review template compliance, and narrative precision.
+* **Can be completed without new experiments?** Yes.
+
+
+5. **Briefly Situate Adaptation Schemas Relative to IMS QTI and EPUB 3 (Minor Comment 3)**
+* **Problem:** Section 2.2 compares general document parsers and WCAG 2.2, but omits standard educational assessment and accessible textbook formats (IMS QTI, EPUB 3).
+* **Required correction:** Add a concise paragraph in Section 2.2.5 explaining how MALIN's `v1/v2` adaptation JSON schema and preservation contract relate to IMS QTI item representations and EPUB 3 accessibility semantics.
+* **Evidence needed:** Concise addition in Section 2.2.5 (p. 5) with standard references.
+* **Expected scientific benefit:** Broadens transferability and relevance for educational-technology researchers working outside the MALIN ecosystem.
+* **Can be completed without new experiments?** Yes.
+
+
+
+---
+
+### FINAL EDITORIAL JUDGMENT
+
+* **Q1. Would you recommend publishing this manuscript in MethodsX as a Review Article?**
+**Yes**, following a **Minor Revision** to attach the omitted `S1`/`S2` supplementary packages, finalize the Data/Code Availability governance statement, close the two minor gaps in the preservation decision procedure and Table 4 alignment, and tighten the Review section structure.
+* **Q2. What is the most serious unresolved scientific concern, if any?**
+The absence of Supplementary Materials `S1` and `S2` from the review package (combined with the uncompleted release/contact placeholder on Page 24), which prevents independent inspection of the prototype code, 40 test assertions, archive-verification scripts, and decision records; scientifically within the workflow itself, the most significant limitation is the lack of any matched end-to-end exercise trace linking the latest extraction pipeline to `Patty` adaptation and rendered HTML.
+* **Q3. Is the paper now scientifically mature enough for submission after ordinary author approvals and administrative completion?**
+**Almost—it requires one focused Minor Revision pass rather than administrative completion alone**, because attaching `S1`/`S2`, adding answer-leakage and structured-item checks to Section 2.3, reconciling Table 4 with Section 2.8.4, and restructuring Section 2 into proper *MethodsX* Review headings involve substantive manuscript edits that warrant editorial verification.
+* **Q4. Is another substantial scientific revision genuinely necessary?**
+**No.** No new experiments, model training, production deployments, or human-subject studies are required; the existing empirical and documentary evidence is proportionate to the article's carefully bounded methodological claims.
+* **Q5. What is the minimum remaining work required before submission?**
+(1) Include the copyright-free `S1` and `S2` packages and finalize the Data/Code Availability contact/deposit details on Page 24; (2) add answer non-leakage and structured multi-part/tabular preservation rules to Section 2.3 and note style-mapping omission in Table 4 / Section 2.8.4; and (3) reorganize the 20-page `2 Method details` section into 3–4 top-level Review headings while removing redundant restatements and fixing the minor formatting/character-count typos identified in Part V.

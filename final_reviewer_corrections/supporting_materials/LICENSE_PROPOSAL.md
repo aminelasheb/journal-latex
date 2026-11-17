@@ -1,0 +1,2 @@
+# License proposal — not a grant
+Propose MIT for author-owned original scripts and CC BY4.0 for author-owned original documentation/fixtures, subject to author/institution approval and verified ownership. No license is hereby granted or applied to third-party source, protected textbook content or metadata with unresolved rights. Before release, authors must choose terms, add accurate copyright holders and exclude incompatible material. Package is locally prepared, not published.

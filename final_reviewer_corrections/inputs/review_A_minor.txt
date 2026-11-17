@@ -1,0 +1,140 @@
+**PART I — Scientific summary**
+
+The manuscript addresses the problem of transforming textbook exercises into accessible interactive digital resources while preserving source content, instructional roles (instruction, statement, examples, hints, word banks, images), and transformation provenance. It synthesizes the MALIN (MAnuels scoLaires INclusifs) workflow—multimodal extraction (native text + vision), classification into adaptation categories, constrained generation of interactive JSON/HTML, and human review—originally developed for learners with developmental coordination disorder and visual disabilities.
+
+The core methodological contribution is a preservation decision procedure that records, for each exercise and processing boundary, the evidence artifact, input condition, candidate mechanism, required transformation, verification operation, outcome, and unsupported claims. This is supported by methodological comparison against document parsers (Docling, MinerU, Donut, Nougat, olmOCR), layout models, constrained decoding, and accessibility standards (WCAG). New deterministic evidence consists of an isolated interface-conversion prototype tested on one original French synthetic exercise plus controlled mutations: all 24 original assertions and 16 targeted regressions pass, demonstrating exact envelope recovery, native/sidecar word-bank consistency, supported asset checks, and rejection of unsupported syntax/fields. Independent recomputation on a restricted cohort of 278 exported adaptation bodies shows 278/278 parseable and model-accepted under historical Pydantic, but only 225/278 strict-schema compliant (extra properties removed on serialization). Previously published component results (e.g., hybrid extraction content-text F1 0.897 on 791 exercises) are treated as stage-specific, not end-to-end performance.
+
+The contribution is framed as a transferable preservation framework with bounded executable examples rather than a deployed converter or validated accessibility intervention. Human-review controls are documented, but mandatory review/export gating is not claimed as implemented. Production integration, pedagogical fidelity, and learner outcomes are explicitly left for separate evidence. The work is positioned as a MethodsX-style methodological Review.
+
+**PART II — Overall assessment**
+
+| Criterion                  | Score /10 | Justification |
+|----------------------------|-----------|---------------|
+| Scientific significance    | 7         | Addresses a real gap in accessible educational content pipelines; preservation of instructional intent across heterogeneous representations is under-discussed relative to pure parsing accuracy. |
+| Originality                | 6.5       | Synthesis of existing MALIN components plus an explicit decision procedure and isolated prototype is useful; the procedure itself is a clarifying contribution rather than a fundamentally new algorithm. |
+| Methodological rigor       | 7.5       | Clear distinction of responsibilities, evidence types (published experiment vs. implementation observation vs. isolated check), and refusal to overclaim end-to-end performance. Decision procedure is concrete. |
+| Technical validation       | 6         | Bounded deterministic checks on one synthetic exercise and structural verification of 278 bodies are carefully scoped and transparent about limits; no matched extraction-to-adaptation trace or production evidence. |
+| Reproducibility            | 5         | Strong documentary transparency and private frozen hashes, but core artifacts (source trees, export ZIPs, S1/S2) are permission-dependent; independent researchers cannot fully replay without authorization. |
+| Transferability            | 7         | Decision procedure and stage-contract table are designed to be reusable by other teams working on textbook or educational document pipelines. |
+| Literature synthesis       | 7         | Targeted, critical comparison of parsers and accessibility methods; correctly distinguishes “not reported” from capability; acknowledges project-centred selection. |
+| Academic writing           | 6.5       | Dense, precise, and careful with claims, but long, repetitive in places, and retains some internal-report flavour. |
+| MethodsX Review suitability| 7.5       | Fits the Review article type: evaluates existing methods, discusses limitations, proposes a preservation procedure and modifications to interfaces. Does not claim a new production system or learner trial. |
+
+**PART III — Strongest contributions**
+
+1. **Explicit preservation decision procedure (Section 2.3)**  
+   The eight-boundary checklist (native characters, instructional roles, word banks/intentional errors, visual assets, classification provenance, structured output, interaction, approval/release) forces component selection to be conditional on verifiable obligations rather than headline scores. This is transferable knowledge for any pipeline that must not alter pedagogical demand.
+
+2. **Clear separation of structural validity from semantic/pedagogical fidelity**  
+   Repeated insistence that schema-valid JSON, file existence, or model acceptance does not equal correct instructional roles, protected characters, or accessible interaction is methodologically valuable and under-appreciated in document-AI literature.
+
+3. **Isolated interface-conversion prototype with deterministic assertions**  
+   Mapping English semantic fields to historical French Patty schema plus sidecar for word-bank structure, provenance and assets, with explicit rejection of unsupported channels and exact envelope round-trip, demonstrates concrete interface risks that pure accuracy metrics miss.
+
+4. **Independent structural verification of real exported bodies (278 artifacts)**  
+   Distinguishing parseability, strict historical schema compliance (225/278), and permissive model acceptance, plus observation of serialization loss of extra properties, provides concrete evidence about version-aware interchange problems.
+
+5. **Honest scoping of evidence types and negative findings**  
+   Treatment of overlapping publications as one evidence family, explicit “NR” (not reported) entries, minority-class difficulties, and the absence of a matched latest-extraction-to-adaptation trace strengthen rather than weaken the synthesis.
+
+**PART IV — Major concerns**
+
+**Finding M1**  
+**Severity:** Major  
+**Location:** Abstract, Section 2.8.4, Conclusion; throughout claims about the prototype.  
+**Problem:** The central new technical claim rests on a single original synthetic exercise plus controlled mutations (40 overlapping assertions). While the authors correctly label it “bounded” and “not general losslessness,” the manuscript still presents it as supporting a “transferable preservation decision procedure.” One authored JSON example cannot stress-test reading-order failures, OCR/native-text mismatches, multi-exercise pages, or real layout variation.  
+**Evidence:** Explicit statements that native PDF/OCR recovery, adapted generation, browser interaction and approval remain unexecuted; source is authored JSON.  
+**Consequences:** Limits the strength of transferability claims; a reader may over-interpret the 40/40 pass rate.  
+**Minimum correction:** Further emphasize in abstract, highlights and conclusion that the prototype only validates selected mapping/rejection obligations on synthetic data; ideally add 2–3 additional synthetic exercises covering distinct failure modes (or clearly state why one is methodologically sufficient for the limited claim). New large-scale experiments are not required.  
+**New experiments necessary?** No, provided claims remain proportional.
+
+**Finding M2**  
+**Severity:** Major  
+**Location:** Sections 2.4.3, 2.7, 2.8.5, Table 4, Conclusion.  
+**Problem:** A verified interchange trace between the latest text–style extraction/classification implementation and Patty adaptation remains absent. The manuscript repeatedly notes the dashed/unverified handoff, yet the overall framing still presents a coherent “MALIN workflow.” Stage contracts are specified, but the production bridge is untested.  
+**Evidence:** Explicit statements that no matched extraction-to-HTML trace exists; classifier inputs differ between routes; approval does not gate export.  
+**Consequences:** Readers cannot assess whether the preservation obligations survive a real handoff.  
+**Minimum correction:** Strengthen the framing that the contribution is the decision procedure + isolated checks, not an integrated pipeline demonstration; move any residual language implying a working end-to-end system into clear “future work.”  
+**New experiments necessary?** Not for the Review claims as currently scoped; a matched trace would be valuable but is outside the stated contribution.
+
+**Finding M3**  
+**Severity:** Major (reproducibility)  
+**Location:** Data and code availability; Sections 2.1, 2.8.  
+**Problem:** Core software evidence is a privately frozen selection of 33 files and restricted ZIP exports. S1/S2 are described but not publicly deposited in the supplied manuscript. Independent researchers cannot currently replay the 40-assertion suite or the 278-body recomputation without rights-holder authorization.  
+**Evidence:** “Exact third-party source files and export ZIPs are provided only after rights-holder authorization”; “No public deposit or granted access is asserted.”  
+**Consequences:** Reproducibility of the new technical contribution is currently limited to documentary inspection.  
+**Minimum correction:** Deposit the synthetic fixture, converter, test expectations, and copyright-free checker scripts under a permissive licence (or provide a permanent access procedure with verified hashes). Textbook pages and real exports can remain restricted.  
+**New experiments necessary?** No.
+
+No Critical findings that render the manuscript unpublishable under MethodsX Review criteria were identified. The limitations above are openly acknowledged and consistent with the article type.
+
+**PART V — Minor comments**
+
+- Abstract length and density: slightly exceeds typical MethodsX Review expectations for readability; several long sentences could be split.  
+- Graphical abstract caption correctly notes the dashed unverified handoff; ensure the visual itself does not visually overstate integration.  
+- Table 2 and comparison matrix: “NR” is used appropriately, but a short note clarifying that NR ≠ technical impossibility would help readers.  
+- Occasional residual internal-report phrasing (“the contribution is a transferable preservation decision procedure with bounded executable examples”) appears multiple times; tighten for journal style.  
+- Equation (2) composite score weights are correctly labelled heuristic; the recomputed values matching within rounding is good, but the exact matching/tokenization rules remain unreproducible from the text alone.  
+- References: some 2025/2026 items are recent; ensure final DOIs/HAL links are stable.  
+- Ethics and AI declarations are clear and appropriate.  
+- Page 19 reporting discrepancies (F1 vs precision/recall, baseline accuracy) are correctly flagged as unresolved; they do not invalidate the main synthesis but should remain explicitly “not used as validated measures.”
+
+**PART VI — Verification of executable evidence**
+
+No supplementary code, S1, S2, or software artifacts were attached to the manuscript provided for review. Verification is therefore limited to documentary assessment of the claims as written. Author-reported results (40/40 assertions, 278 parseable bodies, 225 strict-schema compliant, etc.) are accepted as stated by the authors but have not been independently executed. No new counterexamples were generated because the source materials were unavailable.
+
+**PART VII — MethodsX suitability**
+
+Yes, the contribution is scientifically appropriate for a MethodsX Review Article. It evaluates existing document-understanding and accessibility methods, discusses their limitations relative to instructional-role preservation, and proposes a concrete decision procedure plus interface-conversion safeguards. The methodological synthesis is sufficiently original for the journal’s scope (transferable obligations rather than a new end-to-end system). The executable evidence adequately supports the limited claims that are actually made. The reproducibility pathway is currently only partially defensible because of access restrictions; this is the most realistic obstacle.  
+
+The strongest reason a competent reviewer might recommend rejection would be if the manuscript were judged to over-claim a working integrated pipeline or educational efficacy; under the present careful framing this risk is low. Clarification, tighter proportionality of claims, and improved public availability of the synthetic materials would suffice; new large-scale experiments are not scientifically necessary for the Review claims.
+
+**PART VIII — Editorial recommendation**
+
+**MINOR REVISION**
+
+The scientific core—a carefully scoped methodological synthesis, an explicit preservation decision procedure, and bounded deterministic checks that distinguish structural acceptance from content/provenance preservation—is sound and useful for the target community. No fundamental invalidating flaw was found. The remaining issues (proportionality of the single-exercise prototype claims, absent matched interchange trace, and restricted access to executable materials) are correctable by textual clarification, stronger scoping language, and deposition of the synthetic fixture + tests. These do not require new empirical campaigns that would change the article type.
+
+**PART IX — Prioritized actions**
+
+1. **Problem:** Risk of over-interpreting the 40-assertion prototype.  
+   **Correction:** Explicitly bound the claims in abstract, highlights, Section 2.8.4 and conclusion to “selected mapping and rejection obligations on synthetic data.”  
+   **Evidence needed:** None beyond existing text.  
+   **Benefit:** Protects transferability claims.  
+   **Author-completable without new experiments:** Yes.
+
+2. **Problem:** Reproducibility of the new technical contribution.  
+   **Correction:** Deposit the original synthetic exercise, converter, assertion suite, and copyright-free checker under a public repository with hash manifest; keep textbook material restricted.  
+   **Evidence needed:** Public or controlled-access deposit.  
+   **Benefit:** Moves reproducibility from documentary to executable.  
+   **Author-completable without new experiments:** Yes.
+
+3. **Problem:** Residual language implying a coherent production workflow.  
+   **Correction:** Strengthen statements that the latest extraction-to-adaptation handoff remains unverified and that the contribution is the decision framework + isolated checks.  
+   **Evidence needed:** None.  
+   **Benefit:** Aligns framing with evidence.  
+   **Author-completable without new experiments:** Yes.
+
+4. **Problem:** Dense, repetitive exposition.  
+   **Correction:** Tighten overlapping explanations of the same limitations across sections; ensure abstract stays within practical readability limits.  
+   **Evidence needed:** None.  
+   **Benefit:** Improves journal fit and readability.  
+   **Author-completable without new experiments:** Yes.
+
+5. **Problem:** Version and input differences between classification routes.  
+   **Correction:** Make the differing classifier input constructions (historical Patty vs. latest consumer) and the absence of a recovered checkpoint-to-label mapping even more prominent when discussing score transferability.  
+   **Evidence needed:** None.  
+   **Benefit:** Prevents misapplication of published classification numbers.  
+   **Author-completable without new experiments:** Yes.
+
+**FINAL EDITORIAL JUDGMENT**
+
+**Q1.** Yes, with minor revision, I would recommend publishing this manuscript in MethodsX as a Review Article.  
+
+**Q2.** The most serious unresolved scientific concern is the limited empirical base of the new prototype (one synthetic exercise) combined with currently restricted access to the executable materials that would allow independent verification.  
+
+**Q3.** Yes, after ordinary author revisions addressing the prioritized actions above and completion of the data/code availability statements.  
+
+**Q4.** No substantial scientific revision that would require new experiments is necessary.  
+
+**Q5.** Minimum remaining work: (i) tighten claim proportionality around the prototype, (ii) deposit the synthetic fixture and tests, (iii) strengthen the “unverified handoff” framing, and (iv) final polishing of density and declarations.

@@ -1,0 +1,868 @@
+# CODEX — MALIN METHODSX
+# FINAL EVIDENCE-DRIVEN REVIEWER CORRECTIONS
+
+## ROLE
+
+Act as a senior scientific research engineer, journal editor, reproducibility specialist and expert in Document AI, OCR, multimodal document understanding and educational accessibility.
+
+You are responsible for implementing **one focused, scientifically rigorous correction pass** on the current MALIN manuscript, following independent external AI-assisted reviewer reports.
+
+This is NOT a new peer-review cycle.
+
+This is NOT a generic manuscript rewrite.
+
+Your mission is to **resolve every reviewer concern that can genuinely be addressed using the existing repositories, datasets, experimental artifacts, scientific literature and LaTeX manuscript**, while preserving methodological integrity.
+
+Do not make the paper artificially more positive.
+
+Do not weaken valid scientific limitations merely to satisfy a reviewer.
+
+Do not fabricate evidence, novelty, experimental outcomes, permissions, author approval, DOIs or reproducibility claims.
+
+The desired result is a stronger, verifiable, submission-facing **MethodsX Review Article**.
+
+---
+
+# 1. PROJECT AND INPUTS
+
+## Manuscript
+
+Project directory:
+
+`C:\Users\lasheb\Documents\Malin Journal\journal-latex`
+
+Current manuscript:
+
+`MALIN_Journal.pdf`
+
+Use the latest **27-page R2-corrected manuscript**, SHA-256:
+
+`0c746fdc75559dab950753bb0677c95a928b33cb3cab22fea2ec1773c3fcd75d`
+
+If the PDF does not match, locate the correct R2 artifact before editing.
+
+Use the current LaTeX source as the only manuscript editing baseline.
+
+## Scientific and technical evidence
+
+Inspect the existing project material, especially:
+
+- `recovery/`
+- `r2_corrections/`
+- `recovery/reproducibility/`
+- `recovery/release_candidate/`
+- S1 methodological comparison and decision records.
+- S2 reproduction specification and executable evidence.
+- Frozen source snapshots.
+- Existing 40-assertion interface tests.
+- Independent archive-to-verdict reproduction scripts.
+- Existing 278-artifact cohort and manifests.
+- Previous numerical-reconciliation reports.
+
+The original production repositories must remain unchanged.
+
+Do not repeat previous broad audits.
+
+## Independent reviewer reports
+
+I will supply the two substantive independent reviews:
+
+**Review A — MINOR REVISION**
+
+Main concerns:
+
+- The 40 assertions concern one synthetic exercise.
+- The production integration remains unverified.
+- The supporting executable materials are not publicly available.
+- Some manuscript passages are dense or repetitive.
+
+**Review B — MAJOR REVISION**
+
+Main concerns:
+
+- Executable evidence is not independently accessible.
+- The preservation decision procedure requires more operational precision.
+- The 278-artifact strict-schema failure accounting may be incomplete.
+- The comparative methodology overlooks relevant interoperability, provenance and accessibility standards.
+- Some selected software versions are outdated.
+- Manuscript presentation retains traces of internal revision history.
+
+Read the complete reviewer reports.
+
+Do not use the previously supplied reviewer-prompt template as an actual scientific review.
+
+Treat reviewer comments as hypotheses requiring verification, not instructions that are necessarily correct.
+
+---
+
+# 2. NON-NEGOTIABLE SCIENTIFIC RULES
+
+1. Preserve all verified published experimental results.
+2. Never invent datasets or new model measurements.
+3. Never infer full integration from isolated parser tests.
+4. Never describe 40 assertions as 40 independent exercises.
+5. Never claim that the 278 exported bodies are 278 pedagogically validated exercises.
+6. Never infer browser rendering quality from JSON validation.
+7. Never infer authenticated provenance from a self-stored digest.
+8. Never fabricate human expert review, learner outcomes or accessibility compliance.
+9. Never treat a missing public artifact as publicly available.
+10. Never publish, upload or redistribute protected resources without authorization.
+11. Keep the manuscript positioned as a targeted methodological Review unless independently verified journal guidance requires otherwise.
+12. Never treat a reviewer preference as a mandatory journal requirement without verification.
+
+Where evidence is unavailable, make the limitation precise rather than inventing a correction.
+
+---
+
+# 3. PHASE A — VERIFY AND PRIORITIZE THE REVIEWER COMMENTS
+
+Before modifying code or LaTeX, create:
+
+`final_reviewer_corrections/REVIEWER_TRIAGE.md`
+
+For every substantive concern identify:
+
+- Reviewer and finding.
+- Exact manuscript location.
+- Whether it is VALID, PARTIALLY VALID, INVALID or UNVERIFIABLE.
+- Existing evidence.
+- Minimum justified correction.
+- Whether code, data, literature or manuscript changes are needed.
+- Whether it requires human authorization.
+- Expected scientific benefit.
+
+Resolve duplicated reviewer concerns once.
+
+Prioritize by scientific importance.
+
+Do not waste time on purely stylistic suggestions before addressing reproducibility and experimental-accounting issues.
+
+---
+
+# 4. PRIORITY 1 — RESOLVE THE 53 STRICT-SCHEMA FAILURES
+
+This is a concrete potential inconsistency identified in Review B.
+
+The manuscript reports:
+
+- 278 distinct exported JSON bodies.
+- 225 strict-schema compliant bodies.
+- 53 non-compliant bodies.
+
+It also reports the following additional properties:
+
+- `reducedLineSpacing`: 42 affected bodies.
+- `editable`: four affected bodies.
+- `align` and `height`: six affected bodies.
+
+These groups can account for at most 52 distinct bodies if the align/height sets coincide.
+
+At least one failure may therefore have an additional cause, unless the reported definitions, group counts or failure classifications differ.
+
+**Do not assume the reviewer has proved an error. Recalculate directly from the authorized original JSON and actual frozen schema.**
+
+## Required investigation
+
+1. Use the already implemented independent archive-to-verdict reproduction script.
+2. Reconstruct the 278-artifact cohort from authorized ZIP bytes.
+3. Recompute all strict-schema verdicts.
+4. Record every actual validation error per body.
+5. Classify errors by JSON path, schema rule, property, alias and representation version.
+6. Compute the unique body set for every failure cause.
+7. Compute all overlaps.
+8. Identify failures not explained by the four named properties.
+9. Verify that no failure is counted twice as a separate artifact.
+10. Preserve the known duplicate-filename variants by content identity.
+
+Distinguish:
+
+- Number of failing bodies.
+- Number of validation errors.
+- Number of offending property occurrences.
+- Number of distinct affected bodies.
+- Number of failures attributable to each cause.
+
+Produce a complete cause breakdown.
+
+If the result is indeed 53 failures, explain exactly why.
+
+If the result differs, investigate before changing the manuscript.
+
+## Required outputs
+
+Create:
+
+- `STRICT_SCHEMA_FAILURE_CAUSES.md`
+- `strict_schema_failure_causes.json`
+- A compact, publication-ready failure-cause table.
+- A reproducible script or extension of the existing checker.
+
+Do not redistribute protected exercise contents.
+
+Do not describe extra-property rejection as demonstrated pedagogical failure.
+
+Do not claim that removed properties affect rendering unless that effect is actually verified.
+
+---
+
+# 5. PRIORITY 2 — COMPLETE REPRODUCIBILITY OF THE NEW CONTRIBUTION
+
+Both reviewers identify artifact accessibility as a serious issue.
+
+The frozen 33-file source selection and content hashes establish identity, but not public availability.
+
+## Required work
+
+Inspect the existing S1/S2 release candidate and identify:
+
+A. Fully original, copyright-free artifacts.
+
+B. Third-party or restricted source code.
+
+C. Protected textbook-derived materials.
+
+D. Metadata and aggregates that may be shareable, subject to rights review.
+
+For original, shareable candidate materials, prepare a complete reproduction package containing, where applicable:
+
+- Synthetic exercise fixture.
+- Synthetic image.
+- Interface-conversion prototype.
+- Historical-model integration instructions.
+- Full 40-assertion test suite.
+- Regression expectations.
+- Original bug counterexamples.
+- JSON validation fixtures.
+- Independent strict-schema checker.
+- Cohort-deduplication procedure.
+- Dependency specifications.
+- Exact environment versions.
+- Hash manifest.
+- Expected machine-readable outputs.
+- Reproduction commands.
+
+Do not automatically assign a permissive licence: document the proposed licence for author approval.
+
+Do not silently copy third-party code into a public package.
+
+## Independent replay
+
+Run the reproduction commands from a fresh isolated working directory.
+
+Avoid relying on absolute paths from the original development environment.
+
+Test that the package functions using explicitly documented inputs.
+
+Separate:
+
+1. Tests executable entirely from copyright-free fixtures.
+2. Tests requiring an authorized frozen source checkout.
+3. Tests requiring protected ZIP archives.
+4. Tests that cannot currently be reproduced.
+
+Record command, environment, result and exact limitations.
+
+## Artifact availability
+
+Create a publication-ready table:
+
+`Artifact | Version/hash | Required for | Access status | Reproduction command | Rights restriction`
+
+Prepare a concrete controlled-access protocol when public release is prohibited.
+
+A controlled-access protocol must identify what an authorized requester would actually need, not merely say "available upon request" without an arrangement.
+
+If a custodian or contact requires author approval, record it as an unresolved author action.
+
+Prepare any deposit-ready package locally.
+
+**Do not publish anything or fabricate a DOI.**
+
+## Output
+
+Create:
+
+- `REPRODUCIBILITY_RELEASE_AUDIT.md`
+- `ARTIFACT_AVAILABILITY_MATRIX.md`
+- `REPRODUCTION_COMMANDS.md`
+- Updated S2 package and documentation.
+
+Update the manuscript's Data and Code Availability statement to reflect the actual state only.
+
+---
+
+# 6. PRIORITY 3 — MAKE THE PRESERVATION PROCEDURE OPERATIONALLY REUSABLE
+
+Review B argues that the D1–D8 decision procedure is scientifically useful but not sufficiently executable by an independent research team.
+
+Improve the procedure without inventing a new algorithm.
+
+## 6.1 Define operational verification rules
+
+For every preservation responsibility specify:
+
+- Input evidence.
+- Preconditions.
+- Relevant representation.
+- Candidate mechanism.
+- Transformation rule.
+- Verification operation.
+- Comparator/reference.
+- Normalization policy.
+- Pass criterion.
+- Fail criterion.
+- Undetermined criterion.
+- Evidence retained.
+- Downstream claims that remain unsupported.
+
+Avoid generic formulations such as "verify fidelity" without specifying what must be compared.
+
+## 6.2 Textual fidelity
+
+Explicitly handle, where relevant:
+
+- Exact Unicode code-point preservation.
+- NFC versus NFD.
+- Spaces and non-breaking spaces.
+- Line breaks.
+- French punctuation.
+- Pedagogically intentional blanks.
+- Intentionally incorrect spelling.
+- Ligatures.
+- Hyphenation.
+- PDF text-layer errors.
+- Reading order.
+- Missing or duplicate characters.
+
+**Do not apply normalization that destroys pedagogically meaningful differences.**
+
+Distinguish a permitted normalization for matching from a permitted modification of the learner-visible source.
+
+Use a strict default preservation policy and require explicit authorization for transformations that may alter the exercise.
+
+If thresholds are proposed, identify them as proposed rather than experimentally validated.
+
+## 6.3 Explicitly handle authorized pedagogical transformations
+
+The reviewer identified a potential gap around answer leakage and authorized reformulation.
+
+Determine whether this obligation is already sufficiently covered by the educational rubric.
+
+If not, integrate it into the existing framework.
+
+Define explicit checks for:
+
+- Source task objective.
+- Protected information.
+- Intended learner operation.
+- Authorized adaptation.
+- Unauthorized solution disclosure.
+- Changed response requirements.
+- Missing essential context.
+
+Avoid expanding D1–D8 into an arbitrary longer checklist.
+
+Prefer extending an existing responsibility when logically appropriate.
+
+Pedagogical judgments requiring experts must remain judgments, not automatic string-comparison guarantees.
+
+## 6.4 Worked application
+
+Produce one complete, publication-ready decision record applying the procedure to the existing synthetic exercise.
+
+Show:
+
+- Source evidence.
+- Actual transformation.
+- Expected result.
+- Executed verification.
+- Observed outcome.
+- Unsupported conclusion.
+
+For non-executed stages, explicitly record `NOT EXECUTED` or `UNDETERMINED`.
+
+Do not transform a proposed expert review into an executed one.
+
+## 6.5 Targeted deterministic edge cases
+
+Use the existing prototype to test additional cases only where they directly verify a new or previously implicit contract.
+
+Consider:
+
+- NFC/NFD differences.
+- Explicit null versus missing key.
+- Empty/whitespace-only labels.
+- CRLF versus LF.
+- Duplicate JSON object keys.
+- Unintended number coercion.
+- Unsupported image-reference forms.
+
+Only implement meaningful checks for inputs the prototype claims to support.
+
+Use strict rejection for ambiguous unsupported representations where appropriate.
+
+Do not add arbitrary tests just to increase the assertion count.
+
+Never claim that newly passing edge cases establish general losslessness.
+
+## Deliverables
+
+Create:
+
+- `OPERATIONAL_PRESERVATION_SPECIFICATION.md`
+- `WORKED_PRESERVATION_DECISION.md`
+- Targeted regression results, if tests were added.
+- Updated S1 procedure matrix.
+
+In the manuscript, provide a compact operational table rather than adding many pages of repetitive prose.
+
+---
+
+# 7. PRIORITY 4 — IMPROVE SCIENTIFIC POSITIONING AGAINST REAL PRIOR ART
+
+Review B identifies relevant methodology families missing from the current comparison.
+
+Verify them independently using current, reliable primary sources.
+
+## Investigate
+
+### Educational item interchange
+
+- 1EdTech / IMS QTI.
+- Accessibility-related QTI provisions and historical APIP, with their correct scope and status.
+- H5P, where relevant to interactive educational content.
+
+### Provenance and versioning
+
+- W3C PROV / PROV-O.
+- Relevant schema-evolution and data-contract approaches.
+
+### Accessible publishing
+
+- EPUB Accessibility.
+- DAISY.
+- WCAG 2.2.
+
+### Contemporary document parsing
+
+- Docling.
+- MinerU.
+- Donut.
+- Nougat.
+- olmOCR v1 and olmOCR 2, if relevant to the reviewed comparison.
+
+Verify whether each referenced model/version was available by the manuscript's search-update date.
+
+Use official papers, specifications, proceedings and versioned repositories.
+
+Do not invent comparative model performance.
+
+Do not treat a specification as an experimentally evaluated parser.
+
+## Required scientific questions
+
+For each relevant method or standard:
+
+1. What problem does it actually solve?
+2. Does it support structured exercise interchange, provenance or accessibility metadata?
+3. Which relevant capabilities are documented?
+4. Which responsibilities remain outside its declared scope?
+5. How does the MALIN preservation procedure relate to it?
+6. What, if anything, remains distinctive about the proposed contribution?
+
+Distinguish:
+
+- Established prior art.
+- Existing supported mechanisms.
+- New application-specific synthesis.
+- New deterministic observations.
+- Proposed requirements.
+
+The objective is to **identify the real novelty boundary**, not manufacture novelty.
+
+## Comparison revision
+
+Improve the methodology-comparison matrix so it can guide design decisions.
+
+Avoid filling the paper with unrelated tools.
+
+If a tool version remains frozen at an older release, justify the choice and distinguish it from the current version.
+
+Use exact primary-source locations for consequential claims.
+
+Do not claim that a tool lacks a feature simply because its paper did not discuss that feature.
+
+## Deliverables
+
+Create:
+
+- `INTEROPERABILITY_PRIOR_ART.md`
+- `DOCUMENT_PARSING_VERSION_CONCORDANCE.md`
+- Updated comparison matrix.
+- Verified bibliography additions, only where needed.
+
+---
+
+# 8. PRIORITY 5 — CORRECT SCIENTIFIC REPORTING AND PRESENTATION
+
+Apply targeted corrections to the actual manuscript.
+
+## 8.1 Evidence precision
+
+Ensure that:
+
+- The 40 assertions are never presented as independent experiments.
+- The synthetic prototype's scope is explicit.
+- The absent production bridge is not confused with the conceptual workflow.
+- The 278 export results remain structural findings.
+- Previously published scores are clearly identified.
+- Recomputed arithmetic is not presented as a new benchmark.
+- Provenance retention is not described as authentication.
+
+Do not repeat the same limitation in every section.
+
+Use a concise common scope statement and retain local qualifications only where necessary to prevent misinterpretation.
+
+## 8.2 Internal revision-history language
+
+Remove publication-inappropriate wording such as:
+
+- "The revised prototype".
+- "Before correction".
+- "Original 24 tests".
+- "Added regressions".
+- "Earlier cached analysis".
+- References to R1, R2, Claude, Gemini, Grok or Codex reviews.
+- Undefined internal identifiers such as T21/T23, unless they are part of a genuinely accessible test specification.
+
+Describe the final scientific procedure and actual validation instead.
+
+The two counterexamples may remain as scientific motivation, without a narrative about successive AI revisions.
+
+Do not hide their technical significance.
+
+## 8.3 Terminology
+
+Resolve ambiguity between:
+
+- Native PDF text.
+- Patty-native data models.
+- Source exercise records.
+- Intermediate conversion envelopes.
+- Sidecar metadata.
+- Source-content digests.
+
+Define every technical term on first use.
+
+Where helpful, replace "native" with more precise terminology.
+
+Make the exact digest input and canonicalization identifiable in S2 and summarized clearly in the manuscript.
+
+## 8.4 Minor mathematical and reporting issues
+
+Check:
+
+- Definition of every symbol in Equation 1, including π.
+- Mapping of Equation 2 symbols to Table 6.
+- Composite-score recomputation and rounding.
+- The F1 discrepancies in earlier published reports.
+- Denominators and counting units for control types.
+- Record-level versus occurrence-level counts.
+- Difference between reported results and recomputed results.
+- Consistency of keywords and terminology.
+
+Do not silently correct already published numbers.
+
+Do not introduce new significance claims without suitable statistical justification.
+
+## 8.5 Academic readability
+
+Improve:
+
+- Abstract clarity and density.
+- Introduction/contribution framing.
+- Table and figure captions.
+- Excessive internal implementation details.
+- Long repetitive caveats.
+- Discussion coherence.
+- Concise conclusion.
+
+Keep technically essential evidence.
+
+Move excessively detailed implementation information to an actually available supplement if appropriate.
+
+Do not shorten text by removing scientifically necessary qualifications.
+
+## 8.6 Journal-specific formatting
+
+Verify the latest accessible official MethodsX Review guidance.
+
+Check:
+
+- Actual Review template expectations.
+- Abstract and highlights.
+- Graphical abstract.
+- Section structure.
+- Declarations.
+- Supplementary material presentation.
+- References and citation conventions.
+- Current generative-AI disclosure requirements.
+- Applicable policies for AI-assisted figures.
+
+Do not assume a historical template is automatically current.
+
+Do not impose a fictional page limit.
+
+Do not create author names, affiliations, CRediT statements or declarations of no competing interests without author-provided facts.
+
+Prepare missing items as a private, clearly identified author checklist.
+
+---
+
+# 9. PHASE B — MODIFY THE MANUSCRIPT
+
+Only after the factual and technical investigations are completed should you edit the LaTeX manuscript.
+
+Use the existing main source.
+
+Do not regenerate the entire manuscript from scratch.
+
+Keep:
+
+- Verified component experiments.
+- Verified numerical results.
+- The complete method chain as the conceptual research context.
+- The eight-responsibility preservation framework.
+- The isolated converter's actual tested behavior.
+- The 278-body structural analysis.
+- Genuine scientific limitations.
+
+Strengthen:
+
+- Prior-art positioning.
+- Operational precision.
+- Test coverage reporting.
+- Structural failure accounting.
+- Reproducibility.
+- Scientific readability.
+
+## Preserve identity
+
+Before making changes:
+
+1. Record Git status.
+2. Save the current source and PDF.
+3. Record exact hashes.
+4. Create a recoverable manuscript baseline.
+5. Preserve earlier R1/R2 evidence and reports.
+
+Do not modify either production repository.
+
+Do not overwrite previous recovery results.
+
+Write the new results to:
+
+`final_reviewer_corrections/`
+
+Do not create meaningless or empty deliverables.
+
+---
+
+# 10. FINAL VERIFICATION
+
+Compile the revised paper using the existing validated build procedure.
+
+Verify:
+
+- PDF compiles cleanly.
+- All citations resolve.
+- All cross-references resolve.
+- All links target the correct references.
+- Mathematical expressions are coherent.
+- Table totals match actual data.
+- Newly added references are genuine.
+- Manuscript statements match executed evidence.
+- Supplementary materials correspond to their citations.
+- No unsupported scientific claim was introduced.
+- No accidental deletion of published results.
+- No clipped tables, figures or equations.
+- Full-page rendering and legibility.
+- No leftover reviewer dialogue, internal TODOs or revision-history artifacts.
+
+Inspect the final PDF visually.
+
+Run the existing deterministic tests and any relevant targeted additions.
+
+If a check fails, resolve it before calling the corresponding correction complete.
+
+---
+
+# 11. FINAL SCIENTIFIC ACCEPTANCE CHECK
+
+Perform ONE internal consistency audit.
+
+Do not launch a new external reviewer panel.
+
+For every substantive reviewer criticism record:
+
+`Finding | Validity | Work performed | Evidence produced | Manuscript location | Resolved/Partial/Open | Remaining limitation`
+
+Do not mark a finding resolved merely because its wording was changed.
+
+Do not claim editorial acceptance.
+
+Do not invent an acceptance percentage.
+
+If a reviewer suggestion is rejected, give an evidence-based reason.
+
+If a correction requires inaccessible data or actual author permission, document the blocker without inventing the result.
+
+---
+
+# 12. REQUIRED OUTPUTS
+
+Create the following, as applicable:
+
+```text
+final_reviewer_corrections/
+├── REVIEWER_TRIAGE.md
+├── STRICT_SCHEMA_FAILURE_CAUSES.md
+├── strict_schema_failure_causes.json
+├── REPRODUCIBILITY_RELEASE_AUDIT.md
+├── ARTIFACT_AVAILABILITY_MATRIX.md
+├── REPRODUCTION_COMMANDS.md
+├── OPERATIONAL_PRESERVATION_SPECIFICATION.md
+├── WORKED_PRESERVATION_DECISION.md
+├── INTEROPERABILITY_PRIOR_ART.md
+├── DOCUMENT_PARSING_VERSION_CONCORDANCE.md
+├── REVIEWER_CORRECTION_MATRIX.md
+├── SCIENTIFIC_REVISION_REPORT.md
+├── REMAINING_HUMAN_ACTIONS.md
+├── FINAL_VERIFICATION.json
+├── MANUSCRIPT_SOURCE_DIFF.patch
+├── tests/
+├── supporting_materials/
+└── MALIN_Journal_Final_Reviewer_Corrections.pdf
+```
+
+Only create files that contain meaningful completed work.
+
+Preserve all previous manuscript versions.
+
+Prepare a reproducibility package suitable for author-approved release without publishing it automatically.
+
+---
+
+# 13. HUMAN-ONLY ITEMS — DO NOT FABRICATE
+
+The following items may require explicit human decisions:
+
+- Authorship and author order.
+- Affiliations and corresponding author.
+- CRediT contributions.
+- Conflicts of interest.
+- Funding and funder role.
+- Ethics statements requiring institutional confirmation.
+- Intellectual-property and copyright permissions.
+- Third-party source redistribution.
+- Public repository or DOI registration.
+- Appointment of an artifact custodian.
+- Human verification of AI-assisted technical findings.
+- Resolution of historical metrics requiring original predictions.
+- Final manuscript approval.
+
+Prepare a concrete checklist stating exactly what the authors need to verify.
+
+Do not insert fictional declarations into the manuscript.
+
+Do not describe a locally prepared package as publicly deposited.
+
+---
+
+# 14. EXECUTION EFFICIENCY
+
+Use the following order:
+
+**A. Reviewer triage**
+
+**B. Strict-schema discrepancy investigation**
+
+**C. Reproducibility verification and package repair**
+
+**D. Operational decision-procedure improvement**
+
+**E. Primary-source literature positioning**
+
+**F. Targeted manuscript revision**
+
+**G. Compilation and final checks**
+
+Avoid:
+
+- Another full review cycle.
+- New AI reviewer agents.
+- Reprocessing all 28 source PDFs unnecessarily.
+- Paid model inference.
+- Training new ML models.
+- Running the full production pipeline.
+- Repeating the same archive analysis without a specific question.
+- Building a new unrelated experimental system.
+- Arbitrarily increasing test counts.
+- Endless rewriting.
+
+Complete useful technical and scientific corrections before cosmetic refinements.
+
+If an investigation produces evidence contradicting the manuscript, correct the manuscript transparently.
+
+If an issue cannot be resolved within the available evidence, preserve the uncertainty.
+
+---
+
+# 15. DEFINITION OF SUCCESS
+
+The correction pass is successful if:
+
+1. The 53 strict-schema failures are completely and transparently accounted for.
+2. The original technical contribution has a reproducible, documented execution pathway subject to legitimate access restrictions.
+3. The preservation procedure can be followed by an independent researcher using the published specification and available supporting material.
+4. The relation to established item-interchange, provenance and accessibility practices is scientifically accurate.
+5. The manuscript's claims remain proportional to the evidence.
+6. No verified published result has been altered without justification.
+7. The paper reads as a coherent scientific Review rather than an internal project audit.
+8. Remaining human and administrative blockers are explicit.
+9. The final PDF compiles and passes all applicable technical checks.
+10. All reviewer comments receive a specific evidence-based disposition.
+
+The goal is **not** to guarantee acceptance.
+
+The goal is to remove legitimate, correctable scientific and reproducibility weaknesses while preserving the paper's actual contribution.
+
+---
+
+# 16. EXECUTE NOW
+
+Begin with the two attached reviewer reports and the latest 27-page PDF.
+
+Verify the reviewer concerns before implementing changes.
+
+Prioritize the strict-schema failure accounting and reproduction-package completeness.
+
+Then improve the operational framework and scientific positioning.
+
+Make the necessary code, supplementary-material and LaTeX changes.
+
+Execute the tests.
+
+Compile and inspect the final PDF.
+
+Provide a concise final report containing:
+
+1. What was corrected.
+2. What was independently recomputed.
+3. What tests actually passed.
+4. What reviewer criticisms were resolved.
+5. What remains partially resolved.
+6. What still requires human authorization.
+7. Where the final PDF and supporting files are located.
+
+**Perform one bounded correction pass and stop. Do not start another review cycle.**

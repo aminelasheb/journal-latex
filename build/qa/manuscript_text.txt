@@ -5,37 +5,29 @@ Article information
 MALIN: Preserving Textbook Exercises across Extraction,
 Classification and Review-Enabled Adaptation
 Abstract
-Transforming textbook exercises into accessible interactions requires preservation of source
-content, instructional roles and transformation provenance. This targeted methodological Review
-compares document-parsing approaches against these requirements and synthesizes MALIN’s
-extraction, classification, adaptation and review mechanisms.
-Previously published hybrid
-extraction reports content-text F1 of 0.897 on 791 exercises; this is a component result, not whole-
-chain performance. New deterministic evidence uses one original French exercise and mutations to
-test an isolated interface-conversion prototype against actual frozen consumer/model code. All 24
-original assertions and 16 targeted regressions pass on that example. Explicit mapping supports
-exact envelope recovery and native/sidecar word-bank consistency; supported asset references
-are checked and unsupported syntax is rejected. Retained provenance is not authenticated,
-and classifier inputs remain different. Independent recomputation from authorized archives
-separates strict-schema compatibility from permissive acceptance for 278 exported bodies; earlier
-serialization checks observe additional-property removal. The contribution is a transferable
-preservation decision procedure with bounded executable examples, rather than a deployed
-converter or validated accessibility intervention. Human-review controls are documented, but
-mandatory review of exported outputs is not established. Production integration, pedagogical
-fidelity and learner outcomes require separate evidence.
+Transforming textbook exercises into accessible interactions requires more than accurate parsing:
+source characters, instructional roles and the learner’s task must survive successive representations.
+This targeted methodological Review compares MALIN’s extraction, classification and adaptation
+methods with document parsers, educational interchange, provenance and accessibility standards.
+It develops eight preservation responsibilities with explicit comparators, normalization policies
+and pass/fail/undetermined decisions. Established interchange and provenance mechanisms
+are distinguished from the application-specific synthesis. Bounded executable evidence uses
+one original French exercise and controlled mutations, without PDF recognition, adaptation
+generation or browser execution. Forty interface assertions and six targeted character/type
+checks pass; these are overlapping checks, not independent exercises. Explicit field mapping
+and separately retained metadata preserve selected fields while exposing word-bank serialization
+collisions and differing classifier inputs. Independent structural analysis of 278 exported JSON
+bodies finds 225 strict-schema passes and 278 isolated-model acceptances. All 53 strict failures are
+accounted for by three disjoint display-property groups and one generator-key naming mismatch.
+These are compatibility observations against a historical comparator, with unmeasured rendering
+impact. The procedure is illustrated on the synthetic case; its cross-project usability, pedagogical
+validity and production integration remain untested.
 Keywords: Textbooks; Accessibility; Multimodality; Extraction; Classification; Adaptation;
 Reproducibility.
 Review Highlights
-• Native text, visual regions and semantic structuring address complementary extraction failures.
-• Adaptation categories connect recovered exercises to constrained interactive generation.
-• A synthetic interface test distinguishes native model acceptance from field and provenance
-preservation.
-1
-
-
-===== PDF PAGE 2 =====
-MALIN: extraction to adaptation
-MALIN
+• Source characters and instructional roles need separate preservation checks.
+• Item interchange and provenance standards inform exercise-level decisions.
+• One synthetic case separates model acceptance from selected-field preservation.
 Graphical abstract
 Textbook PDF
 Text, layout
@@ -60,29 +52,33 @@ Original synthesis of the extraction, classification and adaptation chain [1–3
 the unverified handoff from the independent extraction/classification repository to Patty. The lower line
 identifies validation requirements, not measured results. Diagram code was developed with OpenAI Codex
 assistance (model version not retained) and rendered with TikZ.
+1
+
+
+===== PDF PAGE 2 =====
+MALIN: extraction to adaptation
+MALIN
 Specifications table
 Table 1: Scope of the MALIN workflow described here.
 Subject area
 Computer science.
 More specific subject area
 Multimodal textbook processing and educational accessibility.
-Name
-of
-the
-reviewed
-methodology
-MALIN exercise extraction, classification and review-enabled adaptation.
+Name of the reviewed methodol-
+ogy
+MALIN exercise extraction, classification and review-enabled
+adaptation.
 Keywords
-Source preservation; semantic roles; interface conversion; accessible
-interaction.
+Textbooks; Accessibility; Multimodality; Extraction; Classification;
+Adaptation; Reproducibility.
 Resource availability
-Published component studies; reference Patty source; privately frozen
-text–style source; restricted adaptation exports. Content-free supporting
-protocols and examples accompany the analysis.
+Published studies and a local S1/S2 candidate; exact source
+contracts and textbook-derived archives require authorized access.
+No public deposit is claimed.
 Review question
-What information must survive each transformation, which interfaces are
-implemented, and what evidence distinguishes compatibility from faithful
-accessible use?
+What information must survive each transformation, which
+interfaces are implemented, and what evidence distinguishes
+compatibility from faithful accessible use?
 1
 Background
 Textbook accessibility requires a transformation of an activity, not simply a change of file format.
@@ -98,12 +94,6 @@ expertise [6]. Expert transcription for visual disability similarly involves con
 verification and feedback [7]. These findings motivate preserving both task information and
 the reasoning expected of the learner; they do not establish the effectiveness of automatically
 generated resources.
-2
-
-
-===== PDF PAGE 3 =====
-MALIN: extraction to adaptation
-MALIN
 Three dependent questions organize the workflow. First, extraction must distinguish instructions,
 statements, examples, hints and images while preserving their exact content. Second, classification
 must identify an adaptation category from those recovered fields. Third, generation must turn
@@ -122,6 +112,12 @@ The review asks what information must survive each transformation, which interfa
 plemented, and what evidence distinguishes compatibility from faithful accessible use.
 Its
 transferable contribution is a preservation framework derived from methodological compari-
+2
+
+
+===== PDF PAGE 3 =====
+MALIN: extraction to adaptation
+MALIN
 son, implementation concordance and bounded executable examples. The latest extraction
 configuration is the best-performing configuration within its published comparison; a matched
 latest-extraction-to-adaptation trace remains absent. An original synthetic exercise tests selected
@@ -129,6 +125,8 @@ mapping and rejection requirements independently of production integration.
 2
 Method details
 2.1
+Review design and comparative methods
+2.1.1
 Scope and evidence supporting the workflow
 The evidence base comprises 28 documents (556 physical PDF pages), including the MALIN thesis,
 extraction and classification studies, accessibility research and practitioner material. Conference
@@ -137,14 +135,15 @@ rather than independent replications. Contextual accessibility studies inform re
 procedures are not assumed to be implemented processing components.
 The initial targeted literature search was conducted on 20 October 2026 using pub-
 lisher/proceedings records, repositories, Crossref and official project sources.
-A focused
-update on 16 November 2026 added image-to-structure parsing, constrained decoding and
-accessibility standards. Inclusion required a relevant input channel, semantic representation,
-structural constraint or accessibility-assessment responsibility; unrelated project activities were
-excluded. Supplementary material S1 provides the actual search strings, item-level documentary
-inventory, overlap treatment and comparison matrix. Search-result totals were not retained, so
-no systematic screening denominator or exhaustive-coverage claim is made. Docling, MinerU
-and the examined olmOCR version remain identified as technical preprints [11–13].
+Focused
+updates on 16–17 November 2026 added image-to-structure parsing, constrained decoding, item
+interchange, provenance and accessibility standards. Inclusion required a relevant input channel,
+semantic representation, structural constraint or accessibility-assessment responsibility; unrelated
+project activities were excluded. Supplementary material S1 provides the actual search strings,
+item-level documentary inventory, overlap treatment and comparison matrix. Search-result totals
+were not retained, so no systematic screening denominator or exhaustive-coverage claim is made.
+Docling, MinerU and the examined olmOCR version remain identified as technical preprints
+[11–13].
 Evidence is organized as published experiment, implementation mechanism, interface observation,
 executed isolated check or proposed requirement. The analysis compares responsibilities rather
 than pooling scores from different tasks. Earlier paper/thesis accounts of the same experiment
@@ -154,28 +153,37 @@ addressed selection of 33 files, covering the latest text–style implementation
 fest match the frozen bytes. Supplementary material S2 identifies hashes, scope, claim/function
 locators and executable examples; it does not identify the selected files as a complete deployed
 release. Platform observations corroborate visible controls only [3].
+A finite collection of adapted-exercise ZIP exports provides a separate output-level evidence
+cohort. Textbook namespaces, member hashes and canonical-content hashes identify artifacts;
+these identifiers do not establish their original exercises or generation runs.
+Section 2.3.1
+describes deduplication and structural verification. These checks are not pooled with component
+experiments.
+Common evidence boundary.
+The preservation procedure is a normative synthesis illustrated
+by one authored record and controlled mutations. Executed checks concern representation and
+validation, not recovered PDF reading order, style metadata, multipart/table/mathematical
+structure, classifier inference, generated adaptation, browser behavior or expert approval. The
+latest extraction/classification route has no matched trace into Patty adaptation. Reported
+component scores retain their original populations and implementations; source manifests and
+self-stored digests identify supplied bytes, not authenticated provenance. These boundaries apply
+throughout the review.
 3
 
 
 ===== PDF PAGE 4 =====
 MALIN: extraction to adaptation
 MALIN
-A finite collection of adapted-exercise ZIP exports provides a separate output-level evidence
-cohort. Textbook namespaces, member hashes and canonical-content hashes identify artifacts;
-these identifiers do not establish their original exercises or generation runs.
-Section 2.8.5
-describes deduplication and structural verification. These checks are not pooled with component
-experiments.
-2.2
+2.1.2
 Positioning against document understanding and accessibility methods
-2.2.1
 Layout categories and instructional roles
-Public layout datasets provide different forms of supervision. PubLayNet derives annotations by
-matching scientific PDFs and their XML representations; DocBank offers large-scale token-level
-annotations; DocLayNet adds human annotations and broader layout variation [14–16]. M6Doc
-broadens document formats, types, layouts, languages and annotation categories [17]. These
-resources are relevant for region detection and document representation, but their labels and
-evaluation targets should not be presumed equivalent to adaptation roles.
+Public layout datasets provide different forms
+of supervision. PubLayNet derives annotations by matching scientific PDFs and their XML
+representations; DocBank offers large-scale token-level annotations; DocLayNet adds human
+annotations and broader layout variation [14–16]. M6Doc broadens document formats, types,
+layouts, languages and annotation categories [17]. These resources are relevant for region detection
+and document representation, but their labels and evaluation targets should not be presumed
+equivalent to adaptation roles.
 The distinction concerns the information required downstream. A region labeled as text may
 contain a directive, the data on which to operate, a worked example or an intentionally erroneous
 sequence. A generic table can be an information source, a response grid or a matching structure.
@@ -189,14 +197,14 @@ existence does not demonstrate automatic recovery of the pedagogical categories 
 MALIN. Nor does the MALIN literature establish that every newer document model is inferior
 to its chosen detector. Comparisons must be restricted to the models, annotations and test
 conditions actually evaluated.
-2.2.2
 Native text, visual parsing and hybrid architectures
-Native PDF text offers a route to preserving characters, positions and style without recognizing
-them again from pixels. It is not inherently a semantic representation: reading order, font
-encoding and the grouping of dispersed content may still be incorrect. MALIN’s early extraction
-uses pdfalto and MuPDF, while its later hybrid approach uses a PDFMiner text–style map
-together with detected image regions [2, 8]. Keeping the original text as a reference is particularly
-relevant for exercises containing blanks, missing accents or ungrammatical sequences.
+Native PDF text offers a route to
+preserving characters, positions and style without recognizing them again from pixels. It is not
+inherently a semantic representation: reading order, font encoding and the grouping of dispersed
+content may still be incorrect. MALIN’s early extraction uses pdfalto and MuPDF, while its
+later hybrid approach uses a PDFMiner text–style map together with detected image regions
+[2, 8]. Keeping the original text as a reference is particularly relevant for exercises containing
+blanks, missing accents or ungrammatical sequences.
 This principle is not unique to MALIN. The Docling technical report describes a PDF backend
 that retrieves programmatic text and coordinates, layout detection, table recognition and assembly
 into a typed document object [11, Sections 3.1–3.3]. It is a relevant reproducible parsing baseline,
@@ -209,58 +217,67 @@ provided crop identifiers additionally make references testable against actual i
 this strategy outperforms contemporary grounded VLMs on the target corpus remains a com-
 parative question. The MALIN hybrid study evaluates several language-model configurations
 within its own pipeline; it does not supply a comprehensive current comparison against Docling,
+MinerU or all document VLMs [2].
+Textbook parsing and evaluation granularity
+The relevant novelty boundary is finer
+than the inclusion of textbook pages in a benchmark. OmniDocBench explicitly includes diverse
+document sources and supports end-to-end parsing as well as element- and attribute-level
+evaluation [19]. It provides a useful model for separating error categories and for avoiding a
+single misleading headline score. Its parsing targets still differ from selecting response widgets,
+preserving instructional intent and evaluating the resulting learner interaction.
 4
 
 
 ===== PDF PAGE 5 =====
 MALIN: extraction to adaptation
 MALIN
-MinerU or all document VLMs [2].
-2.2.3
-Textbook parsing and evaluation granularity
-The relevant novelty boundary is finer than the inclusion of textbook pages in a benchmark.
-OmniDocBench explicitly includes diverse document sources and supports end-to-end parsing as
-well as element- and attribute-level evaluation [19]. It provides a useful model for separating
-error categories and for avoiding a single misleading headline score. Its parsing targets still differ
-from selecting response widgets, preserving instructional intent and evaluating the resulting
-learner interaction.
 For MALIN, an end-to-end evaluation unit should therefore be a complete adapted exercise with
 its source references, pedagogical operation, response structure and necessary visual information.
 Native-text accuracy and valid JSON are contributing measurements. They are not substitutes
 for the exercise-level target. This distinction supports comparison with general parsers without
 claiming that benchmark coverage alone resolves the accessibility problem.
-2.2.4
 Image descriptions and accessible task equivalence
-Web accessibility guidance treats text alternatives according to an image’s purpose and context
-[20]. In an exercise, that purpose includes what the learner is expected to infer. An alternative
-description can be factual yet invalidate the task if it supplies the target answer. Conversely,
-omitting an apparently decorative image may remove a cue that matters to a particular learner.
-The image-role classifier is thus a decision aid, whose predicted label requires contextual review
-[21].
-2.2.5
+Web accessibility guidance treats
+text alternatives according to an image’s purpose and context [20]. In an exercise, that purpose
+includes what the learner is expected to infer. An alternative description can be factual yet
+invalidate the task if it supplies the target answer. Conversely, omitting an apparently decorative
+image may remove a cue that matters to a particular learner. The image-role classifier is thus a
+decision aid, whose predicted label requires contextual review [21].
 Comparing preservation responsibilities
-Image-to-structure methods remove some OCR pipeline boundaries but still regenerate characters.
-Donut serializes task-specific outputs as JSON; its documented conversion can treat malformed
-fields as lost [22, Section 2.2]. Nougat targets scientific-page markup [23]. Native anchoring
-in olmOCR similarly uses source evidence to condition recognition, rather than guaranteeing
-character identity [13, Section 2]. None of these examined targets establishes pedagogical role
-preservation or exercise-specific interactive adaptation. These are differences in reported task
-scope, not evidence that the tools cannot be extended.
-Grammar-constrained decoding restricts generation to a formal output language [24]; post-
+Image-to-structure methods remove some OCR
+pipeline boundaries but still regenerate characters. Donut serializes task-specific outputs as
+JSON; its documented conversion can treat malformed fields as lost [22, Section 2.2]. Nougat
+targets scientific-page markup [23]. Native anchoring in olmOCR similarly uses source evidence
+to condition recognition, rather than guaranteeing character identity [13, Section 2]. None of
+these examined targets establishes pedagogical role preservation or exercise-specific interactive
+adaptation. These are differences in reported task scope, not evidence that the tools cannot be
+extended.
+Existing educational interchange already addresses structured items. QTI 3 represents inter-
+actions, response processing and composite items and integrates accommodation mechanisms
+developed in APIP; its accessibility provisions still require content authoring and delivery-system
+checks [24]. H5P packages media, content parameters and library/semantics definitions for
+runnable interactions [25]. Neither establishes a demonstrated mapping from Patty’s v1/v2
+JSON. PROV-O supplies entities, activities, agents and derivation relations for transformation
+records [26]; retaining such assertions does not authenticate them. EPUB Accessibility 1.1 speci-
+fies publication conformance and discoverability metadata, while DAISY’s publishing guidance
+situates EPUB packaging and text/audio access [27, 28]. These are established mechanisms,
+not new MALIN inventions. The review’s contribution is to connect them to protected exercise
+content, authorized task changes and concrete evidence obligations.
+Version freezes delimit the architectural comparison. Docling’s 2024 v1 report is retained for its
+explicit backend/assembly description, not as a claim about current 2.x software. The MinerU2.5
+report version is likewise distinct from later software releases and the 2026 Pro model; S1 records
+these dates. olmOCR 2 predates the search update: its October 2025 report describes binary
+text, reading-order, table and formula checks and synthetic test generation [29, Sections 2–3]. It
+is relevant prior art for property-level document verification, but its OCR targets do not establish
+preservation of a learner’s operation. No new comparative parser performance is inferred.
+Grammar-constrained decoding restricts generation to a formal output language [30]; post-
 generation schema checks instead accept or reject an existing body. Neither mechanism alone
 establishes preservation of source characters, image ownership or instructional intent. Web
 accessibility requirements such as keyboard operation and programmatically identifiable controls
-address another responsibility [25]. The transferable assessment must therefore check content,
-representation and interaction separately, rather than choose one parser as a universal solution.
-2.3
-Source preparation and the exercise preservation contract
-The processing unit is an exercise anchored to a source document and page. Before extraction,
-operators must establish permitted processing and reuse, the PDF page interval, and its corre-
-spondence to printed textbook pages. Patty registers PDF bytes by SHA-256 and maps ranges
-to textbook locations; the separate extraction service accepts a page interval in a submitted
-PDF. These are different registration mechanisms, not evidence of a shared job identifier [10].
-The representation must retain the instruction, statement, examples, hints, word-bank labels
-and required illustrations. The activity-based textbook model distinguishes these roles from
+address another responsibility [31]. The transferable assessment must therefore check content,
+representation and interaction separately, rather than choose one parser as a universal solu-
+tion. Versioned schemas and explicit validation vocabularies supply structural assertions, while
+migration and retained-field checks require a separate mapping contract [32].
 5
 
 
@@ -268,9 +285,9 @@ and required illustrations. The activity-based textbook model distinguishes thes
 MALIN: extraction to adaptation
 MALIN
 Table 2: Methodological responsibilities in selected primary sources. A: documented architecture; D:
-source-demonstrated mechanism; NR: not reported for the examined target; NA: not applicable. D is not
-independent replication. No performance ranking is implied. The full criterion matrix and versions are in
-S1.
+mechanism demonstrated in its source; NR: not documented for the examined target; NA: outside that
+method’s task. D is not independent replication; NR does not imply inability. No performance ranking is
+implied. The full criterion matrix and versions are in S1.
 Approach
 Source/structure responsibility
 Remaining exercise-level obligation
@@ -291,24 +308,46 @@ Nougat [23]
 D: academic-page markup
 NR: adaptation categories and learner
 controls
-olmOCR v1 [13]
-A: document anchoring/linearization
-NR: adaptation provenance and review
-release
-Grammar constraints [24]
+olmOCR v1/2 [13, 29]
+A: anchoring; D: binary document checks
+NR: exercise-task equivalence
+QTI 3 / H5P [24, 25]
+A: item/interaction interchange and
+packaging
+NR: a validated Patty mapping
+PROV-O [26]
+A: transformation/agent provenance
+model
+NA: pedagogical verification; NR:
+authentication
+EPUB Accessibility [27]
+A: publication conformance/metadata
+NR: learning-demand equivalence
+Grammar constraints [30]
 D: grammatical output structure
 NA: page parsing; NR: pedagogical
 correctness
-WCAG 2.2 [25]
+WCAG 2.2 [31]
 D: normative web-access requirements
 NR: equivalence of the educational
 operation
+2.2
+Preservation decisions and implementation evidence
+2.2.1
+Source preparation and the exercise preservation contract
+The processing unit is an exercise anchored to a source document and page. Before extraction,
+operators must establish permitted processing and reuse, the PDF page interval, and its corre-
+spondence to printed textbook pages. Patty registers PDF bytes by SHA-256 and maps ranges
+to textbook locations; the separate extraction service accepts a page interval in a submitted
+PDF. These are different registration mechanisms, not evidence of a shared job identifier [10].
+The representation must retain the instruction, statement, examples, hints, word-bank labels
+and required illustrations. The activity-based textbook model distinguishes these roles from
 physical regions [8]. This distinction determines the subsequent transformations: classification
 needs the requested operation and its operands; adaptation needs their complete source content
 to construct response controls. Coordinates or typography alone cannot determine those roles
 across every collection. Native text supplies character evidence, while visual context supplies
 boundaries and associations. Earlier native-rule and visual-detection methods motivate this
-division of responsibilities [26, 27]; they are supporting design evidence rather than independent
+division of responsibilities [33, 34]; they are supporting design evidence rather than independent
 stages that must all be executed.
 A complete exercise should keep its original fields and image references alongside derived classifier
 inputs. Generated structure must be checked against the source before an adaptation decision is
@@ -321,68 +360,117 @@ preparation through classification. The reference Patty path connects its own hi
 tion and classification to adaptation and export. The shared forward sequence specifies their
 methodological relationship; it does not establish a shared job, common crop store or deployed
 handoff. For a future interchange, the source-document identity, requested PDF index and
-printed-page mapping must remain recoverable alongside the exercise identifier.
-A preservation decision procedure.
-For each exercise and boundary, record seven items:
-the evidence-bearing artifact and version, the input condition, the candidate mechanism, the
-required transformation, the verification operation, a pass/fail/undetermined outcome with
-reasons, and the claims still unsupported. A failure blocks the affected use; an undetermined
-result requests missing evidence or expert adjudication. The following decisions make component
-selection conditional rather than ranking unlike task scores. S1 supplies the complete decision
-records and their application to the synthetic example.
-1. Native characters. Inspect the PDF text stream against its rendered page. Use native
-anchoring when characters are usable; select recognition for scans or unusable encodings.
-Retain recognized text separately and compare protected characters and reading order. Neither
-modality alone verifies instructional roles.
 6
 
 
 ===== PDF PAGE 7 =====
 MALIN: extraction to adaptation
 MALIN
-2. Instructional roles. Associate source regions with instruction, statement, example, hint and
-references; map these explicitly, then check reconstructed fields and key presence. Ambiguous
-assignment remains undetermined even if copying succeeds.
-3. Word banks and intentional errors.
-Preserve the ordered list and protected
-blanks/punctuation.
-Check consistency of native bank text with the retained list be-
-fore reverse mapping. Reject unsupported label syntax; do not infer grammatical correction is
-authorized.
-4. Visual assets. Resolve every supported reference to bytes and declared document/page/owner;
-verify identifiers and digests.
-A consistent manifest still needs source-based ownership
-adjudication and a task-appropriate alternative.
-5. Classification. Record vocabulary/version and manual, imported or predicted origin. Check
-membership and the actual input representation; require run evidence for a prediction claim.
-A retained class does not validate a strategy.
-6. Structured output. Freeze schema/model and environment; parse without repair and
-check strict compliance and model acceptance separately. Compare serialized fields when
-preservation is claimed. Neither check establishes instructional fidelity.
-7. Interaction. With JSON, assets and renderer available, exercise controls, keyboard/focus
-order and state, and compare the learner operation with the source. Missing rendering
-evidence is undetermined, not a structural pass extrapolated to access.
-8. Approval and release. Bind expert approval to the exact corrected version and compare
-the export to that version. A control or approval flag without an enforced gate and event
-record cannot establish supervised release.
-These are normative obligations informed by inspected mechanisms; execution evidence covers
-only the subset identified in Section 2.8.4. The selected comparative families cover native retrieval,
-recognition, spatial decomposition, output-language constraints and web interaction (Table 2),
-not every available parser. Their reported scope guides which responsibility to test; an NR entry
-does not imply an unavailable capability.
-2.4
+printed-page mapping must remain recoverable alongside the exercise identifier.
+Operational decisions.
+Each record retains source identity/version, input condition, chosen
+mechanism, transformation, reference comparator, normalization policy, outcome and unsup-
+ported claims. Table 3 gives the eight decision rules; S1 specifies their full evidence records
+and worked application. Fail blocks the affected use; missing evidence yields undetermined,
+rather than a presumed pass. D2 owns authorization of pedagogical changes and D7 checks their
+rendered realization.
+The default is exact Unicode code-point, list-order and key-presence equality: NFC/NFD,
+spaces/nonbreaking spaces, CRLF/LF, French punctuation, intentional blanks/errors, ligatures
+and hyphenation remain distinct. A separately logged matching copy may normalize only for
+alignment; it never authorizes overwriting learner-visible content. Defective PDF text layers,
+ambiguous reading order and missing/duplicate characters require comparison with page evidence
+and adjudication. No numerical fidelity tolerance is validated here.
+Table 3: Operational preservation decisions. P/F/U: pass/fail/undetermined. Comparison is against an
+identified source or authorized task record, not plausibility. Only flat-field, word-bank and declared-asset
+subchecks are executed by the prototype; typography/style overrides, multipart/table/math mappings and
+all rendered or expert judgments remain outside it. Full rules and the historical L/H field concordance
+are in S1/S2.
+Responsibility
+Input and comparator
+Verification, policy and outcome
+D1 Characters
+PDF
+text/page;
+ordered
+source transcription
+Compare protected code points and region order without
+normalization. P: reference equality; F: adjudicated mismatch;
+U: unresolved source/encoding/order.
+D2 Roles/task
+Role/part tree, cells/spans,
+math and task objective
+Map each required unit and authorized reformulation. P:
+correspondence and operation retained; F: lost unit, changed
+demand or solution disclosure; U: missing task/expert
+comparator.
+D3 Word bank
+Ordered list,
+target bank
+text, retained metadata
+Require exact list recovery and target text equal to declared
+join. Preserve blank/error entries; reject unsupported marker
+syntax. U if reference metadata is absent.
+D4 Assets
+Crop
+bytes/IDs
+and
+source/page/owner map
+Resolve supported references and compare bytes/digests; assess
+ownership and task-aware alternatives separately. F: bad
+link/owner or answer disclosure; U: absent source adjudication.
+D5 Class
+Vocabulary/version
+and
+decision-origin record
+Separate prediction, import and override. P:
+identity/vocabulary/origin agree; F: unsupported/unattributed
+class; U: missing run or label map.
+D6 Structure
+JSON
+bytes,
+exact
+schema/model/version
+Reject duplicate keys; compare strict, model and serialized-field
+results separately. F: validator violation; U: unknown intended
+generating schema. Syntax is not task fidelity.
+D7 Interaction
+Output/renderer
+and
+D2
+task authorization
+Test controls, focus/state and source response demands. F:
+broken operation, answer leakage or unauthorized
+recall-to-recognition change; U: missing renderer/expert
+evidence.
+D8 Release
+Approved revision, reviewer
+authority and export
+Compare exact approved and released versions; retain
+omissions. F: stale/unapproved release under declared policy;
+U: missing events/gate evidence.
+These responsibilities guide selection of complementary mechanisms, rather than a parser ranking.
+QTI and publishing/provenance standards supply established representations; the decisions
+determine what source- and task-specific evidence a concrete transformation must retain. Their
+cross-project actionability and expert agreement have not been evaluated.
+7
+
+
+===== PDF PAGE 8 =====
+MALIN: extraction to adaptation
+MALIN
+2.2.2
 Extraction: from PDF evidence to a structured exercise
-2.4.1
 Inputs and complementary processing branches
-The DB&IS method processes a page through two complementary branches [2, Sec. 3; PDF
-pp. 8–12]. Native text is extracted with typographic information, including font family, size,
-color, dominant style and local overrides. The visual branch detects exercise-related illustrations
-with YOLOv11x, produces crops, and annotates the page with bounding boxes and identifiers.
-The Gemini configuration generates structured exercises in one multimodal request from the
-annotated page and, when available, the text–style map. The local Llama/Qwen configurations
-instead use sequential textual/semantic extraction and visual crop-association requests, followed
-by deterministic merging. Their comparison therefore changes prompting and orchestration as
-well as the VLM.
+The DB&IS method processes a page
+through two complementary branches [2, Sec. 3; PDF pp. 8–12]. Native text is extracted with
+typographic information, including font family, size, color, dominant style and local overrides. The
+visual branch detects exercise-related illustrations with YOLOv11x, produces crops, and annotates
+the page with bounding boxes and identifiers. The Gemini configuration generates structured
+exercises in one multimodal request from the annotated page and, when available, the text–style
+map. The local Llama/Qwen configurations instead use sequential textual/semantic extraction
+and visual crop-association requests, followed by deterministic merging.
+Their comparison
+therefore changes prompting and orchestration as well as the VLM.
 An exercise representation includes an identifier, an exercise number, pedagogically labeled
 text fields, visual references and recovered style information. The reported text fields include
 instruction, labels, statement, hint, example and references. Crop references are checked against
@@ -391,14 +479,9 @@ the available files. The consistency condition can be written as
 π(k) ∈F,
 (1)
 where Y is the structured output, Γ(Y ) its referenced crop identifiers, and F the set of extracted
-image files. Equation 1 restates the source’s crop-existence constraint; it does not establish that
-a referenced crop belongs to the correct exercise.
-7
-
-
-===== PDF PAGE 8 =====
-MALIN: extraction to adaptation
-MALIN
+image files; π maps a referenced crop identifier to its extracted file. Equation 1 restates the
+source’s crop-existence constraint; it does not establish that a referenced crop belongs to the
+correct exercise.
 The source presents a consistency-penalized decoding formulation but operationalizes it through
 output validation and regular-expression corrections. This is post-generation consistency checking
 rather than jointly trained constrained decoding. A later alignment step uses regular expressions
@@ -411,6 +494,30 @@ structuring. This is a different input condition whose fidelity should be report
 paper evaluates four VLM configurations over 100 pages and 791 exercises from five publishers.
 Those results demonstrate connected extraction and structuring under the reported conditions.
 They do not isolate the contribution of each branch without corresponding ablations.
+Semantic representation and preservation
+The output is useful downstream because its
+fields have operational meanings. The instruction describes the action; the statement contains
+the items on which to act; an example demonstrates the expected transformation; hints and
+labels supply auxiliary information. Their separation permits classification and adaptation to
+consume different views of the same exercise. A crop identifier links a visual asset to the generated
+structure without embedding an untraceable description in place of the image.
+Text and style have different preservation obligations. The source text is protected evidence:
+blanks, punctuation, accents and deliberately abnormal forms may be the subject of the exercise.
+Styles help recover grouping and pedagogical emphasis, but should not be treated as sufficient
+semantic labels. A color can encode a response target in one book and decoration in another.
+Consequently, well-formed JSON, valid crop paths and plausible typography are necessary checks,
+but cannot establish complete exercise correctness.
+The platform interface exposes a versioned extraction schema with English field names, including
+instruction, labels, statement, hint, example and references [3].
+Its visible prompt
+requests exact copying from a native text table and uses the page image for boundaries and
+structure. This corroborates the design principle of source-text anchoring. The displayed schema
+8
+
+
+===== PDF PAGE 9 =====
+MALIN: extraction to adaptation
+MALIN
 PDF page
 Native text branch
 PDFMiner: text and
@@ -449,43 +556,23 @@ a distinct fidelity condition. This diagram represents the published method, not
 of the text–style working tree: the latter uses PyMuPDF and does not establish the illustrated crop
 validation or alignment-based style restoration. Diagram code: OpenAI Codex assistance (model version
 not retained); TikZ rendering.
-8
-
-
-===== PDF PAGE 9 =====
-MALIN: extraction to adaptation
-MALIN
-2.4.2
-Semantic representation and preservation
-The output is useful downstream because its fields have operational meanings. The instruction
-describes the action; the statement contains the items on which to act; an example demonstrates
-the expected transformation; hints and labels supply auxiliary information. Their separation
-permits classification and adaptation to consume different views of the same exercise. A crop
-identifier links a visual asset to the generated structure without embedding an untraceable
-description in place of the image.
-Text and style have different preservation obligations. The source text is protected evidence:
-blanks, punctuation, accents and deliberately abnormal forms may be the subject of the exercise.
-Styles help recover grouping and pedagogical emphasis, but should not be treated as sufficient
-semantic labels. A color can encode a response target in one book and decoration in another.
-Consequently, well-formed JSON, valid crop paths and plausible typography are necessary checks,
-but cannot establish complete exercise correctness.
-The platform interface exposes a versioned extraction schema with English field names, including
-instruction, labels, statement, hint, example and references [3].
-Its visible prompt
-requests exact copying from a native text table and uses the page image for boundaries and
-structure. This corroborates the design principle of source-text anchoring. The displayed schema
 and prompt are operational observations, not evidence that every production run used the 2026
 paper’s configuration.
-2.4.3
-Implementation and structured-output compatibility
-The extractionPipeline-TxtStyle source selection extends base commit c3bfe81. Modified
-and additional source files are individually identified in the frozen manifest, rather than assumed
-to belong to that commit. This permits checking the analyzed mechanisms against exact bytes; it
-does not establish correspondence with the configuration evaluated in the hybrid publication [2].
-The source selection and dependencies are preserved privately; external access and redistribution
-require authorization.
+Implementation compatibility
+The extractionPipeline-TxtStyle source selection ex-
+tends base commit c3bfe81. Modified and additional source files are individually identified
+in the frozen manifest, rather than assumed to belong to that commit. This permits checking
+the analyzed mechanisms against exact bytes; it does not establish correspondence with the
+configuration evaluated in the hybrid publication [2]. The source selection and dependencies are
+preserved privately; external access and redistribution require authorization.
 The active pdfToTxtStyle.py uses PyMuPDF, whereas the publication describes PDFMiner. It
 exports one semicolon-separated CSV per page, with phrase, font family, size, color, dominant
+9
+
+
+===== PDF PAGE 10 =====
+MALIN: extraction to adaptation
+MALIN
 style and word-level overrides. Dominant style is weighted by span text length; overrides are
 associated by geometric overlap. The visual scripts detect and crop illustrations and draw
 identifiers on the rendered page. The Gemini script combines prompt text, the CSV contents
@@ -505,12 +592,6 @@ An externally configured Ultralytics YOLO checkpoint localizes illustrations; th
 boxes top-to-bottom then left-to-right, crops PNGs, and overlays IDs using OpenCV. The Gemini
 adapter submits a saved prompt and annotated raster to gemini-2.0-flash; this call has no
 native-text CSV argument. After fence cleanup, Pydantic validates the French-field JSON
-9
-
-
-===== PDF PAGE 10 =====
-MALIN: extraction to adaptation
-MALIN
 array. Extra fields are ignored, empty arrays can be valid, and only numbered records become
 downstream exercises. The platform interface’s English-field version 3/CSV controls and the
 native-text/style channel evaluated in the hybrid paper cannot be attributed to this call path
@@ -520,40 +601,52 @@ Both representations describe an exercise, but differ in field
 names, classifier inputs and assets. The text–style consumer requires type=exercise and English
 properties; Patty expects type=exercice, with consignes as a list and enonce as statement.
 After translating only the type discriminator, its parser can ignore the remaining English fields and
-supply defaults, as the isolated example demonstrates. Table 4 specifies preservation requirements
-for source/page identity, textual fields, word banks, styles and crop-to-asset links. A production
-bridge satisfying all of these requirements and a matched extraction-to-HTML trace remain
-unverified; the isolated prototype below tests a selected subset.
+supply defaults, as the isolated example demonstrates. Table 3 specifies operational preservation
+decisions; S2 retains the historical field concordance. Typography, font/color overrides and
+structured multipart/table/math content are requirements outside the flat-field prototype, which
+neither maps nor tests those channels. A production bridge satisfying all of these requirements
+and a matched extraction-to-HTML trace remain unverified; the isolated prototype below tests a
+selected subset.
 Isolated preservation procedure.
-An experimental converter implements a strict numbered-
+An isolated converter implements a strict numbered-
 exercise subset without changing either application. It maps instruction to a single consignes
-entry, statement to enonce, hint/example/references to their native counterparts, and word-bank
+entry, statement to enonce, hint/example/references to their Patty counterparts, and word-bank
 strings to autre. A separate sidecar retains the structured word-bank role, source/page context,
 imported-class provenance, asset mapping and original key presence.
 These are prototype
 metadata, not added Patty schema fields. The converter rejects unsupported fields, versions,
-class names, duplicate identities and inconsistent asset manifests. The native payload is validated
+class names, duplicate identities and inconsistent asset manifests. The Patty payload is validated
 with the actual historical Exercise model; the latest input pair is computed with its actual
-exercise_inputs function. Reverse mapping first requires native autre to equal the newline-
-joined sidecar labels, then reconstructs source fields and compares their canonical-content digest.
-Every supported image marker in instruction, statement, hint, example and references is resolved
-against the asset manifest; image syntax in labels and identity/number metadata is explicitly
-rejected. Malformed markers, missing reverse mappings and inconsistent asset ownership are
-rejected. The sidecar retains supplied context rather than independently verifying its origin. Its
-self-stored digest detects specified inconsistencies; an attacker who replaces both data and digest
-is outside this check, which supplies no cryptographic authentication. Historical adaptation text
-assembly is transcribed from source; its database-bound function is not executed. Figure 2(b)
-distinguishes this isolated procedure from the historical application. Tests and limitations are
-reported in Section 2.8.4.
-2.5
+exercise_inputs function. Here the source exercise record is the pre-conversion JSON object, the
+Patty payload is the French-field target, and the envelope combines that payload with separately
+retained sidecar metadata. Reverse mapping first requires Patty autre to equal the newline-
+joined sidecar labels, then reconstructs source fields and compares their record digest. It hashes
+the pre-conversion JSON record serialized with sorted object keys, original string code points/list
+order, UTF-8 without ASCII escaping, and compact comma/colon separators; nonstandard
+numbers are rejected. This serialization does not normalize text or identify the original textbook
+10
+
+
+===== PDF PAGE 11 =====
+MALIN: extraction to adaptation
+MALIN
+PDF. Every supported image marker in instruction, statement, hint, example and references
+is resolved against the asset manifest; image syntax in labels and identity/number metadata
+is explicitly rejected. Malformed markers, missing reverse mappings and inconsistent asset
+ownership are rejected. The sidecar retains supplied context rather than independently verifying
+its origin. Its self-stored digest detects specified inconsistencies; an attacker who replaces both
+data and digest is outside this check, which supplies no cryptographic authentication. Historical
+adaptation text assembly is transcribed from source; its database-bound function is not executed.
+Figure 2(b) distinguishes this isolated procedure from the historical application. Tests and
+limitations are reported in Section 2.3.1.
+2.2.3
 Classification: converting exercise content into an adaptation decision
-2.5.1
 Prediction target and published evidence
-The international classification study constructs 2,566 single-label exercises from three French
-textbooks, retaining 32 adaptation classes [9]. Its data are noisy both because extraction can
-fail and because educational statements intentionally contain fragments, blanks or abnormal
-language. A language model that automatically “corrects” such content can remove the very
-feature the exercise teaches the learner to analyze.
+The international classification study constructs
+2,566 single-label exercises from three French textbooks, retaining 32 adaptation classes [9]. Its
+data are noisy both because extraction can fail and because educational statements intentionally
+contain fragments, blanks or abnormal language. A language model that automatically “corrects”
+such content can remove the very feature the exercise teaches the learner to analyze.
 The study compares French text encoding with CamemBERT, text–layout–image processing with
 LayoutLMv2, and French text plus layout with LiLT. Late fusion combines scores or decisions;
 the best reported configuration uses majority voting among the three classifiers. The initial split
@@ -561,24 +654,18 @@ is stratified at exercise level, with 70% training, 10% validation and 20% testi
 experiment holds out a collection. These protocols answer different questions: performance on
 examples with familiar collection characteristics versus transfer to a new collection.
 The main result, accuracy 0.802 and macro-F1 0.714, must be read with the minority-class
-10
-
-
-===== PDF PAGE 11 =====
-MALIN: extraction to adaptation
-MALIN
 subset accuracy of 0.583 [9, Table 1]. Focal loss and undersampling do not consistently solve the
 difficulty in this setting. This discourages treating a single imbalance technique as a sufficient
 methodological fix. At application time, the presence of poorly supported classes motivates review,
 abstention and explicit handling of atypical or multiple-operation exercises. Such application
 safeguards are recommendations here, unless their implementation is specifically documented.
-2.5.2
 The interface to adaptation
-Adaptation categories have a different purpose from subject labels. They describe how the activity
-can be presented and answered. A word-selection task, a constrained completion and an open
-written response may require different controls even when they concern the same grammatical
-concept. Classification therefore provides a routing decision between semantic extraction and
-generation; it does not itself produce an accessible resource or infer an individual learner’s needs.
+Adaptation categories have a different purpose from subject
+labels. They describe how the activity can be presented and answered. A word-selection task, a
+constrained completion and an open written response may require different controls even when
+they concern the same grammatical concept. Classification therefore provides a routing decision
+between semantic extraction and generation; it does not itself produce an accessible resource or
+infer an individual learner’s needs.
 The platform’s separate classification form makes this interface concrete [3].
 It accepts
 page/exercise identifiers, a combined instruction_hint_example field and a statement field,
@@ -593,6 +680,12 @@ after construction of the classification input. A human override must likewise b
 from the model prediction. Confidence calibration and abstention on ambiguous or multiple-
 operation activities are appropriate research directions, but no validated production threshold is
 inferred from the available studies.
+11
+
+
+===== PDF PAGE 12 =====
+MALIN: extraction to adaptation
+MALIN
 Implemented classifier inputs and routing.
 In historical Patty, instructions, hint and
 example are joined by newlines into one field; the statement alone forms the other. The sandbox
@@ -610,23 +703,15 @@ the derived inputs and appended classification. Thus identical routing vocabular
 imply identical classifier inputs, checkpoints or a verified import of decisions into Patty. The
 published 32-class study and the 29-name textual route have no recovered checkpoint-to-label
 correspondence; a speculative class mapping would not justify transferring their scores.
-2.6
+2.2.4
 Adaptation: from category to interactive learning resource
-2.6.1
 Constrained generation and rendering
-The thesis describes cross-component adaptation [1, Sec. 7.2; PDF pp. 165–167]. A structured
-and classified exercise selects a category-specific prompt.
-A language model produces an
-11
-
-
-===== PDF PAGE 12 =====
-MALIN: extraction to adaptation
-MALIN
-adapted JSON representation containing text and response controls, including freeTextInput,
-selectableInput and multipleChoiceInput. The output is converted into interactive HTML.
-The platform allows users to correct, modify and validate the outputs of extraction, classification
-and adaptation.
+The thesis describes cross-component adaptation [1,
+Sec. 7.2; PDF pp. 165–167]. A structured and classified exercise selects a category-specific prompt.
+A language model produces an adapted JSON representation containing text and response
+controls, including freeTextInput, selectableInput and multipleChoiceInput. The output
+is converted into interactive HTML. The platform allows users to correct, modify and validate
+the outputs of extraction, classification and adaptation.
 This is documentary evidence for an implemented chain. It does not establish public deployment
 scale, a frozen reproducible release or completed end-to-end performance. The same source states
 that evaluation against 918 manually adapted exercises from an unseen CM1 textbook is ongoing.
@@ -649,37 +734,31 @@ The exact component names also show why representation versions matter. The thes
 such as multipleChoiceInput, whereas the inspected interface exposes multipleChoicesInput.
 The names belong to distinct representation versions. The implemented schema version and
 conversion rules must be stated for a reproducible experiment.
-2.6.2
-Generation, constraints and operator review
-The worker sends stored exercise full text with the system prompt for the chosen class. A
-direct sandbox batch can instead accept typed or imported text, including text entries inside
-ZIP files.
-Settings can have parent versions; each adaptation links to its specific settings
-and provider/model instead of resolving the current settings at read time. Historical options
-include gemini-2.0-flash, gpt-4o-2024-08-06 and mistral-medium-2505, not performance
-comparisons. The adapter can request JSON in text, a JSON object, or a schema-constrained
-response. OpenAI and Mistral implement structured requests; the reference Gemini adapter
-falls back from provider schema to JSON object mode. Local Pydantic validation remains in the
-response path.
-Generation is LLM-based, with typed validation and deterministic rendering. Version 1 defines
-one exercise layout; version 2 can represent several phases.
-In schema mode the operator
-can constrain which components appear in each field (Table 3). Syntax and schema do not
-ensure preservation of instructional content, absence of answer leakage, or correct crop linkage.
-Operators can inspect previews, reclassify, request conversational adjustments, edit typed JSON,
-remove the last adjustment, and approve or unapprove; changing an adjustment or manual edit
-clears the approval marker.
-The actual exported representations make this generation-to-rendering contract concrete. In
-the 2019 textbook export cohort, v1 organizes instruction, example, hint and statement pages
-in one body; v2 places these fields inside phases and can specify generated statement pages.
-Five response-control kinds occur in those bodies: freeTextInput, multipleChoicesInput,
 12
 
 
 ===== PDF PAGE 13 =====
 MALIN: extraction to adaptation
 MALIN
-Table 3: Response components in the reference schema. Examples illustrate the contract, not evaluated
+Generation, constraints and operator review
+The worker sends stored exercise full text
+with the system prompt for the chosen class. A direct sandbox batch can instead accept typed
+or imported text, including text entries inside ZIP files. Settings can have parent versions; each
+adaptation links to its specific settings and provider/model instead of resolving the current
+settings at read time. Historical options include gemini-2.0-flash, gpt-4o-2024-08-06 and
+mistral-medium-2505, not performance comparisons. The adapter can request JSON in text,
+a JSON object, or a schema-constrained response. OpenAI and Mistral implement structured
+requests; the reference Gemini adapter falls back from provider schema to JSON object mode.
+Local Pydantic validation remains in the response path.
+Generation is LLM-based, with typed validation and deterministic rendering. Version 1 defines
+one exercise layout; version 2 can represent several phases.
+In schema mode the operator
+can constrain which components appear in each field (Table 4). Syntax and schema do not
+ensure preservation of instructional content, absence of answer leakage, or correct crop linkage.
+Operators can inspect previews, reclassify, request conversational adjustments, edit typed JSON,
+remove the last adjustment, and approve or unapprove; changing an adjustment or manual edit
+clears the approval marker.
+Table 4: Response components in the reference schema. Examples illustrate the contract, not evaluated
 outcomes or a fixed mapping from classifier labels to current prompts.
 Schema component
 Action and illustrative use
@@ -695,22 +774,35 @@ editableTextInput
 Edit supplied text; the original text may be shown.
 splitWordInput
 Select a division within a supplied word.
+The actual exported representations make this generation-to-rendering contract concrete. In
+the 2019 textbook export cohort, v1 organizes instruction, example, hint and statement pages
+in one body; v2 places these fields inside phases and can specify generated statement pages.
+Five response-control kinds occur in those bodies: freeTextInput, multipleChoicesInput,
 selectableInput, swappableInput and editableTextInput. Across the 278 bodies, record-
-level counts are 114 for free text, 42 for multiple choice, 80 for selection, four for swapping
-and 38 for editable text. Generator descriptors are excluded from these counts. The supported
-splitWordInput type was not observed. Generator descriptors and template nodes are not
-equivalent to already materialized learner controls. These distinctions require a versioned output
-contract before rendering; newer serialization alone does not establish a better adaptation. The
-corresponding finite-cohort checks are reported in Section 2.8.5.
-2.6.3
+level counts are 114 for free text, 42 for multiple choice, 80 for selection, four for swapping and
+38 for editable text. The unit is presence of a materialized control kind in a distinct JSON
+body, counted at most once per kind; generator descriptors are excluded. One body contains
+both free-text and selection controls and one has no materialized controls, so the sum of counts
+equaling 278 is coincidental. The supported splitWordInput type was not observed. Generator
+descriptors and template nodes are not equivalent to already materialized learner controls. These
+distinctions require a versioned output contract before rendering; newer serialization alone
+does not establish a better adaptation. The corresponding finite-cohort checks are reported in
+Section 2.3.1.
 Visual information and the limits of automatic adaptation
-The illustration study uses 652 image–text pairs from three French textbooks, including 408
-training/validation pairs and 244 pairs from an unseen publisher for testing [21]. Experts define
-three roles: essential images are needed to understand or solve an activity; informative images
-provide supplementary information; decorative images are not needed for the target activity.
-These are contextual roles, not intrinsic visual categories.
+The illustration study
+uses 652 image–text pairs from three French textbooks, including 408 training/validation pairs
+and 244 pairs from an unseen publisher for testing [21]. Experts define three roles: essential
+images are needed to understand or solve an activity; informative images provide supplementary
+information; decorative images are not needed for the target activity. These are contextual roles,
+not intrinsic visual categories.
 The compared methods include text encoders, image encoders, CLIP-based features and multi-
 modal fusion. Class weighting and augmentation with 150 decorative pairs are investigated. The
+13
+
+
+===== PDF PAGE 14 =====
+MALIN: extraction to adaptation
+MALIN
 strongest reported result is obtained with the French text model and both imbalance strategies:
 85.25% accuracy, rounded to 0.853 in the results table. Multimodal fusion does not outperform
 the text model in that experiment. Similarity between an image and the surrounding words is
@@ -726,39 +818,46 @@ problem. Automatic invocation of the illustration-role classifier in the extract
 adaptation chain is not established. Its results inform a visual review policy rather than a verified
 production stage. An essential image must remain available in a suitable form; a decorative
 prediction should not automatically authorize deletion without assessing the cost of error.
-2.7
+2.2.5
 Human supervision and delivery
-2.7.1
 Implementation scope
-Patty organizes textbook transformation through an operator interface, API, worker, persistent
-records and export renderers [10]. The implementation described here is release 20251015-152730,
-13
-
-
-===== PDF PAGE 14 =====
-MALIN: extraction to adaptation
-MALIN
-commit 9bc8e7e. Sandbox routes support operator experiments; standalone exports provide
-learner-facing interactions. Their availability establishes software functionality, not classroom
-deployment or educational benefit.
+Patty organizes textbook transformation through an operator inter-
+face, API, worker, persistent records and export renderers [10]. The implementation described
+here is release 20251015-152730, commit 9bc8e7e. Sandbox routes support operator exper-
+iments; standalone exports provide learner-facing interactions. Their availability establishes
+software functionality, not classroom deployment or educational benefit.
 Source-level mechanisms and platform observations have different provenance. The deployed
 interface displays rendered adaptations and approval state, whereas the finite 2019 textbook
 export cohort contains machine-readable adaptation bodies. Neither identifies a producing
 release shared with the analyzed source. The exports therefore support output-structure analysis
 without establishing their relationship to the observed 2025 textbook record or to the independent
 text–style extraction route.
-2.7.2
 Architecture and persistence
-A Vue/TypeScript operator interface communicates with FastAPI; a separate Python worker
-processes persistent stage records in PostgreSQL. File storage holds PDF bytes, crops and at-
-tachments; database records identify book/page ranges, exercise locations, settings and responses
-[10]. Figure 2(a) summarizes the historical processing dependencies. This organization supports
-traceable operations but does not identify the deployed release or establish source linkage for
-downloaded bodies.
+A Vue/TypeScript operator interface communicates with
+FastAPI; a separate Python worker processes persistent stage records in PostgreSQL. File
+storage holds PDF bytes, crops and attachments; database records identify book/page ranges,
+exercise locations, settings and responses [10]. Figure 2(a) summarizes the historical processing
+dependencies. This organization supports traceable operations but does not identify the deployed
+release or establish source linkage for downloaded bodies.
 Source registration uses PDF SHA-256 and explicit PDF-to-book page ranges. Per-page work
 records the extraction model/settings; subsequent adaptation records retain concrete strategy set-
 tings and provider/model identities. These records are distinct from the exported representation.
 Exact data-model and source locators are provided in S2.
+Execution, failures and export selection
+The worker prioritizes extraction, classification
+and adaptation in that order and commits by phase. Caught non-JSON, schema-invalid and
+unknown errors are terminal for the pending selector; failures outside the covered call may be
+selected again. A valid empty extraction is distinct from failure. No bounded retry/backoff
+guarantee follows from this loop. Detailed source locators are retained in S2.
+Export selects a manual edit when present, otherwise the last adjustment or initial response.
+An unsuccessful selected result is omitted; book export also skips removed exercises. Approval
+does not gate these reference export routes [10]. Consequently, delivery must reconcile expected
+14
+
+
+===== PDF PAGE 15 =====
+MALIN: extraction to adaptation
+MALIN
 (a) Processing and review dependencies
 PDF / book
 range
@@ -793,67 +892,6 @@ is recorded but does not gate export. (b) New isolated converter and sidecar, te
 synthetic exercise. The sidecar is necessary for the stated preservation obligations and is not a native
 Patty import format. Neither panel establishes latest-extraction-to-deployment interchange. Diagram
 code: OpenAI Codex assistance (model version not retained); TikZ rendering.
-2.7.3
-Execution, failures and export selection
-The worker prioritizes extraction, classification and adaptation in that order and commits by
-phase. Caught non-JSON, schema-invalid and unknown errors are terminal for the pending
-14
-
-
-===== PDF PAGE 15 =====
-MALIN: extraction to adaptation
-MALIN
-Table 4: Stage contracts across the independent extraction working tree (L) and reference Patty (H). R
-denotes a compatibility requirement; a selected subset is tested by the isolated prototype (Section 2.8.4),
-not a production bridge.
-Boundary
-Implemented input/output
-Preservation or conversion requirement (R)
-Source identity
-L: PDF interval and page files. H: SHA-256
-PDF, mapped range, exercise location.
-Retain document/run identity and
-PDF-to-printed-page mapping; local IDs
-alone are insufficient.
-Exercise fields
-L: instruction, hint, example, labels,
-statement. H: consignes, conseil, exemple,
-enonce; references and autre in full text.
-Preserve each source field; explicitly map
-word banks and styles rather than relying
-on ignored extra fields.
-Visual assets
-L: named crop files. H: local crop identifiers
-plus stored image IDs; exports embed data
-URLs.
-Map crop to destination asset with
-source/run identity and verify ownership.
-Classification
-L: label added to source JSON. H: two text
-inputs; predicted or overridden class record.
-Record whether a decision is recomputed or
-imported as an attributed override; TSV
-does not import class_name as such.
-Strategy/output
-H: class settings and model produce a
-concrete adaptation record and typed
-v1/v2 JSON.
-Preserve exact settings/prompt, class
-vocabulary, checkpoint and
-schema/renderer versions.
-Review/export
-H: manual edit, else last adjustment, else
-initial response; approval recorded
-separately.
-Reconcile selected/omitted outputs and
-release approval; current export does not
-enforce approval.
-selector; failures outside the covered call may be selected again. A valid empty extraction is
-distinct from failure. No bounded retry/backoff guarantee follows from this loop. Detailed source
-locators are retained in S2.
-Export selects a manual edit when present, otherwise the last adjustment or initial response.
-An unsuccessful selected result is omitted; book export also skips removed exercises. Approval
-does not gate these reference export routes [10]. Consequently, delivery must reconcile expected
 exercises with selected, rejected, omitted and unresolved outputs.
 In the proposed release
 procedure, an educational reviewer records the source identity, selected output revision, protected-
@@ -866,33 +904,33 @@ names provide page/exercise labels without a source-PDF digest or confirmed impo
 This characterizes the downloads, rather than all records potentially stored by the application.
 Reproducible delivery requires the selected body together with source identity, concrete settings
 and correction/approval provenance.
-2.7.4
 Reproducibility requirements
-The reference release declares Python 3.12, Node 22, PostgreSQL 15 in preview, versioned
-Python requirements and an npm lockfile [10]. It also contains generated schemas and tests.
-Reproduction requires the code SHA, container image digests, migration tree, permitted prompts
-or their hashes, checkpoint digests, configuration, authorized inputs and expected outputs. The
-release and redistribution terms of the deployed service are not established by these source-level
-descriptions.
+The reference release declares Python 3.12, Node 22, Post-
+greSQL 15 in preview, versioned Python requirements and an npm lockfile [10]. It also contains
+generated schemas and tests. Reproduction requires the code SHA, container image digests,
+migration tree, permitted prompts or their hashes, checkpoint digests, configuration, authorized
+inputs and expected outputs. The release and redistribution terms of the deployed service are
+not established by these source-level descriptions.
 The stage contracts distinguish implemented representations from proposed conversion obligations
-(Table 4). They provide a specification for preserving exercise information across heterogeneous
+(Table 3). They provide a specification for preserving exercise information across heterogeneous
 implementations. Demonstrating interchange requires a matched release and exercise trace;
+component performance remains attributable to the configuration originally evaluated.
 15
 
 
 ===== PDF PAGE 16 =====
 MALIN: extraction to adaptation
 MALIN
-component performance remains attributable to the configuration originally evaluated.
-2.8
+2.3
+Verification and methodological implications
+2.3.1
 Technical evidence and validation boundaries
-2.8.1
 Component-level evidence
-Table 5 summarizes selected results using their original task units. Its rows are not a leaderboard.
-Some concern tokens or detected regions, others adaptation labels, image roles or extracted
-exercise content. Training material may also overlap across publications. Multiplying or averaging
-the numbers would imply a common population and a shared error model that the studies do
-not establish.
+Table 5 summarizes selected results using their original task
+units. Its rows are not a leaderboard. Some concern tokens or detected regions, others adaptation
+labels, image roles or extracted exercise content. Training material may also overlap across
+publications. Multiplying or averaging the numbers would imply a common population and a
+shared error model that the studies do not establish.
 Table 5: Selected source-reported evidence. Scores are not directly comparable across rows. Page
 references use the cited PDF versions, including repository covers.
 Study and task
@@ -916,7 +954,7 @@ Accuracy 0.802, macro-F1 0.714; minority-subset accuracy
 0.583. Not performance on generated accessible output
 (PDF pp.3–6).
 2025 visual elements
-[26]
+[33]
 YOLOv10x and stated com-
 parison configurations
 AP50 0.781 and AP50:95 0.556; examples AP50 0.538 and
@@ -937,26 +975,28 @@ Gemini configuration: text F1 0.897, JSON structure
 adaptation/learner validation (PDF p.12).
 The thesis provides a useful caution about detection and content correctness. On a small 11-page,
 69-exercise comparison, component-identification measures are high, yet whole-exercise exact
-match differs substantially between methods [1, Tables 3.6–3.7; PDF pp. 70–71]. It reports exact
+match differs numerically between methods [1, Tables 3.6–3.7; PDF pp. 70–71]. It reports exact
 match of 0.957 for LayoutLMv2, 0.797 for YOLOv10x and 0.652 for Gemini 2.0 Flash under that
 protocol. The first two recover text from native PDFs, whereas the VLM regenerates it from the
 page image. This is evidence for examining input conditions and text fidelity separately. It is not
 a controlled demonstration that one method dominates all scanned or heterogeneous documents.
-2.8.2
 Hybrid extraction results
-The hybrid study compares complete model-and-prompt configurations on 100 pages and 791
-annotated exercises from five publishers (Table 6) [2]. Gemini uses one multimodal request; local
-Llama/Qwen use sequential semantic extraction and visual association with merging. These
-source-reported results do not isolate model architecture under identical prompting. Content F1
-is syntax-sensitive source-defined fidelity, not whole-exercise exact match. Image recall concerns
-reported spatial alignment; it is separate from crop-file existence and correct exercise ownership.
-Exact matching/tokenization, image thresholds, missed/spurious-exercise denominators, source
-modality composition, overlap with training/prompt development and full configuration parity
-are not recoverable from the available description. Those unknowns limit reproduction and
-interpretation of the within-study ranking as well as comparisons with other parsers.
+The hybrid study compares complete model-and-prompt configura-
+tions on 100 pages and 791 annotated exercises from five publishers (Table 6) [2]. Gemini uses one
+multimodal request; local Llama/Qwen use sequential semantic extraction and visual association
+with merging. These source-reported results do not isolate model architecture under identical
+prompting. Content F1 is syntax-sensitive source-defined fidelity, not whole-exercise exact match.
+Image recall concerns reported spatial alignment; it is separate from crop-file existence and correct
+exercise ownership. Exact matching/tokenization, image thresholds, missed/spurious-exercise
+denominators, source modality composition, overlap with training/prompt development and full
+configuration parity are not recoverable from the available description. Those unknowns limit
+reproduction and interpretation of the within-study ranking as well as comparisons with other
+parsers.
 The paper’s composite score is
 G = Rid (0.40Ftext + 0.25SJSON + 0.20Rimg + 0.15Slabels) .
 (2)
+Here Rid, Ftext, SJSON, Rimg and Slabels correspond respectively to the exercise-ID recall, content-
+text F1, JSON-structure, image-recall and labels rows of Table 6. The weights are explicitly
 16
 
 
@@ -1005,110 +1045,107 @@ Source-defined global score
 .785
 .773
 .235
-The weights are explicitly described as heuristic [2]. They express priorities within extraction, not
-an empirically calibrated accessibility utility. A valid schema may receive a high score even when
-a pedagogically important character is wrong; a wrong image association can remain possible
-despite file existence. For comparison with general parsers, the component definitions, matching
-code and normalization rules must be available. Recomputation from displayed components
-gives 0.931588, 0.7851935, 0.773376 and 0.234821, differing from the reported composites by less
-than 0.0006; these differences are compatible with rounding. Full precision is needed for exact
-reconstruction, not to establish a substantive contradiction. ID recall multiplies the whole score,
-substantially penalizing the configuration with recall 0.380.
-2.8.3
+described as heuristic [2]. They express priorities within extraction, not an empirically calibrated
+accessibility utility. A valid schema may receive a high score even when a pedagogically important
+character is wrong; a wrong image association can remain possible despite file existence. For
+comparison with general parsers, the component definitions, matching code and normalization
+rules must be available. Recomputation from displayed components gives 0.931588, 0.7851935,
+0.773376 and 0.234821, differing from the reported composites by less than 0.0006; these
+differences are compatible with propagated input rounding. For component uncertainty of 0.0005,
+a conservative bound on the product is 0.00100025 before rounding the displayed global score; S2
+gives per-configuration arithmetic. This does not recover the unavailable underlying predictions.
+Full precision is needed for exact reconstruction, not to establish a substantive contradiction. ID
+recall multiplies the whole score, substantially penalizing the configuration with recall 0.380.
 Deterministic parser behavior
-An isolated check used the reference release’s deterministic image-exercise test adapters [10].
-Extraction returned five crop placeholders; the valid v2 adaptation referenced three, each followed
-by a free-text control. The extraction parser distinguished non-JSON, wrong-shaped JSON,
-an exception and a valid empty list. This fixture checks parser and contract behavior, rather
-than semantic loss. It does not execute YOLO, CamemBERT, provider inference, persistence or
-browser rendering. The repository’s wider Cypress classification-to-HTML test was examined
-but not executed.
-2.8.4
+An isolated check used the reference release’s determin-
+istic image-exercise test adapters [10]. Extraction returned five crop placeholders; the valid
+v2 adaptation referenced three, each followed by a free-text control. The extraction parser
+distinguished non-JSON, wrong-shaped JSON, an exception and a valid empty list. This fixture
+checks parser and contract behavior, rather than semantic loss. It does not execute YOLO,
+CamemBERT, provider inference, persistence or browser rendering. The repository’s wider
+Cypress classification-to-HTML test was examined but not executed.
 Executed synthetic interface-preservation example
-An original French exercise includes an instruction, statement, hint, example, two-word bank,
-references, an intentional blank, accents/punctuation and an original SVG asset. Source identity,
-page and schema identifiers are separate prototype context; CliqueEcrire is explicitly manually
-assigned, not predicted. The JSON follows the latest prompt/consumer fields. The source
-snapshot and actual historical extraction model are isolated from inference, persistence and
-rendering. Expected outcomes were encoded as literal assertions before execution.
+An original French exercise includes
+an instruction, statement, hint, example, two-word bank, references, an intentional blank,
+accents/punctuation and an original SVG asset. Source identity, page and schema identifiers
+are separate prototype context; CliqueEcrire is explicitly manually assigned, not predicted.
+The JSON follows the latest prompt/consumer fields. The source snapshot and actual historical
+extraction model are isolated from inference, persistence and rendering. Expected outcomes were
+encoded as literal assertions before execution.
 The raw English record is rejected by the historical model because type=exercise conflicts
 with exercice. Changing only that discriminator permits model validation while the seven
 English source properties become ignored/default fields. Explicit mapping preserves six scalar
-text/number fields in native properties; word-bank strings enter autre, while their list structure
+text/number fields in Patty properties; word-bank strings enter autre, while their list structure
 and role remain in the sidecar. Exact envelope round-trip succeeds without storing a complete
 duplicate source object. Two different allowed label lists, two separate words versus one newline-
-containing string, produce the same native word-bank text but distinct sidecars; both envelope
-round trips succeed. This executed collision shows that native text alone does not uniquely
+containing string, produce the same Patty word-bank text but distinct sidecars; both envelope
+round trips succeed. This executed collision shows that Patty bank text alone does not uniquely
 encode the original list. Classification provenance and source/asset context likewise remain
-outside the native model.
+outside the Patty model.
 17
 
 
 ===== PDF PAGE 18 =====
 MALIN: extraction to adaptation
 MALIN
-The revised prototype passes 40 deterministic assertions: all 24 original checks and 16 focused
-regressions, using Python 3.12.14/Pydantic 2.14.3. These are overlapping assertions on one
-exercise and controlled mutations, not independent replications. Coverage is grouped by obligation:
-source-field recoverability and optional-key state; native/sidecar word-bank consistency; supported
-asset references and declared ownership; retained class/context metadata; and explicit rejection
-of unsupported inputs. The original changed-text assertion T23 checks the native statement,
-not arbitrary target integrity; T21 checks explicit null, while the added absent-key check tests
-absence separately. S2 maps every assertion to its expectation and outcome.
-Two additional counterexamples exposed limits of the initial prototype: corrupting native autre
-could leave sidecar-only recovery unchanged, and image syntax in labels bypassed scalar-field
-scanning. Both behaviors were reproduced before correction. The revised consistency invariant
-rejects native-bank and sidecar-label mutations, including a coordinated bank/list change against
-the fixed source digest. Label image syntax is now rejected even when an asset exists, since
-that channel is unsupported; missing references in each supported scalar field are rejected. The
-native word-bank serialization collision remains reproducible and both legitimate envelopes still
-round-trip exactly. These checks distinguish source recoverability, native/sidecar consistency,
-asset validity and retained provenance. They do not authenticate provenance or establish general
-losslessness.
-Applied to the decision procedure in Section 2.3, the example demonstrates selected role/character
-copying, word-bank consistency, declared asset checks and manually supplied class retention.
-Native PDF/OCR recovery is untested: the source is authored JSON and its document di-
-gest identifies worksheet text, not PDF bytes. Adapted generation, browser interaction and
-approval/release remain unexecuted. Historical classifier assembly still differs from the lat-
-est word-bank-prefixed input. S2 provides code, literal expectations and per-test outputs; no
-production compatibility or accessible-use conclusion follows.
-2.8.5
+Forty deterministic interface assertions pass on one exercise and controlled mutations us-
+ing Python 3.12.14/Pydantic 2.14.3.
+They cover source-field recovery, null and absent-key
+states, target/sidecar word-bank consistency, supported asset references and declared ownership,
+class/context retention and unsupported-input rejection. The changed-text assertion checks the
+target statement, not arbitrary payload integrity. Six additional targeted checks preserve NFD
+text, CRLF, nonbreaking spaces, empty/whitespace-only labels and leading-zero number strings,
+and reject integer exercise numbers rather than coercing them. Eight standard-library helper
+assertions separately check canonicalization and strict decoding, including duplicate-key rejection.
+These overlapping checks are not independent exercise trials.
+Two counterexamples explain the verification boundary. Recovery from a sidecar can succeed
+even when target word-bank text is corrupted; therefore the target text must equal the declared
+list join before reconstruction. Image syntax placed in labels can evade scalar-field scanning; the
+supported subset consequently rejects it there, even for an existing asset. The marker grammar
+is the declared \image{ID} form in five scalar text fields, not a general HTML/Markdown image
+parser. Other markup is not claimed as resolved image syntax. Patty word-bank serialization
+collisions remain possible while distinct envelopes round-trip exactly. A self-stored record digest
+detects specified inconsistencies, not coordinated replacement of record and digest.
+S1 applies all eight decisions to the same fixture. Exact character/field copying and declared-
+asset/class retention have passing technical subchecks. PDF/OCR recovery, role inference,
+typography/style overrides, multipart/table/math structure, pedagogical authorization, adap-
+tation generation, browser interaction and approval/release are unexecuted or undetermined.
+Historical classifier assembly differs from the actual latest consumer input. S2 gives executable
+code, literal expectations, outcomes and the precise source-access tiers; no population accuracy
+or inter-rater agreement is estimated.
 Structural verification of exported adaptation bodies
-The adapted-output analysis uses four ZIP exports provided by the project. Archive names
-identify CM1 2019 and CE2 2019 namespaces and an empty Fantastic-exercises export; they do
-not establish every original exercise identity. Nested CE2 and Fantastic archives duplicate the
-separately provided ZIPs, and the two CM1 archives contain the same adapted bodies. Bounded
-recursive inspection, member hashes and canonical-content hashes yielded 278 distinct JSON
-artifacts: 36 in CM1 and 242 in CE2. Two different CE2 bodies share P52Ex1.json; both were
-retained by content identity. Both pass the strict schema, but one contains three free-text controls
-and the other 24 selectable controls; the names do not establish that they are revisions of one
-source exercise. This is a finite convenience collection, not a representative random sample or an
-expected-exercise manifest.
+The adapted-output analysis uses
+four ZIP exports provided by the project. Archive names identify CM1 2019 and CE2 2019
+namespaces and an empty Fantastic-exercises export; they do not establish every original exercise
+identity. Nested CE2 and Fantastic archives duplicate the separately provided ZIPs, and the
+two CM1 archives contain the same adapted bodies. Bounded recursive inspection, member
+hashes and canonical-content hashes yielded 278 distinct JSON artifacts: 36 in CM1 and 242
+in CE2. Two different CE2 bodies share P52Ex1.json; both were retained by content identity.
+Both pass the strict schema, but one contains three free-text controls and the other 24 selectable
+controls; the names do not establish that they are revisions of one source exercise. This is a finite
+convenience collection, not a representative random sample or an expected-exercise manifest.
 An independently recomputed route reads the authorized ZIP bytes directly, without cached
 member lists or verdicts as validation inputs. Bounded recursive inspection retains duplicate
 filenames by namespace and canonical JSON content; 556 member occurrences yield the same
 278 distinct artifacts. Every body is parsed without repair, checked by Draft 2020-12 against the
 exact historical schema, and passed to the corresponding isolated Exercise.model_validate
 models [10]. The environment is Python 3.12.14, jsonschema 4.26.0 and the historically pinned
-Pydantic 2.10.6. Fresh results are 278 parseable, 225 strict-schema compliant and 278 model-
-accepted bodies (Table 7). Only after computation are expected totals compared; a separate
-post-hoc comparison confirms cohort identity and recordwise agreement with the earlier cached
-analysis.
-Seven pre-specified expectations on original valid/invalid bodies, duplicate-name
-variants, nested namespaces and an unsafe-path fixture also pass. They exercise the checker
-without textbook content.
+Pydantic 2.10.6. Observed results are 278 parseable, 225 strict-schema compliant and 278
+model-accepted bodies (Table 7). Expected totals are compared only after computation; stored
+verdicts never drive cohort selection or validation. Seven pre-specified expectations on original
+valid/invalid bodies, duplicate-name variants, nested namespaces and an unsafe-path fixture also
+pass. They exercise the checker without textbook content.
+A separate serialization check uses Pydantic 2.10.6 to compare retained fields; acceptance agrees
+with the isolated 2.14.3 check. These are distinct from archive-to-schema recomputation. S2
+supplies safe-inspection bounds, canonicalization, exact source hashes, commands and original
+checker fixtures; authorized model/schema files are still required. The cohort labels denote
 18
 
 
 ===== PDF PAGE 19 =====
 MALIN: extraction to adaptation
 MALIN
-The earlier analysis used Pydantic 2.14.3; its cached acceptance and the separate pinned-version
-serialization follow-up are distinguished from this new archive-to-verdict recomputation. All are
-isolated checks, not deployed-backend tests. S2 includes the executable route, safe-inspection
-limits, canonicalization, source hashes, original fixtures and versioned dependency requirements.
-Exact input access remains permission-dependent. The cohort concerns textbook editions labelled
-2019, not verified generation dates.
+textbook editions, not verified generation dates.
 Table 7: Bounded structural checks on distinct exported JSON artifacts. Denominators are the retained
 export cohorts, not source exercises or successful adaptations.
 Check
@@ -1127,47 +1164,71 @@ Isolated historical model acceptance
 36/36
 242/242
 278/278
-The cohort contains 275 v1 and three v2 bodies. The contrast in Table 7 arises from additional
-fields and naming aliases: observed properties such as reducedLineSpacing, editable, align
-and height are outside the strict historical schema, while the Pydantic base model permits
-extra-field ignoring. A v2 generator also uses camelCase names accepted as aliases by the runtime
-model. Thus 53 bodies are incompatible with that strict schema, rather than demonstrated
-failed adaptations. Syntax, strict-schema compliance, runtime parser acceptance, preservation of
-declared fields, rendering and pedagogical correctness are separate checks. Targeted serialization
-with 2.10.6 removes the observed additional properties: reducedLineSpacing occurs 252 times in
-42 v1 records; editable 42 times in four v1 records; align and height each 15 times in six records
-(five v1, one v2). Record sets overlap, so these counts do not sum to 53. The reference renderer
-consumes generator aliases itemsPerPage/colorIndex, while the four additional property names
-are not identified as typed display inputs in the inspected source. Model serialization loss is
-observed; browser rendering loss was not measured. With only three v2 bodies, version-specific
-observations remain descriptive.
+Exclusive strict-failure cause
+Bodies
+Version
+reducedLineSpacing
+42
+v1
+editable
+4
+v1
+align and height together
+6
+5 v1; 1 v2
+Generator snake_case keys instead of required camelCase
+1
+v2
+All failing bodies (disjoint groups)
+53
+51 v1; 2 v2
+The cohort contains 275 v1 and three v2 bodies. The failure groups in Table 7 are disjoint:
+42 + 4 + 6 + 1 = 53. Within the six-body group, align and height occur together; they are not
+twelve failures. The remaining v2 body supplies items_per_page and color_index, whereas
+the schema requires itemsPerPage and colorIndex: two unexpected and two missing keys
+describe one body. These naming forms are accepted by the isolated model. This completes the
+accounting without assuming the historical schema was the intended producing schema.
+Full validation yields 53 root anyOf errors. Error trees also include deliberately nonmatching
+version/type branches; S2 separates these from applicable-branch diagnostics. The latter contain
+313 validation-error nodes and 328 offending/missing-key occurrences, not 328 distinct bodies. For
+the display properties, observed occurrences are 252 for reducedLineSpacing, 42 for editable,
+and 15 each for align/height. An in-memory diagnostic removing only those four names leaves
+one failing body; additionally renaming the two generator keys leaves none. Original exported
+bodies are never repaired or overwritten.
+The serialization check observes removal of the four additional display properties; the reference
+renderer consumes the generator aliases but does not identify those four names as typed display
+inputs. Rendering impact was not measured. The result illustrates the difference between
+a selected strict-schema comparator and permissive model acceptance; it does not measure
+pedagogical failure, interchange effectiveness or necessary visual loss. With three v2 bodies,
+version-specific findings remain descriptive.
 Six of the 278 bodies contain 15 image nodes, but the ZIPs provide neither accompanying
 image assets nor identifier-to-URL mappings. No standalone HTML is included. The analysis
 therefore establishes reference structures, not correct visual ownership or renderability of those
 bodies. Their missing source/import, classification, generation and review provenance also
 prevents assigning them to the independent extraction job or to a separately observed 2025-
 edition platform adaptation. These structural observations are separate from the source-reported
-extraction/classification experiments and the earlier dummy-parser check. They do not measure
-coverage, accessibility, pedagogical fidelity, expert effort or end-to-end accuracy.
-2.8.6
+extraction/classification experiments and the separate deterministic parser fixture. They do not
+measure coverage, accessibility, pedagogical fidelity, expert effort or end-to-end accuracy.
 Reporting discrepancies and unresolved definitions
-The 2025 ICALT paper displays exercise-detection precision 0.90 and recall 0.80 alongside F1
-0.93, and column precision 0.95 and recall 0.80 alongside F1 0.98 [27, Table II; PDF p. 5]. If those
-are the same predictions, threshold and aggregation, the harmonic means would be approximately
-0.847 and 0.869. For a common population and common weights, concavity of the harmonic
-mean bounds averaged per-class F1 by the harmonic of averaged precision/recall; averaging
-alone cannot explain these excesses, including two-decimal rounding. Different runs, definitions
-or populations are unverified alternatives. Original predictions and aggregation definitions are
-needed to identify a correction. Its F1 values are consequently not used as validated comparable
-measures in this account.
-The illustration paper’s displayed test counts are 131 essential, 75 informative and 38 decorative
-pairs. A majority-class accuracy derived from that table is 131/244 ≈0.537, which does not
+The 2025 ICALT paper displays
+exercise-detection precision 0.90 and recall 0.80 alongside F1 0.93, and column precision 0.95
+and recall 0.80 alongside F1 0.98 [34, Table II; PDF p. 5]. For a single precision/recall pair, F1
+cannot exceed their maximum, already below those displayed F1 values. If those are the same
+predictions, threshold and aggregation, the harmonic means would be approximately 0.847 and
+0.869. For a common population and common weights, concavity of the harmonic mean bounds
 19
 
 
 ===== PDF PAGE 20 =====
 MALIN: extraction to adaptation
 MALIN
+averaged per-class F1 by the harmonic of averaged precision/recall; averaging alone cannot
+explain these excesses, including two-decimal rounding. Different runs, definitions or populations
+are unverified alternatives. Original predictions and aggregation definitions are needed to identify
+a correction. Its F1 values are consequently not used as validated comparable measures in this
+account.
+The illustration paper’s displayed test counts are 131 essential, 75 informative and 38 decorative
+pairs. A majority-class accuracy derived from that table is 131/244 ≈0.537, which does not
 match the printed 0.727 baseline [21, Tables 2,4]. This discrepancy does not, by itself, refute
 the reported best classifier result. It does prevent using that baseline to quantify a trustworthy
 improvement until the exact evaluation subset or calculation is clarified.
@@ -1176,15 +1237,15 @@ double-task summary [1, PDF pp. 82,108]. These counts describe an unresolved dat
 discrepancy. Likewise, the illustration detector in the thesis is YOLOv10x, whereas the 2026
 hybrid paper specifies YOLOv11x, with different annotation counts. Shared page counts do not
 establish identical checkpoints or splits.
-2.8.7
 Proposed end-to-end evaluation
-The thesis proposes comparing adapted content and reformulated instructions against 918
-manually adapted exercises from a CM1 textbook excluded from model training [1, PDF pp. 166–
-167]. Completed results are not reported. The present validation scope comprises published
-component measurements, isolated interface/parser checks and structural output verification [10].
-It excludes deployment-level accuracy, operational failure rates, correction effort and learner
-outcomes: the exports lack a matched latest-extraction-to-adaptation trace, rejected-output
-ledger, independently adjudicated labels and complete source denominators [1, 3].
+The thesis proposes comparing adapted content and
+reformulated instructions against 918 manually adapted exercises from a CM1 textbook excluded
+from model training [1, PDF pp. 166–167]. Completed results are not reported. The present
+validation scope comprises published component measurements, isolated interface/parser checks
+and structural output verification [10]. It excludes deployment-level accuracy, operational failure
+rates, correction effort and learner outcomes: the exports lack a matched latest-extraction-to-
+adaptation trace, rejected-output ledger, independently adjudicated labels and complete source
+denominators [1, 3].
 We propose evaluating the automatic output before human correction and the accepted output
 after correction as separate conditions. Each reference exercise should retain its page, publisher,
 collection, source modality, operation and adaptation category. Splits should hold out complete
@@ -1215,17 +1276,17 @@ X
 i=1
 1{Ci ∧Pi ∧Ii ∧Vi},
 (3)
-where Ci means required source content is preserved, Pi that pedagogical intent is retained, Ii
-that the response interaction is appropriate, and Vi that required visual information remains
-accessible. The conjunction prevents strong performance on one dimension from compensating
-for a critical failure on another. Equation 3 defines a proposed endpoint, not a newly measured or
-validated metric. A dimension is confirmed only by a pass judgment. Undetermined cases do not
 20
 
 
 ===== PDF PAGE 21 =====
 MALIN: extraction to adaptation
 MALIN
+where Ci means required source content is preserved, Pi that pedagogical intent is retained, Ii
+that the response interaction is appropriate, and Vi that required visual information remains
+accessible. The conjunction prevents strong performance on one dimension from compensating
+for a critical failure on another. Equation 3 defines a proposed endpoint, not a newly measured or
+validated metric. A dimension is confirmed only by a pass judgment. Undetermined cases do not
 enter the confirmed-acceptance numerator and must be reported separately from observed failures.
 The dimensions need not be independent; the conjunction intentionally prevents compensation,
 but is not a calibrated accessibility score.
@@ -1239,21 +1300,21 @@ The final level concerns use. Prospective inspection covers the actual rendered 
 control: perceivable instructions/labels, meaningful reading/focus order, operation through the
 intended input method, discernible state and correction/submission. Browser, renderer and
 assistive-technology configuration must be recorded; WCAG 2.2 supplies relevant web-access
-criteria [25]. This limited checklist is not a conformance assessment. Educational usability and
-learning require separate evidence. The accessibility abstract proposes single-case designs [28];
+criteria [31]. This limited checklist is not a conformance assessment. Educational usability and
+learning require separate evidence. The accessibility abstract proposes single-case designs [35];
 sessions with four children in the thesis still have analysis pending [1, PDF p. 164]. No efficacy
 result is inferred.
-2.9
-Discussion
-2.9.1
+2.3.2
+Methodological implications and limits
 Methodological implications
-The strongest combined finding is a convergence of requirements and technical mechanisms.
-Activity-based modeling provides semantic units; classification connects exercises to adaptation
-choices; visual extraction handles page regions; hybrid extraction explicitly associates text and
-image assets; and the thesis documents an implemented pathway to interactive output [1, 2, 8, 9].
-The resulting dependency is reusable: preserving instructional roles supports classifier inputs,
-and the category plus concrete settings determines the generation request. The contract table
-makes those dependencies inspectable across versions without equating the implementations.
+The strongest combined finding is a convergence of require-
+ments and technical mechanisms. Activity-based modeling provides semantic units; classification
+connects exercises to adaptation choices; visual extraction handles page regions; hybrid extraction
+explicitly associates text and image assets; and the thesis documents an implemented pathway
+to interactive output [1, 2, 8, 9]. The resulting dependency is reusable: preserving instructional
+roles supports classifier inputs, and the category plus concrete settings determines the genera-
+tion request. The contract table makes those dependencies inspectable across versions without
+equating the implementations.
 The research also provides negative or qualified findings that should shape the workflow. High in-
 collection token scores can fall under a collection shift. Minority categories remain difficult despite
 respectable overall accuracy. Image-role classification does not automatically improve when
@@ -1267,20 +1328,20 @@ remain distinct. In the reference source, approval is recorded without gating ex
 unsuccessful selected output can be omitted [10]. Consequently, export availability cannot
 establish completeness or acceptance. Deployment-level quality requires a release-linked trace
 and measurements before human correction.
-2.9.2
 Pedagogical fidelity as a non-negotiable target
-Faithful adaptation is not always literal copying. Instructions may change when a handwriting
-action is replaced by a selection or keyboard response. However, the information and reasoning
-demanded of the learner should remain controlled. The task objective determines which mod-
-ifications are legitimate. Automatic grammatical correction of a deliberately faulty sentence,
-restoration of missing punctuation or an explanatory description that gives away the answer can
+Faithful adaptation is not always literal
+copying. Instructions may change when a handwriting action is replaced by a selection or
+keyboard response. However, the information and reasoning demanded of the learner should
 21
 
 
 ===== PDF PAGE 22 =====
 MALIN: extraction to adaptation
 MALIN
-make a superficially polished output scientifically and pedagogically invalid.
+remain controlled. The task objective determines which modifications are legitimate. Automatic
+grammatical correction of a deliberately faulty sentence, restoration of missing punctuation or
+an explanatory description that gives away the answer can make a superficially polished output
+scientifically and pedagogically invalid.
 This requirement complicates both generation and evaluation. A single reference adaptation may
 be insufficient because multiple interfaces can preserve the same learning objective. Conversely,
 semantic similarity to a reference may tolerate an omission that changes the task. A suitable
@@ -1300,13 +1361,14 @@ contextual cognitive studies and expert transcription observations support caref
 analysis, not a fixed profile inferred from a diagnostic label [5, 7]. User configuration should be
 documented as a decision with evidence and review, rather than represented as automatically
 personalized treatment.
-2.9.3
 Generalization and sampling
-The available computational studies are concentrated on French primary-school language material.
-Different school subjects change both the page grammar and the relationship between source
-content and response action. Mathematics adds quantities, spatial arrangements, symbols and
-geometric constructions; history and science may add linked documents or complex diagrams. The
-core workflow described here has not been shown to cover those demands across the curriculum.
+The available computational studies are concentrated on
+French primary-school language material.
+Different school subjects change both the page
+grammar and the relationship between source content and response action. Mathematics adds
+quantities, spatial arrangements, symbols and geometric constructions; history and science may
+add linked documents or complex diagrams. The core workflow described here has not been
+shown to cover those demands across the curriculum.
 The corpus size available to a project is not the same as the sample used to validate a detector.
 Likewise, hundreds of exercises from a few books can contain less independent layout diversity
 than their count suggests. Future evaluations should report both exercise counts and the number
@@ -1320,14 +1382,13 @@ equivalent handling of scans, handwriting, low resolution or mixed text directio
 These
 conditions should be designed into the test matrix rather than summarized by a single generality
 statement.
-2.9.4
 Reproducibility under source restrictions
-Copyright restrictions recur throughout the MALIN literature. They constrain redistribution
-of original pages and can hinder independent replication. They do not eliminate the possibility
-of releasing schemas, label definitions, split identifiers where permissible, synthetic or openly
-licensed examples, prompts, scoring code and versioned model configurations. Such releases
-would separate reproducibility of the method from public redistribution of protected source
-content.
+Copyright restrictions recur throughout the
+MALIN literature. They constrain redistribution of original pages and can hinder independent
+replication. They do not eliminate the possibility of releasing schemas, label definitions, split
+identifiers where permissible, synthetic or openly licensed examples, prompts, scoring code and
+versioned model configurations. Such releases would separate reproducibility of the method from
+public redistribution of protected source content.
 22
 
 
@@ -1340,22 +1401,23 @@ and consistent. Cloud model names can also denote changing services. Each evalua
 preserve exact model identifiers, dates, generation settings and raw outputs, together with a
 statement of which artefacts can be shared. Backend performance cannot be inferred from
 repository availability.
-The real export cohort further distinguishes an adaptation body from a reproducible trans-
-formation record. Its v1/v2 structures and strict-versus-permissive validation results provide
-direct technical evidence for version-aware interchange. A parser may accept additional display
-parameters without certifying their preservation, and a structurally accepted image node still
-requires its source asset and mapping. Reproducibility consequently needs both the body and
-the versioned context that interprets it. The structural analysis is repeatable with permitted
-access to the archived inputs; it does not reconstruct their generation or certify their use by the
-deployed renderer.
-2.9.5
+The real export cohort further distinguishes an adaptation body from a reproducible transfor-
+mation record. Its v1/v2 structures and strict-versus-permissive validation results illustrate
+divergence between a historical strict comparator and permissive acceptance. A parser may
+accept additional display parameters without certifying their preservation, and a structurally
+accepted image node still requires its source asset and mapping. Reproducibility consequently
+needs both the body and the versioned context that interprets it. The structural analysis is
+repeatable with permitted access to the archived inputs; it does not reconstruct their generation
+or certify their use by the deployed renderer.
 Scope and scientific contribution
-The documentary selection is project-centred, so selection bias is possible. The complementary
-literature search is targeted and does not justify claims of exhaustive coverage or universal
-novelty. The documents also vary in publication status and reporting detail. Posters and project
-summaries supply contextual or architectural information but weaker experimental evidence.
-The thesis is central to integration evidence, while its component results often overlap earlier
-papers and cannot be treated as additional independent studies.
+The documentary selection is project-centred, so selection
+bias is possible. The complementary literature search is targeted and does not justify claims
+of exhaustive coverage or universal novelty. The documents also vary in publication status and
+reporting detail. Posters and project summaries supply contextual or architectural information
+but weaker experimental evidence.
+The thesis is central to integration evidence, while its
+component results often overlap earlier papers and cannot be treated as additional independent
+studies.
 The algorithms and component experiments are already published. The contribution of this syn-
 thesis is to specify stage dependencies, compare publication and implementation representations,
 and examine structural compatibility of real adapted bodies. These analyses identify where
@@ -1364,10 +1426,11 @@ conditions component choices on evidence, checks and permitted downstream claims
 prototype demonstrates selected mappings, rejections, native/sidecar consistency and envelope
 round-trip recovery on synthetic data; retained context is not authenticated provenance. It does
 not provide a production converter, general losslessness guarantee or new end-to-end algorithm.
-The 278-body structural analysis strengthens evidence for version-aware output handling, while
-leaving integration effectiveness unresolved. A frozen implementation and an authorized matched
-exercise trace would support a reproducible processing demonstration. Demonstrating quality,
-reduced correction effort or accessible use would additionally require their respective evaluations.
+The 278-body analysis is descriptive evidence about those stored representations and chosen
+validators; it does not establish that version-aware handling improves integration effectiveness.
+A frozen implementation and an authorized matched exercise trace would support a reproducible
+processing demonstration. Demonstrating quality, reduced correction effort or accessible use
+would additionally require their respective evaluations.
 3
 Conclusion
 Accessible textbook transformation depends on preserving the exercise across successive represen-
@@ -1377,18 +1440,19 @@ supports rendering and expert correction. A routing label or schema-valid body a
 preserve instructional purpose.
 The review identifies three transferable requirements. Source characters and instructional roles
 must remain recoverable alongside derived classifier inputs. Interface conversion must report
-unsupported information, as demonstrated by the synthetic rejection/default counterexample and
-the 40-assertion prototype suite on one exercise and controlled mutations. Finally, validation must
-distinguish native acceptance, serialized-field preservation, educational judgments and functional
-access. Independent archive-to-verdict recomputation shows 225/278 historical strict-schema
+unsupported information, as demonstrated by the synthetic rejection/default counterexample
+and selected interface assertions and exact-character/type checks on one exercise and controlled
+mutations. Finally, validation must distinguish native acceptance, serialized-field preservation,
+educational judgments and functional access. Independent archive-to-verdict recomputation
 23
 
 
 ===== PDF PAGE 24 =====
 MALIN: extraction to adaptation
 MALIN
-compatibility and 278/278 isolated-model acceptance, including the pinned Pydantic version;
-these are descriptive artifact results, not whole-chain adaptation accuracy.
+shows 225/278 historical strict-schema compatibility and 278/278 isolated-model acceptance,
+including the pinned Pydantic version; these are descriptive artifact results, not whole-chain
+adaptation accuracy.
 A verified interchange trace between the latest extraction/classification implementation and Patty
 adaptation remains absent. The preservation framework and isolated prototype provide a basis
 for such integration, without establishing a production bridge or a new end-to-end algorithm.
@@ -1400,20 +1464,18 @@ No new human or animal experiment or participant-level dataset is reported. Part
 are discussed as described in the cited sources. Their approvals do not extend automatically to
 future integrated-system or learner evaluations.
 Data and code availability
-The analysis uses cited literature, privately frozen selected source files and a restricted convenience
-collection of adaptation exports. S1 contains the documentary inventory, targeted selection
-protocol and comparison matrix. S2 contains the original synthetic fixture, experimental converter,
-test expectations/results, exact source-hash/locator records and reproduction procedures. The
-versioned local S1/S2 package includes an access procedure and hash manifest. Original scripts
-and synthetic fixtures can be reviewed separately; exact third-party source files and export ZIPs
-are provided only after rights-holder authorization, with identity verified against the manifest.
-The procedure specifies a minimal source request, input-hash matching and independent replay,
-but release approval and a durable distribution contact remain to be supplied by the authors.
-No public deposit or granted access is asserted. Third-party source redistribution and access to
-original textbooks/exports require rights clearance. The reference Patty commit is 9bc8e7e [10];
-source snapshots do not establish deployment identity. Original predictions needed to resolve
-published numerical inconsistencies and generation/review provenance for the export cohort
-remain unavailable.
+S1 contains the documentary inventory, criterion comparison, operational specification and
+worked decision record. S2 contains the original fixture/SVG, converter, expectations/results,
+strict input decoder, archive and failure-accounting scripts, content-free per-body verdicts, source
+hashes and reproduction commands. A versioned local candidate separates three access tiers:
+original utility checks requiring no source checkout; model/schema-linked tests requiring four
+specified frozen source files; and real-cohort replay additionally requiring four protected ZIPs.
+No third-party source or textbook-derived body is redistributed in the candidate, and no public
+deposit or granted access is asserted. The access matrix specifies exact file/hash requests and
+rights-review steps. External distribution arrangements and a responsible institutional contact are
+not established. Historical predictions and generation/review provenance remain unavailable. The
+reference source is identified by commit 9bc8e7e [10], without assuming the external repository
+link currently grants access.
 Declaration of generative AI and AI-assisted technologies in the
 manuscript preparation process
 OpenAI Codex assisted documentary extraction and analysis, bibliographic checking, English
@@ -1431,11 +1493,12 @@ under grant ANR-21-CE38-0014 [4].
 MALIN: extraction to adaptation
 MALIN
 Supplementary material and/or additional information
-S1: documentary inventory, targeted Review selection, criterion-based comparison with primary
-locators and the preservation decision records. S2: revised original synthetic interface example,
-40 assertion results, archive-to-cohort/schema/model verification, copyright-free checker fixtures,
-source evidence identifiers and access procedures. Protected textbook pages and adapted bodies
-are excluded. Third-party source access remains permission-dependent.
+S1: documentary inventory, targeted Review selection, criterion-based comparison with primary lo-
+cators and the preservation decision records. S2: original synthetic interface example and finite as-
+sertion results; exact-character/type and strict-decoding checks; archive-to-cohort/schema/model
+and complete cause accounting; content-free verdicts; original fixtures, source identifiers, de-
+pendency pins and access-tier commands. Protected textbook pages and adapted bodies are
+excluded. Third-party source access remains permission-dependent.
 References
 [1] É. Lincker, Structuration, classification et génération automatiques pour l’accessibilité
 des manuels scolaires, Ph.D. thesis, Conservatoire national des arts et métiers, NNT
@@ -1555,25 +1618,54 @@ Learning Representations, 2024.
 URL
 https://proceedings.iclr.cc/paper_files/paper/2024/hash/
 a39a9aceda771cded859ae7560530e09-Abstract-Conference.html
-[24] S. Geng, M. Josifoski, M. Peyrard, R. West, Grammar-constrained decoding for structured
+[24] 1EdTech Consortium, Question & Test Interoperability (QTI) 3.0 Best Practices and Imple-
+mentation Guide, Tech. rep., 1EdTech Consortium, specification version 3.0.1; document
+version 2.0, 1 October 2024 (2024).
+URL https://www.imsglobal.org/spec/qti/v3p0/impl
+[25] H5P, The .h5p Specification, official developer documentation, accessed 17 November 2026.
+URL https://h5p.org/documentation/developers/h5p-specification
+[26] T. Lebo, S. Sahoo, D. McGuinness, PROV-O: The PROV Ontology, Tech. rep., World Wide
+Web Consortium, w3C Recommendation, 30 April 2013; editors (2013).
+URL https://www.w3.org/TR/2013/REC-prov-o-20130430/
+[27] World Wide Web Consortium, EPUB Accessibility 1.1: Conformance and Discoverability
+Requirements for EPUB Publications, Tech. rep., W3C, w3C Recommendation, 17 October
+2024 (2024).
+URL https://www.w3.org/TR/2024/REC-epub-a11y-11-20241017/
+[28] DAISY Consortium, EPUB, official standard overview, Purpose and Features; accessed 17
+November 2026.
+URL https://daisy.org/activities/standards/epub/
+[29] J. Poznanski, L. Soldaini, K. Lo, olmOCR 2: Unit Test Rewards for Document OCR, arXiv
+preprint 2510.19817, version 1, 22 October 2025 (2025).
+URL https://arxiv.org/abs/2510.19817v1
+[30] S. Geng, M. Josifoski, M. Peyrard, R. West, Grammar-constrained decoding for structured
 NLP tasks without finetuning, in: Proceedings of the 2023 Conference on Empirical Methods
 in Natural Language Processing, Association for Computational Linguistics, 2023, pp. 10932–
 10952. doi:10.18653/v1/2023.emnlp-main.674.
 URL https://aclanthology.org/2023.emnlp-main.674/
-[25] World Wide Web Consortium, Web Content Accessibility Guidelines (WCAG) 2.2, W3C
+27
+
+
+===== PDF PAGE 28 =====
+MALIN: extraction to adaptation
+MALIN
+[31] World Wide Web Consortium, Web Content Accessibility Guidelines (WCAG) 2.2, W3C
 Recommendation, 12 December 2024 (2024).
 URL https://www.w3.org/TR/2024/REC-WCAG22-20241212/
-[26] M. A. Lasheb, O. Pons, M. Bekkouche, I. Barbet, C. Huron, De l’image à la représentation
+[32] A. Wright, H. Andrews, B. Hutton, JSON Schema Validation: A Vocabulary for Structural
+Validation of JSON, Tech. rep., JSON Schema, draft-bhutton-json-schema-validation-01, 16
+June 2022; Internet-Draft, not an RFC (2022).
+URL https://json-schema.org/draft/2020-12/json-schema-validation
+[33] M. A. Lasheb, O. Pons, M. Bekkouche, I. Barbet, C. Huron, De l’image à la représentation
 structurée: analyse et modélisation des manuels scolaires, in: Actes du congrès INFORSID
 2025, Pau, France, 2025, HAL: hal-05106133.
 URL https://hal.science/hal-05106133
-[27] M. A. Lasheb, O. Pons, M. Bekkouche, É. Lincker, I. Barbet, C. Huron, Extracting and
+[34] M. A. Lasheb, O. Pons, M. Bekkouche, É. Lincker, I. Barbet, C. Huron, Extracting and
 structuring textbooks for inclusive education: A computer vision approach, in: 2025 IEEE
 International Conference on Advanced Learning Technologies (ICALT), IEEE, 2025, pp.
 199–203. doi:10.1109/icalt64023.2025.00062.
-[28] L. Pacini, J. Dupire, I. Barbet, O. Pons, C. Guinaudeau, V. Mousseau, C. Hudelot, C. Huron,
+[35] L. Pacini, J. Dupire, I. Barbet, O. Pons, C. Guinaudeau, V. Mousseau, C. Hudelot, C. Huron,
 Textbook’s accessibility for children with dyspraxia and visual disability, in: 17th Interna-
 tional Conference of the Association for the Advancement of Assistive Technology in Europe
 (AAATE 2023), 2023, extended abstract; HAL: hal-04410340.
 URL https://hal.science/hal-04410340
-27
+28

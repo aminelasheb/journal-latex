@@ -1,0 +1,76 @@
+{
+  "prototype_version": "malin-interface-poc/2",
+  "native_payload": {
+    "id": "p1_ex1",
+    "type": "exercice",
+    "images": true,
+    "type_images": "unique",
+    "properties": {
+      "numero": "1",
+      "consignes": [
+        "Complète sans corriger les erreurs."
+      ],
+      "enonce": "À l’___, Léa écrit : « il son ici ! » \\image{p1c0}",
+      "conseil": "Conserve les accents et la ponctuation.",
+      "exemple": "Exemple : un ___ → un mot.",
+      "references": "Fiche originale de démonstration.",
+      "autre": "été\nécole"
+    }
+  },
+  "sidecar": {
+    "context": {
+      "source_contract": "latest-prompt-style/observed-1",
+      "target_contract": "patty-9bc8e7e/extracted",
+      "source_document_sha256": "ebd0718aa66d47587741134cc2aa64ccb15dbf3b09dc458421445ba7a27b3f9e",
+      "document_digest_scope": "synthetic worksheet text, not a PDF",
+      "pdf_page": 1,
+      "classification_provenance": "synthetic-manual"
+    },
+    "source_contract_keys": [
+      "classification",
+      "id",
+      "image_type",
+      "images",
+      "properties",
+      "type"
+    ],
+    "source_property_keys": [
+      "example",
+      "hint",
+      "instruction",
+      "labels",
+      "number",
+      "references",
+      "statement"
+    ],
+    "labels": [
+      "été",
+      "école"
+    ],
+    "classification": "CliqueEcrire",
+    "classification_import_status": "retained-only; not imported into Patty classifier or strategy selection",
+    "asset_mapping": [
+      {
+        "crop_id": "p1c0",
+        "sha256": "f4f74a17831a866022a17e51f17bd9eac50f05e5a94d1e6d3a039b1a61d6085f",
+        "owner": "p1_ex1",
+        "document_sha256": "ebd0718aa66d47587741134cc2aa64ccb15dbf3b09dc458421445ba7a27b3f9e",
+        "pdf_page": 1,
+        "target_asset_id": "synthetic-asset-1"
+      }
+    ]
+  },
+  "derived": {
+    "latest_classifier_inputs": [
+      "Complète sans corriger les erreurs. Conserve les accents et la ponctuation. Exemple : un ___ → un mot.",
+      "été\nécole\nÀ l’___, Léa écrit : « il son ici ! » \\image{p1c0}"
+    ],
+    "historical_classifier_inputs": [
+      "Complète sans corriger les erreurs.\nConserve les accents et la ponctuation.\nExemple : un ___ → un mot.",
+      "À l’___, Léa écrit : « il son ici ! » \\image{p1c0}"
+    ],
+    "historical_adaptation_full_text": "Complète sans corriger les erreurs.\nConserve les accents et la ponctuation.\nExemple : un ___ → un mot.\nÀ l’___, Léa écrit : « il son ici ! » \\image{p1c0}\nFiche originale de démonstration.\nété\nécole",
+    "classifier_inputs_equivalent": false
+  },
+  "source_content_digest": "cbac7cb2b23355fd89068a585138921fce86022227f57d55eaeca536e616dd79"
+}

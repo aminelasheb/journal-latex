@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.20)  16 NOV 2026 16:17
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.20)  17 NOV 2026 18:10
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1019,14 +1019,10 @@ File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 [1{C:/Users/lasheb/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/l
 asheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ec.enc}
 
-{C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ts1.enc}]
-Underfull \hbox (badness 8075) in paragraph at lines 35--35
-[]|\T1/lmr/m/n/10 (+20) Name of the re-viewed
- []
+{C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ts1.enc}])
 
-)
-(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/background.tex
-[2])
+(C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/background.tex)
+[2]
 (C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/review_design.t
 ex
 Underfull \hbox (badness 1189) in paragraph at lines 5--6
@@ -1047,18 +1043,47 @@ Package microtype Info: Loading generic protrusion settings for font family
 (C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/literature.tex
 [3] [4])
 (C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/preparation.tex
-[5] [6])
+[5] [6]
+Underfull \hbox (badness 4954) in paragraph at lines 30--30
+[]|\T1/lmr/m/n/9 (+20) PDF text/page; or-dered
+ []
+
+
+Underfull \hbox (badness 1087) in paragraph at lines 30--30
+[]|\T1/lmr/m/n/9 (+20) Ordered list, tar-get bank
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 30--30
+[]|\T1/lmr/m/n/9 (+20) Crop bytes/IDs and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 30--30
+[]|\T1/lmr/m/n/9 (+20) Vocabulary/version and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 30--30
+[]|\T1/lmr/m/n/9 (+20) JSON bytes, ex-act
+ []
+
+
+Underfull \hbox (badness 5161) in paragraph at lines 30--30
+[]|\T1/lmr/m/n/9 (+20) Output/renderer and D2
+ []
+
+)
 (C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/components.tex
-[7{C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathsy.e
-nc}{C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathit.
-enc}{C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-rm.enc
-}]
+[7]
 (C:\Users\lasheb\Documents\Malin Journal\journal-latex\figures/hybrid_extractio
-n.tikz) [8]
+n.tikz) [8{C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-
+mathsy.enc}{C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm
+-mathit.enc}{C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/l
+m-rm.enc}]
 (C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/latest_implemen
-tation.tex [9]) [10] [11] [12])
+tation.tex [9]) [10] [11] [12] [13])
 (C:\Users\lasheb\Documents\Malin Journal\journal-latex\sections/workflow.tex
-[13]
 (C:\Users\lasheb\Documents\Malin Journal\journal-latex\figures/architecture.tik
 z)
 (C:\Users\lasheb\Documents\Malin Journal\journal-latex\figures/interface_conver
@@ -1099,22 +1124,22 @@ Underfull \hbox (badness 10000) in paragraph at lines 188--193
 ^^\les / paper / 2024 / hash /
  []
 
-) [27] (main.aux)
+[27]) [28] (main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: D6ED9B756802A03BE98E43E9D1BDFF4F;10936.
+(rerunfilecheck)             Checksum: D5D48D5337B6A5AEE1BCF0F1316A3756;4221.
  ) 
 Here is how much of TeX's memory you used:
- 27116 strings out of 467871
- 505123 string characters out of 5417891
- 925269 words of memory out of 5000000
- 55116 multiletter control sequences out of 15000+600000
- 723934 words of font info for 220 fonts, out of 8000000 for 9000
+ 27138 strings out of 467871
+ 505018 string characters out of 5417891
+ 925176 words of memory out of 5000000
+ 55106 multiletter control sequences out of 15000+600000
+ 725203 words of font info for 234 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 84i,13n,104p,1966b,925s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 84i,12n,104p,2442b,925s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx10.p
 fb><C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx12.
 pfb><C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmex10
@@ -1130,9 +1155,9 @@ pfb><C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmss10
 x10.pfb><C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lm
 sy10.pfb><C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/l
 mtt10.pfb>
-Output written on main.pdf (27 pages, 512025 bytes).
+Output written on main.pdf (28 pages, 511780 bytes).
 PDF statistics:
- 688 PDF objects out of 1000 (max. 8388607)
- 133 named destinations out of 1000 (max. 500000)
- 56661 words of extra memory for PDF output out of 61914 (max. 10000000)
+ 653 PDF objects out of 1000 (max. 8388607)
+ 137 named destinations out of 1000 (max. 500000)
+ 56453 words of extra memory for PDF output out of 61914 (max. 10000000)
 

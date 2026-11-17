@@ -1,0 +1,60 @@
+{
+  "scope": "Two additional independent AI review diagnostic checks; not new manuscript results.",
+  "python_version": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "pydantic_version": "2.14.3",
+  "source_snapshot": "C:\\Users\\lasheb\\Documents\\Malin Journal\\journal-latex\\recovery\\reproducibility\\snapshots\\0142c3c35e04134de15b22cfa9f358df295173f0f828d3cdf89669596240ab26",
+  "inputs": {
+    "converter": {
+      "path": "C:\\Users\\lasheb\\Documents\\Malin Journal\\journal-latex\\recovery\\release_candidate\\recovery\\interface_validation\\converter_prototype\\converter.py",
+      "sha256": "c35fe79aa03a0b2246f3798d9a4d743b770d7913737a6f6fe06827ecfec771f0"
+    },
+    "source_fixture": {
+      "path": "C:\\Users\\lasheb\\Documents\\Malin Journal\\journal-latex\\recovery\\release_candidate\\recovery\\interface_validation\\synthetic_exercise\\exercise.json",
+      "sha256": "4b1feeace6a48c4db60b29e186ba8ee0e25d1886e1fee0913e32be7ee12dc70b"
+    },
+    "context_fixture": {
+      "path": "C:\\Users\\lasheb\\Documents\\Malin Journal\\journal-latex\\recovery\\release_candidate\\recovery\\interface_validation\\synthetic_exercise\\context.json",
+      "sha256": "d11109f2d19fbf73f99e6b25f611d40f58d6d930005aab057defdba19f4e7019"
+    },
+    "assets_fixture": {
+      "path": "C:\\Users\\lasheb\\Documents\\Malin Journal\\journal-latex\\recovery\\release_candidate\\recovery\\interface_validation\\synthetic_exercise\\assets.json",
+      "sha256": "6da610c366a904174b9a69b393528909e7e4b53c8c5508dc60dce971d4d43d92"
+    },
+    "legacy_model": {
+      "path": "C:\\Users\\lasheb\\Documents\\Malin Journal\\journal-latex\\recovery\\reproducibility\\snapshots\\0142c3c35e04134de15b22cfa9f358df295173f0f828d3cdf89669596240ab26\\patty\\backend\\patty\\extraction\\extracted.py",
+      "sha256": "9b7feab7aa25f3bb36e2c2f934f857ae9f1f6dce689bc5d176c2afb4cdca2abf"
+    },
+    "latest_consumer": {
+      "path": "C:\\Users\\lasheb\\Documents\\Malin Journal\\journal-latex\\recovery\\reproducibility\\snapshots\\0142c3c35e04134de15b22cfa9f358df295173f0f828d3cdf89669596240ab26\\latest\\classification\\src\\exercise_classifier.py",
+      "sha256": "34e2f305969fcbfd391c786cd9d0b04c9c6f8ec9285c1bfa54ba2c265a95eed7"
+    }
+  },
+  "checks": [
+    {
+      "diagnostic": "Native autre changed while reverse still equals original source",
+      "native_autre_before": "été\nécole",
+      "native_autre_after": "WRONG WORD BANK",
+      "reverse_equals_original_source": true,
+      "recovered_labels": [
+        "été",
+        "école"
+      ],
+      "sidecar_labels_unchanged": true
+    },
+    {
+      "diagnostic": "Image marker added to labels accepted without corresponding asset",
+      "added_label": "\\image{missing}",
+      "available_asset_keys": [
+        "p1c0"
+      ],
+      "missing_asset_mapping_present": false,
+      "conversion_accepted": true,
+      "native_autre": "été\nécole\n\\image{missing}",
+      "retained_asset_crop_ids": [
+        "p1c0"
+      ]
+    }
+  ],
+  "full_24_test_suite_executed": false,
+  "provider_database_export_or_rendering_executed": false
+}

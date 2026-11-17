@@ -1,0 +1,6 @@
+{
+  "role": "Post-computation comparison only; cached records/verdicts did not drive reconstruction",
+  "same_canonical_identity_set": true,
+  "recordwise_strict_agreement": true,
+  "recordwise_pinned_vs_cached_runtime_agreement": true
+}

@@ -1,3 +1,5 @@
+> Liste courante des décisions humaines : `final_reviewer_corrections/REMAINING_HUMAN_ACTIONS.md`. Les listes suivantes conservent les demandes des versions antérieures.
+
 > Mise à jour du 16 novembre 2026 : R1 et la récupération scientifique sont terminés ; R2 a été annulé à votre demande. Le PDF courant contient26pages. Les nouveaux résultats sont24contrôles synthétiques déterministes et la vérification ciblée des278artefacts avec Pydantic2.10.6. Il ne s’agit pas d’une validation de la chaîne de production. Voir recovery/MANUSCRIPT_REVISION_REPORT.md, FINAL_VERIFICATION.json et FINAL_SUBMISSION_BLOCKERS.md pour l’état actuel ; les notes suivantes conservent l’historique antérieur.
 
 # Revision du 15 novembre 2026

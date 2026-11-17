@@ -1,0 +1,39 @@
+{
+  "scope": "Original helper-level comparisons only, no actual model/consumer execution",
+  "checks": [
+    {
+      "condition": "Unicode NFC/NFD remain distinguishable",
+      "pass": true
+    },
+    {
+      "condition": "NBSP not folded into ordinary space",
+      "pass": true
+    },
+    {
+      "condition": "CRLF not folded into LF",
+      "pass": true
+    },
+    {
+      "condition": "Empty/whitespace bank entries preserved",
+      "pass": true
+    },
+    {
+      "condition": "Duplicate JSON keys rejected",
+      "pass": true
+    },
+    {
+      "condition": "String/number not silently conflated",
+      "pass": true
+    },
+    {
+      "condition": "Null versus absence distinguishable",
+      "pass": true
+    },
+    {
+      "condition": "Label image syntax rejected",
+      "pass": true
+    }
+  ],
+  "passed": 8,
+  "total": 8
+}

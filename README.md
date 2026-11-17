@@ -1,6 +1,6 @@
 # MALIN — manuscrit MethodsX
 
-**Document à ouvrir : [MALIN_Journal.pdf](MALIN_Journal.pdf)** — version R2 corrigée, 27 pages.
+**Document à ouvrir : [MALIN_Journal.pdf](MALIN_Journal.pdf)** — version corrigée après les reviews, 28 pages.
 
 Titre : *MALIN: Preserving Textbook Exercises across Extraction, Classification and Review-Enabled Adaptation*.
 
@@ -36,3 +36,6 @@ L’article reste une **Review méthodologique ciblée et provisoire**. Les 40 a
 Les auteurs doivent encore confirmer les déclarations, la validation humaine et les modalités autorisées de diffusion. Les textes anciens conservés dans les historiques décrivent leurs versions respectives ; ils ne remplacent pas les rapports R2 courants.
 
 Le rangement n’a modifié ni le manuscrit, ni ses résultats, ni les PDF documentaires d’origine. Aucun fichier de preuve n’a été supprimé. Les anciens chemins et les sauvegardes sont répertoriés dans `reports/organization/`.
+
+
+Dernière correction du17novembre2026 : voir `final_reviewer_corrections/SCIENTIFIC_REVISION_REPORT.md` et `REMAINING_HUMAN_ACTIONS.md`. Les53 échecs sont expliqués, les tests ciblés passent et S1/S2 sont préparés localement. La diffusion, les déclarations et le résumé graphique restent à valider par les auteurs.

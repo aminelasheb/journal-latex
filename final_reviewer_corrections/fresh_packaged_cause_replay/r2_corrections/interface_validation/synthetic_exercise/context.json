@@ -1,0 +1,8 @@
+{
+  "source_contract": "latest-prompt-style/observed-1",
+  "target_contract": "patty-9bc8e7e/extracted",
+  "source_document_sha256": "ebd0718aa66d47587741134cc2aa64ccb15dbf3b09dc458421445ba7a27b3f9e",
+  "document_digest_scope": "synthetic worksheet text, not a PDF",
+  "pdf_page": 1,
+  "classification_provenance": "synthetic-manual"
+}

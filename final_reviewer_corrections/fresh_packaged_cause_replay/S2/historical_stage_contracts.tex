@@ -1,0 +1,12 @@
+\begin{table}[htbp]\centering\footnotesize
+\caption{Stage contracts across the independent extraction working tree (L) and reference Patty (H). R denotes a compatibility requirement; a selected subset is tested by the isolated prototype (Section~\ref{sec:interfacevalidation}), not a production bridge.}
+\label{tab:pattycontracts}
+\begin{tabularx}{\linewidth}{@{}p{.18\linewidth}Y Y@{}}\toprule
+Boundary & Implemented input/output & Preservation or conversion requirement (R)\\\midrule
+Source identity & L: PDF interval and page files. H: SHA-256 PDF, mapped range, exercise location. & Retain document/run identity and PDF-to-printed-page mapping; local IDs alone are insufficient.\\
+Exercise fields & L: instruction, hint, example, labels, statement. H: consignes, conseil, exemple, enonce; references and autre in full text. & Preserve each source field; explicitly map word banks and styles rather than relying on ignored extra fields.\\
+Visual assets & L: named crop files. H: local crop identifiers plus stored image IDs; exports embed data URLs. & Map crop to destination asset with source/run identity and verify ownership.\\
+Classification & L: label added to source JSON. H: two text inputs; predicted or overridden class record. & Record whether a decision is recomputed or imported as an attributed override; TSV does not import class\_name as such.\\
+Strategy/output & H: class settings and model produce a concrete adaptation record and typed v1/v2 JSON. & Preserve exact settings/prompt, class vocabulary, checkpoint and schema/renderer versions.\\
+Review/export & H: manual edit, else last adjustment, else initial response; approval recorded separately. & Reconcile selected/omitted outputs and release approval; current export does not enforce approval.\\\bottomrule
+\end{tabularx}\end{table}
