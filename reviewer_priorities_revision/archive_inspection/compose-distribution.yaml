@@ -1,0 +1,19 @@
+services:
+  extraction:
+    image: malin-extraction:1.0.0
+    platform: linux/amd64
+    pull_policy: never
+    init: true
+    ports:
+      - "127.0.0.1:${EXTRACTION_PORT:-8000}:8000"
+    volumes:
+      - extraction-data:/data
+    environment:
+      EXTRACTION_MAX_UPLOAD_MB: "250"
+      EXTRACTION_MAX_PAGES: "300"
+      PIPELINE_JOB_TIMEOUT_SECONDS: "7200"
+    restart: unless-stopped
+    stop_grace_period: 30s
+
+volumes:
+  extraction-data:

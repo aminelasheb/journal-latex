@@ -1,0 +1,20 @@
+{
+  "pdf_pages": 30,
+  "changed_existing_source_files": [
+    "sections\\declarations.tex",
+    "sections\\discussion.tex",
+    "sections\\frontmatter.tex",
+    "sections\\latest_implementation.tex",
+    "sections\\preparation.tex",
+    "sections\\review_design.tex",
+    "supplementary\\MALIN_method_decision_procedure.md",
+    "supplementary\\MALIN_preservation_decisions.csv",
+    "supplementary\\MALIN_reproduction_specification.md",
+    "supplementary\\MALIN_worked_decision.md"
+  ],
+  "source_diff_reverse_check": true,
+  "boundary_issues": [],
+  "overfull_boxes": [],
+  "unresolved": false,
+  "pdf_sha256": "3766bc58e893c9d52e0910b8549edae8e54c36eeb0452b85044b06c2ab770a2b"
+}

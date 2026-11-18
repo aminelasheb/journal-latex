@@ -1,0 +1,9 @@
+{
+  "method": "anonymous HTTPS download, streamed hash without saving remote bytes",
+  "expected_bytes": 1104876967,
+  "http_status": 200,
+  "content_type": "application/octet-stream",
+  "bytes": 1104876967,
+  "sha256": "c217c70014b9250e2eec41229e9e41f7e29577ff7abc9c70918a274dded4b91f",
+  "matches_local": true
+}

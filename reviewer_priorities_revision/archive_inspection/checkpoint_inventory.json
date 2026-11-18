@@ -1,0 +1,1836 @@
+[
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/_functorch/_activation_checkpointing/__init__.py",
+    "bytes": 206,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/_functorch/_activation_checkpointing/__pycache__/__init__.cpython-311.pyc",
+    "bytes": 203,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/_functorch/_activation_checkpointing/__pycache__/ac_logging_utils.cpython-311.pyc",
+    "bytes": 6451,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/_functorch/_activation_checkpointing/__pycache__/graph_info_provider.cpython-311.pyc",
+    "bytes": 16332,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/_functorch/_activation_checkpointing/__pycache__/knapsack.cpython-311.pyc",
+    "bytes": 5625,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/_functorch/_activation_checkpointing/__pycache__/knapsack_evaluator.cpython-311.pyc",
+    "bytes": 14386,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/_functorch/_activation_checkpointing/ac_logging_utils.py",
+    "bytes": 5159,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/_functorch/_activation_checkpointing/graph_info_provider.py",
+    "bytes": 12766,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/_functorch/_activation_checkpointing/knapsack.py",
+    "bytes": 3955,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/_functorch/_activation_checkpointing/knapsack_evaluator.py",
+    "bytes": 11415,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/__pycache__/_checkpointable.cpython-311.pyc",
+    "bytes": 2141,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/_checkpointable.py",
+    "bytes": 1294,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/_composable/__pycache__/checkpoint_activation.cpython-311.pyc",
+    "bytes": 7430,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/_composable/checkpoint_activation.py",
+    "bytes": 4725,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/_shard/checkpoint/__init__.py",
+    "bytes": 584,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/_shard/checkpoint/__pycache__/__init__.cpython-311.pyc",
+    "bytes": 967,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/algorithms/_checkpoint/__init__.py",
+    "bytes": 0,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/algorithms/_checkpoint/__pycache__/__init__.cpython-311.pyc",
+    "bytes": 201,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/algorithms/_checkpoint/__pycache__/checkpoint_wrapper.cpython-311.pyc",
+    "bytes": 15339,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/algorithms/_checkpoint/checkpoint_wrapper.py",
+    "bytes": 12299,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__init__.py",
+    "bytes": 697,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/__init__.cpython-311.pyc",
+    "bytes": 1400,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/_async_executor.cpython-311.pyc",
+    "bytes": 1970,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/_async_process_executor.cpython-311.pyc",
+    "bytes": 16122,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/_async_thread_executor.cpython-311.pyc",
+    "bytes": 2573,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/_checkpointer.cpython-311.pyc",
+    "bytes": 4823,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/_dedup_save_plans.cpython-311.pyc",
+    "bytes": 3244,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/_dedup_tensors.cpython-311.pyc",
+    "bytes": 3480,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/_extension.cpython-311.pyc",
+    "bytes": 13526,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/_fsspec_filesystem.cpython-311.pyc",
+    "bytes": 8928,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/_hf_storage.cpython-311.pyc",
+    "bytes": 12325,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/_nested_dict.cpython-311.pyc",
+    "bytes": 2623,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/_sharded_tensor_utils.cpython-311.pyc",
+    "bytes": 4959,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/_storage_utils.cpython-311.pyc",
+    "bytes": 1903,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/_traverse.cpython-311.pyc",
+    "bytes": 10604,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/_version.cpython-311.pyc",
+    "bytes": 343,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/api.cpython-311.pyc",
+    "bytes": 3187,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/default_planner.cpython-311.pyc",
+    "bytes": 27411,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/filesystem.cpython-311.pyc",
+    "bytes": 52733,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/format_utils.cpython-311.pyc",
+    "bytes": 13897,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/logger.cpython-311.pyc",
+    "bytes": 5403,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/logging_handlers.cpython-311.pyc",
+    "bytes": 573,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/metadata.cpython-311.pyc",
+    "bytes": 7601,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/optimizer.cpython-311.pyc",
+    "bytes": 17455,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/planner.cpython-311.pyc",
+    "bytes": 19990,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/planner_helpers.cpython-311.pyc",
+    "bytes": 21022,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/resharding.cpython-311.pyc",
+    "bytes": 2471,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/staging.cpython-311.pyc",
+    "bytes": 6170,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/state_dict.cpython-311.pyc",
+    "bytes": 67773,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/state_dict_loader.cpython-311.pyc",
+    "bytes": 14644,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/state_dict_saver.cpython-311.pyc",
+    "bytes": 16832,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/stateful.cpython-311.pyc",
+    "bytes": 1829,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/storage.cpython-311.pyc",
+    "bytes": 12998,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/__pycache__/utils.cpython-311.pyc",
+    "bytes": 24034,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/_async_executor.py",
+    "bytes": 1097,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/_async_process_executor.py",
+    "bytes": 11530,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/_async_thread_executor.py",
+    "bytes": 1365,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/_checkpointer.py",
+    "bytes": 3656,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/_dedup_save_plans.py",
+    "bytes": 2321,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/_dedup_tensors.py",
+    "bytes": 1991,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/_extension.py",
+    "bytes": 7703,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/_fsspec_filesystem.py",
+    "bytes": 5165,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/_hf_storage.py",
+    "bytes": 7233,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/_nested_dict.py",
+    "bytes": 2273,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/_sharded_tensor_utils.py",
+    "bytes": 4144,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/_storage_utils.py",
+    "bytes": 1409,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/_traverse.py",
+    "bytes": 6876,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/_version.py",
+    "bytes": 122,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/api.py",
+    "bytes": 1417,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/default_planner.py",
+    "bytes": 24831,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/filesystem.py",
+    "bytes": 32526,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/format_utils.py",
+    "bytes": 10234,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/logger.py",
+    "bytes": 3549,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/logging_handlers.py",
+    "bytes": 220,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/metadata.py",
+    "bytes": 5597,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/optimizer.py",
+    "bytes": 13154,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/planner.py",
+    "bytes": 15905,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/planner_helpers.py",
+    "bytes": 16131,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/resharding.py",
+    "bytes": 2295,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/staging.py",
+    "bytes": 4960,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/state_dict.py",
+    "bytes": 56542,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/state_dict_loader.py",
+    "bytes": 12438,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/state_dict_saver.py",
+    "bytes": 13792,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/stateful.py",
+    "bytes": 1061,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/storage.py",
+    "bytes": 9725,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/distributed/checkpoint/utils.py",
+    "bytes": 15651,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/testing/_internal/distributed/__pycache__/checkpoint_utils.cpython-311.pyc",
+    "bytes": 10515,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/testing/_internal/distributed/checkpoint_utils.py",
+    "bytes": 5136,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/utils/__pycache__/checkpoint.cpython-311.pyc",
+    "bytes": 71109,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/torch/utils/checkpoint.py",
+    "bytes": 66079,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/__pycache__/convert_pytorch_checkpoint_to_tf2.cpython-311.pyc",
+    "bytes": 15071,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/__pycache__/convert_slow_tokenizers_checkpoints_to_fast.cpython-311.pyc",
+    "bytes": 5605,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/convert_pytorch_checkpoint_to_tf2.py",
+    "bytes": 16631,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/convert_slow_tokenizers_checkpoints_to_fast.py",
+    "bytes": 4982,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/albert/__pycache__/convert_albert_original_tf_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 2218,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/albert/convert_albert_original_tf_checkpoint_to_pytorch.py",
+    "bytes": 2162,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/bart/__pycache__/convert_bart_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 7768,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/bart/convert_bart_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 5647,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/bert/__pycache__/convert_bert_original_tf2_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 11376,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/bert/__pycache__/convert_bert_original_tf_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 2215,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/bert/__pycache__/convert_bert_pytorch_checkpoint_to_original_tf.cpython-311.pyc",
+    "bytes": 6227,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/bert/__pycache__/convert_bert_token_dropping_original_tf2_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 9457,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/bert/convert_bert_original_tf2_checkpoint_to_pytorch.py",
+    "bytes": 10490,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/bert/convert_bert_original_tf_checkpoint_to_pytorch.py",
+    "bytes": 2159,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/bert/convert_bert_pytorch_checkpoint_to_original_tf.py",
+    "bytes": 4100,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/bert/convert_bert_token_dropping_original_tf2_checkpoint_to_pytorch.py",
+    "bytes": 7606,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/big_bird/__pycache__/convert_bigbird_original_tf_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 2516,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/big_bird/convert_bigbird_original_tf_checkpoint_to_pytorch.py",
+    "bytes": 2493,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/biogpt/__pycache__/convert_biogpt_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 14768,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/biogpt/convert_biogpt_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 10578,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/blenderbot/__pycache__/convert_blenderbot_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 4901,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/blenderbot/convert_blenderbot_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 3702,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/bloom/__pycache__/convert_bloom_original_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 13137,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/bloom/convert_bloom_original_checkpoint_to_pytorch.py",
+    "bytes": 10302,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/bort/__pycache__/convert_bort_original_gluonnlp_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 12288,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/bort/convert_bort_original_gluonnlp_checkpoint_to_pytorch.py",
+    "bytes": 14057,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/byt5/__pycache__/convert_byt5_original_tf_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 2126,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/byt5/convert_byt5_original_tf_checkpoint_to_pytorch.py",
+    "bytes": 2120,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/canine/__pycache__/convert_canine_original_tf_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 2186,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/canine/convert_canine_original_tf_checkpoint_to_pytorch.py",
+    "bytes": 2117,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/conditional_detr/__pycache__/convert_conditional_detr_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 17208,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/conditional_detr/convert_conditional_detr_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 15946,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/convbert/__pycache__/convert_convbert_original_tf1_checkpoint_to_pytorch_and_tf2.cpython-311.pyc",
+    "bytes": 2183,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/convbert/convert_convbert_original_tf1_checkpoint_to_pytorch_and_tf2.py",
+    "bytes": 2108,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/cvt/__pycache__/convert_cvt_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 16027,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/cvt/convert_cvt_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 13580,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/data2vec/__pycache__/convert_data2vec_audio_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 13338,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/data2vec/__pycache__/convert_data2vec_text_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 11101,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/data2vec/__pycache__/convert_data2vec_vision_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 16986,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/data2vec/convert_data2vec_audio_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 10858,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/data2vec/convert_data2vec_text_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 9580,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/data2vec/convert_data2vec_vision_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 15350,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/detr/__pycache__/convert_detr_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 14811,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/detr/convert_detr_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 13577,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/dialogpt/__pycache__/convert_dialogpt_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 1785,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/dialogpt/convert_dialogpt_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 1537,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/dpr/__pycache__/convert_dpr_original_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 8828,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/dpr/convert_dpr_original_checkpoint_to_pytorch.py",
+    "bytes": 6096,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/efficientformer/__pycache__/convert_efficientformer_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 11444,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/efficientformer/convert_efficientformer_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 9387,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/electra/__pycache__/convert_electra_original_tf_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 2855,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/electra/convert_electra_original_tf_checkpoint_to_pytorch.py",
+    "bytes": 2862,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/fnet/__pycache__/convert_fnet_original_flax_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 7655,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/fnet/convert_fnet_original_flax_checkpoint_to_pytorch.py",
+    "bytes": 6912,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/fsmt/__pycache__/convert_fsmt_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 12739,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/fsmt/convert_fsmt_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 11264,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/funnel/__pycache__/convert_funnel_original_tf_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 2520,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/funnel/convert_funnel_original_tf_checkpoint_to_pytorch.py",
+    "bytes": 2335,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/gpt2/__pycache__/convert_gpt2_original_tf_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 2899,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/gpt2/convert_gpt2_original_tf_checkpoint_to_pytorch.py",
+    "bytes": 2532,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/gptsan_japanese/__pycache__/convert_gptsan_tf_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 11804,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/gptsan_japanese/convert_gptsan_tf_checkpoint_to_pytorch.py",
+    "bytes": 9793,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/hubert/__pycache__/convert_distilhubert_original_s3prl_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 10904,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/hubert/__pycache__/convert_hubert_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 11988,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/hubert/__pycache__/convert_hubert_original_s3prl_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 3428,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/hubert/convert_distilhubert_original_s3prl_checkpoint_to_pytorch.py",
+    "bytes": 8942,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/hubert/convert_hubert_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 10380,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/hubert/convert_hubert_original_s3prl_checkpoint_to_pytorch.py",
+    "bytes": 2895,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/longt5/__pycache__/convert_longt5x_checkpoint_to_flax.cpython-311.pyc",
+    "bytes": 10971,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/longt5/convert_longt5x_checkpoint_to_flax.py",
+    "bytes": 11089,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/luke/__pycache__/convert_luke_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 9828,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/luke/convert_luke_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 7467,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/lxmert/__pycache__/convert_lxmert_original_tf_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 2209,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/lxmert/convert_lxmert_original_tf_checkpoint_to_pytorch.py",
+    "bytes": 2109,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/m2m_100/__pycache__/convert_m2m100_original_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 3581,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/m2m_100/convert_m2m100_original_checkpoint_to_pytorch.py",
+    "bytes": 3159,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/mask2former/__pycache__/convert_mask2former_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 47290,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/mask2former/convert_mask2former_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 45704,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/maskformer/__pycache__/convert_maskformer_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 36058,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/maskformer/convert_maskformer_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 32283,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/mbart/__pycache__/convert_mbart_original_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 3591,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/mbart/convert_mbart_original_checkpoint_to_pytorch.py",
+    "bytes": 3035,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/mega/__pycache__/convert_mega_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 13478,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/mega/convert_mega_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 13154,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/megatron_bert/__pycache__/convert_megatron_bert_checkpoint.cpython-311.pyc",
+    "bytes": 11126,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/megatron_bert/convert_megatron_bert_checkpoint.py",
+    "bytes": 13686,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/megatron_gpt2/__pycache__/checkpoint_reshaping_and_interoperability.cpython-311.pyc",
+    "bytes": 37707,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/megatron_gpt2/__pycache__/convert_megatron_gpt2_checkpoint.cpython-311.pyc",
+    "bytes": 11482,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/megatron_gpt2/checkpoint_reshaping_and_interoperability.py",
+    "bytes": 36284,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/megatron_gpt2/convert_megatron_gpt2_checkpoint.py",
+    "bytes": 13627,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/mluke/__pycache__/convert_mluke_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 13372,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/mluke/convert_mluke_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 10185,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/mobilebert/__pycache__/convert_mobilebert_original_tf_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 2211,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/mobilebert/convert_mobilebert_original_tf_checkpoint_to_pytorch.py",
+    "bytes": 2200,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/mobilenet_v1/__pycache__/convert_original_tf_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 6507,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/mobilenet_v1/convert_original_tf_checkpoint_to_pytorch.py",
+    "bytes": 4948,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/mobilenet_v2/__pycache__/convert_original_tf_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 8456,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/mobilenet_v2/convert_original_tf_checkpoint_to_pytorch.py",
+    "bytes": 6412,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/nllb_moe/__pycache__/convert_nllb_moe_sharded_original_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 8448,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/nllb_moe/convert_nllb_moe_sharded_original_checkpoint_to_pytorch.py",
+    "bytes": 6477,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/nystromformer/__pycache__/convert_nystromformer_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 5118,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/nystromformer/convert_nystromformer_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 4197,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/openai/__pycache__/convert_openai_original_tf_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 2958,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/openai/convert_openai_original_tf_checkpoint_to_pytorch.py",
+    "bytes": 2666,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/opt/__pycache__/convert_opt_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 4388,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/opt/convert_opt_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 3858,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/plbart/__pycache__/convert_plbart_original_checkpoint_to_torch.cpython-311.pyc",
+    "bytes": 4258,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/plbart/convert_plbart_original_checkpoint_to_torch.py",
+    "bytes": 3553,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/prophetnet/__pycache__/convert_prophetnet_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 7018,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/prophetnet/convert_prophetnet_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 7055,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/reformer/__pycache__/convert_reformer_trax_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 11744,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/reformer/convert_reformer_trax_checkpoint_to_pytorch.py",
+    "bytes": 7818,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/rembert/__pycache__/convert_rembert_tf_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 2370,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/rembert/convert_rembert_tf_checkpoint_to_pytorch.py",
+    "bytes": 2208,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/roberta/__pycache__/convert_roberta_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 9731,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/roberta/convert_roberta_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 8002,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/roberta_prelayernorm/__pycache__/convert_roberta_prelayernorm_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 3026,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/roberta_prelayernorm/convert_roberta_prelayernorm_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 2975,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/roformer/__pycache__/convert_roformer_original_tf_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 2284,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/roformer/convert_roformer_original_tf_checkpoint_to_pytorch.py",
+    "bytes": 2240,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/rwkv/__pycache__/convert_rwkv_checkpoint_to_hf.cpython-311.pyc",
+    "bytes": 8244,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/rwkv/convert_rwkv_checkpoint_to_hf.py",
+    "bytes": 6994,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/sew/__pycache__/convert_sew_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 15200,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/sew/convert_sew_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 12745,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/sew_d/__pycache__/convert_sew_d_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 16185,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/sew_d/convert_sew_d_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 13575,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/speecht5/__pycache__/convert_speecht5_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 17717,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/speecht5/convert_speecht5_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 17194,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/switch_transformers/__pycache__/convert_switch_transformers_original_flax_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 8382,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/switch_transformers/convert_switch_transformers_original_flax_checkpoint_to_pytorch.py",
+    "bytes": 7593,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/t5/__pycache__/convert_t5_original_tf_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 2122,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/t5/__pycache__/convert_t5x_checkpoint_to_flax.cpython-311.pyc",
+    "bytes": 12136,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/t5/__pycache__/convert_t5x_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 11382,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/t5/convert_t5_original_tf_checkpoint_to_pytorch.py",
+    "bytes": 2120,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/t5/convert_t5x_checkpoint_to_flax.py",
+    "bytes": 10538,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/t5/convert_t5x_checkpoint_to_pytorch.py",
+    "bytes": 10365,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/table_transformer/__pycache__/convert_table_transformer_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 16835,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/table_transformer/convert_table_transformer_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 15090,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/tapas/__pycache__/convert_tapas_original_tf_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 4590,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/tapas/convert_tapas_original_tf_checkpoint_to_pytorch.py",
+    "bytes": 5049,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/trajectory_transformer/__pycache__/convert_trajectory_transformer_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 4093,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/trajectory_transformer/convert_trajectory_transformer_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 3139,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/transfo_xl/__pycache__/convert_transfo_xl_original_tf_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 5503,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/transfo_xl/convert_transfo_xl_original_tf_checkpoint_to_pytorch.py",
+    "bytes": 4916,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/unispeech/__pycache__/convert_unispeech_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 12659,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/unispeech/convert_unispeech_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 11340,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/unispeech_sat/__pycache__/convert_unispeech_original_s3prl_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 5906,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/unispeech_sat/__pycache__/convert_unispeech_sat_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 10597,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/unispeech_sat/convert_unispeech_original_s3prl_checkpoint_to_pytorch.py",
+    "bytes": 4870,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/unispeech_sat/convert_unispeech_sat_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 9289,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/visual_bert/__pycache__/convert_visual_bert_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 5102,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/visual_bert/convert_visual_bert_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 5158,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/wav2vec2/__pycache__/convert_wav2vec2_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 14955,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/wav2vec2/__pycache__/convert_wav2vec2_original_s3prl_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 5884,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/wav2vec2/convert_wav2vec2_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 12924,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/wav2vec2/convert_wav2vec2_original_s3prl_checkpoint_to_pytorch.py",
+    "bytes": 4838,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/wav2vec2_conformer/__pycache__/convert_wav2vec2_conformer_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 14500,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/wav2vec2_conformer/convert_wav2vec2_conformer_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 13382,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/wavlm/__pycache__/convert_wavlm_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 9700,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/wavlm/__pycache__/convert_wavlm_original_s3prl_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 5866,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/wavlm/convert_wavlm_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 8580,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/wavlm/convert_wavlm_original_s3prl_checkpoint_to_pytorch.py",
+    "bytes": 4814,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/xlm/__pycache__/convert_xlm_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 4222,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/xlm/convert_xlm_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 2934,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/xlm_roberta_xl/__pycache__/convert_xlm_roberta_xl_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 9929,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/xlm_roberta_xl/convert_xlm_roberta_xl_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 8228,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/xlnet/__pycache__/convert_xlnet_original_tf_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 4240,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/xlnet/convert_xlnet_original_tf_checkpoint_to_pytorch.py",
+    "bytes": 3688,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/xmod/__pycache__/convert_xmod_original_pytorch_checkpoint_to_pytorch.cpython-311.pyc",
+    "bytes": 12354,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 7,
+    "path": "usr/local/lib/python3.11/site-packages/transformers/models/xmod/convert_xmod_original_pytorch_checkpoint_to_pytorch.py",
+    "bytes": 9859,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 11,
+    "path": "app/classification/modeles/ex_classif/saved_model_classification_ft_camembert.pt",
+    "bytes": 442712988,
+    "file": true,
+    "link": false
+  },
+  {
+    "layer": 13,
+    "path": "app/models/detImages.pt",
+    "bytes": 64089849,
+    "file": true,
+    "link": false
+  }
+]

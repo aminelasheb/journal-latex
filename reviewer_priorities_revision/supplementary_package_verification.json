@@ -1,0 +1,17 @@
+{
+  "baseline_archive_sha256": "7637ef9bcfd78a718aa0096709c4f4e5fb927b2bfee3fc37affc2be4f0edfa17",
+  "new_archive_sha256": "ff72a1d8aec56c709404af1d0cdc4c32485b6c3154f85e4673a9d0571d8b748d",
+  "members": 83,
+  "modified_prior_members": [
+    "ARTIFACT_AVAILABILITY_MATRIX.md",
+    "CONTROLLED_ACCESS.md",
+    "README.md",
+    "release_manifest.json",
+    "S1/MALIN_method_decision_procedure.md",
+    "S1/MALIN_preservation_decisions.csv",
+    "S1/MALIN_reproduction_specification.md",
+    "S1/MALIN_worked_decision.md"
+  ],
+  "all_original_executables_fixtures_and_results_preserved": true,
+  "public_release": false
+}

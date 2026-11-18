@@ -1,0 +1,19 @@
+{
+  "all_rule_ids_and_table3_definitions_retained": true,
+  "prior_csv_cell_changes": [
+    {
+      "rule": "D8",
+      "field": "candidate_mechanism"
+    },
+    {
+      "rule": "D8",
+      "field": "verification"
+    },
+    {
+      "rule": "D8",
+      "field": "failure_or_undetermined"
+    }
+  ],
+  "reason": "Clarifies manual authorization versus policy-required automatic gate; aligns S1 with unchanged Table 3 and documented historical export.",
+  "candidate_S1_matches_active_supplementary": true
+}

@@ -1,0 +1,182 @@
+{
+  "app/requirements.txt": {
+    "layer": 6,
+    "bytes": 473,
+    "sha256": "56865d11cfc7b166ab0b94db979cbe137223b69056818eccc32bb48663d22d60",
+    "sanitized_copy": "06_app__requirements.txt"
+  },
+  "app/classify_extractions.py": {
+    "layer": 8,
+    "bytes": 4736,
+    "sha256": "4ef9103e88a10bf4e37ef4ffff0f11093c91823818cd422d6e4f818dfb1c864d",
+    "sanitized_copy": "08_app__classify_extractions.py"
+  },
+  "app/config.py": {
+    "layer": 8,
+    "bytes": 1220,
+    "sha256": "d96c3e05957c2304279b30e2785b828b36913d6356438d92b6cfd6fa640c9baa",
+    "sanitized_copy": "08_app__config.py"
+  },
+  "app/cropImages.py": {
+    "layer": 8,
+    "bytes": 1926,
+    "sha256": "220df7059e3626c45e953f59187b1362e458335e861b3f053f4f48892498c788",
+    "sanitized_copy": "08_app__cropImages.py"
+  },
+  "app/detectImages.py": {
+    "layer": 8,
+    "bytes": 3992,
+    "sha256": "5334c1f3ce73a4e33e016b9daf2c8fd13f7e5c7ef9e31ecc3e559a5a587b806b",
+    "sanitized_copy": "08_app__detectImages.py"
+  },
+  "app/drawBoxes.py": {
+    "layer": 8,
+    "bytes": 3864,
+    "sha256": "87fe05224ab7929ba59655cd04bb11355e74353cb093706592237285559daa2b",
+    "sanitized_copy": "08_app__drawBoxes.py"
+  },
+  "app/extraction-gemini-vision.py": {
+    "layer": 8,
+    "bytes": 8638,
+    "sha256": "ae4273c701402994f11ec7b9487851d998d09e2919e15d8c03cd27e9dcfb6b33",
+    "sanitized_copy": "08_app__extraction-gemini-vision.py"
+  },
+  "app/gemini_keys.py": {
+    "layer": 8,
+    "bytes": 4464,
+    "sha256": "227906cda74ffff6b40d7a78e3f19aee76db3457a75a5c9bb488c6341f431a8c",
+    "sanitized_copy": "08_app__gemini_keys.py"
+  },
+  "app/main.py": {
+    "layer": 8,
+    "bytes": 4004,
+    "sha256": "e67712702aef5593256f85976edabf632374a25d872a6d8414659be7cba700e3",
+    "sanitized_copy": "08_app__main.py"
+  },
+  "app/pdfToImages.py": {
+    "layer": 8,
+    "bytes": 3337,
+    "sha256": "6fd3b1e427cfc6c9a182a7332cee628fe24ec6bc7a3b57539e1a441b9b2a8e77",
+    "sanitized_copy": "08_app__pdfToImages.py"
+  },
+  "app/pdfToTxtStyle.py": {
+    "layer": 8,
+    "bytes": 7278,
+    "sha256": "c4fe23894ef6c0bfe4d06ce7dbd447e322bb41b9e71510987d361d977ebc3290",
+    "sanitized_copy": "08_app__pdfToTxtStyle.py"
+  },
+  "app/pipeline.py": {
+    "layer": 8,
+    "bytes": 3704,
+    "sha256": "99882d055d8103071ac8312c48daee9fc233ae4c13d6475cd883b1cb49dbc891",
+    "sanitized_copy": "08_app__pipeline.py"
+  },
+  "app/postprocessing.py": {
+    "layer": 8,
+    "bytes": 4555,
+    "sha256": "dabd92bf2ad91f2ca3a44d3fcf5fc98931bfea2d1148f5ca7e1edf6cc3c3d18b",
+    "sanitized_copy": "08_app__postprocessing.py"
+  },
+  "app/prompt.txt": {
+    "layer": 8,
+    "bytes": 4957,
+    "sha256": "d016b1dac21fd78ed6791b421136f60e91bc3f94fe66f5924e62b4b23439f558",
+    "sanitized_copy": "08_app__prompt.txt"
+  },
+  "app/promptStyle.txt": {
+    "layer": 8,
+    "bytes": 5990,
+    "sha256": "441fcab2a2bb4b79ee744ceb45c816866ee52d92d11ff2be1a0e7725d5229e6c",
+    "sanitized_copy": "08_app__promptStyle.txt"
+  },
+  "app/extraction_service/__init__.py": {
+    "layer": 9,
+    "bytes": 69,
+    "sha256": "c0e22fb4a5bc5abf5f36b3aad9dfeb4ac1f0be386458f6e8e6508439cbf9190f",
+    "sanitized_copy": "09_app__extraction_service____init__.py"
+  },
+  "app/extraction_service/app.py": {
+    "layer": 9,
+    "bytes": 7800,
+    "sha256": "ae0409896ba4eab5e147bf18d101a87c2c20e4a4ff2f16cdd07a29f7d6184ed0",
+    "sanitized_copy": "09_app__extraction_service__app.py"
+  },
+  "app/extraction_service/jobs.py": {
+    "layer": 9,
+    "bytes": 2683,
+    "sha256": "23a8baa396ab8d1543e611a5a066dfacf7c89bc9b2b0dc6d8b277d6ccc5b035b",
+    "sanitized_copy": "09_app__extraction_service__jobs.py"
+  },
+  "app/extraction_service/runner.py": {
+    "layer": 9,
+    "bytes": 3632,
+    "sha256": "a15500a056aa48c900b0dbd5d599855f613c99c5c83b7c05716734689f1e0471",
+    "sanitized_copy": "09_app__extraction_service__runner.py"
+  },
+  "app/classification/src/exercise_classifier.py": {
+    "layer": 10,
+    "bytes": 4424,
+    "sha256": "34e2f305969fcbfd391c786cd9d0b04c9c6f8ec9285c1bfa54ba2c265a95eed7",
+    "sanitized_copy": "10_app__classification__src__exercise_classifier.py"
+  },
+  "app/classification/src/inference.py": {
+    "layer": 10,
+    "bytes": 7590,
+    "sha256": "01134c720ac82f818b9e02debf1057cf370a6587e25409d39e9faf751496d8e0",
+    "sanitized_copy": "10_app__classification__src__inference.py"
+  },
+  "app/classification/src/models_bert_torch.py": {
+    "layer": 10,
+    "bytes": 9251,
+    "sha256": "a89eb38ab2e1cd41b17a2d223aa1c5d7b523d8e54455470bbde38f62f46926be",
+    "sanitized_copy": "10_app__classification__src__models_bert_torch.py"
+  },
+  "app/classification/src/prepare_data.py": {
+    "layer": 10,
+    "bytes": 2257,
+    "sha256": "3182ead6f408d335e2d1358dc716fbb3d7178b97284596fb5c34b71e1b7b4cea",
+    "sanitized_copy": "10_app__classification__src__prepare_data.py"
+  },
+  "app/classification/modeles/camembert-base/config.json": {
+    "layer": 12,
+    "bytes": 508,
+    "sha256": "040e75e6b8dcded7c01d4d3acb9cade6f8b51e038e8658664327bfc5b48897ba",
+    "sanitized_copy": "12_app__classification__modeles__camembert-base__config.json"
+  },
+  "app/classification/modeles/camembert-base/tokenizer.json": {
+    "layer": 12,
+    "bytes": 1395301,
+    "sha256": "94e041bf917a884207001cc0758f393b2cdcc4a6d24fdc8b2339a83dd47c9218",
+    "sanitized_copy": "12_app__classification__modeles__camembert-base__tokenizer.json"
+  },
+  "app/classification/modeles/camembert-base/tokenizer_config.json": {
+    "layer": 12,
+    "bytes": 25,
+    "sha256": "994f46754c5bf4014f1aa92d34b1374319c3a6b3f702105cd5b742beaecd18ce",
+    "sanitized_copy": "12_app__classification__modeles__camembert-base__tokenizer_config.json"
+  },
+  "app/tests/test_classify_extractions.py": {
+    "layer": 14,
+    "bytes": 7557,
+    "sha256": "04d08e234107b76960d5b1d0f070f040761b2a8f39385248413ec05e705ba7f5",
+    "sanitized_copy": "14_app__tests__test_classify_extractions.py"
+  },
+  "app/tests/test_extraction_api.py": {
+    "layer": 14,
+    "bytes": 9858,
+    "sha256": "6b016706c715efa2954c5f41d46c7373cccccd9f9ffcc01e480117180fccbd21",
+    "sanitized_copy": "14_app__tests__test_extraction_api.py"
+  },
+  "app/tests/test_gemini_keys.py": {
+    "layer": 14,
+    "bytes": 7431,
+    "sha256": "4f8dcbe10c5c526f5bd7b710e96aba5e2bbb1b8148ee0c3be1240c4263ab0e81",
+    "sanitized_copy": "14_app__tests__test_gemini_keys.py"
+  },
+  "app/tests/test_pipeline.py": {
+    "layer": 14,
+    "bytes": 2961,
+    "sha256": "0d1bb999461ca1ae083ab9ff66f8158967495e887bcf281a8bca3d2ba9417c9d",
+    "sanitized_copy": "14_app__tests__test_pipeline.py"
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "path": "app/classification/modeles/ex_classif/saved_model_classification_ft_camembert.pt",
+    "bytes": 442712988,
+    "sha256": "bf8307f1953b4c0735b10c110b4b79d7f0ef67fa46a0e6371cc3a829c699df6a",
+    "not_loaded": true
+  },
+  {
+    "path": "app/models/detImages.pt",
+    "bytes": 64089849,
+    "sha256": "6011538935d52b3b90fee1acac4ef5cffcab3fd832cf4c6b84700ae05193d4c7",
+    "not_loaded": true
+  }
+]

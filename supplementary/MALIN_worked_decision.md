@@ -14,3 +14,7 @@ Source: original JSON exercise p1_ex1 and original SVG p1c0; source fixture cano
 | D8 | No approved output or release event exists | No enforcement test or human review invented | UNDETERMINED / NOT EXECUTED; no learner delivery authorized |
 
 The same finite record and controlled mutations underpin overlapping assertions. Neither a numerical population acceptance rate nor expert agreement is estimated. This complete decision record illustrates applying the specification, not empirical transferability across books or users.
+
+## Aggregate interpretation under the operational policy
+
+For complete adapted-exercise delivery the fixture remains UNDETERMINED: technical subcheck passes cannot substitute for source-PDF recovery, qualified pedagogical authorization, actual rendered interaction or release events. No expert decision or new execution is supplied by the operational extension. NOT EXECUTED in the historical record is an evidence-status description, not a fourth decision outcome; an applicable mandatory unexecuted check is UNDETERMINED.

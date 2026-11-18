@@ -1,0 +1,47 @@
+{
+  "kind": "documentation/logic consistency check; not educational or empirical validation",
+  "cases": [
+    {
+      "case": "all_required_pass",
+      "expected": "PASS",
+      "actual": "PASS"
+    },
+    {
+      "case": "known_failure",
+      "expected": "FAIL",
+      "actual": "FAIL"
+    },
+    {
+      "case": "failure_and_unknown",
+      "expected": "FAIL",
+      "actual": "FAIL"
+    },
+    {
+      "case": "missing_evidence",
+      "expected": "UNDETERMINED",
+      "actual": "UNDETERMINED"
+    },
+    {
+      "case": "justified_nonapplicability",
+      "expected": "PASS",
+      "actual": "PASS"
+    },
+    {
+      "case": "unjustified_nonapplicability",
+      "expected": "UNDETERMINED",
+      "actual": "UNDETERMINED"
+    },
+    {
+      "case": "no_assessment",
+      "expected": "UNDETERMINED",
+      "actual": "UNDETERMINED"
+    },
+    {
+      "case": "empty_applicable_scope",
+      "expected": "UNDETERMINED",
+      "actual": "UNDETERMINED"
+    }
+  ],
+  "rule_records_complete": true,
+  "no_expert_or_model_assessment": true
+}

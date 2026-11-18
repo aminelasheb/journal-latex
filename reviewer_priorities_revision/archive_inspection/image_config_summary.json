@@ -1,0 +1,46 @@
+{
+  "repo_tags": [
+    "malin-extraction:1.0.0"
+  ],
+  "image_config_digest": "a533a045e593130380dc9f917421ffbb02cd4a8e14a488e019bb8ee838d93433",
+  "created": "2026-11-08T20:07:27.249067442Z",
+  "os": "linux",
+  "architecture": "amd64",
+  "working_dir": "/app",
+  "user": "extraction",
+  "entrypoint": null,
+  "command": [
+    "uvicorn",
+    "extraction_service.app:app",
+    "--host",
+    "0.0.0.0",
+    "--port",
+    "8000",
+    "--workers",
+    "1"
+  ],
+  "environment_variable_names": [
+    "PATH",
+    "LANG",
+    "GPG_KEY",
+    "PYTHON_VERSION",
+    "PYTHON_SHA256",
+    "PYTHONUNBUFFERED",
+    "PYTHONDONTWRITEBYTECODE",
+    "PYTHONIOENCODING",
+    "PIP_DISABLE_PIP_VERSION_CHECK",
+    "EXTRACTION_DATA_DIR",
+    "PIPELINE_API_KEYS_FILE",
+    "PIPELINE_USAGE_DB",
+    "PIPELINE_YOLO_MODEL",
+    "YOLO_CONFIG_DIR",
+    "HF_HUB_OFFLINE",
+    "TOKENIZERS_PARALLELISM",
+    "OMP_NUM_THREADS",
+    "MKL_NUM_THREADS"
+  ],
+  "exposed_ports": [
+    "8000/tcp"
+  ],
+  "layers": 18
+}

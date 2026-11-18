@@ -1,0 +1,17 @@
+{
+  "protected_active_files_byte_identical": [
+    "main.tex",
+    "references.bib",
+    "sections/background.tex",
+    "sections/literature.tex",
+    "sections/components.tex",
+    "sections/workflow.tex",
+    "sections/evaluation.tex",
+    "sections/conclusion.tex"
+  ],
+  "abstract_title_highlights_unchanged": true,
+  "all_figure_and_equation_blocks_unchanged": true,
+  "table_3_and_other_tables_unchanged": true,
+  "only_table_change": "Resource availability cell in Table 1",
+  "common_evidence_boundary_identical": true
+}

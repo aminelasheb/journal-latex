@@ -1,0 +1,20 @@
+[
+  {
+    "file": "malin-extraction-1.0.0.tar",
+    "expected": "fb0965e872f01fff2090d4d476822de4cec4102bc800ef511633b1aa75bf49a4",
+    "actual": "fb0965e872f01fff2090d4d476822de4cec4102bc800ef511633b1aa75bf49a4",
+    "match": true
+  },
+  {
+    "file": "compose-distribution.yaml",
+    "expected": "21b5c681f6a7916181a7be2aceb24c04e31435a9b10886ad36b6eaa3f91e95c7",
+    "actual": "21b5c681f6a7916181a7be2aceb24c04e31435a9b10886ad36b6eaa3f91e95c7",
+    "match": true
+  },
+  {
+    "file": "LIRE-MOI-extraction.md",
+    "expected": "b83cf4e05f65e5e73ffce4c8f5c0cdcec018d61ecbd45fc44793f5d8949884b6",
+    "actual": "b83cf4e05f65e5e73ffce4c8f5c0cdcec018d61ecbd45fc44793f5d8949884b6",
+    "match": true
+  }
+]

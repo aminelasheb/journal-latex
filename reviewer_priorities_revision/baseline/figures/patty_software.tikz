@@ -1,0 +1,17 @@
+\resizebox{.96\linewidth}{!}{%
+\begin{tikzpicture}[font=\sffamily\small,>=Latex,n/.style={draw=navy,fill=lightblue,rounded corners,align=center,minimum height=10mm,text width=30mm},v/.style={->,thick,draw=teal}]
+\node[n] (u) at (0,0) {Operator UI\\Vue / TypeScript};
+\node[n] (api) at (3.7,0) {FastAPI service\\routes + exports};
+\node[n] (db) at (7.4,0) {PostgreSQL\\records and settings};
+\node[n] (worker) at (11.1,0) {Python worker\\stage execution};
+\node[n] (ext) at (14.8,0) {Local weights\\and provider APIs};
+\node[n] (html) at (3.7,-1.8) {Standalone HTML\\learner renderer};
+\node[n] (files) at (7.4,-1.8) {File storage\\PDFs, PNGs, files};
+\draw[v] (u)--(api);
+\draw[v,<->] (api)--(db);
+\draw[v,<->] (db)--(worker);
+\draw[v,<->] (worker)--(ext);
+\draw[v] (api)--(html);
+\draw[v,<->] (api.south east)--(files.north west);
+\draw[v,<->] (worker.south west)--(files.north east);
+\end{tikzpicture}}
