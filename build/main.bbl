@@ -162,6 +162,39 @@ L.~Ouyang, Y.~Qu, H.~Zhou, J.~Zhu, R.~Zhang, Q.~Lin, B.~Wang, Z.~Zhao,
   Recognition, 2025, pp. 24838--24848.
 \newline\urlprefix\url{https://openaccess.thecvf.com/content/CVPR2025/html/Ouyang_OmniDocBench_Benchmarking_Diverse_PDF_Document_Parsing_with_Comprehensive_Annotations_CVPR_2025_paper.html}
 
+\bibitem{mohammed2020bloom}
+M.~Mohammed, N.~Omar, Question classification based on {Bloom's} taxonomy
+  cognitive domain using modified {TF-IDF} and word2vec, PLOS ONE 15~(3) (2020)
+  e0230442.
+\newblock \href {https://doi.org/10.1371/journal.pone.0230442}
+  {\path{doi:10.1371/journal.pone.0230442}}.
+
+\bibitem{holl2024eduquest}
+O.~Holl, F.~Szolnoky~Cunha, D.~Streuli, T.~Laborie,
+  \href{https://educationaldatamining.org/EDM2024/proceedings/2024.EDM-posters.97/index.html}{{EduQuest}:
+  Lecture texts and questions for higher education}, in: Proceedings of the
+  17th International Conference on Educational Data Mining, International
+  Educational Data Mining Society, 2024, pp. 849--856.
+\newblock \href {https://doi.org/10.5281/zenodo.12729970}
+  {\path{doi:10.5281/zenodo.12729970}}.
+\newline\urlprefix\url{https://educationaldatamining.org/EDM2024/proceedings/2024.EDM-posters.97/index.html}
+
+\bibitem{learnlm2025textbook}
+{LearnLM Team, Google}, \href{https://arxiv.org/abs/2509.13348v4}{Towards an
+  {AI}-augmented textbook}, technical preprint, arXiv:2509.13348, version 4, 30
+  September 2025; PDF dated 1 October 2025 (2025).
+\newblock \href {https://doi.org/10.48550/arXiv.2509.13348}
+  {\path{doi:10.48550/arXiv.2509.13348}}.
+\newline\urlprefix\url{https://arxiv.org/abs/2509.13348v4}
+
+\bibitem{kaputa2026simstep}
+Z.~Kaputa, A.~Rajaram, V.~Feliciano, Z.~Lyu, M.~Agrawala, H.~Subramonyam,
+  {SimStep}: Human-in-the-loop authoring of interactive educational simulations
+  through task-level abstractions, in: Proceedings of the 2026 CHI Conference
+  on Human Factors in Computing Systems, ACM, 2026, pp. 1--34, article 75.
+\newblock \href {https://doi.org/10.1145/3772318.3791514}
+  {\path{doi:10.1145/3772318.3791514}}.
+
 \bibitem{w3cimages}
 {W3C Web Accessibility Initiative},
   \href{https://www.w3.org/WAI/tutorials/images/}{{Images Tutorial}}, updated 8

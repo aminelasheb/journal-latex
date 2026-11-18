@@ -1,0 +1,185 @@
+diff --git a/MALIN_Journal.pdf b/MALIN_Journal.pdf
+index ef270e02b61c4cdef614a7fc20facd651c18c016..41eebaed7e526a349fead58251eaf84c77d93f24 100644
+--- a/MALIN_Journal.pdf
++++ b/MALIN_Journal.pdf
+@@ -7,23 +7,21 @@ Article information
+ 
+ Abstract
+ 
+-Transforming complex textbook exercises into interactive resources for learners with motor or
+-visual impairments requires preserving both multimodal content and pedagogical intent. MALIN
+-combines document analysis, computer vision and generative artificial intelligence. This Review
+-traces the research workflow from textbook PDFs to structured exercises, adaptation-category
+-classification and interactive delivery through Patty. Hybrid extraction couples native text and
+-typography with YOLOv11x illustration detection and vision-language structuring. The evaluated
+-Gemini, Llama and Qwen configurations use model-dependent prompting. Published experiments
+-on 100 pages containing 791 exercises from five publishers reported content F1 of 0.897, JSON-
+-structure score of 0.998 and image recall of 0.978 with Gemini 2.5 Flash. In a separate published
+-study of 2,566 exercises and 32 categories, fusion of CamemBERT, LayoutLMv2 and LiLT
+-achieved accuracy of 0.802 and macro-F1 of 0.714. The Patty web platform uses category-specific
+-prompts to generate structured JSON with large language models, validates outputs with typed
+-models, renders interactive HTML deterministically, and supports human review, correction and
+-export. The Review contributes a preservation methodology for maintaining exercise content,
+-semantic roles, image references and adaptation decisions across stages. The latest extraction-to-
+-Patty integration remains unverified, and end-to-end accessibility and pedagogical effectiveness
+-lack experimental validation.
++Adapting school textbooks for learners with motor or visual impairments requires changing how
++exercises are presented and answered while preserving their educational purpose. Automating
++this process means recovering not only text and images, but also the instructional roles and
++response demands that guide adaptation. This Review examines how MALIN addresses these
++linked challenges through artificial intelligence, from textbook PDFs to interactive educational
++resources. Hybrid extraction combines native text and typography, YOLOv11x illustration
++detection and vision-language structuring; multimodal classification then identifies an adaptation
++category. Separate published evaluations reported a global extraction score of 0.931 with Gemini
++2.5 Flash and classification accuracy of 0.802. In Patty, category-specific prompts guide large
++language models to generate structured JSON, which is validated and rendered as interactive
++HTML for human review, correction and export. By examining the dependencies between these
++stages, the Review develops a preservation methodology linking source content, instructional
++roles, image references and adaptation decisions. Integration of the latest extractor with Patty
++remains unverified, and end-to-end accessibility and pedagogical effectiveness have not been
++experimentally validated.
+ Keywords: Textbooks; Accessibility; Multimodality; Extraction; Classification; Adaptation;
+ Reproducibility.
+ 
+@@ -35,13 +33,13 @@ Review Highlights
+ 
+ Graphical abstract
+ 
+-Textbook PDF       Extraction    Classification    Adaptation
+-  Text, layout     Native text     Adaptation       Interactive
+-                                     category
+-and illustrations   + vision                           JSON
+-                   Structured    for the exercise  and HTML
++Textbook PDF       Extraction       Classification    Adaptation
++  Text, layout     Native text        Adaptation       Interactive
++                                        category
++and illustrations   + vision                              JSON
++                   Structured       for the exercise  and HTML
+ 
+-                     exercise                        resource
++                     exercise                           resource
+ 
+                             Human review across stages
+ Preserve source content and learning demand; verify accessible interaction.
+@@ -51,7 +49,7 @@ the unverified handoff from the independent extraction/classification repository
+ identifies validation requirements, not measured results. Diagram code was developed with OpenAI Codex
+ assistance (model version not retained) and rendered with TikZ.
+ 
+-                                                              1
++                                 1
+ MALIN: extraction to adaptation                       MALIN
+ 
+ Specifications table
+diff --git a/build/main.log b/build/main.log
+index 2163fbf..78ae811 100644
+--- a/build/main.log
++++ b/build/main.log
+@@ -1,4 +1,4 @@
+-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.20)  18 NOV 2026 15:20
++This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.20)  18 NOV 2026 17:02
+ entering extended mode
+  restricted \write18 enabled.
+  file:line:error style messages enabled.
+@@ -1135,7 +1135,7 @@ Package rerunfilecheck Info: File `main.out' has not changed.
+ Here is how much of TeX's memory you used:
+  27136 strings out of 467871
+  504996 string characters out of 5417891
+- 926952 words of memory out of 5000000
++ 925952 words of memory out of 5000000
+  55106 multiletter control sequences out of 15000+600000
+  725109 words of font info for 233 fonts, out of 8000000 for 9000
+  1141 hyphenation exceptions out of 8191
+@@ -1155,7 +1155,7 @@ pfb><C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmss10
+ x10.pfb><C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lm
+ sy10.pfb><C:/Users/lasheb/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/l
+ mtt10.pfb>
+-Output written on main.pdf (28 pages, 512322 bytes).
++Output written on main.pdf (28 pages, 512178 bytes).
+ PDF statistics:
+  650 PDF objects out of 1000 (max. 8388607)
+  137 named destinations out of 1000 (max. 500000)
+diff --git a/build/main.pdf b/build/main.pdf
+index ef270e02b61c4cdef614a7fc20facd651c18c016..41eebaed7e526a349fead58251eaf84c77d93f24 100644
+--- a/build/main.pdf
++++ b/build/main.pdf
+@@ -7,23 +7,21 @@ Article information
+ 
+ Abstract
+ 
+-Transforming complex textbook exercises into interactive resources for learners with motor or
+-visual impairments requires preserving both multimodal content and pedagogical intent. MALIN
+-combines document analysis, computer vision and generative artificial intelligence. This Review
+-traces the research workflow from textbook PDFs to structured exercises, adaptation-category
+-classification and interactive delivery through Patty. Hybrid extraction couples native text and
+-typography with YOLOv11x illustration detection and vision-language structuring. The evaluated
+-Gemini, Llama and Qwen configurations use model-dependent prompting. Published experiments
+-on 100 pages containing 791 exercises from five publishers reported content F1 of 0.897, JSON-
+-structure score of 0.998 and image recall of 0.978 with Gemini 2.5 Flash. In a separate published
+-study of 2,566 exercises and 32 categories, fusion of CamemBERT, LayoutLMv2 and LiLT
+-achieved accuracy of 0.802 and macro-F1 of 0.714. The Patty web platform uses category-specific
+-prompts to generate structured JSON with large language models, validates outputs with typed
+-models, renders interactive HTML deterministically, and supports human review, correction and
+-export. The Review contributes a preservation methodology for maintaining exercise content,
+-semantic roles, image references and adaptation decisions across stages. The latest extraction-to-
+-Patty integration remains unverified, and end-to-end accessibility and pedagogical effectiveness
+-lack experimental validation.
++Adapting school textbooks for learners with motor or visual impairments requires changing how
++exercises are presented and answered while preserving their educational purpose. Automating
++this process means recovering not only text and images, but also the instructional roles and
++response demands that guide adaptation. This Review examines how MALIN addresses these
++linked challenges through artificial intelligence, from textbook PDFs to interactive educational
++resources. Hybrid extraction combines native text and typography, YOLOv11x illustration
++detection and vision-language structuring; multimodal classification then identifies an adaptation
++category. Separate published evaluations reported a global extraction score of 0.931 with Gemini
++2.5 Flash and classification accuracy of 0.802. In Patty, category-specific prompts guide large
++language models to generate structured JSON, which is validated and rendered as interactive
++HTML for human review, correction and export. By examining the dependencies between these
++stages, the Review develops a preservation methodology linking source content, instructional
++roles, image references and adaptation decisions. Integration of the latest extractor with Patty
++remains unverified, and end-to-end accessibility and pedagogical effectiveness have not been
++experimentally validated.
+ Keywords: Textbooks; Accessibility; Multimodality; Extraction; Classification; Adaptation;
+ Reproducibility.
+ 
+@@ -35,13 +33,13 @@ Review Highlights
+ 
+ Graphical abstract
+ 
+-Textbook PDF       Extraction    Classification    Adaptation
+-  Text, layout     Native text     Adaptation       Interactive
+-                                     category
+-and illustrations   + vision                           JSON
+-                   Structured    for the exercise  and HTML
++Textbook PDF       Extraction       Classification    Adaptation
++  Text, layout     Native text        Adaptation       Interactive
++                                        category
++and illustrations   + vision                              JSON
++                   Structured       for the exercise  and HTML
+ 
+-                     exercise                        resource
++                     exercise                           resource
+ 
+                             Human review across stages
+ Preserve source content and learning demand; verify accessible interaction.
+@@ -51,7 +49,7 @@ the unverified handoff from the independent extraction/classification repository
+ identifies validation requirements, not measured results. Diagram code was developed with OpenAI Codex
+ assistance (model version not retained) and rendered with TikZ.
+ 
+-                                                              1
++                                 1
+ MALIN: extraction to adaptation                       MALIN
+ 
+ Specifications table
+diff --git a/sections/frontmatter.tex b/sections/frontmatter.tex
+index e9f1fba..a780e1b 100644
+--- a/sections/frontmatter.tex
++++ b/sections/frontmatter.tex
+@@ -4,7 +4,7 @@
+ \end{center}
+ 
+ \section*{Abstract}
+-Transforming complex textbook exercises into interactive resources for learners with motor or visual impairments requires preserving both multimodal content and pedagogical intent. MALIN combines document analysis, computer vision and generative artificial intelligence. This Review traces the research workflow from textbook PDFs to structured exercises, adaptation-category classification and interactive delivery through Patty. Hybrid extraction couples native text and typography with YOLOv11x illustration detection and vision-language structuring. The evaluated Gemini, Llama and Qwen configurations use model-dependent prompting. Published experiments on 100 pages containing 791 exercises from five publishers reported content F1 of 0.897, JSON-structure score of 0.998 and image recall of 0.978 with Gemini 2.5 Flash. In a separate published study of 2,566 exercises and 32 categories, fusion of CamemBERT, LayoutLMv2 and LiLT achieved accuracy of 0.802 and macro-F1 of 0.714. The Patty web platform uses category-specific prompts to generate structured JSON with large language models, validates outputs with typed models, renders interactive HTML deterministically, and supports human review, correction and export. The Review contributes a preservation methodology for maintaining exercise content, semantic roles, image references and adaptation decisions across stages. The latest extraction-to-Patty integration remains unverified, and end-to-end accessibility and pedagogical effectiveness lack experimental validation.
++Adapting school textbooks for learners with motor or visual impairments requires changing how exercises are presented and answered while preserving their educational purpose. Automating this process means recovering not only text and images, but also the instructional roles and response demands that guide adaptation. This Review examines how MALIN addresses these linked challenges through artificial intelligence, from textbook PDFs to interactive educational resources. Hybrid extraction combines native text and typography, YOLOv11x illustration detection and vision-language structuring; multimodal classification then identifies an adaptation category. Separate published evaluations reported a global extraction score of 0.931 with Gemini 2.5 Flash and classification accuracy of 0.802. In Patty, category-specific prompts guide large language models to generate structured JSON, which is validated and rendered as interactive HTML for human review, correction and export. By examining the dependencies between these stages, the Review develops a preservation methodology linking source content, instructional roles, image references and adaptation decisions. Integration of the latest extractor with Patty remains unverified, and end-to-end accessibility and pedagogical effectiveness have not been experimentally validated.
+ 
+ \noindent\textbf{Keywords:} Textbooks; Accessibility; Multimodality; Extraction; Classification; Adaptation; Reproducibility.
+ 

@@ -1,0 +1,18 @@
+{
+  "changed_active_files": [
+    "references.bib",
+    "sections\\literature.tex"
+  ],
+  "protected_sections_unchanged": true,
+  "all_tables_figures_equations_unchanged": true,
+  "original_bib_entries_unchanged": true,
+  "bib_keys_unique": true,
+  "bib_dois_unique": true,
+  "source_patch_reverse_check": true,
+  "net_related_work_whitespace_tokens": 284,
+  "pdf_pages": 29,
+  "boundary_issues": [],
+  "overfull_boxes": [],
+  "undefined": false,
+  "pdf_sha256": "2fc4efe6be469d8ee1a2426e9de22fc2671e245f7eae8a848b0c29dc324ebce4"
+}

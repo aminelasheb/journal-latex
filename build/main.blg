@@ -11,45 +11,45 @@ Warning--empty year in h5pspec
 Warning--empty year in daisyepub
 Warning--empty pages in lasheb2025inforsid
 Warning--empty pages in pacini2023
-You've used 35 entries,
+You've used 39 entries,
             2952 wiz_defined-function locations,
-            897 strings with 16331 characters,
-and the built_in function-call counts, 14463 in all, are:
-= -- 1282
-> -- 716
-< -- 17
-+ -- 262
-- -- 227
-* -- 1098
-:= -- 1979
-add.period$ -- 48
-call.type$ -- 35
-change.case$ -- 55
+            925 strings with 17508 characters,
+and the built_in function-call counts, 16051 in all, are:
+= -- 1442
+> -- 759
+< -- 19
++ -- 279
+- -- 240
+* -- 1219
+:= -- 2174
+add.period$ -- 56
+call.type$ -- 39
+change.case$ -- 61
 chr.to.int$ -- 0
-cite$ -- 41
-duplicate$ -- 523
-empty$ -- 1525
-format.name$ -- 252
-if$ -- 3707
+cite$ -- 45
+duplicate$ -- 581
+empty$ -- 1710
+format.name$ -- 268
+if$ -- 4129
 int.to.chr$ -- 0
-int.to.str$ -- 35
-missing$ -- 18
-newline$ -- 151
-num.names$ -- 35
-pop$ -- 332
+int.to.str$ -- 39
+missing$ -- 21
+newline$ -- 169
+num.names$ -- 39
+pop$ -- 367
 preamble$ -- 1
 purify$ -- 0
 quote$ -- 0
-skip$ -- 878
+skip$ -- 981
 stack$ -- 0
-substring$ -- 536
-swap$ -- 205
-text.length$ -- 17
+substring$ -- 615
+swap$ -- 231
+text.length$ -- 19
 text.prefix$ -- 0
 top$ -- 0
 type$ -- 0
 warning$ -- 6
-while$ -- 75
-width$ -- 37
-write$ -- 370
+while$ -- 86
+width$ -- 41
+write$ -- 415
 (There were 6 warnings)

@@ -1,0 +1,14 @@
+{
+  "changed_active_files": [
+    "sections/literature.tex",
+    "references.bib"
+  ],
+  "related_work_net_whitespace_tokens": 284,
+  "new_keys": [
+    "mohammed2020bloom",
+    "holl2024eduquest",
+    "learnlm2025textbook",
+    "kaputa2026simstep"
+  ],
+  "table_2_identical": true
+}

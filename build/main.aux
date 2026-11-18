@@ -32,15 +32,25 @@
 \citation{mineru}
 \citation{lasheb2026hybrid}
 \citation{omnidocbench}
-\@writefile{toc}{\contentsline {subsubsection}{\numberline {2.1.2}Positioning against document understanding and accessibility methods}{4}{subsubsection.2.1.2}\protected@file@percent }
-\newlabel{sec:related}{{2.1.2}{4}{Positioning against document understanding and accessibility methods}{subsubsection.2.1.2}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {2.1.2}State of the art and methodological positioning}{4}{subsubsection.2.1.2}\protected@file@percent }
+\newlabel{sec:related}{{2.1.2}{4}{State of the art and methodological positioning}{subsubsection.2.1.2}{}}
 \@writefile{toc}{\contentsline {paragraph}{Layout categories and instructional roles}{4}{section*.8}\protected@file@percent }
 \@writefile{toc}{\contentsline {paragraph}{Native text, visual parsing and hybrid architectures}{4}{section*.9}\protected@file@percent }
+\citation{mohammed2020bloom}
+\citation{holl2024eduquest}
+\citation{lincker2023classification}
+\citation{learnlm2025textbook}
+\citation{kaputa2026simstep}
 \citation{w3cimages}
 \citation{yadav2025}
 \citation{donut}
 \citation{nougat}
 \citation{olmocr}
+\@writefile{toc}{\contentsline {paragraph}{Textbook parsing and evaluation granularity}{5}{section*.10}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Educational classification and adaptation decisions}{5}{section*.11}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Generative transformation and inspectable authoring}{5}{section*.12}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Image descriptions and accessible task equivalence}{5}{section*.13}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Comparing preservation responsibilities}{5}{section*.14}\protected@file@percent }
 \citation{qti3}
 \citation{h5pspec}
 \citation{provo}
@@ -59,128 +69,125 @@
 \citation{geng2023}
 \citation{wcag22}
 \citation{jsonschemaval}
-\@writefile{toc}{\contentsline {paragraph}{Textbook parsing and evaluation granularity}{5}{section*.10}\protected@file@percent }
-\@writefile{toc}{\contentsline {paragraph}{Image descriptions and accessible task equivalence}{5}{section*.11}\protected@file@percent }
-\@writefile{toc}{\contentsline {paragraph}{Comparing preservation responsibilities}{5}{section*.12}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Methodological responsibilities in selected primary sources. A: documented architecture; D: mechanism demonstrated in its source; NR: not documented for the examined target; NA: outside that method's task. D is not independent replication; NR does not imply inability. No performance ranking is implied. The full criterion matrix and versions are in S1.}}{6}{table.caption.15}\protected@file@percent }
+\newlabel{tab:comparison}{{2}{6}{Methodological responsibilities in selected primary sources. A: documented architecture; D: mechanism demonstrated in its source; NR: not documented for the examined target; NA: outside that method's task. D is not independent replication; NR does not imply inability. No performance ranking is implied. The full criterion matrix and versions are in S1}{table.caption.15}{}}
 \citation{pattyaudit}
 \citation{lincker2023model}
 \citation{lasheb2025inforsid,lasheb2025icalt}
-\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Methodological responsibilities in selected primary sources. A: documented architecture; D: mechanism demonstrated in its source; NR: not documented for the examined target; NA: outside that method's task. D is not independent replication; NR does not imply inability. No performance ranking is implied. The full criterion matrix and versions are in S1.}}{6}{table.caption.13}\protected@file@percent }
-\newlabel{tab:comparison}{{2}{6}{Methodological responsibilities in selected primary sources. A: documented architecture; D: mechanism demonstrated in its source; NR: not documented for the examined target; NA: outside that method's task. D is not independent replication; NR does not imply inability. No performance ranking is implied. The full criterion matrix and versions are in S1}{table.caption.13}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.2}Preservation decisions and implementation evidence}{6}{subsection.2.2}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsubsection}{\numberline {2.2.1}Source preparation and the exercise preservation contract}{6}{subsubsection.2.2.1}\protected@file@percent }
-\newlabel{sec:decisions}{{2.2.1}{6}{Source preparation and the exercise preservation contract}{subsubsection.2.2.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2}Preservation decisions and implementation evidence}{7}{subsection.2.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {2.2.1}Source preparation and the exercise preservation contract}{7}{subsubsection.2.2.1}\protected@file@percent }
+\newlabel{sec:decisions}{{2.2.1}{7}{Source preparation and the exercise preservation contract}{subsubsection.2.2.1}{}}
+\@writefile{toc}{\contentsline {paragraph}{Operational decisions.}{7}{section*.16}\protected@file@percent }
 \citation{lasheb2026hybrid}
-\@writefile{toc}{\contentsline {paragraph}{Operational decisions.}{7}{section*.14}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsubsection}{\numberline {2.2.2}Extraction: from PDF evidence to a structured exercise}{7}{subsubsection.2.2.2}\protected@file@percent }
-\newlabel{sec:components}{{2.2.2}{7}{Extraction: from PDF evidence to a structured exercise}{subsubsection.2.2.2}{}}
-\@writefile{toc}{\contentsline {paragraph}{Inputs and complementary processing branches}{7}{section*.16}\protected@file@percent }
-\newlabel{eq:crop}{{1}{7}{Inputs and complementary processing branches}{equation.1}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces Operational preservation decisions. P/F/U: pass/fail/undetermined. Comparison is against an identified source or authorized task record, not plausibility. Only flat-field, word-bank and declared-asset subchecks are executed by the prototype; typography/style overrides, multipart/table/math mappings and all rendered or expert judgments remain outside it. Full rules and the historical L/H field concordance are in S1/S2.}}{8}{table.caption.17}\protected@file@percent }
+\newlabel{tab:pattycontracts}{{3}{8}{Operational preservation decisions. P/F/U: pass/fail/undetermined. Comparison is against an identified source or authorized task record, not plausibility. Only flat-field, word-bank and declared-asset subchecks are executed by the prototype; typography/style overrides, multipart/table/math mappings and all rendered or expert judgments remain outside it. Full rules and the historical L/H field concordance are in S1/S2}{table.caption.17}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {2.2.2}Extraction: from PDF evidence to a structured exercise}{8}{subsubsection.2.2.2}\protected@file@percent }
+\newlabel{sec:components}{{2.2.2}{8}{Extraction: from PDF evidence to a structured exercise}{subsubsection.2.2.2}{}}
+\@writefile{toc}{\contentsline {paragraph}{Inputs and complementary processing branches}{8}{section*.18}\protected@file@percent }
 \citation{lasheb2026hybrid}
 \citation{lasheb2026hybrid}
-\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces Operational preservation decisions. P/F/U: pass/fail/undetermined. Comparison is against an identified source or authorized task record, not plausibility. Only flat-field, word-bank and declared-asset subchecks are executed by the prototype; typography/style overrides, multipart/table/math mappings and all rendered or expert judgments remain outside it. Full rules and the historical L/H field concordance are in S1/S2.}}{8}{table.caption.15}\protected@file@percent }
-\newlabel{tab:pattycontracts}{{3}{8}{Operational preservation decisions. P/F/U: pass/fail/undetermined. Comparison is against an identified source or authorized task record, not plausibility. Only flat-field, word-bank and declared-asset subchecks are executed by the prototype; typography/style overrides, multipart/table/math mappings and all rendered or expert judgments remain outside it. Full rules and the historical L/H field concordance are in S1/S2}{table.caption.15}{}}
-\@writefile{toc}{\contentsline {paragraph}{Semantic representation and preservation}{8}{section*.18}\protected@file@percent }
 \citation{malinplatform}
-\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Original technical reconstruction of the latest published extraction method \cite  [Secs.~3--4]{lasheb2026hybrid}. Native text and styles anchor content; the rendered page and identified crops support visual organization. Crop validation establishes file existence, not correct pedagogical ownership. The no-native-text route has a distinct fidelity condition. This diagram represents the published method, not an executable description of the text--style working tree: the latter uses PyMuPDF and does not establish the illustrated crop validation or alignment-based style restoration. Diagram code: OpenAI Codex assistance (model version not retained); TikZ rendering.}}{9}{figure.caption.17}\protected@file@percent }
-\newlabel{fig:hybridarchitecture}{{1}{9}{Original technical reconstruction of the latest published extraction method \cite [Secs.~3--4]{lasheb2026hybrid}. Native text and styles anchor content; the rendered page and identified crops support visual organization. Crop validation establishes file existence, not correct pedagogical ownership. The no-native-text route has a distinct fidelity condition. This diagram represents the published method, not an executable description of the text--style working tree: the latter uses PyMuPDF and does not establish the illustrated crop validation or alignment-based style restoration. Diagram code: OpenAI Codex assistance (model version not retained); TikZ rendering}{figure.caption.17}{}}
 \citation{lasheb2026hybrid}
+\newlabel{eq:crop}{{1}{9}{Inputs and complementary processing branches}{equation.1}{}}
+\@writefile{toc}{\contentsline {paragraph}{Semantic representation and preservation}{9}{section*.20}\protected@file@percent }
+\newlabel{sec:latestcode}{{2.2.2}{9}{Implementation compatibility}{section*.21}{}}
+\@writefile{toc}{\contentsline {paragraph}{Implementation compatibility}{9}{section*.21}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Original technical reconstruction of the latest published extraction method \cite  [Secs.~3--4]{lasheb2026hybrid}. Native text and styles anchor content; the rendered page and identified crops support visual organization. Crop validation establishes file existence, not correct pedagogical ownership. The no-native-text route has a distinct fidelity condition. This diagram represents the published method, not an executable description of the text--style working tree: the latter uses PyMuPDF and does not establish the illustrated crop validation or alignment-based style restoration. Diagram code: OpenAI Codex assistance (model version not retained); TikZ rendering.}}{10}{figure.caption.19}\protected@file@percent }
+\newlabel{fig:hybridarchitecture}{{1}{10}{Original technical reconstruction of the latest published extraction method \cite [Secs.~3--4]{lasheb2026hybrid}. Native text and styles anchor content; the rendered page and identified crops support visual organization. Crop validation establishes file existence, not correct pedagogical ownership. The no-native-text route has a distinct fidelity condition. This diagram represents the published method, not an executable description of the text--style working tree: the latter uses PyMuPDF and does not establish the illustrated crop validation or alignment-based style restoration. Diagram code: OpenAI Codex assistance (model version not retained); TikZ rendering}{figure.caption.19}{}}
 \citation{lasheb2026hybrid,malinplatform}
-\newlabel{sec:latestcode}{{2.2.2}{10}{Implementation compatibility}{section*.19}{}}
-\@writefile{toc}{\contentsline {paragraph}{Implementation compatibility}{10}{section*.19}\protected@file@percent }
-\@writefile{toc}{\contentsline {paragraph}{Historical Patty extraction path.}{10}{section*.20}\protected@file@percent }
-\@writefile{toc}{\contentsline {paragraph}{Handoff to the next stage.}{10}{section*.21}\protected@file@percent }
-\@writefile{toc}{\contentsline {paragraph}{Isolated preservation procedure.}{10}{section*.22}\protected@file@percent }
 \citation{lincker2023classification}
+\@writefile{toc}{\contentsline {paragraph}{Historical Patty extraction path.}{11}{section*.22}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Handoff to the next stage.}{11}{section*.23}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Isolated preservation procedure.}{11}{section*.24}\protected@file@percent }
 \citation{lincker2023classification}
-\@writefile{toc}{\contentsline {subsubsection}{\numberline {2.2.3}Classification: converting exercise content into an adaptation decision}{11}{subsubsection.2.2.3}\protected@file@percent }
-\newlabel{sec:classification}{{2.2.3}{11}{Classification: converting exercise content into an adaptation decision}{subsubsection.2.2.3}{}}
-\@writefile{toc}{\contentsline {paragraph}{Prediction target and published evidence}{11}{section*.23}\protected@file@percent }
-\@writefile{toc}{\contentsline {paragraph}{The interface to adaptation}{11}{section*.24}\protected@file@percent }
 \citation{malinplatform}
 \citation{lincker2023classification}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {2.2.3}Classification: converting exercise content into an adaptation decision}{12}{subsubsection.2.2.3}\protected@file@percent }
+\newlabel{sec:classification}{{2.2.3}{12}{Classification: converting exercise content into an adaptation decision}{subsubsection.2.2.3}{}}
+\@writefile{toc}{\contentsline {paragraph}{Prediction target and published evidence}{12}{section*.25}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{The interface to adaptation}{12}{section*.26}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Implemented classifier inputs and routing.}{12}{section*.27}\protected@file@percent }
 \citation{lincker2025thesis}
 \citation{pacini2025}
-\@writefile{toc}{\contentsline {paragraph}{Implemented classifier inputs and routing.}{12}{section*.25}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsubsection}{\numberline {2.2.4}Adaptation: from category to interactive learning resource}{12}{subsubsection.2.2.4}\protected@file@percent }
-\newlabel{sec:adaptation}{{2.2.4}{12}{Adaptation: from category to interactive learning resource}{subsubsection.2.2.4}{}}
-\@writefile{toc}{\contentsline {paragraph}{Constrained generation and rendering}{12}{section*.26}\protected@file@percent }
 \citation{malinplatform}
-\@writefile{toc}{\contentsline {paragraph}{Generation, constraints and operator review}{13}{section*.27}\protected@file@percent }
-\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces Response components in the reference schema. Examples illustrate the contract, not evaluated outcomes or a fixed mapping from classifier labels to current prompts.}}{13}{table.caption.28}\protected@file@percent }
-\newlabel{tab:pattycontrols}{{4}{13}{Response components in the reference schema. Examples illustrate the contract, not evaluated outcomes or a fixed mapping from classifier labels to current prompts}{table.caption.28}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {2.2.4}Adaptation: from category to interactive learning resource}{13}{subsubsection.2.2.4}\protected@file@percent }
+\newlabel{sec:adaptation}{{2.2.4}{13}{Adaptation: from category to interactive learning resource}{subsubsection.2.2.4}{}}
+\@writefile{toc}{\contentsline {paragraph}{Constrained generation and rendering}{13}{section*.28}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Generation, constraints and operator review}{13}{section*.29}\protected@file@percent }
 \citation{yadav2025}
 \citation{w3cimages,pacini2025}
-\citation{pattyaudit}
-\citation{pattyaudit}
-\@writefile{toc}{\contentsline {paragraph}{Visual information and the limits of automatic adaptation}{14}{section*.29}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsubsection}{\numberline {2.2.5}Human supervision and delivery}{14}{subsubsection.2.2.5}\protected@file@percent }
-\newlabel{sec:workflow}{{2.2.5}{14}{Human supervision and delivery}{subsubsection.2.2.5}{}}
-\@writefile{toc}{\contentsline {paragraph}{Implementation scope}{14}{section*.30}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces Response components in the reference schema. Examples illustrate the contract, not evaluated outcomes or a fixed mapping from classifier labels to current prompts.}}{14}{table.caption.30}\protected@file@percent }
+\newlabel{tab:pattycontrols}{{4}{14}{Response components in the reference schema. Examples illustrate the contract, not evaluated outcomes or a fixed mapping from classifier labels to current prompts}{table.caption.30}{}}
+\@writefile{toc}{\contentsline {paragraph}{Visual information and the limits of automatic adaptation}{14}{section*.31}\protected@file@percent }
 \citation{pattyaudit}
 \citation{pattyaudit}
 \citation{pattyaudit}
-\@writefile{toc}{\contentsline {paragraph}{Architecture and persistence}{15}{section*.31}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces (a) Historical Patty processing dependencies \cite  {pattyaudit}: sandbox inputs may bypass stages; approval is recorded but does not gate export. (b) New isolated converter and sidecar, tested on an original synthetic exercise. The sidecar is necessary for the stated preservation obligations and is not a native Patty import format. Neither panel establishes latest-extraction-to-deployment interchange. Diagram code: OpenAI Codex assistance (model version not retained); TikZ rendering.}}{15}{figure.caption.32}\protected@file@percent }
-\newlabel{fig:architecture}{{2}{15}{(a) Historical Patty processing dependencies \cite {pattyaudit}: sandbox inputs may bypass stages; approval is recorded but does not gate export. (b) New isolated converter and sidecar, tested on an original synthetic exercise. The sidecar is necessary for the stated preservation obligations and is not a native Patty import format. Neither panel establishes latest-extraction-to-deployment interchange. Diagram code: OpenAI Codex assistance (model version not retained); TikZ rendering}{figure.caption.32}{}}
-\@writefile{toc}{\contentsline {paragraph}{Execution, failures and export selection}{15}{section*.33}\protected@file@percent }
 \citation{pattyaudit}
+\citation{pattyaudit}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {2.2.5}Human supervision and delivery}{15}{subsubsection.2.2.5}\protected@file@percent }
+\newlabel{sec:workflow}{{2.2.5}{15}{Human supervision and delivery}{subsubsection.2.2.5}{}}
+\@writefile{toc}{\contentsline {paragraph}{Implementation scope}{15}{section*.32}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Architecture and persistence}{15}{section*.33}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Execution, failures and export selection}{15}{section*.35}\protected@file@percent }
+\citation{pattyaudit}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces (a) Historical Patty processing dependencies \cite  {pattyaudit}: sandbox inputs may bypass stages; approval is recorded but does not gate export. (b) New isolated converter and sidecar, tested on an original synthetic exercise. The sidecar is necessary for the stated preservation obligations and is not a native Patty import format. Neither panel establishes latest-extraction-to-deployment interchange. Diagram code: OpenAI Codex assistance (model version not retained); TikZ rendering.}}{16}{figure.caption.34}\protected@file@percent }
+\newlabel{fig:architecture}{{2}{16}{(a) Historical Patty processing dependencies \cite {pattyaudit}: sandbox inputs may bypass stages; approval is recorded but does not gate export. (b) New isolated converter and sidecar, tested on an original synthetic exercise. The sidecar is necessary for the stated preservation obligations and is not a native Patty import format. Neither panel establishes latest-extraction-to-deployment interchange. Diagram code: OpenAI Codex assistance (model version not retained); TikZ rendering}{figure.caption.34}{}}
+\@writefile{toc}{\contentsline {paragraph}{Reproducibility requirements}{16}{section*.36}\protected@file@percent }
 \citation{lincker2023model}
 \citation{lincker2023classification}
 \citation{lasheb2025inforsid}
 \citation{yadav2025}
 \citation{lasheb2026hybrid}
 \citation{lincker2025thesis}
-\@writefile{toc}{\contentsline {paragraph}{Reproducibility requirements}{16}{section*.34}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.3}Verification and methodological implications}{16}{subsection.2.3}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsubsection}{\numberline {2.3.1}Technical evidence and validation boundaries}{16}{subsubsection.2.3.1}\protected@file@percent }
-\newlabel{sec:evaluation}{{2.3.1}{16}{Technical evidence and validation boundaries}{subsubsection.2.3.1}{}}
-\@writefile{toc}{\contentsline {paragraph}{Component-level evidence}{16}{section*.35}\protected@file@percent }
-\@writefile{lot}{\contentsline {table}{\numberline {5}{\ignorespaces Selected source-reported evidence. Scores are not directly comparable across rows. Page references use the cited PDF versions, including repository covers.}}{16}{table.caption.36}\protected@file@percent }
-\newlabel{tab:evidence}{{5}{16}{Selected source-reported evidence. Scores are not directly comparable across rows. Page references use the cited PDF versions, including repository covers}{table.caption.36}{}}
 \citation{lasheb2026hybrid}
 \citation{lasheb2026hybrid}
 \citation{lasheb2026hybrid}
 \citation{lasheb2026hybrid}
-\citation{pattyaudit}
-\@writefile{toc}{\contentsline {paragraph}{Hybrid extraction results}{17}{section*.37}\protected@file@percent }
-\@writefile{lot}{\contentsline {table}{\numberline {6}{\ignorespaces Within-study comparison in the hybrid extraction paper \cite  [Table~1; PDF p.~12]{lasheb2026hybrid}. All configurations are reported on 791 exercises; model names follow the source and require exact checkpoint/API pinning for reproduction.}}{17}{table.caption.38}\protected@file@percent }
-\newlabel{tab:hybrid}{{6}{17}{Within-study comparison in the hybrid extraction paper \cite [Table~1; PDF p.~12]{lasheb2026hybrid}. All configurations are reported on 791 exercises; model names follow the source and require exact checkpoint/API pinning for reproduction}{table.caption.38}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.3}Verification and methodological implications}{17}{subsection.2.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {2.3.1}Technical evidence and validation boundaries}{17}{subsubsection.2.3.1}\protected@file@percent }
+\newlabel{sec:evaluation}{{2.3.1}{17}{Technical evidence and validation boundaries}{subsubsection.2.3.1}{}}
+\@writefile{toc}{\contentsline {paragraph}{Component-level evidence}{17}{section*.37}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {5}{\ignorespaces Selected source-reported evidence. Scores are not directly comparable across rows. Page references use the cited PDF versions, including repository covers.}}{17}{table.caption.38}\protected@file@percent }
+\newlabel{tab:evidence}{{5}{17}{Selected source-reported evidence. Scores are not directly comparable across rows. Page references use the cited PDF versions, including repository covers}{table.caption.38}{}}
+\@writefile{toc}{\contentsline {paragraph}{Hybrid extraction results}{17}{section*.39}\protected@file@percent }
 \newlabel{eq:globalscore}{{2}{17}{Hybrid extraction results}{equation.2}{}}
-\@writefile{toc}{\contentsline {paragraph}{Deterministic parser behavior}{17}{section*.39}\protected@file@percent }
-\newlabel{sec:interfacevalidation}{{2.3.1}{18}{Executed synthetic interface-preservation example}{section*.40}{}}
-\@writefile{toc}{\contentsline {paragraph}{Executed synthetic interface-preservation example}{18}{section*.40}\protected@file@percent }
-\newlabel{sec:exportverification}{{2.3.1}{18}{Structural verification of exported adaptation bodies}{section*.41}{}}
-\@writefile{toc}{\contentsline {paragraph}{Structural verification of exported adaptation bodies}{18}{section*.41}\protected@file@percent }
 \citation{pattyaudit}
-\@writefile{lot}{\contentsline {table}{\numberline {7}{\ignorespaces Bounded structural checks on distinct exported JSON artifacts. Denominators are the retained export cohorts, not source exercises or successful adaptations.}}{19}{table.caption.42}\protected@file@percent }
-\newlabel{tab:exportchecks}{{7}{19}{Bounded structural checks on distinct exported JSON artifacts. Denominators are the retained export cohorts, not source exercises or successful adaptations}{table.caption.42}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {6}{\ignorespaces Within-study comparison in the hybrid extraction paper \cite  [Table~1; PDF p.~12]{lasheb2026hybrid}. All configurations are reported on 791 exercises; model names follow the source and require exact checkpoint/API pinning for reproduction.}}{18}{table.caption.40}\protected@file@percent }
+\newlabel{tab:hybrid}{{6}{18}{Within-study comparison in the hybrid extraction paper \cite [Table~1; PDF p.~12]{lasheb2026hybrid}. All configurations are reported on 791 exercises; model names follow the source and require exact checkpoint/API pinning for reproduction}{table.caption.40}{}}
+\@writefile{toc}{\contentsline {paragraph}{Deterministic parser behavior}{18}{section*.41}\protected@file@percent }
+\newlabel{sec:interfacevalidation}{{2.3.1}{18}{Executed synthetic interface-preservation example}{section*.42}{}}
+\@writefile{toc}{\contentsline {paragraph}{Executed synthetic interface-preservation example}{18}{section*.42}\protected@file@percent }
+\citation{pattyaudit}
+\newlabel{sec:exportverification}{{2.3.1}{19}{Structural verification of exported adaptation bodies}{section*.43}{}}
+\@writefile{toc}{\contentsline {paragraph}{Structural verification of exported adaptation bodies}{19}{section*.43}\protected@file@percent }
 \citation{lasheb2025icalt}
+\@writefile{lot}{\contentsline {table}{\numberline {7}{\ignorespaces Bounded structural checks on distinct exported JSON artifacts. Denominators are the retained export cohorts, not source exercises or successful adaptations.}}{20}{table.caption.44}\protected@file@percent }
+\newlabel{tab:exportchecks}{{7}{20}{Bounded structural checks on distinct exported JSON artifacts. Denominators are the retained export cohorts, not source exercises or successful adaptations}{table.caption.44}{}}
+\@writefile{toc}{\contentsline {paragraph}{Reporting discrepancies and unresolved definitions}{20}{section*.45}\protected@file@percent }
 \citation{yadav2025}
 \citation{lincker2025thesis}
 \citation{lincker2025thesis}
 \citation{pattyaudit}
 \citation{lincker2025thesis,malinplatform}
-\@writefile{toc}{\contentsline {paragraph}{Reporting discrepancies and unresolved definitions}{20}{section*.43}\protected@file@percent }
-\@writefile{toc}{\contentsline {paragraph}{Proposed end-to-end evaluation}{20}{section*.44}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Proposed end-to-end evaluation}{21}{section*.46}\protected@file@percent }
 \citation{wcag22}
 \citation{pacini2023}
 \citation{lincker2025thesis}
 \citation{lincker2023model,lincker2023classification,lasheb2026hybrid,lincker2025thesis}
-\newlabel{eq:acceptance}{{3}{21}{Proposed end-to-end evaluation}{equation.3}{}}
-\@writefile{toc}{\contentsline {subsubsection}{\numberline {2.3.2}Methodological implications and limits}{21}{subsubsection.2.3.2}\protected@file@percent }
-\newlabel{sec:discussion}{{2.3.2}{21}{Methodological implications and limits}{subsubsection.2.3.2}{}}
-\@writefile{toc}{\contentsline {paragraph}{Methodological implications}{21}{section*.45}\protected@file@percent }
 \citation{lincker2025thesis,malinplatform}
 \citation{pattyaudit}
+\newlabel{eq:acceptance}{{3}{22}{Proposed end-to-end evaluation}{equation.3}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {2.3.2}Methodological implications and limits}{22}{subsubsection.2.3.2}\protected@file@percent }
+\newlabel{sec:discussion}{{2.3.2}{22}{Methodological implications and limits}{subsubsection.2.3.2}{}}
+\@writefile{toc}{\contentsline {paragraph}{Methodological implications}{22}{section*.47}\protected@file@percent }
 \citation{lincker2025thesis}
 \citation{gomez2020,pacini2025}
-\@writefile{toc}{\contentsline {paragraph}{Pedagogical fidelity as a non-negotiable target}{22}{section*.46}\protected@file@percent }
-\@writefile{toc}{\contentsline {paragraph}{Generalization and sampling}{22}{section*.47}\protected@file@percent }
-\@writefile{toc}{\contentsline {paragraph}{Reproducibility under source restrictions}{23}{section*.48}\protected@file@percent }
-\@writefile{toc}{\contentsline {paragraph}{Scope and scientific contribution}{23}{section*.49}\protected@file@percent }
-\citation{pattyaudit}
+\@writefile{toc}{\contentsline {paragraph}{Pedagogical fidelity as a non-negotiable target}{23}{section*.48}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Generalization and sampling}{23}{section*.49}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Reproducibility under source restrictions}{23}{section*.50}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Scope and scientific contribution}{24}{section*.51}\protected@file@percent }
 \@writefile{toc}{\contentsline {section}{\numberline {3}Conclusion}{24}{section.3}\protected@file@percent }
+\citation{pattyaudit}
 \citation{anrmalin}
 \bibstyle{elsarticle-num}
 \bibdata{references}
@@ -203,21 +210,25 @@
 \bibcite{m6doc}{{17}{}{{}}{{}}}
 \bibcite{layoutlmv3}{{18}{}{{}}{{}}}
 \bibcite{omnidocbench}{{19}{}{{}}{{}}}
-\bibcite{w3cimages}{{20}{}{{}}{{}}}
-\bibcite{yadav2025}{{21}{}{{}}{{}}}
-\bibcite{donut}{{22}{}{{}}{{}}}
-\bibcite{nougat}{{23}{}{{}}{{}}}
-\bibcite{qti3}{{24}{}{{}}{{}}}
-\bibcite{h5pspec}{{25}{}{{}}{{}}}
-\bibcite{provo}{{26}{}{{}}{{}}}
-\bibcite{epuba11y}{{27}{}{{}}{{}}}
-\bibcite{daisyepub}{{28}{}{{}}{{}}}
-\bibcite{olmocr2}{{29}{}{{}}{{}}}
-\bibcite{geng2023}{{30}{}{{}}{{}}}
-\bibcite{wcag22}{{31}{}{{}}{{}}}
-\bibcite{jsonschemaval}{{32}{}{{}}{{}}}
-\bibcite{lasheb2025inforsid}{{33}{}{{}}{{}}}
-\bibcite{lasheb2025icalt}{{34}{}{{}}{{}}}
-\bibcite{pacini2023}{{35}{}{{}}{{}}}
+\bibcite{mohammed2020bloom}{{20}{}{{}}{{}}}
+\bibcite{holl2024eduquest}{{21}{}{{}}{{}}}
+\bibcite{learnlm2025textbook}{{22}{}{{}}{{}}}
+\bibcite{kaputa2026simstep}{{23}{}{{}}{{}}}
+\bibcite{w3cimages}{{24}{}{{}}{{}}}
+\bibcite{yadav2025}{{25}{}{{}}{{}}}
+\bibcite{donut}{{26}{}{{}}{{}}}
+\bibcite{nougat}{{27}{}{{}}{{}}}
+\bibcite{qti3}{{28}{}{{}}{{}}}
+\bibcite{h5pspec}{{29}{}{{}}{{}}}
+\bibcite{provo}{{30}{}{{}}{{}}}
+\bibcite{epuba11y}{{31}{}{{}}{{}}}
+\bibcite{daisyepub}{{32}{}{{}}{{}}}
+\bibcite{olmocr2}{{33}{}{{}}{{}}}
+\bibcite{geng2023}{{34}{}{{}}{{}}}
+\bibcite{wcag22}{{35}{}{{}}{{}}}
+\bibcite{jsonschemaval}{{36}{}{{}}{{}}}
+\bibcite{lasheb2025inforsid}{{37}{}{{}}{{}}}
+\bibcite{lasheb2025icalt}{{38}{}{{}}{{}}}
+\bibcite{pacini2023}{{39}{}{{}}{{}}}
 \providecommand\NAT@force@numbers{}\NAT@force@numbers
-\gdef \@abspage@last{28}
+\gdef \@abspage@last{29}

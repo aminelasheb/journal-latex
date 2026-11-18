@@ -1,0 +1,1328 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<title>EduQuest: Lecture Texts and Questions for Higher Education</title>
+<meta content="EduQuest: Lecture Texts and Questions for Higher Education" name="citation_title"/>
+<meta content="Holl, Oliver" name="citation_author"/>
+<meta content="Cunha, Filipe Szolnoky" name="citation_author"/>
+<meta content="Streuli, David" name="citation_author"/>
+<meta content="Laborie, Timothé" name="citation_author"/>
+<meta content="2024" name="citation_publication_date"/>
+<meta content="Proceedings of the 17th International Conference on Educational Data Mining" name="citation_conference_title"/>
+<meta content="849" name="citation_firstpage"/>
+<meta content="856" name="citation_lastpage"/>
+<meta content="https://educationaldatamining.org/edm2024/proceedings/2024.EDM-posters.97/2024.EDM-posters.97.pdf" name="citation_pdf_url"/>
+<meta content="10.5281/zenodo.12729970" name="citation_doi"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta charset="utf-8"/>
+<link href="../iedms.css" rel="stylesheet" type="text/css"/>
+<script defer="" src="../table_sizer.js"></script>
+
+<script>
+            MathJax = {
+                loader: {
+                    load: ['[tex]/textmacros']
+                },
+                tex: {
+                    tags: 'ams',
+                    macros: {
+                        bm: ["\\boldsymbol{#1}", 1],
+                        textsc: [
+                            '\\style{font-variant-caps: small-caps}{\\text{#1}}', 1
+                        ],
+                        relax: '',
+                        mathds: ["{\\mathbb \#1}", 1],
+                        mathbbm: ["{\\mathbb \#1}", 1]
+                    },
+                    packages: {'[+]': ['textmacros']}
+                }
+            }
+        </script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+<header class="paper-header"><a href="../index.html">&larr; All papers</a>
+<a class="pdf-link" href="./2024.EDM-posters.97.pdf">pdf</a>
+<a class="bib-link" href="./2024.EDM-posters.97.bib">bib</a>
+<a class="doi-link" href="https://doi.org/10.5281/zenodo.12729970">doi</a>
+</header>
+<main class="paper-contents" role="main">
+<div class="center">
+<!-- l. 138 --><p class="noindent">
+</p><!-- l. 138 --><div class="Paper-Title"><span class="phvb8t-x-x-180">EduQuest: Lecture Texts and Questions for Higher
+Education</span>
+</div>
+<!-- tex4ht:inline --><div class="all-authors"><div class="author-chunk"><div class="Author">Oliver Holl<sup class="textsuperscript">0</sup> </div><div class="Affiliations">ETH Zürich</div><div class="E-Mail">oholl@ethz.ch </div></div><div class="author-chunk"><div class="Author">Filipe Szolnoky Cunha<sup class="textsuperscript">0</sup> </div><div class="Affiliations">ETH Zürich</div><div class="E-Mail">fpaesde@ethz.ch </div></div><div class="author-chunk"><div class="Author">David Streuli</div><div class="Affiliations">ETH Zürich</div><div class="E-Mail">dstreuli@ethz.ch </div></div><div class="author-chunk"><div class="Author">Timothé Laborie</div><div class="Affiliations">ETH Zürich</div><div class="E-Mail">tlaborie@ethz.ch </div></div></div><!-- tex4ht:inline --><!-- tex4ht:inline -->
+<!-- tex4ht:inline --><!-- tex4ht:inline -->
+</div>
+<!-- l. 138 --><p class="noindent"></p><div class="float">
+<div class="center">
+<!-- l. 138 --><p class="noindent">
+</p><!-- l. 138 --></div>
+</div>
+<!-- l. 140 --><h1 class="not-numbered AbstractHeading"><strong class="ptmb8t-x-x-120">ABSTRACT</strong>
+</h1><!-- l. 141 --><p class="noindent">Question generation (QG) techniques carry great educational
+potential for producing various learning materials and
+measuring student understanding. However, existing datasets for
+building QG approaches predominantly feature simpler
+texts and exercises aimed at a younger audience, which
+engage little higher-order thinking, thereby limiting their
+suitability for developing question-generation tools tailored to
+higher education. Additionally, they often originate from
+only one or two sources, resulting in low diversity and
+variety. We introduce <span class="aecsc-10x-x-90">E<span class="small-caps">du</span>Q<span class="small-caps">uest</span></span>, which directly addresses
+these limitations by integrating a collection of open-source
+textbooks, lesson notes, tests, and exercises for higher
+education from OpenStax and OpenText, MIT OCW, CK12,
+and KhanAcademy, combining diverse learning materials
+and teaching methodologies from various disciplines and
+educators.
+</p><!-- l. 146 --><p class="noindent">Moreover, the dataset provides various meta-features, such as
+question types and Bloom’s taxonomy levels, allowing
+customized question generation to accommodate instructor
+needs. Experimental results prove that models trained on
+<span class="aecsc-10x-x-90">E<span class="small-caps">du</span>Q<span class="small-caps">uest</span> </span>can generate high-quality and educationally useful
+questions relevant to the material.
+</p><!-- l. 150 --><p class="noindent">
+</p><!-- l. 150 --><h1 class="not-numbered KeywordsHeading"><strong class="ptmb8t-x-x-120">Keywords</strong>
+</h1><!-- l. 150 --><div class="Keywords">Dataset, Education, Machine Learning, Natural Language
+Processing
+</div><!-- l. 152 --><p class="noindent">
+</p><!-- l. 153 --><h1 class="not-numbered"><strong class="ptmb8t-x-x-120">1.  INTRODUCTION</strong>
+</h1><!-- l. 154 --><p class="noindent">Education research has demonstrated that active learning is the
+most efficient method of learning <span class="cite">[<a href="#XPrince2004DoesAL">16</a>]</span>. In this context,
+high-quality questions play a crucial role in enabling learners to
+gauge their understanding of subjects and trigger critical
+thinking accurately.
+</p><!-- l. 156 --><p class="noindent">Moreover, prior research has also established that the number of
+questions learners receive regarding a specific knowledge concept
+is directly linked to the efficiency of retaining that knowledge
+<span class="cite">[<a href="#Xdoi_10.1111_j.1467-9280.1993.tb00571.x">1</a>]</span>, further motivating the need for the generation of complex
+problems.
+</p><!-- l. 158 --><p class="noindent">Creating well-designed questions can be a demanding and
+time-intensive task. Educators must employ various question
+types with different difficulty levels to tailor questions and
+exercises to their students’ needs. Additionally, questions and
+exercises should be clear and logically structured to enable
+students to focus on the task at hand while being distinctive
+and challenging enough to prompt them to think critically
+about what they know and how to apply it, which is especially
+important in higher education.
+</p><!-- l. 162 --><p class="noindent">To address this challenge, we propose a comprehensive
+novel dataset and provide a tool built with this dataset
+capable of generating complex questions from educational
+texts.                                              </p><!-- l. 164 --><p class="noindent">There are three main key limitations in existing datasets for
+                                                  educational question generation and summarization that this
+                                                  dataset aims to address: Limited diversity/topics, not being
+                                                  specifically designed for educational purposes and being
+                                                  composed of simple questions that do not require higher-order
+                                                  cognitive skills to solve, only requiring lookups on the
+                                                  text.
+                                                  </p><!-- l. 166 --><p class="noindent">The issue of limited diversity is prevalent. Most question-answering
+                                                  datasets, such as SQuAD <span class="cite">[<a href="#Xsquad">18</a>]</span>, are collected solely from a few
+                                                  sources, such as Wikipedia, resulting in a constrained topic
+                                                  range and a homogeneous writing style. Similarly, many existing
+                                                  educational text datasets lack diversity as they, too, originate
+                                                  only from a single or a handful of sources, restricting the
+                                                  breadth of topics and styles.
+                                                  </p><!-- l. 168 --><p class="noindent">The second limitation concerns the Purpose of Design.
+                                                  SQuAD <span class="cite">[<a href="#Xsquad">18</a>]</span>, and TriviaQA <span class="cite">[<a href="#Xtriviaq">10</a>]</span>, for instance, were not
+                                                  explicitly crafted with an educational aim in mind, leading to
+                                                  limited usefulness in the educational context due to the
+                                                  inherent differences to educational texts, exercises, and
+                                                  questions.
+                                                  </p><!-- l. 170 --><p class="noindent">Lastly, most existing datasets only contain simple questions,
+                                                  which do not require higher-order cognitive skills. These
+                                                  questions generally only require the student to remember or
+                                                  look up the answer in the text, failing to emulate the complexity
+                                                  and challenge of questions that engage the user to think about
+                                                  the subject, typically found in higher educational exams and
+                                                  textbooks.
+                                                  </p><!-- l. 172 --><p class="noindent">We thus present <em class="aeti9-">EduQuest</em>, a comprehensive novel dataset that
+                                                  expands the scope of educational question generation datasets
+                                                  to encompass higher educational texts. By carefully gathering
+                                                  lecture-question pairs authored by domain experts from
+                                                  OpenStax, OpenText, MIT OCW, CK12, and KhanAcademy,
+                                                  <em class="aeti9-">EduQuest </em>offers a collection of 76008 lesson documents, along
+                                                  with 68248 corresponding questions and exercises. This
+                                                  extensive compilation covers various subjects, such as STEM,
+                                                  social sciences, and more, while incorporating elementary
+                                                  questions, targeting basic reading comprehension, and complex
+                                                  questions requiring higher-order cognitive skills and idea
+                                                  association. In addition, <em class="aeti9-">EduQuest </em>also provides the difficulty
+                                                  and question type classification in the revised Bloom’s
+                                                  Taxonomy <span class="cite">[<a href="#Xbloom2020taxonomy">3</a>]</span>.
+                                                  </p><!-- l. 174 --><p class="noindent">We trained and evaluated state-of-the-art networks with proven
+                                                  performances on question generation and summarization tasks
+                                                  to demonstrate the <em class="aeti9-">EduQuest’s </em>effectiveness in training deep
+                                                  learning models to perform the QG task on higher-learning
+                                                  lesson texts. The results indicate that the QG models learned to
+                                                  generate diverse, high-quality questions and exercises from
+                                                  complex higher educational texts.
+                                                  </p><!-- l. 177 --><p class="noindent">
+</p><!-- l. 177 --><h1 class="not-numbered"><strong class="ptmb8t-x-x-120">2.  RELATED WORK</strong>
+</h1><!-- l. 178 --><p class="noindent"></p><div class="float" id="comparison-of-eduquest-with-related-datasets-by-number-of-lectures-questions-and-by-how-advanced-the-materials-are-highestlevel-indicates-the-most-advanced-educational-level-lessons-present-in-the-dataset"><div class="tabular"> <table class="tabular"><caption>
+Table 1: Comparison of EduQuest with related datasets, by number of lectures, questions, and by how advanced the materials
+are. Highest_level indicates the most advanced educational level lessons present in the dataset
+</caption><colgroup><col/><col/><col/><col/></colgroup><thead><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:center;"> </td><th class="td11" style="white-space:nowrap; text-align:center;"> Lessons/Books  </th><th class="td11" style="white-space:nowrap; text-align:center;"> Questions  </th><th class="td11" style="white-space:nowrap; text-align:left;"> Highest_level        </th>
+</tr></thead><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:center;"> <strong class="aeb10-x-x-90">EduQuest    </strong></td><td class="td11" style="white-space:nowrap; text-align:center;"> <strong class="aeb10-x-x-90">76008        </strong></td><td class="td11" style="white-space:nowrap; text-align:center;">   68248    </td><td class="td11" style="white-space:nowrap; text-align:left;"> <strong class="aeb10-x-x-90">graduate-school     </strong></td>
+</tr><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:center;">  LearningQ   </td><td class="td11" style="white-space:nowrap; text-align:center;">     10841        </td><td class="td11" style="white-space:nowrap; text-align:center;"> <strong class="aeb10-x-x-90">231470    </strong></td><td class="td11" style="white-space:nowrap; text-align:left;"> high-school          </td>
+</tr><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:center;"> FairytaleQA  </td><td class="td11" style="white-space:nowrap; text-align:center;">      278         </td><td class="td11" style="white-space:nowrap; text-align:center;">   10580    </td><td class="td11" style="white-space:nowrap; text-align:left;"> elementary-school  </td>
+</tr><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:center;"> SixthGrader  </td><td class="td11" style="white-space:nowrap; text-align:center;">      1076        </td><td class="td11" style="white-space:nowrap; text-align:center;">   26260    </td><td class="td11" style="white-space:nowrap; text-align:left;"> elementary-school  </td>
+</tr></table> </div>
+</div>
+<p>
+</p><!-- l. 194 --><h2 class="not-numbered"><strong class="ptmb8t-x-x-120">2.1  General Datasets for Question Generation</strong>
+</h2><!-- l. 195 --><p class="noindent"><strong class="aeb10-x-x-90">Squad </strong><span class="cite">[<a href="#Xsquad">18</a>]</span> is a dataset composed of questions generated by
+online crowdworkers and can always be answered by simple
+lookups on the accompanying text. Despite its breadth of topics,
+the questions may not be the quality one would expect from a
+teacher or lecturer, belonging primarily to the lowest levels of
+the revised Bloom’s Taxonomy, Remembering, and factual
+knowledge. Similarly, <strong class="aeb10-x-x-90">TriviaQA </strong><span class="cite">[<a href="#Xtriviaq">10</a>]</span> is composed of questions
+taken from online trivia websites, suitable for accessing
+knowledge over a wide range of subjects but not usable for
+educational purposes.
+</p><!-- l. 198 --><p class="noindent">
+</p><!-- l. 198 --><h2 class="not-numbered"><strong class="ptmb8t-x-x-120">2.2  Educational Datasets for Question Generation</strong>
+</h2><!-- l. 199 --><p class="noindent">The <strong class="aeb10-x-x-90">Textbook Question Answering </strong>(TQA) dataset <span class="cite">[<a href="#Xsixthgrader">11</a>]</span>, launched
+by the Allen Institute for AI in 2017, is an extensive dataset
+tailored for research in Multi-Modal Machine Comprehension
+(M3C). This dataset, while comprehensive and of high quality,
+is primarily derived from middle school science curricula.
+While the TQA dataset is a valuable resource for middle
+school-level education, its utility for higher education is
+limited. The questions’ simplicity and the lessons’ elementary
+nature make them less applicable to advanced educational
+settings. Similarly, <strong class="aeb10-x-x-90">ScienceQA </strong><span class="cite">[<a href="#XscienceQA">15</a>]</span> suffers from similar
+issues.
+</p><!-- l. 202 --><p class="noindent"><strong class="aeb10-x-x-90">LearningQ </strong><span class="cite">[<a href="#XLearningQAL">5</a>]</span> is a popular educational question
+generation dataset, built from data from Khan
+Academy<span class="footnote-mark"><a href="#fn1x0" id="fn1x0-bk"><sup class="textsuperscript">1</sup></a></span> and
+TED-Ed<span class="footnote-mark"><a href="#fn2x0" id="fn2x0-bk"><sup class="textsuperscript">2</sup></a></span>.
+Their variability is limited despite covering a broad spectrum of
+subjects since their questions come from only two sources.
+Furthermore, while it contains high-quality questions designed
+by educational experts from TED-Ed, these questions’
+corresponding lecture texts are transcripts from videos
+which are often different in nature from educational texts
+created specifically for learning via text, such as textbooks or
+lecture notes. The vast majority of questions are a collection
+of the audience’s comments on the videos and articles
+that included a question mark. Many of which are not
+directly relevant to the corresponding lesson. Moreover, in its
+current state, and unlike <em class="aeti9-">EduQuest</em>, it is challenging to use
+LearningQ in a plug-and-play fashion due to the substantial
+amount of noise in the form of unprocessed texts filled
+with escape characters and markdown syntax or emoji
+codes.
+</p><!-- l. 205 --><p class="noindent"><strong class="aeb10-x-x-90">FairyTaleQA </strong><span class="cite">[<a href="#Xfairy">21</a>]</span> consists of over 10k explicit and implicit
+question-and-answer pairs associated with children’s stories.
+The quality of the questions in this dataset is very high because
+education experts crafted them, and the dataset is a valuable
+addition to the field. However, because the questions were
+specifically designed for young readers, they are primarily
+composed of easy-to-grasp language and words, and the texts
+and questions lack the complexity found in texts and questions
+for higher education levels.                              </p><!-- l. 211 --><p class="noindent"><em class="aeti9-">EduQuest </em>addresses these issues by combining educational texts
+                                                  designed by education experts for higher education topics from
+                                                  different sources, ensuring quality and fidelity.
+                                                  </p><!-- l. 213 --><p class="noindent">
+</p><!-- l. 213 --><h1 class="not-numbered"><strong class="ptmb8t-x-x-120">3.  THE EDUQUEST DATASET</strong>
+</h1><!-- l. 251 --><p class="noindent">
+</p><!-- l. 251 --><h2 class="not-numbered"><strong class="ptmb8t-x-x-120">3.1  Source Texts</strong>
+</h2><!-- l. 252 --><p class="noindent"><em class="aeti9-">EduQuest </em>drew upon five diverse and resource-rich repositories:
+                                                  OpenStax, OpenText, MIT OpenCourseWare (OCW), Khan
+                                                  Academy, and CK-12. These data sources were selected for their
+                                                  comprehensive coverage across various academic disciplines and
+                                                  commitment to open-access education. This unique blend of
+                                                  resources not only enhances the robustness of our dataset but
+                                                  also caters to diverse learning styles and educational needs.
+                                                  Each data source has unique properties that influence
+                                                  the educational content’s type, format, and style. The
+                                                  characteristics of these sources provide our dataset with a rich
+                                                  and diverse range of educational texts, questions, and exercises.
+                                                  A general level comparison between <em class="aeti9-">EduQuest </em>and other related
+                                                  datasets in shown in Table <a href="#comparison-of-eduquest-with-related-datasets-by-number-of-lectures-questions-and-by-how-advanced-the-materials-are-highestlevel-indicates-the-most-advanced-educational-level-lessons-present-in-the-dataset">1<!-- tex4ht:ref: LitComparison  --></a>.
+                                                  </p><!-- l. 256 --><p class="noindent">
+</p><!-- l. 256 --><h3 class="not-numbered"> <span class="ptmri8t-x-x-110">3.1.1  OpenStax</span>
+</h3><!-- l. 257 --><p class="noindent">OpenStax<span class="footnote-mark"><a href="#fn3x0" id="fn3x0-bk"><sup class="textsuperscript">3</sup></a></span>
+                                                  is a nonprofit educational initiative based at Rice University
+                                                  that publishes high-quality, peer-reviewed, openly licensed
+                                                  textbooks for college and high school courses. Their textbooks
+                                                  cover a wide range of subjects, including STEM, social sciences,
+                                                  and others. For <em class="aeti9-">EduQuest</em>, we filter their books based on their
+                                                  complexity and suitability for high school level and up, available
+                                                  for each OpenStax textbook. Simultaneously we selected texts
+                                                  rich in textual context, and we removed subjects for which the
+                                                  majority of problems were equation-based with little or no
+                                                  textual context, such as Calculus and Algebra. Due to the
+                                                  excellent quality of the textbooks, which were meticulously
+                                                  designed for both self-study and instructional use, they are
+                                                  richly structured with clear formatting, which allowed us to
+                                                  mark many of the question types — in addition to the
+                                                  presence of questions at the end of sections, many of the
+                                                  textbooks also include questions at the end of chapters, and
+                                                  spanning the entire textbook, as well as summaries and key
+                                                  terms which results in a versatile and diverse dataset of
+                                                  lesson and question pairs for modular and specific use
+                                                  cases.
+                                                  </p><!-- l. 261 --><p class="noindent">
+</p><!-- l. 261 --><h3 class="not-numbered"> <span class="ptmri8t-x-x-110">3.1.2  OpenTextBC</span>
+</h3><!-- l. 262 --><p class="noindent">OpenTextBC<span class="footnote-mark"><a href="#fn4x0" id="fn4x0-bk"><sup class="textsuperscript">4</sup></a></span>
+                                                  is a project of the British Columbia Ministry of Advanced
+Education, Skills, and Training that provides free, open-source
+textbooks for post-secondary courses, with textbooks covering a
+variety of subjects, including STEM, practical skills, and others.
+Many of these textbooks also included learning objectives which
+were marked and extracted. The practical skill textbooks
+add valuable subject and style variety to <em class="aeti9-">EduQuest </em>lesson
+texts.
+</p><!-- l. 268 --><p class="noindent">
+</p><!-- l. 268 --><h3 class="not-numbered"> <span class="ptmri8t-x-x-110">3.1.3  KhanAcademy</span>
+</h3><!-- l. 269 --><p class="noindent">Khan Academy<span class="footnote-mark"><a href="#fn5x0" id="fn5x0-bk"><sup class="textsuperscript">5</sup></a></span>
+is a non-profit educational organization that offers free,
+personalized learning resources for all ages, covering math,
+science, computer programming, history, art history, and
+economics. The Khan Academy lessons and questions were
+sourced from the LearningQ dataset, which initially did not
+include instructor-posed questions but only lessons and
+comments from users that included a question mark. Upon
+careful analysis, however, we found that many of the lessons
+were noisy, containing embedded instructor questions that could
+be processed and extracted from the lesson narratives. This
+meticulous process resulted in higher-quality questions and
+lesson pairs with clear separation. The post-processing also
+included removing artifacts and useless questions, as we found
+the learner comments to be often not relevant or of high quality,
+and have not included or processed them. Orphaned lessons
+without associated questions were flagged as such but not
+deleted. Lessons and texts for high school were marked,
+enabling flexible selection for additional research and use
+purposes.
+</p><!-- l. 275 --><p class="noindent">
+</p><!-- l. 275 --><h3 class="not-numbered"> <span class="ptmri8t-x-x-110">3.1.4  MIT OpenCourseware (OCW)</span>
+</h3><!-- l. 276 --><p class="noindent">MIT OCW<span class="footnote-mark"><a href="#fn6x0" id="fn6x0-bk"><sup class="textsuperscript">6</sup></a></span>
+is a free, publicly accessible, and openly-licensed digital
+collection of high-quality teaching and learning materials from
+the Massachusetts Institute of Technology, covering the entire
+MIT curriculum. The materials include lecture videos, written
+assignments, lecture notes, problem sets with solutions, and
+exams with solutions. After scraping the contents of MIT OCW,
+we obtain the unprocessed text corresponding to 6529
+lectures, that contain either assignments, exams, or both.
+Afterward, we post-process the acquired assignments and exams
+to find the questions using GPT-3.5, and analyzed the
+results to make sure they were consistent with the source
+texts, manually extracting other relevant questions that
+were missing. GPT-3.5 was used because questions and
+exercises in OCW were not as easily separable as with the
+other texts because OCW only provides the questions
+together in a single document. Given their nature, the
+scraped questions from OCW are significantly more involved
+than the ones previously obtained, often having several
+interlinked subquestions (Appendix <a href="#x1-68r2">B<!-- tex4ht:ref: QA  --></a>). The exam questions are
+self-contained with respect to the lecture material, whereas
+the assignment questions might be more challenging and
+involved.                                           </p><!-- l. 282 --><p class="noindent">
+</p><!-- l. 282 --><h3 class="not-numbered"> <span class="ptmri8t-x-x-110">3.1.5  CK12</span>
+</h3><!-- l. 283 --><p class="noindent">CK-12<span class="footnote-mark"><a href="#fn7x0" id="fn7x0-bk"><sup class="textsuperscript">7</sup></a></span>
+                                                  is a non-profit organisation dedicated to increasing access to
+                                                  high-quality educational materials for K-12 students worldwide.
+                                                  It offers free, standards-aligned, open content in STEM subjects
+                                                  (Science, Technology, Engineering, and Math). To ensure the
+                                                  relevance of the CK-12 books for <em class="aeti9-">EduQuest</em>, a filtering process
+                                                  was applied, retaining only questions suitable for high-school
+                                                  level and above.
+                                                  </p><!-- l. 285 --><p class="noindent">
+</p><!-- l. 285 --><h2 class="not-numbered"><strong class="ptmb8t-x-x-120">3.2  Question Annotation</strong>
+</h2><!-- l. 287 --><p class="noindent"><strong class="aeb10-x-x-90">EduQuest </strong>includes meta-features to allow for more variance in
+                                                  the question-generation process. It has been shown <span class="cite">[<a href="#Xdu2020leveraging">7</a>]</span> that
+                                                  these features can improve the performance of models in
+                                                  question generation and question-answering, thus motivating
+                                                  this decision.
+                                                  </p><!-- l. 289 --><p class="noindent">In order to facilitate generating specific types of questions, thus
+                                                  providing more flexibility in the question generation process,
+                                                  most questions in <em class="aeti9-">EduQuest </em>are labeled with their respective
+                                                  question type. <strong class="aeb10-x-x-90">Multiple Choice </strong>questions present test takers
+                                                  with a problem and a set of possible answers, with only one
+                                                  being correct. The task is thus to find the correct statement
+                                                  amongst the wrong ones. <strong class="aeb10-x-x-90">True or False </strong>questions consist of one
+                                                  statement and ask test takers whether that statement
+                                                  is right or wrong regarding the source lecture. <strong class="aeb10-x-x-90">Fill the
+                                                  Blank </strong>questions present the test taker with an incomplete
+                                                  sentence and ask the user to complete it with information
+                                                  present in the source lecture. These types of questions have
+                                                  an intersection with multiple-choice questions. <strong class="aeb10-x-x-90">Concept</strong>
+                                                  questions are straightforward, usually requiring the test taker
+                                                  to recall a definition or phrase in the source document.
+                                                  <strong class="aeb10-x-x-90">Open Ended </strong>questions typically require a longer answer
+                                                  than the other four question types. Open-ended questions
+                                                  are those that allow someone to give a free-form answer,
+                                                  requiring students to either reexamine text evidence or extend
+                                                  their own thinking. The labeling was conducted manually,
+                                                  either by the authors of the source text or afterward during
+                                                  the dataset processing. These labels allow for generating
+                                                  various question types that target different skills so that
+                                                  the models trained on this dataset can also increase their
+                                                  variety.
+                                                  </p><!-- l. 297 --><p class="noindent">Furthermore, every question present in the dataset also
+                                                  has been classified in the <strong class="aeb10-x-x-90">cognitive process </strong>and <strong class="aeb10-x-x-90">knowledge</strong>
+                                                  dimensions of the revised Bloom’s taxonomy <span class="cite">[<a href="#Xbloom2020taxonomy">3</a>, <a href="#Xkrathwohl2002revision">12</a>]</span>, indicating
+                                                  the expected learning objectives of each question among two
+                                                  dimensions. In the cognitive process dimension, each question is
+                                                  classified into the categories increasing in cognitive complexity
+                                                  described below. <strong class="aeb10-x-x-90">Remember </strong>questions require the test taker to
+                                                  retrieve relevant knowledge from long-term memory - usually a
+                                                  direct concept or definition, with <strong class="aeb10-x-x-90">Understand </strong>questions asking
+                                                  the user to construct meaning from some source text. <strong class="aeb10-x-x-90">Apply</strong>
+                                                  problems, on the other hand, ask the test taker to apply some
+                                                  method directly explained in the source text. <strong class="aeb10-x-x-90">Analyze </strong>questions
+ask to break material into foundational parts and determine
+how parts relate to one another and the overall structure or
+purpose. Being more complex, <strong class="aeb10-x-x-90">Evaluate </strong>require the test
+taker to judge based on criteria and standards. At last,
+<strong class="aeb10-x-x-90">Create </strong>problems are the most complex from a cognitive
+standpoint, requiring test takers to combine elements to
+form a coherent whole, reorganize into a new pattern or
+structure.
+</p><!-- l. 300 --><p class="noindent">The knowledge dimension has four categories. <strong class="aeb10-x-x-90">Factual </strong>(elementary
+knowledge) <strong class="aeb10-x-x-90">conceptual </strong>(principles, theories and models)
+<strong class="aeb10-x-x-90">procedural </strong>(algorithmic or technical) <strong class="aeb10-x-x-90">metacognitive </strong>(knowledge
+of cognition). This labeling was done using GPT 3.5 (Appendix
+<a href="#x1-68r2">B<!-- tex4ht:ref: QA  --></a>).
+</p><!-- l. 302 --><p class="noindent">Depending on the source of the lecture, questions might also
+have an accompanying answer in the source text, a summary, or
+their respective learning objectives, that is, an overview
+of what the student should know after going through a
+lecture. Despite not being relevant for our current use
+case, we believe this to be a powerful tool that can be
+used when training future models on other tasks. By using
+these metafeatures, fine-tuning models on <em class="aeti9-">EduQuest </em>allows
+for customization of the generated questions in a simple
+manner.
+</p><!-- l. 304 --><p class="noindent">
+</p><!-- l. 304 --><h2 class="not-numbered"><strong class="ptmb8t-x-x-120">3.3  Dataset Statistics</strong>
+</h2><!-- l. 306 --><p class="noindent"><em class="aeti9-">EduQuest </em>is composed of 68248 questions coming from 76008
+lectures. Out of these, 162 questions also have provided answers,
+and for all questions, the question type is present. Regarding
+the questions’ classifications in the revised Bloom’s taxonomy
+categories, questions from CK12, OpenText, and OpenStax tend
+to be simpler and more direct than their counterparts from
+OCW and Khan Academy, both in their number of words and
+sentences, as shown in Table <a href="#description-of-the-lengths-of-lectures-and-questions-extracted-from-the-scraped-websites-by-number-of-words-and-sentences">3<!-- tex4ht:ref: stats  --></a> but also regarding their
+respective Bloom’s taxonomy.
+</p><!-- l. 308 --><p class="noindent"></p><div class="float"><div class="tabular"> <table class="tabular"><caption>
+Table 2: Overview of the cognitive process and knowledge
+dimensions (Factual - Fact, Procedural - Pro, MetaCognitive
+- MC and Conceptual - Concept) in <em class="aebxti-10x-x-90">EduQuest</em>.
+</caption><colgroup><col/><col/><col/><col/><col/></colgroup><thead><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:center;"> </td><th class="td11" style="white-space:nowrap; text-align:center;">  Fact   </th><th class="td11" style="white-space:nowrap; text-align:center;">  Pro  </th><th class="td11" style="white-space:nowrap; text-align:center;"> MC  </th><th class="td11" style="white-space:nowrap; text-align:left;"> Concept  </th>
+</tr></thead><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:center;">   Analyzing     </td><td class="td11" style="white-space:nowrap; text-align:center;"> 11276  </td><td class="td11" style="white-space:nowrap; text-align:center;"> 1798  </td><td class="td11" style="white-space:nowrap; text-align:center;"> 131  </td><td class="td11" style="white-space:nowrap; text-align:left;"> 1489       </td>
+</tr><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:center;"> Understanding  </td><td class="td11" style="white-space:nowrap; text-align:center;"> 22170  </td><td class="td11" style="white-space:nowrap; text-align:center;"> 1503  </td><td class="td11" style="white-space:nowrap; text-align:center;"> 157  </td><td class="td11" style="white-space:nowrap; text-align:left;"> 6998       </td>
+</tr><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:center;">   Evaluating    </td><td class="td11" style="white-space:nowrap; text-align:center;">  3592   </td><td class="td11" style="white-space:nowrap; text-align:center;">  542   </td><td class="td11" style="white-space:nowrap; text-align:center;"> 409  </td><td class="td11" style="white-space:nowrap; text-align:left;"> 645        </td>
+</tr><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:center;">    Applying     </td><td class="td11" style="white-space:nowrap; text-align:center;">  2995   </td><td class="td11" style="white-space:nowrap; text-align:center;"> 5424  </td><td class="td11" style="white-space:nowrap; text-align:center;">  55   </td><td class="td11" style="white-space:nowrap; text-align:left;"> 1168       </td>
+</tr><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:center;">  Remembering  </td><td class="td11" style="white-space:nowrap; text-align:center;">  1430   </td><td class="td11" style="white-space:nowrap; text-align:center;">  344   </td><td class="td11" style="white-space:nowrap; text-align:center;">  36   </td><td class="td11" style="white-space:nowrap; text-align:left;"> 8844       </td>
+</tr><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:center;">    Creating      </td><td class="td11" style="white-space:nowrap; text-align:center;">  1169   </td><td class="td11" style="white-space:nowrap; text-align:center;">  915   </td><td class="td11" style="white-space:nowrap; text-align:center;"> 214  </td><td class="td11" style="white-space:nowrap; text-align:left;"> 156        </td>
+</tr></table> </div>
+</div>
+<!-- l. 326 --><p class="noindent"></p><div class="float" id="description-of-the-lengths-of-lectures-and-questions-extracted-from-the-scraped-websites-by-number-of-words-and-sentences"><div class="tabular"> <table class="tabular"><caption>
+Table 3: Description of the lengths of lectures and questions
+extracted from the scraped websites by number of words and
+sentences.
+</caption><colgroup><col/><col/><col/><col/></colgroup><thead><tr style="vertical-align:baseline;"><th class="td11" style="white-space:nowrap; text-align:left;"> Website      </th><th class="td11" style="white-space:nowrap; text-align:left;"> Type        </th><th class="td11" style="white-space:nowrap; text-align:right;"> Avg #Words  </th><th class="td11" style="white-space:nowrap; text-align:right;"> Avg #Sent.  </th>
+</tr></thead><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:left;"> CK12          </td><td class="td11" style="white-space:nowrap; text-align:left;"> Lecture     </td><td class="td11" style="white-space:nowrap; text-align:right;">        570.7  </td><td class="td11" style="white-space:nowrap; text-align:right;">        37.8  </td></tr><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:left;"> CK12 </td><td class="td11" style="white-space:nowrap; text-align:left;"> Questions </td><td class="td11" style="white-space:nowrap; text-align:right;"> 12.4 </td><td class="td11" style="white-space:nowrap; text-align:right;"> 1.1</td>
+</tr><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:left;"> Khan Acad.  </td><td class="td11" style="white-space:nowrap; text-align:left;"> Lecture     </td><td class="td11" style="white-space:nowrap; text-align:right;">         45.2  </td><td class="td11" style="white-space:nowrap; text-align:right;">         2.4  </td></tr><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:left;"> Khan Acad. </td><td class="td11" style="white-space:nowrap; text-align:left;"> Questions </td><td class="td11" style="white-space:nowrap; text-align:right;"> 10.3 </td><td class="td11" style="white-space:nowrap; text-align:right;"> 1.3</td>
+</tr><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:left;"> MIT OCW   </td><td class="td11" style="white-space:nowrap; text-align:left;"> Lecture     </td><td class="td11" style="white-space:nowrap; text-align:right;">        773.5  </td><td class="td11" style="white-space:nowrap; text-align:right;">        29.9  </td>
+</tr><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:left;"> MIT OCW   </td><td class="td11" style="white-space:nowrap; text-align:left;"> Questions  </td><td class="td11" style="white-space:nowrap; text-align:right;">         44.9  </td><td class="td11" style="white-space:nowrap; text-align:right;">         3.3  </td>
+</tr><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:left;"> Openstax     </td><td class="td11" style="white-space:nowrap; text-align:left;"> Lecture     </td><td class="td11" style="white-space:nowrap; text-align:right;">       1625.5  </td><td class="td11" style="white-space:nowrap; text-align:right;">        75.3  </td>
+</tr><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:left;"> Openstax     </td><td class="td11" style="white-space:nowrap; text-align:left;"> Questions  </td><td class="td11" style="white-space:nowrap; text-align:right;">         30.9  </td><td class="td11" style="white-space:nowrap; text-align:right;">         2.4  </td>
+</tr><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:left;"> Opentext     </td><td class="td11" style="white-space:nowrap; text-align:left;"> Lecture     </td><td class="td11" style="white-space:nowrap; text-align:right;">       1096.5  </td><td class="td11" style="white-space:nowrap; text-align:right;">        56.7  </td>
+</tr><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:left;"> Opentext     </td><td class="td11" style="white-space:nowrap; text-align:left;"> Questions  </td><td class="td11" style="white-space:nowrap; text-align:right;">         28.0  </td><td class="td11" style="white-space:nowrap; text-align:right;">         2.1  </td>
+</tr></table> </div>
+</div>
+<p>
+</p><!-- l. 344 --><h1 class="not-numbered"><strong class="ptmb8t-x-x-120">4.  EXPERIMENTS</strong>
+</h1><!-- l. 345 --><p class="noindent">
+</p><!-- l. 345 --><h2 class="not-numbered"><strong class="ptmb8t-x-x-120">4.1  Baseline Models</strong>
+</h2><!-- l. 346 --><p class="noindent">We investigated the suitability of <em class="aeti9-">EduQuest </em>for training
+State-of-the-Art (SOTA) Neural Networks on the Question
+Generation and Summarization tasks.
+</p><!-- l. 348 --><p class="noindent">Additionally, we provide an online tool through which the
+reader can input custom text to interact with these models,
+illustrating their potential in practical applications. While
+flexible training is possible with <em class="aeti9-">EduQuest</em>, we have trained the
+models on the combined questions and exercises for each lecture
+to make training feasible on our hardware limitations. For every
+lecture text, all available questions were gathered and
+combined into a single ground truth label up to a maximum of
+20 questions. The validation and test sets, respectively,
+were composed of full books extracted from the OpenStax
+collection.
+</p><!-- l. 352 --><h3 class="not-numbered"> <span class="ptmri8t-x-x-110">4.1.1  Longformer2Roberta</span>
+</h3><!-- l. 353 --><p class="noindent">The Longformer <span class="cite">[<a href="#Xlongformer">2</a>]</span> is a natural language processing (NLP)
+model designed to address the limitations of traditional
+Transformer models in processing long sequences of text, with
+the original paper introducing an attention mechanism
+that can scale linearly with sequence length, making it
+capable of processing much longer sequences. This model has
+proven to be a significant contribution to the application of
+Transformer architectures for long document processing
+and has proven to perform well in various benchmarks.
+RoBERTa <span class="cite">[<a href="#Xroberta">14</a>]</span> is a variant of the BERT (Bidirectional
+Encoder Representations from Transformers) <span class="cite">[<a href="#Xdevlin-etal-2019-bert">6</a>]</span> model.
+RoBERTa differs from BERT in its training methodology,
+dataset size, which was much larger for RoBERTa, and some
+hyperparameters. In our experiments, we have used the
+Longformer as the encoder and RoBERTa as the decoder in an
+Encoder-Decoder Model for both the question Generation and
+Summarization task. This model was chosen because it
+could deal with longer input texts while staying within our
+hardware limits. The maximum token length was capped
+at 4096 because of the same hardware limitations. The
+learning rate (constant at 3e-5) from the Longformer paper
+was used in training and the model was trained for ten
+epochs.
+</p><!-- l. 362 --><p class="noindent">
+</p><!-- l. 362 --><h3 class="not-numbered"> <span class="ptmri8t-x-x-110">4.1.2  T5</span>
+</h3><!-- l. 363 --><p class="noindent">T5 (Text-to-Text Transfer Transformer) <span class="cite">[<a href="#Xt5">17</a>]</span> is an Encoder-Decoder
+transformer model that reframes all Natural Language
+Understanding and Natural Language Generation tasks into a
+unified text-to-text format, that has been trained with masked  language modeling as well as the SuperGLUE <span class="cite">[<a href="#Xsuperglue">19</a>]</span> tasks by
+                                                  translating all of them to text-to-text tasks.
+                                                  </p><!-- l. 365 --><p class="noindent">We experimented with training the T5 base model with 223
+                                                  million parameters, with the learning rate found to be most
+                                                  promising by the original authors (0.001) as well as a lower
+                                                  learning rate of 0.0001 which improved the performance on the
+                                                  test data from <em class="aeti9-">EduQuest</em>. The maximum token length was
+                                                  capped at 512 and the learning rate was kept constant for ten
+                                                  epochs of training.
+                                                  </p><!-- l. 368 --><p class="noindent">
+</p><!-- l. 368 --><h3 class="not-numbered"> <span class="ptmri8t-x-x-110">4.1.3  Bloom Lora</span>
+</h3><!-- l. 369 --><p class="noindent">LoRA (Low-Rank Adaptation) <span class="cite">[<a href="#Xlora">9</a>]</span> is a method that accelerates
+                                                  the training of large language models while consuming less
+                                                  memory by freezing pre-trained model weights and adding
+                                                  trainable rank decomposition matrices into the model. Bloom
+                                                  <span class="cite">[<a href="#Xbloom">4</a>]</span> is an autoregressive Large Language Model with 176 billion
+                                                  parameters, created through a collaborative effort involving over
+                                                  1,000 researchers and offering a transparent approach to its
+                                                  development and training <span class="cite">[<a href="#Xwebpage">8</a>]</span>. It’s ability to handle a wide range
+                                                  of languages and its open-access nature made it a valuable
+                                                  resource in the field of natural language processing. We
+                                                  trained a LoRA for one epoch on Bloom with the best
+                                                  performing \(r=4\) as found by the authors. The learning rate was
+                                                  \(2e-4\).
+                                                  </p><!-- l. 374 --><p class="noindent">
+</p><!-- l. 374 --><h2 class="not-numbered"><strong class="ptmb8t-x-x-120">4.2  Metrics</strong>
+</h2><!-- l. 376 --><p class="noindent">We adopt ROUGE <span class="cite">[<a href="#Xlin-2004-rouge">13</a>]</span> and QRelScore <span class="cite">[<a href="#Xwang2022qrelscore">20</a>]</span> for the evaluation of
+                                                  QG performance. ROUGE (Recall-Oriented Understudy for
+                                                  Gisting Evaluation) is a widely used metric to evaluate the
+                                                  quality of machine-generated texts by measuring n-gram
+                                                  overlap. QRelScore, on the other hand, is a metric specifically
+                                                  designed to evaluate QG based on source texts, achieving a
+                                                  higher correlation with human judgments than other metrics.
+                                                  Using these two distinct metrics to evaluate the QG models
+                                                  ensures the generated questions are relevant to the source text
+                                                  and well-formed and sound natural. We measured ROUGE-L
+                                                  scores on a test set of 100 lectures with corresponding questions
+                                                  and exercises unseen by the model between the generated
+                                                  questions and the ground truth questions. The QRelScore was
+                                                  computed between the lectures and generated questions of the
+                                                  same test set.
+                                                  </p><!-- l. 383 --><p class="noindent">
+</p><!-- l. 383 --><h1 class="not-numbered"><strong class="ptmb8t-x-x-120">5.  RESULTS</strong>
+</h1><!-- l. 384 --><p class="noindent">We present an overview of the results in Table <a href="#rouge-and-qrrelscores-for-nlp-models">4<!-- tex4ht:ref: table:rouge_qrrel_scores  --></a>. Further
+                                                  analysis of the generated questions indicates that the models
+                                                  finetuned on <em class="aeti9-">EduQuest </em>are able to faithfully replicate the
+                                                  cognitive skills accessed by real-life exams and problem sets
+                                                  according to both dimensions of the revised bloom’s taxonomy
+                                                  hierarchy. In particular, this implies that questions that require
+higher order cognitive skills, like metacognitive questions, for
+example, are generated easily using <em class="aeti9-">EduQuest</em>.
+</p><!-- l. 385 --><p class="noindent"></p><div class="float" id="rouge-and-qrrelscores-for-nlp-models">
+<div class="tabular"> <table class="tabular"><caption></caption><colgroup><col/><col/><col/></colgroup><thead><tr style="vertical-align:baseline;"><th class="td11" style="white-space:nowrap; text-align:center;"> <strong class="aeb10-x-x-90">Model           </strong></th><th class="td11" style="white-space:nowrap; text-align:center;"> <strong class="aeb10-x-x-90">Rouge-L  </strong></th><th class="td11" style="white-space:nowrap; text-align:center;"> <strong class="aeb10-x-x-90">QRrelScore  </strong></th>
+</tr></thead><tr style="vertical-align:baseline;"><td class="td11" colspan="3" style="white-space:nowrap; text-align:center;"> <div class="multicolumn" style="white-space:nowrap; text-align:center;"><strong class="aeb10-x-x-90">Untrained Models Scores</strong></div></td></tr><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:center;"> T5 </td><td class="td11" style="white-space:nowrap; text-align:center;"> 15.84 </td><td class="td11" style="white-space:nowrap; text-align:center;">    0.089      </td>
+</tr><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:center;"> Longformer2Roberta  </td><td class="td11" style="white-space:nowrap; text-align:center;">  15.94    </td><td class="td11" style="white-space:nowrap; text-align:center;">    0.253      </td>
+</tr><tr class="border-above" style="vertical-align:baseline;"><td class="td11" colspan="3" style="white-space:nowrap; text-align:center;"> <div class="multicolumn" style="white-space:nowrap; text-align:center;"><strong class="aeb10-x-x-90">Trained Models Scores</strong></div>
+</td></tr><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:center;">         T5              </td><td class="td11" style="white-space:nowrap; text-align:center;">   18.9     </td><td class="td11" style="white-space:nowrap; text-align:center;">    0.084      </td>
+</tr><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:center;"> Longformer2Roberta  </td><td class="td11" style="white-space:nowrap; text-align:center;">   28.7     </td><td class="td11" style="white-space:nowrap; text-align:center;">    0.048      </td>
+</tr></table> </div>
+<strong class="aeb10-x-x-90">Table 4: Rouge and QRrelScores for NLP Models</strong>
+</div>
+<!-- l. 401 --><p class="noindent">These results are further supported by qualitatively analyzing
+questions generated by the models before finetuning on
+<em class="aeti9-">EduQuest </em>and after training, even for short training times, as
+shown in Table <a href="#qualitative-analysis-of-questions-generated-by-the-used-baseline-models-longformerqg-tqg-bloom-loraqg-correspond-to-longformer-t-and-bloom-lora-after-finetuning-on-eduquest-respectively">5<!-- tex4ht:ref: qual  --></a>. Because the models we’ve used are text
+generation or models pre-trained on the summarization tasks,
+before training, they either didn’t generate relevant questions or
+repetitive text (Bloom/LoRA) or simply summaries (T5 and
+Longformer2Roberta). However, questions generated by these
+baseline models after training are significantly more related to
+the source text and closely resemble what one would expect
+from a high-level exam or problem set. We note that the
+Rouge-L Scores improve significantly, while the QRelScores do
+not, despite the apparent qualitative improvement of the
+questions. Upon further investigation, this is likely due to
+QRelScores favoring string overlap, as the official questions also
+get a significantly lower score. At the same time, a summary
+consisting of the first two sentences of the lesson texts achieves
+a consistently high QRelScore. The quantitative results
+of the summarization tasks can be found in Appendix
+<a href="#rouge-and-qrrelscores-for-nlp-models1">7<!-- tex4ht:ref: summarization  --></a>.
+</p><!-- l. 409 --><p class="noindent"></p><div class="float" id="qualitative-analysis-of-questions-generated-by-the-used-baseline-models-longformerqg-tqg-bloom-loraqg-correspond-to-longformer-t-and-bloom-lora-after-finetuning-on-eduquest-respectively">
+<div class="tabular"> <table class="tabular"><caption></caption><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:left;">
+<!-- tex4ht:inline --> <p class="td00" style="white-space:nowrap; text-align:left;"><strong class="aeb10-x-x-90">Longformer</strong>: Half-life means it will               </p><p class="td00" style="white-space:nowrap; text-align:left;">be with us for a very long time.                    </p><p class="td00" style="white-space:nowrap; text-align:left;">Radioactive materials lose some activity         </p><p class="td00" style="white-space:nowrap; text-align:left;">each time a decay event occurs.                    </p><p class="td00" style="white-space:nowrap; text-align:left;"><strong class="aeb10-x-x-90">LongformerQG</strong>: Explain why radioactive decay</p><p class="td00" style="white-space:nowrap; text-align:left;">occurs Describe the half -life                        </p><p class="td00" style="white-space:nowrap; text-align:left;">of a isotope and explain its half-lives</p><p class="td00" style="white-space:nowrap; text-align:left;"><strong class="aeb10-x-x-90">T5</strong>: plants sense the length of daylight,          </p><p class="td00" style="white-space:nowrap; text-align:left;">or night length, as a signal to flower.             </p><p class="td00" style="white-space:nowrap; text-align:left;"><strong class="aeb10-x-x-90">T5QG</strong>:Explain how plants sense seasonal        </p><p class="td00" style="white-space:nowrap; text-align:left;">changes                                                   </p><p class="td00" style="white-space:nowrap; text-align:left;">Explain the relationship of photoperiodism.    </p><p class="td00" style="white-space:nowrap; text-align:left;"><strong class="aeb10-x-x-90">Bloom Lora</strong>: What is the life cycle of a fern?   </p><p class="td00" style="white-space:nowrap; text-align:left;">What are the different parts of the fern?        </p><p class="td00" style="white-space:nowrap; text-align:left;">What are the different parts of the fern?        </p><p class="td00" style="white-space:nowrap; text-align:left;"><strong class="aeb10-x-x-90">Bloom LoraQG</strong>: What is the life cycle of         </p><p class="td00" style="white-space:nowrap; text-align:left;">seedless vascular plants?                             </p><p class="td00" style="white-space:nowrap; text-align:left;">What is the function of sporangia and           </p><p class="td00" style="white-space:nowrap; text-align:left;">archegonia?                                              </p></td>
+</tr></table></div>
+<strong class="aeb10-x-x-90">Table 5: Qualitative analysis of questions generated by the
+used  baseline  models.  </strong><strong><em class="aebxti-10x-x-90">LongformerQG</em></strong><strong class="aeb10-x-x-90">,  </strong><strong><em class="aebxti-10x-x-90">T5QG</em></strong><strong class="aeb10-x-x-90">,  </strong><strong><em class="aebxti-10x-x-90">Bloom
+LoraQG </em></strong><strong class="aeb10-x-x-90">correspond  to  Longformer,  T5  and  Bloom  Lora
+after finetuning on </strong><strong><em class="aebxti-10x-x-90">EduQuest</em></strong><strong class="aeb10-x-x-90">, respectively.</strong>
+</div>
+<p>
+</p><!-- l. 439 --><h1 class="not-numbered"><strong class="ptmb8t-x-x-120">6.  CONCLUSION AND FUTURE WORK</strong>
+</h1><!-- l. 441 --><p class="noindent">In this work, we presented <em class="aeti9-">EduQuest</em>, a large-scale dataset for
+academic question generation. <em class="aeti9-">EduQuest </em>contributes to the field
+of educational question generation by being the first dataset of
+its kind composed exclusively of expert-generated questions and
+lecture texts. We have shown that the dataset can be used to
+train state-of-the-art language models to generate relevant and
+high-quality questions from advanced source material. Hence,
+we believe <em class="aeti9-">EduQuest </em>to be a valuable contribution to developing
+new education-focused NLP models, and we are hopeful and
+excited to see how our colleagues use the dataset and improve
+it.
+</p><!-- l. 1 --><p class="noindent">
+</p><!-- l. 1 --><h1 class="not-numbered"><strong class="ptmb8t-x-x-120">7.  REFERENCES</strong>
+</h1><ol class="references"><li><a id="Xdoi_10.1111_j.1467-9280.1993.tb00571.x"></a>H. P.
+    Bahrick,
+    L. E.
+    Bahrick,
+    A. S.
+    Bahrick,
+    and
+    P. E.
+    Bahrick.
+    Maintenance
+    of
+    foreign
+    language
+    vocabulary
+    and
+    the
+    spacing
+    effect.
+    <em class="aeti9-">Psychological
+    Science</em>,
+    4(5):316–321,
+    1993.
+ </li><li><a id="Xlongformer"></a>I. Beltagy,
+    M. E.
+    Peters,
+    and
+    A. Cohan.
+    Longformer:
+    The
+    long-document
+    transformer.
+    <em class="aeti9-">CoRR</em>,                                             abs/2004.05150,
+                                                      2020.
+                                                   </li><li><a id="Xbloom2020taxonomy"></a>B. S.
+                                                      Bloom
+                                                      and
+                                                      D. R.
+                                                      Krathwohl.
+                                                      <em class="aeti9-">Taxonomy
+                                                      of
+                                                      educational
+                                                      objectives:
+                                                      The
+                                                      classification
+                                                      of
+                                                      educational
+                                                      goals.
+                                                      Book
+                                                      1,
+                                                      Cognitive
+                                                      domain</em>.
+                                                      longman,
+                                                      2020.
+                                                   </li><li><a id="Xbloom"></a>M. Chandio,
+                                                      S. M.
+                                                      Pandhiani,
+                                                      and
+                                                      R. Iqbal.
+                                                      Article
+                                                      bloom’s
+                                                      taxonomy:
+                                                      Improving
+                                                      assessment
+                                                      and
+                                                      teaching-learning
+                                                      process.
+                                                      <em class="aeti9-">Journal
+                                                      of
+                                                      Education
+                                                      and
+                                                      Educational
+                                                      Development</em>,
+                                                      3,
+                                                      01
+                                                      2017.
+                                                   </li><li><a id="XLearningQAL"></a>G. Chen,
+                                                      J. Yang,
+                                                      C. Hauff,
+                                                      and
+                                                      G.-J.
+                                                      Houben.
+                                                      Learningq:
+                                                      A
+                                                      large-scale
+                                                      dataset
+    for
+    educational
+    question
+    generation.
+    In
+    <em class="aeti9-">International
+    Conference
+    on
+    Web
+    and
+    Social
+    Media</em>,
+    2018.
+ </li><li><a id="Xdevlin-etal-2019-bert"></a>J. Devlin,
+    M.-W.
+    Chang,
+    K. Lee,
+    and
+    K. Toutanova.
+    BERT:
+    Pre-training
+    of
+    deep
+    bidirectional
+    transformers
+    for
+    language
+    understanding.
+    In
+    <em class="aeti9-">Proceedings
+    of
+    the
+    2019
+    Conference
+    of
+    the
+    North
+    American
+    Chapter
+    of
+    the
+    Association
+    for
+    Computational
+    Linguistics:
+    Human
+    Language
+    Technologies,
+    Volume
+    1
+    (Long
+    and
+    Short
+    Papers)</em>,
+    pages
+    4171–4186,
+    Minneapolis,
+    Minnesota,
+    June
+    2019.                                              Association
+                                                      for
+                                                      Computational
+                                                      Linguistics.
+                                                   </li><li><a id="Xdu2020leveraging"></a>X. Du,
+                                                      A. Hassan,
+                                                      A. Fourney,
+                                                      R. Sim,
+                                                      P. Bennett,
+                                                      and
+                                                      C. Cardie.
+                                                      Leveraging
+                                                      structured
+                                                      metadata
+                                                      for
+                                                      improving
+                                                      question
+                                                      answering
+                                                      on
+                                                      the
+                                                      web.
+                                                      In
+                                                      <em class="aeti9-">Proceedings
+                                                      of
+                                                      the
+                                                      1st
+                                                      Conference
+                                                      of
+                                                      the
+                                                      Asia-Pacific
+                                                      Chapter
+                                                      of
+                                                      the
+                                                      Association
+                                                      for
+                                                      Computational
+                                                      Linguistics
+                                                      and
+                                                      the
+                                                      10th
+                                                      International
+                                                      Joint
+                                                      Conference
+                                                      on
+                                                      Natural
+                                                      Language
+                                                      Processing</em>,
+                                                      pages
+                                                      551–556,
+                                                      2020.
+                                                   </li><li><a id="Xwebpage"></a>M. Heikkilä.
+                                                      Inside
+                                                      a
+                                                      radical
+                                                      new
+                                                      project
+                                                      to
+    democratize
+    ai,
+    2022.
+ </li><li><a id="Xlora"></a>E. J.
+    Hu,
+    Y. Shen,
+    P. Wallis,
+    Z. Allen-Zhu,
+    Y. Li,
+    S. Wang,
+    and
+    W. Chen.
+    Lora:
+    Low-rank
+    adaptation
+    of
+    large
+    language
+    models.
+    <em class="aeti9-">CoRR</em>,
+    abs/2106.09685,
+    2021.
+</li><li><a id="Xtriviaq"></a>M. Joshi,
+    E. Choi,
+    D. S.
+    Weld,
+    and
+    L. Zettlemoyer.
+    Triviaqa:
+    A
+    large
+    scale
+    distantly
+    supervised
+    challenge
+    dataset
+    for
+    reading
+    comprehension.
+    In
+    <em class="aeti9-">Proceedings
+    of
+    the
+    55th
+    Annual
+    Meeting
+    of
+    the
+    Association
+    for
+    Computational
+    Linguistics</em>,
+    Vancouver,
+    Canada,
+    July
+    2017.
+    Association                                         for
+                                                      Computational
+                                                      Linguistics.
+                                                  </li><li><a id="Xsixthgrader"></a>A. Kembhavi,
+                                                      M. Seo,
+                                                      D. Schwenk,
+                                                      J. Choi,
+                                                      A. Farhadi,
+                                                      and
+                                                      H. Hajishirzi.
+                                                      Are
+                                                      you
+                                                      smarter
+                                                      than
+                                                      a
+                                                      sixth
+                                                      grader?
+                                                      textbook
+                                                      question
+                                                      answering
+                                                      for
+                                                      multimodal
+                                                      machine
+                                                      comprehension.
+                                                      In
+                                                      <em class="aeti9-">2017
+                                                      IEEE
+                                                      Conference
+                                                      on
+                                                      Computer
+                                                      Vision
+                                                      and
+                                                      Pattern
+                                                      Recognition
+                                                      (CVPR)</em>,
+                                                      pages
+                                                      5376–5384,
+                                                      2017.
+                                                  </li><li><a id="Xkrathwohl2002revision"></a>D. R.
+                                                      Krathwohl.
+                                                      A
+                                                      revision
+                                                      of
+                                                      bloom’s
+                                                      taxonomy:
+                                                      An
+                                                      overview.
+                                                      <em class="aeti9-">Theory
+                                                      into
+                                                      practice</em>,
+                                                      41(4):212–218,
+                                                      2002.
+                                                  </li><li><a id="Xlin-2004-rouge"></a>C.-Y.
+                                                      Lin.
+    ROUGE:
+    A
+    package
+    for
+    automatic
+    evaluation
+    of
+    summaries.
+    In
+    <em class="aeti9-">Text
+    Summarization
+    Branches
+    Out</em>,
+    pages
+    74–81,
+    Barcelona,
+    Spain,
+    July
+    2004.
+    Association
+    for
+    Computational
+    Linguistics.
+</li><li><a id="Xroberta"></a>Y. Liu,
+    M. Ott,
+    N. Goyal,
+    J. Du,
+    M. Joshi,
+    D. Chen,
+    O. Levy,
+    M. Lewis,
+    L. Zettlemoyer,
+    and
+    V. Stoyanov.
+    Roberta:
+    A
+    robustly
+    optimized
+    BERT
+    pretraining
+    approach.
+    <em class="aeti9-">CoRR</em>,
+    abs/1907.11692,
+    2019.
+</li><li><a id="XscienceQA"></a>P. Lu,
+    S. Mishra,
+    T. Xia,
+    L. Qiu,
+    K.-W.
+    Chang,
+    S.-C.
+    Zhu,
+    O. Tafjord,
+    P. Clark,
+    and
+    A. Kalyan.
+    Learn                                              to
+                                                      explain:
+                                                      Multimodal
+                                                      reasoning
+                                                      via
+                                                      thought
+                                                      chains
+                                                      for
+                                                      science
+                                                      question
+                                                      answering.
+                                                      In
+                                                      <em class="aeti9-">The
+                                                      36th
+                                                      Conference
+                                                      on
+                                                      Neural
+                                                      Information
+                                                      Processing
+                                                      Systems
+                                                      (NeurIPS)</em>,
+                                                      2022.
+                                                  </li><li><a id="XPrince2004DoesAL"></a>M. J.
+                                                      Prince.
+                                                      Does
+                                                      active
+                                                      learning
+                                                      work
+                                                      ?
+                                                      2004.
+                                                  </li><li><a id="Xt5"></a>C. Raffel,
+                                                      N. Shazeer,
+                                                      A. Roberts,
+                                                      K. Lee,
+                                                      S. Narang,
+                                                      M. Matena,
+                                                      Y. Zhou,
+                                                      W. Li,
+                                                      and
+                                                      P. J.
+                                                      Liu.
+                                                      Exploring
+                                                      the
+                                                      limits
+                                                      of
+                                                      transfer
+                                                      learning
+                                                      with
+                                                      a
+                                                      unified
+                                                      text-to-text
+                                                      transformer.
+                                                      <em class="aeti9-">CoRR</em>,
+                                                      abs/1910.10683,
+                                                      2019.
+</li><li><a id="Xsquad"></a>P. Rajpurkar,
+    J. Zhang,
+    K. Lopyrev,
+    and
+    P. Liang.
+    Squad:
+    100,
+    000+
+    questions
+    for
+    machine
+    comprehension
+    of
+    text.
+    <em class="aeti9-">CoRR</em>,
+    abs/1606.05250,
+    2016.
+</li><li><a id="Xsuperglue"></a>A. Wang,
+    Y. Pruksachatkun,
+    N. Nangia,
+    A. Singh,
+    J. Michael,
+    F. Hill,
+    O. Levy,
+    and
+    S. R.
+    Bowman.
+    Superglue:
+    A
+    stickier
+    benchmark
+    for
+    general-purpose
+    language
+    understanding
+    systems.
+    <em class="aeti9-">CoRR</em>,
+    abs/1905.00537,
+    2019.
+</li><li><a id="Xwang2022qrelscore"></a>X. Wang,
+    B. Liu,
+    S. Tang,
+    and
+    L. Wu.
+    Qrelscore:
+    Better
+    evaluating
+    generated
+    questions
+    with
+    deeper
+    understanding
+    of
+    context-aware
+    relevance,
+    2022.                                           </li><li><a id="Xfairy"></a>Y. Xu,
+                                                      D. Wang,
+                                                      M. Yu,
+                                                      D. Ritchie,
+                                                      B. Yao,
+                                                      T. Wu,
+                                                      Z. Zhang,
+                                                      T. Li,
+                                                      N. Bradford,
+                                                      B. Sun,
+                                                      T. Hoang,
+                                                      Y. Sang,
+                                                      Y. Hou,
+                                                      X. Ma,
+                                                      D. Yang,
+                                                      N. Peng,
+                                                      Z. Yu,
+                                                      and
+                                                      M. Warschauer.
+                                                      Fantastic
+                                                      questions
+                                                      and
+                                                      where
+                                                      to
+                                                      find
+                                                      them:
+                                                      FairytaleQA
+                                                      –
+                                                      an
+                                                      authentic
+                                                      dataset
+                                                      for
+                                                      narrative
+                                                      comprehension.
+                                                      In
+                                                      <em class="aeti9-">Proceedings
+                                                      of
+                                                      the
+                                                      60th
+                                                      Annual
+                                                      Meeting
+                                                      of
+                                                      the
+                                                      Association
+                                                      for
+                                                      Computational
+                                                      Linguistics
+                                                      (Volume
+                                                      1:
+                                                      Long
+                                                      Papers)</em>,
+                                                      pages
+                                                      447–460,
+                                                      Dublin,
+                                                      Ireland,
+                                                      May
+                                                      2022.
+                                                      Association
+                                                      for
+                                                      Computational
+    Linguistics.                                      </li></ol><!-- l. 1 --><p class="noindent"></p><!-- l. 461 --><p class="noindent">
+</p><!-- l. 462 --><h1 class="not-numbered"><strong class="ptmb8t-x-x-120">APPENDIX</strong>
+</h1><!-- l. 464 --><p class="noindent">
+</p><!-- l. 464 --><h1 class="not-numbered"><strong class="ptmb8t-x-x-120">A.  QUESTION EXTRACTION</strong>
+</h1><!-- l. 465 --><p class="noindent">Unlike the other sources, OCW questions were not as easily
+separable via regex, where every question had a single
+delimiter, and the formatting was consistent throughout.
+We thus used the following prompt with the GPT 3.5 to
+separate the individual questions from OCW exams and
+assignments:                                         </p>
+<pre class="verbatim">
+                                                      The text delimited by triple backticks
+                                                      is from a lecture text, your task is
+                                                      to extract the questions and exercise
+                                                      prompts without the answers from it.
+                                                      Format your response in a python list
+                                                      format.
+                                                      ‘‘‘question‘‘‘
+</pre>
+<!-- l. 474 --><p class="nopar">
+</p><!-- l. 476 --><p class="noindent">To prove the challenge of the MIT OCW source text, consider
+the following question present in Table <a href="#example-of-an-ocw-question-with-several-parts-corresponding-to-the-course-intermediate-macroeconomics-spring-comparison-with-sample-questions-from-ck-and-openstax">6<!-- tex4ht:ref: ocw  --></a>.
+</p><!-- l. 478 --><p class="noindent">Each of the subquestions in the OCW section of Table <a href="#example-of-an-ocw-question-with-several-parts-corresponding-to-the-course-intermediate-macroeconomics-spring-comparison-with-sample-questions-from-ck-and-openstax">6<!-- tex4ht:ref: ocw  --></a> are
+related, but can also be labelled as independent questions on
+their own. However, we have chosen to label this as one
+individual question, remaining faithful to the labelling in the
+original source text. As comparison, we also present example
+questions from OpenStax and CK12.
+</p><!-- l. 480 --><p class="noindent"></p><div class="float" id="example-of-an-ocw-question-with-several-parts-corresponding-to-the-course-intermediate-macroeconomics-spring-comparison-with-sample-questions-from-ck-and-openstax"><div class="tabular"> <table class="tabular"><caption>
+Table 6: Example of an OCW question with several parts, corresponding to the course 14-05, Intermediate Macroeconomics,
+Spring 2013. Comparison with sample questions from CK12 and OpenStax.
+</caption><thead><tr style="vertical-align:baseline;"><th class="td11" style="white-space:nowrap; text-align:left;"> OCW                                                                                                                                                             </th><th class="td11" style="white-space:nowrap; text-align:left;"> CK12                                                                                                                                                              </th><th class="td11" style="white-space:nowrap; text-align:left;"> OpenStax                                                                                                                                                        </th>
+</tr></thead><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:left;"> <!-- tex4ht:inline -->
+<p class="td00" style="white-space:nowrap; text-align:left;">Question 2 [60 points]                                </p><p class="td00" style="white-space:nowrap; text-align:left;">(a) If the aggregate technology exhibits          </p><p class="td00" style="white-space:nowrap; text-align:left;">constant returns with respect to the vector of  </p><p class="td00" style="white-space:nowrap; text-align:left;">accumulable factors (different types of capital),</p><p class="td00" style="white-space:nowrap; text-align:left;">then the economy has necessarily a constant    </p><p class="td00" style="white-space:nowrap; text-align:left;">growth rate at all times, and it is                  </p><p class="td00" style="white-space:nowrap; text-align:left;">impossible to make sense of conditional          </p><p class="td00" style="white-space:nowrap; text-align:left;">convergence. [15 points]                               </p><p class="td00" style="white-space:nowrap; text-align:left;">(b) More competition necessarily promotes      </p><p class="td00" style="white-space:nowrap; text-align:left;">economic growth and social welfare,               </p><p class="td00" style="white-space:nowrap; text-align:left;">since firms are forced to produce more            </p><p class="td00" style="white-space:nowrap; text-align:left;">goods and extract less profits                        </p><p class="td00" style="white-space:nowrap; text-align:left;">from consumers. [15 points]                          </p><p class="td00" style="white-space:nowrap; text-align:left;">(c) Consider an individual agent. If her           </p><p class="td00" style="white-space:nowrap; text-align:left;">income varies randomly from one period to     </p><p class="td00" style="white-space:nowrap; text-align:left;">another, then her consumption will also          </p><p class="td00" style="white-space:nowrap; text-align:left;">vary from one period to another, but             </p><p class="td00" style="white-space:nowrap; text-align:left;">less so than her income. [15 points]                </p></td><td class="td11" style="white-space:nowrap; text-align:left;"> <!-- tex4ht:inline -->
+<p class="td11" style="white-space:nowrap; text-align:left;"> Why are the underlying economic  </p><p class="td11" style="white-space:nowrap; text-align:left;"> meanings of the perceived demand  </p><p class="td11" style="white-space:nowrap; text-align:left;"> curves for a monopolist and           </p><p class="td11" style="white-space:nowrap; text-align:left;"> monopolistic competitor different?  </p><p class="td11" style="white-space:nowrap; text-align:left;"> Briefly compare and contrast the    </p><p class="td11" style="white-space:nowrap; text-align:left;"> incentives found in perfect            </p><p class="td11" style="white-space:nowrap; text-align:left;"> competition with those found        </p><p class="td11" style="white-space:nowrap; text-align:left;"> in imperfect competition.              </p><p class="td11" style="white-space:nowrap; text-align:left;"> Briefly contrast the level that        </p><p class="td11" style="white-space:nowrap; text-align:left;"> a monopolistically competitive       </p><p class="td11" style="white-space:nowrap; text-align:left;"> firm will tend to produce at and     </p><p class="td11" style="white-space:nowrap; text-align:left;"> the price it will charge with that    </p><p class="td11" style="white-space:nowrap; text-align:left;"> of a perfectly competitive firm.      </p></td><td class="td11" style="white-space:nowrap; text-align:left;"> <!-- tex4ht:inline -->
+<p class="td11" style="white-space:nowrap; text-align:left;"> Define biogeography.              </p><p class="td11" style="white-space:nowrap; text-align:left;"> Describe how biogeography      </p><p class="td11" style="white-space:nowrap; text-align:left;"> relates to evolutionary change.  </p><p class="td11" style="white-space:nowrap; text-align:left;"> Discuss the work of Peter        </p><p class="td11" style="white-space:nowrap; text-align:left;"> and Rosemary Grant.</p></td>
+</tr></table> </div>
+</div>
+<p><a id="x1-68r2"></a>
+</p><!-- l. 531 --><h1 class="not-numbered"><strong class="ptmb8t-x-x-120">B.  QUESTION ANNOTATION</strong>
+</h1><!-- l. 534 --><p class="noindent">We utilized GPT-3.5 to classify questions according to Bloom’s
+revised taxonomy. By engineering a precise prompt for GPT-3.5,
+we guided the model toward categorizing questions following
+guidelines. We attempted to label all questions using GPT-3.5.
+To ensure the reliability of the model’s classifications’ reliability,
+we manually reviewed each batch’s classifications of 10-40
+questions. Effectiveness: Our observations and evaluations
+indicated that GPT-3.5’s classifications were consistent
+and aligned well with the taxonomy’s guidelines and as
+good as we could have classified them ourselves. However,
+despite the clear guidelines, these classifications are still
+subjective, and other human annotators may sometimes
+disagree.
+</p><!-- l. 537 --><p class="noindent">We acknowledge that we are not educational experts. Therefore,
+while we are confident in the value of the dataset and the
+classifications provided by GPT-3.5, we recognize the potential
+for further validation by educational experts. Although it
+wasn’t feasible for this work to involve educational experts
+for annotation, a comparative analysis between LLM’s
+classifications and human expert annotations would be a
+valuable avenue for future research. We provide the used prompt
+below:                                             </p>
+<pre class="verbatim">
+                                                  ‘‘‘Here’s a detailed explanation of the
+                                                  six levels of the Cognitive Process
+                                                  Dimension in Bloom’s Revised Taxonomy:
+                                                  
+                                                  1. Remembering: At this level, students
+                                                  are required to recall or recognize
+                                                  information.
+                                                  This is the most basic level of cognition
+                                                  and includes simple tasks like memorizing
+                                                  facts or terms, or retrieving previously
+                                                  learned material. For example, listing the
+                                                  capital cities of different countries.
+                                                  2. Understanding: This level involves
+                                                  demonstrating an understanding of the
+                                                  facts, such as interpreting, classifying,
+                                                  summarizing, inferring, or comparing
+                                                  information.
+                                                  Students might explain concepts in their
+                                                  own words or classify objects into
+                                                  categories.
+                                                  For example, explaining the main ideas
+                                                  of a text.
+                                                  3. Applying: This level involves using
+                                                  knowledge in a new situation. It’s about
+                                                  the practical use of what has been learned,
+                                                  and may include implementing procedures,
+                                                  solving problems, or using methods.
+                                                  For example, using a mathematical formula
+                                                  to solve a real-world problem.
+                                                  4. Analyzing: At this level, students
+                                                  break material into constituent parts,
+                                                  determine how the parts relate to one
+                                                  another, and understand the overall
+                                                  structure.
+                                                  It includes differentiating, organizing,
+                                                  and attributing. For example, comparing
+                                                  and contrasting different economic theories.
+                                                  5. Evaluating: This level involves making
+                                                  judgments about the value of material or
+                                                  methods for given purposes. Students assess
+                                                  the quality, reliability, or effectiveness
+                                                  of something, based on certain criteria. For
+                                                  example, critiquing a piece of literature or
+                                                  judging the validity of a scientific
+                                                  experiment.
+                                                  6. Creating: The highest level of the
+                                                  taxonomy involves putting elements
+                                                  together to form a coherent or
+                                                  functional whole; it’s about
+                                                  creativity and generating new ideas or
+                                                  products.
+                                                  This may include designing, constructing,
+                                                  planning, or producing. For example, writing
+                                                  an original research paper or creating a piece
+                                                  of art.
+                                                  
+Additionally, the Revised Bloom’s Taxonomy
+incorporates a Knowledge Dimension, which is
+orthogonal to the cognitive process dimension,
+and it includes four categories:
+1. Factual Knowledge: Basic elements essential
+for understanding of a discipline.
+2. Conceptual Knowledge: Knowledge of
+principles, theories, models, classifications,
+etc.
+3. Procedural Knowledge: Knowledge of how to do
+things, methods, techniques, and skills.
+4. Metacognitive Knowledge: Knowledge of
+cognition in general as well as awareness and
+knowledge of one’s own cognition.
+Delimited by the triple backticks below are
+twenty questions paired with their ids
+in this format ‘id: question‘.
+Please classify them in Bloom’s revised
+taxonomy, first by dimension, then by level,
+if a question could belong to multiple
+levels, you can add them in a comma separated
+string.
+Provide your answers in JSON format with the
+following keys:
+id, dimension, level.‘‘‘{questions}‘‘‘
+</pre>
+<!-- l. 623 --><p class="nopar">
+</p><!-- l. 625 --><p class="noindent">The distributions of the categories for both the generated
+questions and original questions are shown in figure <a href="#distribution-of-blooms-taxonomy-in-questions-in-the-original-dataset-gray-and-from-generated-questions-longformerqg-blue-across-the-knowledge-dimension-of-blooms-taxonomy">2<!-- tex4ht:ref: cog  --></a>.
+</p>
+<figure class="figure"><img src="./plots_cog.png" style="width:0.19444444444444445in;"/><figcaption>
+<!-- l. 629 --> 
+Figure 1: Distribution of Bloom’s taxonomy in questions in
+the  original  dataset  (gray)  and  from  generated  questions
+(LongformerQG)  (blue)  across  the  cognitive  dimension  of
+blooms taxonomy.
+</figcaption></figure>
+<figure class="figure"><img src="./plots_know.png" style="width:0.19444444444444445in;"/><figcaption>
+<!-- l. 636 --><a id="distribution-of-blooms-taxonomy-in-questions-in-the-original-dataset-gray-and-from-generated-questions-longformerqg-blue-across-the-knowledge-dimension-of-blooms-taxonomy"></a> 
+Figure 2: Distribution of Bloom’s taxonomy in questions in
+the  original  dataset  (gray)  and  from  generated  questions
+(LongformerQG) (blue) across the knowledge dimension of
+blooms taxonomy.
+</figcaption></figure>
+<p>
+</p><!-- l. 641 --><h1 class="not-numbered"><strong class="ptmb8t-x-x-120">C.  SUMMARIZATION RESULTS</strong>
+</h1><!-- l. 644 --><p class="noindent"><em class="aeti9-">EduQuest </em>includes 662 Summarizations that are either short
+summarizations of a specific lesson or summaries of a whole
+chapter in a textbook of OpenStax. We have trained the
+Longformer2Roberta (denoted Longformer in the table) and T5
+Models with the same parameters as in the QG task on
+those lecture and summary pairs. It can be noted while
+T5 does improve, Longformer2Roberta does not see an
+improvement over the Rouge Metrics suggesting a lot of room
+for improvements. An overview of the summarization results on
+<em class="aeti9-">EduQuest </em>can be found in Table <a href="#rouge-and-qrrelscores-for-nlp-models1">7<!-- tex4ht:ref: summarization  --></a>.
+</p><!-- l. 649 --><p class="noindent"></p><div class="float" id="rouge-and-qrrelscores-for-nlp-models1">
+<div class="tabular"> <table class="tabular"><caption></caption><colgroup><col/><col/><col/><col/><col/></colgroup><thead><tr style="vertical-align:baseline;"><th class="td11" style="white-space:nowrap; text-align:center;"> <strong class="aeb10-x-x-90">Model     </strong></th><th class="td11" style="white-space:nowrap; text-align:center;"> <strong class="aeb10-x-x-90">Rouge1  </strong></th><th class="td11" style="white-space:nowrap; text-align:center;"> <strong class="aeb10-x-x-90">Rouge2  </strong></th><th class="td11" style="white-space:nowrap; text-align:center;"> <strong class="aeb10-x-x-90">RougeL  </strong></th><th class="td11" style="white-space:nowrap; text-align:center;"> <strong class="aeb10-x-x-90">RougeLsum  </strong></th>
+</tr></thead><tr style="vertical-align:baseline;"><td class="td11" colspan="3" style="white-space:nowrap; text-align:center;"> <div class="multicolumn" style="white-space:nowrap; text-align:center;"><strong class="aeb10-x-x-90">Untrained Models Scores</strong></div></td></tr><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:center;"> T5 </td><td class="td11" style="white-space:nowrap; text-align:center;"> 15.9 </td><td class="td11" style="white-space:nowrap; text-align:center;"> 5.5     </td><td class="td11" style="white-space:nowrap; text-align:center;">   13.8    </td><td class="td11" style="white-space:nowrap; text-align:center;">    14.5       </td>
+</tr><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:center;"> Longformer  </td><td class="td11" style="white-space:nowrap; text-align:center;">   41.8    </td><td class="td11" style="white-space:nowrap; text-align:center;">   40.3    </td><td class="td11" style="white-space:nowrap; text-align:center;">   41.1    </td><td class="td11" style="white-space:nowrap; text-align:center;">    41.8       </td>
+</tr><tr class="border-above" style="vertical-align:baseline;"><td class="td11" colspan="3" style="white-space:nowrap; text-align:center;"> <div class="multicolumn" style="white-space:nowrap; text-align:center;"><strong class="aeb10-x-x-90">Trained Models Scores</strong></div>
+</td></tr><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:center;">     T5       </td><td class="td11" style="white-space:nowrap; text-align:center;">   16.7    </td><td class="td11" style="white-space:nowrap; text-align:center;">   5.7     </td><td class="td11" style="white-space:nowrap; text-align:center;">   14.0    </td><td class="td11" style="white-space:nowrap; text-align:center;">    14.5       </td>
+</tr><tr style="vertical-align:baseline;"><td class="td11" style="white-space:nowrap; text-align:center;"> Longformer  </td><td class="td11" style="white-space:nowrap; text-align:center;">   41.5    </td><td class="td11" style="white-space:nowrap; text-align:center;">   40.4    </td><td class="td11" style="white-space:nowrap; text-align:center;">   41.0    </td><td class="td11" style="white-space:nowrap; text-align:center;">    41.5       </td>
+</tr></table> </div>
+<strong class="aeb10-x-x-90">Table 7: Rouge and QRrelScores for NLP Models</strong>
+</div>
+<div class="footnotes">
+<!-- l. 152 --><p class="noindent"><span class="footnote-mark"></span>Equal Contributions.</p>
+<!-- l. 202 --><p class="noindent"><span class="footnote-mark"><a href="#fn1x0-bk" id="fn1x0"><sup class="textsuperscript">1</sup></a></span>https://www.khanacademy.org/</p>
+<!-- l. 202 --><p class="noindent"><span class="footnote-mark"><a href="#fn2x0-bk" id="fn2x0"><sup class="textsuperscript">2</sup></a></span>https://ed.ted.com/</p>
+<!-- l. 257 --><p class="noindent"><span class="footnote-mark"><a href="#fn3x0-bk" id="fn3x0"><sup class="textsuperscript">3</sup></a></span>https://openstax.org/</p>
+<!-- l. 262 --><p class="noindent"><span class="footnote-mark"><a href="#fn4x0-bk" id="fn4x0"><sup class="textsuperscript">4</sup></a></span>https://opentextbc.ca/</p>
+<!-- l. 269 --><p class="noindent"><span class="footnote-mark"><a href="#fn5x0-bk" id="fn5x0"><sup class="textsuperscript">5</sup></a></span>https://www.khanacademy.org/</p>
+<!-- l. 276 --><p class="noindent"><span class="footnote-mark"><a href="#fn6x0-bk" id="fn6x0"><sup class="textsuperscript">6</sup></a></span>https://ocw.mit.edu/</p>
+<!-- l. 283 --><p class="noindent"><span class="footnote-mark"><a href="#fn7x0-bk" id="fn7x0"><sup class="textsuperscript">7</sup></a></span>https://www.ck12.org/student/</p> </div>
+</main>
+</body>
+<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpsh-oh'},{'server':'p3plzcpnl505164'},{'dcenter':'p3'},{'cp_id':'8315285'},{'cp_cache':''},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script></html>

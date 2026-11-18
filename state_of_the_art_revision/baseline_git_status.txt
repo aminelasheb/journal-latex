@@ -1,0 +1,8 @@
+ M MALIN_Journal.pdf
+ M build/main.log
+ M build/main.pdf
+ M sections/frontmatter.tex
+?? narrative_revision/abstract_motivation/
+?? narrative_revision/abstract_narrative_refinement/
+?? narrative_revision/abstract_score_simplification/
+?? state_of_the_art_revision/

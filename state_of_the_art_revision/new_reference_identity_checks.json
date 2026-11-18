@@ -1,0 +1,38 @@
+[
+  {
+    "key": "mohammed2020bloom",
+    "rendered_number": 20,
+    "pdf_page": 28,
+    "title_match": true,
+    "doi_match": true,
+    "primary_verified_title": "Question classification based on Bloom\u2019s taxonomy cognitive domain using modified TF-IDF and word2vec",
+    "doi": "10.1371/journal.pone.0230442"
+  },
+  {
+    "key": "holl2024eduquest",
+    "rendered_number": 21,
+    "pdf_page": 28,
+    "title_match": true,
+    "doi_match": true,
+    "primary_verified_title": "EduQuest: Lecture Texts and Questions for Higher Education",
+    "doi": "10.5281/zenodo.12729970"
+  },
+  {
+    "key": "learnlm2025textbook",
+    "rendered_number": 22,
+    "pdf_page": 28,
+    "title_match": true,
+    "doi_match": true,
+    "primary_verified_title": "Towards an AI-Augmented Textbook",
+    "doi": "10.48550/arXiv.2509.13348"
+  },
+  {
+    "key": "kaputa2026simstep",
+    "rendered_number": 23,
+    "pdf_page": 28,
+    "title_match": true,
+    "doi_match": true,
+    "primary_verified_title": "SimStep: Human-in-the-Loop Authoring of Interactive Educational Simulations Through Task-Level Abstractions",
+    "doi": "10.1145/3772318.3791514"
+  }
+]
