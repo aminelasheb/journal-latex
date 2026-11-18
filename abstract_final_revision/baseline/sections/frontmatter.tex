@@ -1,0 +1,36 @@
+\section*{Article information}
+\begin{center}
+{\Large\bfseries\color{navy} MALIN: Preserving Textbook Exercises across Extraction, Classification and Review-Enabled Adaptation\par}
+\end{center}
+
+\section*{Abstract}
+Artificial intelligence offers complementary methods for transforming complex textbook PDFs into interactive educational resources. This methodological Review synthesizes MALIN's research on multimodal document understanding, examining a workflow from native PDF text, YOLO-based illustration detection and vision-language model extraction to structured exercises, multimodal adaptation-category classification, and large-language-model generation of interactive JSON rendered as HTML for human review. It distinguishes the conceptual workflow from documented implementations and examines preservation of instructional content across stages. In a published extraction study on 100 pages containing 791 exercises, the Gemini 2.5 Flash configuration reported content F1 of 0.897, a JSON-structure score of 0.998 and image recall of 0.978. A separate published classification study using 2,566 exercises reported accuracy of 0.802 and macro-F1 of 0.714 through multimodal model fusion. These component results do not constitute a unified end-to-end experiment. Additional structural analysis of 278 exported adaptation JSON bodies found 225 strict-schema passes and 278 isolated historical-model acceptances. The synthesis identifies unverified interfaces and separates structural compatibility from pedagogical fidelity. End-to-end accessibility and pedagogical effectiveness have not been experimentally validated.
+
+\noindent\textbf{Keywords:} Textbooks; Accessibility; Multimodality; Extraction; Classification; Adaptation; Reproducibility.
+
+\section*{Review Highlights}
+\begin{itemize}
+\item Source characters and instructional roles need separate preservation checks.
+\item Item interchange and provenance standards inform exercise-level decisions.
+\item One synthetic case separates model acceptance from selected-field preservation.
+\end{itemize}
+
+\begin{minipage}{\linewidth}
+\section*{Graphical abstract}
+\begin{center}\input{figures/graphical_abstract.tikz}\end{center}
+{\small Original synthesis of the extraction, classification and adaptation chain \cite{lincker2025thesis,lasheb2026hybrid,malinplatform}. The dashed arrow marks the unverified handoff from the independent extraction/classification repository to Patty. The lower line identifies validation requirements, not measured results. Diagram code was developed with OpenAI Codex assistance (model version not retained) and rendered with TikZ.}
+
+\end{minipage}
+
+\section*{Specifications table}
+\begin{table}[htbp]\centering\small\renewcommand{\arraystretch}{1.15}
+\caption{Scope of the MALIN workflow described here.}\label{tab:specifications}
+\begin{tabularx}{\linewidth}{@{}p{.32\linewidth}Y@{}}\toprule
+Subject area & Computer science.\\
+More specific subject area & Multimodal textbook processing and educational accessibility.\\
+Name of the reviewed methodology & MALIN exercise extraction, classification and review-enabled adaptation.\\
+Keywords & Textbooks; Accessibility; Multimodality; Extraction; Classification; Adaptation; Reproducibility.\\
+Resource availability & Published studies and a local S1/S2 candidate; exact source contracts and textbook-derived archives require authorized access. No public deposit is claimed.\\
+Review question & What information must survive each transformation, which interfaces are implemented, and what evidence distinguishes compatibility from faithful accessible use?\\\bottomrule
+\end{tabularx}\end{table}
+

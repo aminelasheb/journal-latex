@@ -1,0 +1,21 @@
+{
+  "word_count": 194,
+  "count_method": "Whitespace-delimited; hyphenated compounds count as one word",
+  "source_files_changed": [
+    "sections\\frontmatter.tex"
+  ],
+  "other_frontmatter_bytes_identical": true,
+  "all_other_source_figure_bibliography_supplement_hashes_unchanged": true,
+  "pdf_pages": 28,
+  "baseline_pdf_sha256": "8a099fecd49ee8f339fda3172ae0d18806c741a19d344f2696d3f2830242e838",
+  "updated_pdf_sha256": "34b4d584861544c86a2c620a411df21fdb1fea09a5cefe88259e1f676b8e8917",
+  "compile_success": true,
+  "unresolved_references": false,
+  "overfull_boxes": false,
+  "all_numbers_and_model_attributions_checked": true,
+  "classification_and_extraction_explicitly_separate": true,
+  "patty_named": true,
+  "no_pedagogical_accessibility_validation_claim": true,
+  "rendered_first_page_visually_verified": true,
+  "original_28_pdfs_unchanged": true
+}
