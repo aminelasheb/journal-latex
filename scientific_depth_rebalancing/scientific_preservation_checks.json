@@ -1,0 +1,116 @@
+{
+  "only_planned_15_paragraph_changes": true,
+  "changed_section_files": [
+    "sections/components.tex",
+    "sections/evaluation.tex",
+    "sections/latest_implementation.tex",
+    "sections/workflow.tex"
+  ],
+  "other_sources_bibliography_and_frontmatter_identical": true,
+  "D1_D8_and_PFU_source_identical": true,
+  "tables_figures_equations_and_assets_identical": true,
+  "headings_labels_citations_crossrefs_identical": true,
+  "all_original_technical_details_retained_exactly_in_S2": true,
+  "quantitative_token_relocation_ledger": [
+    {
+      "id": "E1",
+      "tokens_relocated_or_less_repeated_in_main": {},
+      "original_paragraph_retained_exactly_in_S2": true
+    },
+    {
+      "id": "E2",
+      "tokens_relocated_or_less_repeated_in_main": {},
+      "original_paragraph_retained_exactly_in_S2": true
+    },
+    {
+      "id": "E3",
+      "tokens_relocated_or_less_repeated_in_main": {},
+      "original_paragraph_retained_exactly_in_S2": true
+    },
+    {
+      "id": "E4",
+      "tokens_relocated_or_less_repeated_in_main": {
+        "8": 1
+      },
+      "original_paragraph_retained_exactly_in_S2": true
+    },
+    {
+      "id": "C1",
+      "tokens_relocated_or_less_repeated_in_main": {},
+      "original_paragraph_retained_exactly_in_S2": true
+    },
+    {
+      "id": "C2",
+      "tokens_relocated_or_less_repeated_in_main": {},
+      "original_paragraph_retained_exactly_in_S2": true
+    },
+    {
+      "id": "C3",
+      "tokens_relocated_or_less_repeated_in_main": {},
+      "original_paragraph_retained_exactly_in_S2": true
+    },
+    {
+      "id": "A1",
+      "tokens_relocated_or_less_repeated_in_main": {
+        "2.0": 1,
+        "4": 1,
+        "2024": 1,
+        "08": 1,
+        "06": 1,
+        "2505": 1
+      },
+      "original_paragraph_retained_exactly_in_S2": true
+    },
+    {
+      "id": "P1",
+      "tokens_relocated_or_less_repeated_in_main": {},
+      "original_paragraph_retained_exactly_in_S2": true
+    },
+    {
+      "id": "P2",
+      "tokens_relocated_or_less_repeated_in_main": {},
+      "original_paragraph_retained_exactly_in_S2": true
+    },
+    {
+      "id": "V1",
+      "tokens_relocated_or_less_repeated_in_main": {},
+      "original_paragraph_retained_exactly_in_S2": true
+    },
+    {
+      "id": "V2",
+      "tokens_relocated_or_less_repeated_in_main": {
+        "3.12.14": 1,
+        "2.14.3": 1
+      },
+      "original_paragraph_retained_exactly_in_S2": true
+    },
+    {
+      "id": "V3",
+      "tokens_relocated_or_less_repeated_in_main": {},
+      "original_paragraph_retained_exactly_in_S2": true
+    },
+    {
+      "id": "V4",
+      "tokens_relocated_or_less_repeated_in_main": {
+        "3.12.14": 1,
+        "4.26.0": 1,
+        "2.10.6": 1
+      },
+      "original_paragraph_retained_exactly_in_S2": true
+    },
+    {
+      "id": "V5",
+      "tokens_relocated_or_less_repeated_in_main": {
+        "53": 1,
+        "313": 1,
+        "328": 2,
+        "252": 1,
+        "42": 1,
+        "15": 1
+      },
+      "original_paragraph_retained_exactly_in_S2": true
+    }
+  ],
+  "new_experimental_execution": false,
+  "final_pdf_sha256": "46c42d89759dd30c6a1a77315e834783a1a2d4935d9589f3c4db45d557d90617"
+}
