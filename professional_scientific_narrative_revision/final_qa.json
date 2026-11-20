@@ -1,0 +1,20 @@
+{
+  "pdf_sha256": "78fb2bdb2621e0f63b3862596afb6fcd4d004e132131e48426b1bce216ebdcdc",
+  "pages": 30,
+  "changed_active_section_files": [
+    "sections/background.tex",
+    "sections/components.tex",
+    "sections/conclusion.tex",
+    "sections/declarations.tex",
+    "sections/discussion.tex",
+    "sections/evaluation.tex",
+    "sections/latest_implementation.tex",
+    "sections/preparation.tex",
+    "sections/review_design.tex",
+    "sections/workflow.tex"
+  ],
+  "reverse_patch_check": true,
+  "log_issues": [],
+  "words_outside_12pt_page_boundary": [],
+  "rendered_all_pages": true
+}

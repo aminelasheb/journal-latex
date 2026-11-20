@@ -1,6 +1,6 @@
 # Reproduction commands and actual access tiers
 
-Extract MALIN_S1_S2_Operational_Candidate.zip into a fresh directory. Run from that directory. Python3.12.14 was used locally. No source checkout is bundled. No absolute development path is needed: supply explicit paths for authorized inputs. Two isolated environments avoid conflating Pydantic versions.
+Extract MALIN_S1_S2_Narrative_Candidate.zip into a fresh directory. Run from that directory. Python3.12.14 was used locally. No source checkout is bundled. No absolute development path is needed: supply explicit paths for authorized inputs. Two isolated environments avoid conflating Pydantic versions.
 
 ## Tier1 — entirely original material, standard library only
 `python standalone_checks.py`
@@ -32,4 +32,4 @@ No supplied reproduction demonstrates a matched production extraction→classifi
 tests/fresh_replay.json records local fresh-directory replay:8/8 original utility assertions,40/40 historical-contract assertions plus6/6 content/type edges,7/7 historical-schema fixture expectations. Real archives were recomputed once for the new accounting question, yielding278/225/278. The first edge-test draft removed the fixture's required image marker while keeping images=true and correctly failed the image invariant; the corrected CRLF fixture retains the marker. This fixture construction mistake is not a converter defect. No external independent team execution is claimed.
 
 
-The current local bundle is reviewer_priorities_revision/MALIN_S1_S2_Operational_Candidate.zip. It retains previous original executable checks/results and adds operational decisions and resource-access evidence. It is separate from the link-readable extraction distribution; this revision does not upload or publicly deposit S1/S2. External access and rights remain author-managed.
+The current local bundle is professional_scientific_narrative_revision/MALIN_S1_S2_Narrative_Candidate.zip. It retains previous original executable checks/results and adds operational decisions and resource-access evidence. It is separate from the link-readable extraction distribution; this revision does not upload or publicly deposit S1/S2. External access and rights remain author-managed.

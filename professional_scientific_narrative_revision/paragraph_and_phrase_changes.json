@@ -1,0 +1,332 @@
+[
+  {
+    "file": "sections/background.tex",
+    "reason": "Notes 1/3: direct Patty role and three complementary extraction dimensions; no production handoff asserted.",
+    "old": "Source-text anchoring and visual reasoning address the recovery problem in the latest published MALIN extraction method \\cite{lasheb2026hybrid}. Native text and styles, detected image assets and vision--language structuring contribute complementary evidence. Earlier activity models clarify the instructional units to recover, while adaptation classification identifies the decisions those units must support \\cite{lincker2023model,lincker2023classification}. Patty gives this research a tangible operator environment: it supports extraction, classification, adaptation, preview, correction and export. The connected platform is documented in the thesis and examined through historical application source and interface observations, alongside the independent extraction implementation \\cite{lincker2025thesis,pattyaudit,malinplatform}. These sources connect the research questions without establishing a production handoff from the latest extractor to Patty.",
+    "new": "The hybrid extraction approach integrates computer vision for visual element detection and localization, vision--language models for semantic understanding and exercise structuring, and native PDF text with typographic information to support content and style preservation \\cite{lasheb2026hybrid}. The complementarity of these channels supports the reconstruction of complex exercises as structured representations for downstream classification and adaptation. Activity-based modeling defines the instructional units to recover, while adaptation-category classification links those units to the intended response operation \\cite{lincker2023model,lincker2023classification}. The Patty platform brings these methodological developments into a unified environment supporting exercise extraction, classification, interactive adaptation, human review and export \\cite{lincker2025thesis,pattyaudit,malinplatform}."
+  },
+  {
+    "file": "sections/background.tex",
+    "reason": "Note 3: keep the opening scientific question; interpretation of extraction ranking and detailed verification boundaries belong in Methods/results.",
+    "old": "How can AI-based extraction, classification and interactive adaptation preserve the information and pedagogical operations that make an exercise meaningful? Answering this question requires identifying what must remain recoverable, which changes require authorization and what evidence can verify each transformation. The transferable contribution is a preservation framework derived from methodological comparison, implementation concordance and bounded executable examples. The latest extraction configuration is the best-performing configuration within its published comparison; a matched latest-extraction-to-adaptation trace remains absent. An original synthetic exercise tests selected mapping and rejection requirements independently of production integration.",
+    "new": "How can AI-based extraction, classification and interactive adaptation preserve the information and pedagogical operations that make an exercise meaningful? Answering this question requires identifying what must remain recoverable, which changes require authorization and what evidence can verify each transformation. The transferable contribution is a preservation framework derived from methodological comparison, implementation concordance and bounded executable examples."
+  },
+  {
+    "file": "sections/review_design.tex",
+    "reason": "Note 2: replace working-document/page counts with scientific scope; retain overlap and contextual-evidence interpretation.",
+    "old": "The evidence base comprises 28 documents (556 physical PDF pages), including the MALIN thesis, extraction and classification studies, accessibility research and practitioner material. Conference papers, posters and thesis accounts of the same experiment are treated as overlapping reports, rather than independent replications. Contextual accessibility studies inform requirements; their procedures are not assumed to be implemented processing components.",
+    "new": "This Review examines methodological advances in automated textbook adaptation developed within MALIN, positioning them within multimodal document understanding, educational classification, generative adaptation and accessibility research. Conference papers, posters and thesis accounts of the same experiment are treated as overlapping reports rather than independent replications. Cognitive and practitioner studies inform accessibility requirements; their procedures are not presumed to be implemented processing components."
+  },
+  {
+    "file": "sections/review_design.tex",
+    "reason": "Note 4: retain targeted-review method and actual documented cutoff; move individual session chronology to S1.",
+    "old": "The initial targeted literature search was conducted on 20 October 2026 using publisher/proceedings records, repositories, Crossref and official project sources. Focused updates on 16--17 November 2026 added image-to-structure parsing, constrained decoding, item interchange, provenance and accessibility standards. Inclusion required a relevant input channel, semantic representation, structural constraint or accessibility-assessment responsibility; unrelated project activities were excluded. Supplementary material S1 provides the actual search strings, item-level documentary inventory, overlap treatment and comparison matrix. Search-result totals were not retained, so no systematic screening denominator or exhaustive-coverage claim is made. Docling, MinerU and the examined olmOCR version remain identified as technical preprints \\cite{docling,mineru,olmocr}.",
+    "new": "Literature selection used targeted searches of publisher/proceedings records, repositories, Crossref and official project sources, with the final complementary update recorded on 18 November 2026. Inclusion required a relevant input channel, semantic representation, structural constraint or accessibility-assessment responsibility; unrelated project activities were excluded. S1 records the search strings and session dates, item-level selection, overlap treatment and comparison matrix. The search was non-systematic: no complete screening denominator was retained, and exhaustive coverage is not claimed. Docling, MinerU and the examined olmOCR version remain identified as technical preprints \\cite{docling,mineru,olmocr}."
+  },
+  {
+    "file": "sections/review_design.tex",
+    "reason": "Notes 2/4: remove file-inspection narrative; retain evidence types, source/version scope and access limitations.",
+    "old": "Evidence is organized as published experiment, implementation mechanism, interface observation, executed isolated check or proposed requirement. The analysis compares responsibilities rather than pooling scores from different tasks. Earlier paper/thesis accounts of the same experiment form one overlapping evidence family. The software evidence is a frozen, content-addressed selection of 33 files, covering the latest text--style implementation and Patty release \\texttt{20251015-152730}, commit \\texttt{9bc8e7e} \\cite{pattyaudit}. All eleven files in the prior extraction inspection manifest match the frozen bytes. Supplementary material S2 identifies hashes, scope, claim/function locators and executable examples; it does not identify the selected files as a complete deployed release. Platform observations corroborate visible controls only \\cite{malinplatform}. Static archive inspection identifies the extraction subset in the author-shared distribution; it does not execute its inference or extend the historical Patty evidence. S2 records resource hashes, access conditions and the scope of the inspected artifacts.",
+    "new": "Evidence is distinguished as published experiment, implementation mechanism, interface observation, executed isolated check or proposed requirement. The analysis compares methodological responsibilities rather than pooling scores from different tasks. The implementation comparison separates the independent text--style extraction service from the Patty adaptation platform, using a version-defined Patty release \\cite{pattyaudit}. S2 specifies the corresponding software versions, source identities, distribution hashes and executable checks. Platform observations establish visible controls only \\cite{malinplatform}; source availability and interface functionality do not establish deployed inference performance. The resource-access conditions and reproduction scope are detailed in S2 and Data and code availability."
+  },
+  {
+    "file": "sections/review_design.tex",
+    "reason": "Keep common evidence boundary with informative implementation name.",
+    "old": "The latest extraction/classification route has no matched trace into Patty adaptation.",
+    "new": "The independent text--style extraction/classification route has no matched trace into Patty adaptation."
+  },
+  {
+    "file": "sections/preparation.tex",
+    "reason": "Describe the version-defined implemented route without repeated historical framing.",
+    "old": "The reference Patty path connects its own historical extraction and classification to adaptation and export.",
+    "new": "The examined Patty release connects its own extraction and classification to adaptation and export."
+  },
+  {
+    "file": "sections/preparation.tex",
+    "reason": "Keep execution boundary as a methodological limit, not a revision-status statement.",
+    "old": "No new generation, expert or browser check is claimed here.",
+    "new": "Generation-stage comparison, expert judgments and browser checks remain outside the executed verification scope."
+  },
+  {
+    "file": "sections/components.tex",
+    "reason": "Present scientific architecture rather than conference label.",
+    "old": "The DB\\&IS method addresses these complementary needs through two processing branches",
+    "new": "The hybrid extraction method addresses these complementary needs through two processing branches"
+  },
+  {
+    "file": "sections/components.tex",
+    "reason": "Retain publication-specific mechanism and constrained-decoding distinction.",
+    "old": "The source presents a consistency-penalized decoding formulation but operationalizes it through output validation and regular-expression corrections.",
+    "new": "The published method operationalizes its consistency-penalized decoding formulation through output validation and regular-expression corrections."
+  },
+  {
+    "file": "sections/components.tex",
+    "reason": "Describe interface functionality directly while retaining interface-only evidence and evaluated-configuration boundary.",
+    "old": "The platform interface exposes a versioned extraction schema with English field names, including \\texttt{instruction}, \\texttt{labels}, \\texttt{statement}, \\texttt{hint}, \\texttt{example} and \\texttt{references} \\cite{malinplatform}. Its visible prompt requests exact copying from a native text table and uses the page image for boundaries and structure. This corroborates the design principle of source-text anchoring. The displayed schema and prompt are operational observations, not evidence that every production run used the 2026 paper's configuration.",
+    "new": "Patty's extraction interface provides a versioned schema with English fields, including \\texttt{instruction}, \\texttt{labels}, \\texttt{statement}, \\texttt{hint}, \\texttt{example} and \\texttt{references} \\cite{malinplatform}. Its extraction prompt requests exact copying from a native text table and uses the page image for boundaries and structure. This interface design applies source-text anchoring, while leaving the configuration of individual production runs unspecified; it does not establish that each run used the 2026 paper's configuration."
+  },
+  {
+    "file": "sections/components.tex",
+    "reason": "Describe operator functions directly; preserve unknown deployed checkpoint/label mapping.",
+    "old": "The platform's separate classification form makes this interface concrete \\cite{malinplatform}. It accepts page/exercise identifiers, a combined \\texttt{instruction\\_hint\\_example} field and a \\texttt{statement} field, or a TSV containing these fields. It displays a vocabulary of adaptation categories and offers an option to run adaptations after classification. These observations support an explicit transition between stages. They do not identify the exact deployed checkpoint, ensemble configuration or mapping from the 2023/2025 label inventories to the current vocabulary. That mapping must be versioned before published classifier scores can be assigned to the deployed service.",
+    "new": "Patty's classification form accepts page/exercise identifiers, a combined \\texttt{instruction\\_hint\\_example} field and a \\texttt{statement} field, or a TSV containing these fields \\cite{malinplatform}. It presents adaptation categories and can initiate adaptation after classification. This interface supports the transition from a category decision to generation, but does not identify the deployed checkpoint, ensemble configuration or mapping from the 2023/2025 label inventories to the current vocabulary. That mapping must be versioned before published classifier scores can be assigned to the deployed service."
+  },
+  {
+    "file": "sections/components.tex",
+    "reason": "Retain release-specific classifier inputs without chronology.",
+    "old": "In historical Patty, instructions, hint and example",
+    "new": "In the examined Patty release, instructions, hint and example"
+  },
+  {
+    "file": "sections/components.tex",
+    "reason": "Name the implementation by its scientific role.",
+    "old": "The latest consumer constructs a different pair:",
+    "new": "The independent text--style classifier consumer constructs a different pair:"
+  },
+  {
+    "file": "sections/components.tex",
+    "reason": "Note 1 globally: foreground implemented adaptation rather than the thesis as narrative subject.",
+    "old": "A routing decision must now become an activity the learner can operate. In the cross-component adaptation described in the thesis, a structured and classified exercise selects a category-specific prompt \\cite[Sec.~7.2; PDF pp.~165--167]{lincker2025thesis}. A language model produces an adapted JSON representation containing text and response controls, including \\texttt{freeTextInput}, \\texttt{selectableInput} and \\texttt{multipleChoiceInput}. Conversion into interactive HTML makes those controls available to the learner. The platform allows users to correct, modify and validate the outputs of extraction, classification and adaptation.",
+    "new": "A routing decision must now become an activity the learner can operate. In Patty, a structured and classified exercise selects a category-specific prompt \\cite[Sec.~7.2; PDF pp.~165--167]{lincker2025thesis}. A language model produces an adapted JSON representation containing text and response controls, including \\texttt{freeTextInput}, \\texttt{selectableInput} and \\texttt{multipleChoiceInput}. Conversion into interactive HTML makes those controls available to the learner. Operators can correct, modify and validate the outputs of extraction, classification and adaptation."
+  },
+  {
+    "file": "sections/components.tex",
+    "reason": "Retain documentary/validation scope and ongoing-evaluation status without internal investigation framing.",
+    "old": "This is documentary evidence for an implemented chain. It does not establish public deployment scale, a frozen reproducible release or completed end-to-end performance. The same source states that evaluation against 918 manually adapted exercises from an unseen CM1 textbook is ongoing. Completed results for that evaluation are not reported.",
+    "new": "These operations form an implemented adaptation chain, while public deployment scale, a fully reproducible release and completed end-to-end performance remain unestablished. Evaluation against 918 manually adapted exercises from an unseen CM1 textbook was described as ongoing; completed results are not reported."
+  },
+  {
+    "file": "sections/components.tex",
+    "reason": "Present operator choices and learner output directly; retain unvalidated usability/equivalence.",
+    "old": "The adaptation form exposes allowed component types separately for instructions, examples, hints, statements and references \\cite{malinplatform}. Visible statement controls include free text, multiple choice, selection, swapping, editable text and word splitting. The prompt explicitly requests adaptation without solving the exercise. The examples page pairs adapted JSON with rendered interactions; an inspected example uses editable swappable units for sentence construction. These observations connect the abstract representation to a concrete browser output, while leaving usability and pedagogical equivalence to be tested.",
+    "new": "Patty's adaptation form lets operators constrain component types separately for instructions, examples, hints, statements and references \\cite{malinplatform}. Statement controls include free text, multiple choice, selection, swapping, editable text and word splitting. The prompt requests adaptation without solving the exercise. The examples page pairs adapted JSON with rendered interactions, including editable swappable units for sentence construction. These controls make the intended learner interaction concrete; usability and pedagogical equivalence still require evaluation."
+  },
+  {
+    "file": "sections/components.tex",
+    "reason": "Keep necessary source-specific schema-version attribution, without inspection narrative.",
+    "old": "The thesis uses names such as \\texttt{multipleChoiceInput}, whereas the inspected interface exposes \\texttt{multipleChoicesInput}.",
+    "new": "The thesis representation uses names such as \\texttt{multipleChoiceInput}, whereas the platform interface uses \\texttt{multipleChoicesInput}."
+  },
+  {
+    "file": "sections/components.tex",
+    "reason": "Keep provider/model identities and release scope.",
+    "old": "Historical options include",
+    "new": "Model options in the examined release include"
+  },
+  {
+    "file": "sections/components.tex",
+    "reason": "Maintain version-specific adapter behavior.",
+    "old": "the reference Gemini adapter falls back",
+    "new": "the Gemini adapter in that release falls back"
+  },
+  {
+    "file": "sections/components.tex",
+    "reason": "Figure 1 caption: scientific name instead of latest.",
+    "old": "Original technical reconstruction of the latest published extraction method",
+    "new": "Original technical reconstruction of the published hybrid extraction method"
+  },
+  {
+    "file": "sections/components.tex",
+    "reason": "Figure 1 caption: preserve implementation differences without working-tree language.",
+    "old": "not an executable description of the text--style working tree:",
+    "new": "not an executable description of the independent text--style implementation:"
+  },
+  {
+    "file": "sections/latest_implementation.tex",
+    "reason": "Notes 3/4: mechanisms and attribution first; base commit/modified-file identities retained in S2.",
+    "old": "The \\texttt{extractionPipeline-TxtStyle} source selection extends base commit \\texttt{c3bfe81}. Modified and additional source files are individually identified in the frozen manifest, rather than assumed to belong to that commit. This permits checking the analyzed mechanisms against exact bytes; it does not establish correspondence with the configuration evaluated in the hybrid publication \\cite{lasheb2026hybrid}. The extraction subset is also present in the author-shared distribution: its selected source hashes match the frozen manifest. This provides access to those implementation bytes, without establishing a matched extraction-to-Patty run or reproducing the published experiment.",
+    "new": "The independent text--style extraction service connects multimodal page processing to exercise classification. Its native-text and style-restoration mechanisms differ from the configuration evaluated in the hybrid publication \\cite{lasheb2026hybrid}; these differences determine which published results can be assigned to the implementation. The author-shared distribution provides matching extraction source, while exact source versions and distribution concordance are specified in S2. A matched extraction-to-Patty run and reproduction of the published experiment remain unverified."
+  },
+  {
+    "file": "sections/latest_implementation.tex",
+    "reason": "Explain scientific implementation choices directly; retain every mechanism and absent-validator/restoration distinction.",
+    "old": "The active \\texttt{pdfToTxtStyle.py} uses PyMuPDF, whereas the publication describes PDFMiner. It exports one semicolon-separated CSV per page, with phrase, font family, size, color, dominant style and word-level overrides. Dominant style is weighted by span text length; overrides are associated by geometric overlap. The visual scripts detect and crop illustrations and draw identifiers on the rendered page. The Gemini script combines prompt text, the CSV contents and the annotated image, selecting \\texttt{gemini-2.5-flash}. Its generation call does not supply a provider response schema. The style-mode postprocessor repairs JSON and backslash escaping; it does not implement the sequence-alignment style restoration described in the paper. This route has no verified explicit crop-existence validator. These differences bound what publication results can establish about the current code.",
+    "new": "Native text and typography are recovered with PyMuPDF, whereas the publication describes PDFMiner. The service exports one semicolon-separated CSV per page, with phrase, font family, size, color, dominant style and word-level overrides. Dominant style is weighted by span text length; overrides are associated by geometric overlap. Visual processing detects and crops illustrations and draws identifiers on the rendered page. The vision--language stage combines prompt text, the CSV contents and the annotated image, selecting \\texttt{gemini-2.5-flash}. Its generation call does not supply a provider response schema. The style-mode postprocessor repairs JSON and backslash escaping; it does not implement the sequence-alignment style restoration described in the paper. This route has no verified explicit crop-existence validator. These differences bound what publication results establish about the service."
+  },
+  {
+    "file": "sections/latest_implementation.tex",
+    "reason": "Place source-file locator in S2, retain page-completeness semantics.",
+    "old": "The \\texttt{pipeline.py} orchestrator requires a JSON list",
+    "new": "The service orchestrator requires a JSON list"
+  },
+  {
+    "file": "sections/latest_implementation.tex",
+    "reason": "Name the route by its input/mechanism.",
+    "old": "\\paragraph{Historical Patty extraction path.}",
+    "new": "\\paragraph{Patty image-based extraction path.}"
+  },
+  {
+    "file": "sections/latest_implementation.tex",
+    "reason": "Retain precise release scope for image-only Gemini route.",
+    "old": "The worker renders one page using Poppler's",
+    "new": "In the examined Patty release, the worker renders one page using Poppler's"
+  },
+  {
+    "file": "sections/latest_implementation.tex",
+    "reason": "Retain actual executed consumer/function distinction.",
+    "old": "the latest input pair is computed with its actual",
+    "new": "the text--style classifier input pair is computed with its actual"
+  },
+  {
+    "file": "sections/workflow.tex",
+    "reason": "Notes 1/4: direct platform role; move repeated release/commit metadata to availability/S2.",
+    "old": "Patty brings these transformation and review decisions into an operator environment: an interface, API, worker, persistent records and export renderers organize textbook processing \\cite{pattyaudit}. The implementation described here is release \\texttt{20251015-152730}, commit \\texttt{9bc8e7e}. Sandbox routes support operator experiments; standalone exports provide learner-facing interactions. This separates the operator's preparation work from the resource ultimately delivered, while establishing software functionality rather than classroom deployment or educational benefit.",
+    "new": "Patty brings transformation and review into an operator environment comprising an interface, API, worker, persistent records and export renderers \\cite{pattyaudit}. The examined release supports sandbox authoring and experimentation, while standalone exports provide learner-facing interactions. This organization separates preparation and correction from the resource delivered to the learner. Its release identity is specified in Data and code availability and S2; software functionality alone does not establish classroom deployment or educational benefit."
+  },
+  {
+    "file": "sections/workflow.tex",
+    "reason": "Keep Figure 2 version boundary with descriptive terminology.",
+    "old": "summarizes the historical processing dependencies.",
+    "new": "summarizes processing dependencies in the examined Patty release."
+  },
+  {
+    "file": "sections/workflow.tex",
+    "reason": "Figure 2 caption terminology; implemented dependency diagram unchanged.",
+    "old": "(a) Historical Patty processing dependencies",
+    "new": "(a) Processing dependencies in the examined Patty release"
+  },
+  {
+    "file": "sections/workflow.tex",
+    "reason": "Retain Figure 2 integration boundary without latest wording.",
+    "old": "Neither panel establishes latest-extraction-to-deployment interchange.",
+    "new": "Neither panel establishes interchange between the independent extraction service and the deployed platform."
+  },
+  {
+    "file": "sections/workflow.tex",
+    "reason": "Note 4: move runtime pins to S2; retain reproducibility requirements, schemas/tests and deployment-rights uncertainty.",
+    "old": "The reference release declares Python~3.12, Node~22, PostgreSQL~15 in preview, versioned Python requirements and an npm lockfile \\cite{pattyaudit}. It also contains generated schemas and tests. Reproduction requires the code SHA, container image digests, migration tree, permitted prompts or their hashes, checkpoint digests, configuration, authorized inputs and expected outputs. The release and redistribution terms of the deployed service are not established by these source-level descriptions.",
+    "new": "Reproducing Patty requires a version-defined application and database, model assets, provider settings and authorized inputs \\cite{pattyaudit}. Generated schemas, tests and dependency specifications support this process; S2 records the exact runtime pins, code and image identities, migration tree, permitted prompts or hashes, checkpoints, configuration and expected outputs. These requirements distinguish a reproducible configuration from access to a web service. Release and redistribution terms for the deployed service remain unestablished."
+  },
+  {
+    "file": "sections/evaluation.tex",
+    "reason": "Interpret a published result directly while preserving its source, numbers, population and comparability.",
+    "old": "The thesis provides a useful caution about detection and content correctness. On a small 11-page, 69-exercise comparison, component-identification measures are high, yet whole-exercise exact match differs numerically between methods \\cite[Tables~3.6--3.7; PDF pp.~70--71]{lincker2025thesis}. It reports exact match of 0.957 for LayoutLMv2, 0.797 for YOLOv10x and 0.652 for Gemini~2.0 Flash under that protocol. The first two recover text from native PDFs, whereas the VLM regenerates it from the page image. This is evidence for examining input conditions and text fidelity separately. It is not a controlled demonstration that one method dominates all scanned or heterogeneous documents.",
+    "new": "Detection and complete-exercise recovery require different assessment units. On a small 11-page, 69-exercise comparison, component-identification measures are high, yet whole-exercise exact match differs numerically between methods \\cite[Tables~3.6--3.7; PDF pp.~70--71]{lincker2025thesis}. Under that protocol, exact match is 0.957 for LayoutLMv2, 0.797 for YOLOv10x and 0.652 for Gemini~2.0 Flash. The first two recover text from native PDFs, whereas the VLM regenerates it from the page image. The comparison motivates separate examination of input conditions and text fidelity; it is not a controlled demonstration that one method dominates all scanned or heterogeneous documents."
+  },
+  {
+    "file": "sections/evaluation.tex",
+    "reason": "Note 3: retain best-within-study interpretation at the results, rather than in Background.",
+    "old": "Gemini uses one multimodal request; local Llama/Qwen use sequential semantic extraction and visual association with merging.",
+    "new": "Gemini uses one multimodal request; local Llama/Qwen use sequential semantic extraction and visual association with merging. Within this comparison, the Gemini configuration achieves the highest reported source-defined global score."
+  },
+  {
+    "file": "sections/evaluation.tex",
+    "reason": "Name the synthetic input contract precisely.",
+    "old": "The JSON follows the latest prompt/consumer fields.",
+    "new": "The JSON follows the text--style extraction prompt/consumer fields."
+  },
+  {
+    "file": "sections/evaluation.tex",
+    "reason": "Retain isolated execution scope without source-audit framing.",
+    "old": "The source snapshot and actual historical extraction model are isolated from inference, persistence and rendering.",
+    "new": "The version-defined source and Patty extraction model are isolated from inference, persistence and rendering."
+  },
+  {
+    "file": "sections/evaluation.tex",
+    "reason": "Keep model behavior under the version-defined assay.",
+    "old": "The raw English record is rejected by the historical model",
+    "new": "The raw English record is rejected by the Patty model"
+  },
+  {
+    "file": "sections/evaluation.tex",
+    "reason": "Preserve actual input mismatch with implementation names.",
+    "old": "Historical classifier assembly differs from the actual latest consumer input.",
+    "new": "Patty classifier assembly differs from the text--style classifier consumer input."
+  },
+  {
+    "file": "sections/evaluation.tex",
+    "reason": "Preserve end-to-end evidence gap without chronology.",
+    "old": "a matched latest-extraction-to-adaptation trace",
+    "new": "a matched text--style-extraction-to-adaptation trace"
+  },
+  {
+    "file": "sections/discussion.tex",
+    "reason": "Note 1 globally: platform mechanism as the scientific subject.",
+    "old": "and the thesis documents a pathway to interactive output",
+    "new": "and Patty connects structured exercises to interactive output"
+  },
+  {
+    "file": "sections/discussion.tex",
+    "reason": "Directly present implemented functions while retaining non-gating approval, omissions and missing deployment validation.",
+    "old": "The thesis documents connected processing and correction operations, and platform observations corroborate stage options and rendered outputs \\cite{lincker2025thesis,malinplatform}. Implementation and validation nevertheless remain distinct. In the reference source, approval is recorded without gating export, and an unsuccessful selected output can be omitted \\cite{pattyaudit}. Consequently, export availability cannot establish completeness or acceptance. Deployment-level quality requires a release-linked trace and measurements before human correction.",
+    "new": "Within Patty, extraction, classification, adaptation and correction support the preparation of interactive resources \\cite{lincker2025thesis,malinplatform}. Implemented operations nevertheless differ from validated delivery. In the examined release, approval is recorded without gating export, and an unsuccessful selected output can be omitted \\cite{pattyaudit}. Export availability therefore establishes neither completeness nor acceptance. Deployment-level quality requires a release-linked trace and measurements before human correction."
+  },
+  {
+    "file": "sections/discussion.tex",
+    "reason": "Preserve resource/inference/replay limits while presenting available artifacts rather than an inspection account.",
+    "old": "The author-shared distribution improves component availability: static inspection identifies a Linux/amd64 image with extraction/classification source, local model assets, dependencies and launch instructions. Its Gemini extraction still requires an authorized online service, and no runtime or benchmark replay was performed. The archive supplies neither a matched Patty trace nor the protected evaluation data. Cloud services can change despite stable model names; reproduction therefore also requires model identifiers, dates, generation settings and raw outputs. S1/S2 distinguish available bytes, documented commands and executed verification, rather than infer performance from a download link.",
+    "new": "The author-shared Linux/amd64 distribution packages extraction/classification source, local model assets, dependencies and launch instructions. Gemini extraction still requires an authorized online service; its runtime and benchmark conditions have not been replayed. The archive supplies neither a matched Patty trace nor the protected evaluation data. Cloud services can change despite stable model names, so reproduction also requires model identifiers, dates, generation settings and raw outputs. S1/S2 specify these access and configuration requirements; downloadable software alone does not establish reproduced performance."
+  },
+  {
+    "file": "sections/discussion.tex",
+    "reason": "Keep legitimate review limitations without documentary-package framing.",
+    "old": "The documentary selection is project-centred, so selection bias is possible. The complementary literature search is targeted and does not justify claims of exhaustive coverage or universal novelty. The documents also vary in publication status and reporting detail. Posters and project summaries supply contextual or architectural information but weaker experimental evidence. The thesis is central to integration evidence, while its component results often overlap earlier papers and cannot be treated as additional independent studies.",
+    "new": "The Review focuses on MALIN, making project-centred selection bias possible. Its complementary literature search is targeted and does not establish exhaustive coverage or universal novelty. Sources vary in publication status and reporting detail: posters and project summaries provide contextual or architectural information with weaker experimental support. The thesis contributes evidence about connected operations, while its component results often overlap earlier papers and cannot be treated as additional independent studies."
+  },
+  {
+    "file": "sections/discussion.tex",
+    "reason": "Frame future integration evidence scientifically.",
+    "old": "A frozen implementation and an authorized matched exercise trace",
+    "new": "A version-defined implementation and an authorized matched exercise trace"
+  },
+  {
+    "file": "sections/conclusion.tex",
+    "reason": "Retain missing-trace conclusion with informative terminology.",
+    "old": "the latest extraction/classification implementation",
+    "new": "the independent text--style extraction/classification implementation"
+  },
+  {
+    "file": "sections/declarations.tex",
+    "reason": "Notes 2/4: organize availability by scientific resource and access scope; retain technical metadata here/S2, credentials and rights limitations.",
+    "old": "\r\nS1 contains the documentary inventory, criterion comparison, operational specification and worked decision record. S2 contains the original fixture/SVG, converter, expectations/results, strict input decoder, archive and failure-accounting scripts, content-free per-body verdicts, source hashes and reproduction commands. A versioned local candidate separates three access tiers: original utility checks requiring no source checkout; model/schema-linked tests requiring four specified frozen source files; and real-cohort replay additionally requiring four protected ZIPs. No third-party source or textbook-derived body is redistributed in the local S1/S2 candidate; it is not contained in the extraction archive. The author-shared resource folder, \\url{https://drive.google.com/drive/folders/1S4MBnW-Exwaor4kuihu_W1AoNvw4HWa7}, is link-readable and contains \\texttt{malin-extraction-1.0.0.zip} and an access notice. Static inspection verifies an OCI/Docker image, application source, detector/classifier assets, Compose configuration and instructions; hashes and component/access records are supplied in S2. The image contains a credential store requiring removal and credential rotation before redistribution or independent reuse. Patty platform credentials are available on authorized request; its private source requires a collaborator invitation from the authors. The historical reference remains commit \\texttt{9bc8e7e} \\cite{pattyaudit}. Local S1/S2 distribution, protected inputs and licensing require separate authorization; historical predictions and generation/review provenance remain unavailable. These resources do not establish unrestricted reproducibility or latest-extractor-to-Patty integration.\r\n\r\n",
+    "new": "\r\nS1 provides the Review selection record, methodological comparison, operational preservation specification and worked decision record. S2 supplies the original fixture/SVG, converter, expectations/results, strict input decoder, archive and failure-accounting scripts, content-free per-body verdicts, source identities and reproduction commands. The versioned supporting package separates three access tiers: original utility checks requiring no source checkout; model/schema-linked tests requiring four specified source files; and real-cohort replay additionally requiring four protected ZIPs. It is available locally, is separate from the extraction archive, and redistributes neither third-party source nor textbook-derived bodies. External S1/S2 distribution, protected inputs and licensing require separate authorization.\r\n\r\nThe author-shared resource folder, \\url{https://drive.google.com/drive/folders/1S4MBnW-Exwaor4kuihu_W1AoNvw4HWa7}, is link-readable and provides \\texttt{malin-extraction-1.0.0.zip} and an access notice. Its OCI/Docker image packages application source, detector/classifier assets, Compose configuration and instructions; exact hashes, source concordance and access records are in S2. The image contains a credential store requiring removal and credential rotation before redistribution or independent reuse. Availability of these bytes does not establish a successful runtime or benchmark reproduction.\r\n\r\nThe Patty source considered here is release \\texttt{20251015-152730}, commit \\texttt{9bc8e7e} \\cite{pattyaudit}. Platform credentials are available on authorized request; the private source requires a collaborator invitation from the authors. S2 identifies runtime dependencies, source-file inventories, archive digests and exact access/reproduction requirements for each implementation. Original predictions and generation/review provenance remain unavailable. These access arrangements do not establish unrestricted reproducibility or interchange between the independent extraction service and deployed Patty.\r\n\r\n"
+  },
+  {
+    "file": "sections/latest_implementation.tex",
+    "reason": "Preserve representation-version identity without chronological framing.",
+    "old": "S2 retains the historical field concordance.",
+    "new": "S2 provides the version-specific field concordance."
+  },
+  {
+    "file": "sections/latest_implementation.tex",
+    "reason": "Identify the actual tested model without implying a different deployed contract.",
+    "old": "the actual historical \\texttt{Exercise} model",
+    "new": "the \\texttt{Exercise} model from the examined Patty release"
+  },
+  {
+    "file": "sections/latest_implementation.tex",
+    "reason": "Keep exact execution limit as scientific procedure rather than source-reading narration.",
+    "old": "Historical adaptation text assembly is transcribed from source; its database-bound function is not executed.",
+    "new": "The comparison uses Patty's adaptation-text assembly rules without executing their database-bound function."
+  },
+  {
+    "file": "sections/latest_implementation.tex",
+    "reason": "Preserve prototype/application separation with the defined release context.",
+    "old": "distinguishes this isolated procedure from the historical application.",
+    "new": "distinguishes this isolated procedure from the Patty application."
+  },
+  {
+    "file": "sections/workflow.tex",
+    "reason": "Specify the non-gating implementation directly.",
+    "old": "Approval does not gate these reference export routes",
+    "new": "Approval does not gate the examined release's export routes"
+  },
+  {
+    "file": "sections/evaluation.tex",
+    "reason": "Retain actual empirical parser controls and release scope.",
+    "old": "the reference release's deterministic image-exercise test adapters",
+    "new": "the examined Patty release's deterministic image-exercise test adapters"
+  },
+  {
+    "file": "sections/components.tex",
+    "old": "\\texttt{instruction\\_hint\\_example}",
+    "new": "\\texttt{instruction\\_\\allowbreak hint\\_\\allowbreak example}",
+    "reason": "Layout only: allow line breaks in a long field identifier without changing its characters."
+  },
+  {
+    "file": "sections/declarations.tex",
+    "old": "The author-shared resource folder, \\url{https://drive.google.com/drive/folders/1S4MBnW-Exwaor4kuihu_W1AoNvw4HWa7}, is link-readable",
+    "new": "The \\href{https://drive.google.com/drive/folders/1S4MBnW-Exwaor4kuihu_W1AoNvw4HWa7}{author-shared resource folder} is link-readable",
+    "reason": "Use a descriptive clickable resource link to avoid a long-URL overflow; exact target preserved."
+  }
+]

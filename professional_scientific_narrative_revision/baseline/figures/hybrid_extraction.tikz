@@ -1,0 +1,18 @@
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[font=\sffamily\footnotesize,>=Latex,b/.style={draw=navy,rounded corners,fill=lightblue,text width=3.6cm,align=center,minimum height=1.2cm,inner sep=7pt,execute at begin node=\hyphenpenalty10000},asset/.style={b,fill=teal!8},note/.style={font=\sffamily\scriptsize,text=amber,align=center}]
+\node[b] (pdf) at (5,0) {\textbf{PDF page}};
+\node[b] (text) at (0,-1.9) {\textbf{Native text branch}\\PDFMiner: text and\\typographic metadata};
+\node[b] (render) at (5,-1.9) {\textbf{Visual branch}\\Render the page\\with Ghostscript};
+\node[b] (det) at (5,-4.2) {\textbf{Illustration detection}\\YOLOv11x + OpenCV\\Crops and identifiers};
+\node[asset] (map) at (0,-4.2) {\textbf{Text--style map}\\Content, fonts, colors\\and local overrides};
+\node[asset] (ann) at (10,-4.2) {\textbf{Annotated page}\\Visible bounding boxes\\and crop identifiers};
+\node[b,text width=5.8cm] (vlm) at (5,-6.7) {\textbf{Vision--language structuring}\\Organize exercises into instruction, statement,\\labels, hint, example and references};
+\node[b,text width=5.8cm] (val) at (5,-9.1) {\textbf{Post-processing}\\Validate crop references; align source text\\and reconstruct style annotations};
+\node[asset,text width=5.8cm] (json) at (5,-11.5) {\textbf{Structured exercise JSON}\\Source text + semantic fields + image links\\Input to downstream processing};
+\draw[->,thick,navy] (pdf.west)-|(text.north);\draw[->,thick,navy] (pdf)--(render);
+\draw[->,thick,navy] (text)--(map);\draw[->,thick,navy] (render)--(det);\draw[->,thick,navy] (det)--(ann);
+\draw[->,thick,teal] (map.south)|-(vlm.west);\draw[->,thick,teal] (ann.south)|-(vlm.east);
+\draw[->,thick,navy] (vlm)--(val);\draw[->,thick,navy] (val)--(json);
+\node[note,text width=3.3cm] at (10,-1.9) {Without native text:\\visual recognition and\\structuring; fidelity must\\be evaluated separately.};
+\end{tikzpicture}}
+

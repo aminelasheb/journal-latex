@@ -1,0 +1,6 @@
+{
+  "whitespace_delimited_word_count": 180,
+  "limit": 200,
+  "old_sentence": "In Patty, category-specific prompts guide large language models to generate structured JSON, which is validated and rendered as interactive HTML for human review, correction and export.",
+  "new_sentence": "Patty, the MALIN platform for interactive exercise adaptation and human review, uses category-specific prompts to guide large language models in generating structured JSON, which is validated and rendered as interactive HTML for correction and export."
+}

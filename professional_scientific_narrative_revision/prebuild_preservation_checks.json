@@ -1,0 +1,33 @@
+{
+  "numerical_checks": [
+    {
+      "section": "components",
+      "all_numeric_tokens_identical": true
+    },
+    {
+      "section": "preparation",
+      "all_numeric_tokens_identical": true
+    },
+    {
+      "section": "evaluation",
+      "all_numeric_tokens_identical": true
+    },
+    {
+      "section": "discussion",
+      "all_numeric_tokens_identical": true
+    },
+    {
+      "section": "conclusion",
+      "all_numeric_tokens_identical": true
+    }
+  ],
+  "title_abstract_frontmatter_identical": true,
+  "state_of_art_identical": true,
+  "bibliography_identical": true,
+  "all_citation_ref_label_commands_preserved": true,
+  "all_tables_equations_identical": true,
+  "all_visual_assets_identical": true,
+  "figure_caption_changes": "Only two captions: replace latest/historical/working-tree framing; architecture, limits and AI disclosure retained.",
+  "required_declarations_identical": true,
+  "relocated_metadata_present_in_S2": true
+}
