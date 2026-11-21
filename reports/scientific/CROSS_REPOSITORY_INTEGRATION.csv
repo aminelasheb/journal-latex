@@ -1,8 +1,0 @@
-Stage,Repository,Location,Input,Output,Evidence status
-Native text,extractionPipeline-TxtStyle,pdfToTxtStyle.py,PDF,style CSV,Working file inspected
-Extraction to classification,extractionPipeline-TxtStyle,pipeline.py,per-page JSON,classified JSON,Connected code path; not executed
-Classification inputs,extractionPipeline-TxtStyle,classification/src/exercise_classifier.py,English fields and word bank,29-class decision,Working file inspected
-External extraction to Patty,both,no verified bridge,classified JSON and crops,Patty records,Missing evidence
-Historical extraction to classification,Patty,backend/patty/extraction/submission.py,French fields,exercise and class records,Pinned code verified
-Classification to adaptation,Patty,backend/patty/classification/submission.py,class plus settings,adaptation job,Pinned code verified
-Review to export,Patty,backend/patty/api_router/export.py,selected adapted response,HTML or JSON,Approval is not an export gate

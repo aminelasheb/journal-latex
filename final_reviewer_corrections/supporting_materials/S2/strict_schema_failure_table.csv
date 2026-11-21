@@ -1,5 +1,0 @@
-exclusive_cause,bodies,occurrences,versions,overlap
-reducedLineSpacing,42,252,v1,none with other rows
-editable,4,42,v1,none with other rows
-align and height together,6,15 each,5 v1;1 v2,same6 bodies; disjoint from other rows
-items_per_page / color_index instead of required itemsPerPage / colorIndex,1,2 extra +2 missing properties,v2,disjoint from all three display groups

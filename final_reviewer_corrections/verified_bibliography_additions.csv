@@ -1,8 +1,0 @@
-key,source_type,verified_primary_locator,status
-qti3,Official specification,https://www.imsglobal.org/spec/qti/v3p0/impl,v3.0.1 document2.0 1October2024
-h5pspec,Official technical documentation,https://h5p.org/documentation/developers/h5p-specification,Undated official page; access17November2026
-provo,W3C Recommendation,https://www.w3.org/TR/2013/REC-prov-o-20130430/,30April2013; listed editors
-epuba11y,W3C Recommendation,https://www.w3.org/TR/2024/REC-epub-a11y-11-20241017/,17October2024
-daisyepub,Official standards overview,https://daisy.org/activities/standards/epub/,Undated official page; access17November2026
-olmocr2,Preprint,https://arxiv.org/html/2510.19817v1,22October2025; not upgraded to peer reviewed
-jsonschemaval,Specification Internet-Draft,https://json-schema.org/draft/2020-12/json-schema-validation,16June2022; not RFC

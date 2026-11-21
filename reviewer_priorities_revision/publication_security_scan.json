@@ -1,8 +1,0 @@
-{
-  "text_files_scanned": 112,
-  "candidate_secret_patterns": [],
-  "credential_stores_excluded": true,
-  "temporary_image_copy_removed": true,
-  "rotation_status": "UNCONFIRMED; owner action required",
-  "scope_limit": "pattern scan is not a comprehensive credential audit"
-}

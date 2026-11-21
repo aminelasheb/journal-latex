@@ -1,3 +1,0 @@
-# Reproducibility limits
-
-The selected source bytes and dependencies are frozen privately. No public deposition, DOI, source license approval, model asset release or production run is claimed. Historical Patty source is distinct from live deployment. Interface observations remain observations; no protected screenshot is redistributed. Exact processing/model/prompt/run and source-exercise linkage for the 278 exports is missing. External reuse requires rights review and authorized access. New synthetic tests isolate actual parser models and consumer functions; they cannot reproduce learned extraction or generation without providers, checkpoints and configuration. Human review/signoff has not been completed by this automated workflow.

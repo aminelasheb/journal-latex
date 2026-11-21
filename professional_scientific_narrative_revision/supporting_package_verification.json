@@ -1,7 +1,0 @@
-{
-  "archive_sha256": "e95e6eb49669c19eba26a5009cbc9a3213aab883ea680a8e645553bf4504316c",
-  "members": 90,
-  "original_executables_fixtures_results_and_source_manifests_byte_identical": true,
-  "only_documentation_and_release_manifest_updated": true,
-  "external_release": false
-}

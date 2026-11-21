@@ -1,9 +1,0 @@
-# Original synthetic exercise and pre-specified expectations
-
-The fixture and literal expected outcomes were written in tests/run_tests.py before its first execution. This is original French educational-style text, not an extract from a textbook. It includes accents, punctuation, a deliberate blank and the intentionally uncorrected phrase “il son ici !”, a two-word bank, auxiliary text and an original SVG rectangle. Its class CliqueEcrire is manually assigned for the experiment; no classifier prediction or pedagogical approval is claimed.
-
-The exercise JSON uses fields in the frozen promptStyle.txt OUTPUT_SCHEMA, plus classification as added by classify_extractions.py. Document digest/page, contract versions and classification provenance reside in a separate experimental context, not invented extraction-schema fields. The document digest identifies an original worksheet description, not an extracted PDF. The SVG is not a YOLO crop; it supplies a controlled asset association.
-
-The converter intentionally accepts a strict numbered-exercise subset: nonempty id, number, instruction and statement; explicit word-bank list; known class; versioned context and resolvable asset associations. This is stricter than the original consumer and is not a claim that its prompt schema requires every field. Source schemas lacking required guarantees remain visibly distinct from converter preconditions.
-
-Pre-specified expectations: raw English type rejected by actual historical model; translating only type permits ignored English fields/default values; complete explicit mapping preserves the selected source fields; envelope round-trip equals the input; unsupported fields/versions/classes, duplicated identities, missing assets or wrong ownership/digest must reject. Latest classifier word-bank inclusion and historical classifier mismatch must be observable. These expectations are assertions encoded before running, not thresholds fitted to outcomes.

@@ -1,6 +1,20 @@
+param([string]$TexBin)
+
 $ErrorActionPreference = 'Stop'
 $taskRoot = [System.IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..'))
-$texBin = 'C:\Users\lasheb\AppData\Local\Programs\MiKTeX\miktex\bin\x64'
+if (-not $TexBin) {
+    $compiler = Get-Command pdflatex.exe -ErrorAction SilentlyContinue
+    if ($compiler) {
+        $TexBin = Split-Path -Parent $compiler.Source
+    } elseif ($env:LOCALAPPDATA) {
+        $TexBin = Join-Path $env:LOCALAPPDATA 'Programs/MiKTeX/miktex/bin/x64'
+    }
+}
+if (-not $TexBin -or
+    -not (Test-Path -LiteralPath (Join-Path $TexBin 'pdflatex.exe')) -or
+    -not (Test-Path -LiteralPath (Join-Path $TexBin 'bibtex.exe'))) {
+    throw 'Install MiKTeX with pdfLaTeX and BibTeX on PATH, or supply -TexBin with their directory.'
+}
 $buildRoot = Join-Path $taskRoot 'build'
 # Preserve old generated files, including root artifacts that can shadow build output.
 $archive = Join-Path $buildRoot ('compile-history\' + [guid]::NewGuid().ToString())

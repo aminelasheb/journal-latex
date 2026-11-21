@@ -1,41 +1,31 @@
-# MALIN — manuscrit MethodsX
+# MALIN — Journal Manuscript
 
-**Document à ouvrir : [MALIN_Journal.pdf](MALIN_Journal.pdf)** — version corrigée après les reviews, 28 pages.
+**MALIN: Preserving Textbook Exercises across Extraction, Classification and Review-Enabled Adaptation**
 
-Titre : *MALIN: Preserving Textbook Exercises across Extraction, Classification and Review-Enabled Adaptation*.
+This repository contains the LaTeX sources of our MALIN journal manuscript on AI-assisted textbook extraction, exercise classification and interactive adaptation for accessible education.
 
-## Fichiers essentiels
+## Manuscript
 
-- `main.tex`, `sections/` : sources du manuscrit.
-- `references.bib` : bibliographie ; `figures/` : figures.
-- `MANUSCRIPT_STATUS.md`, `TODO_SCIENTIFIC.md` : état scientifique et points à valider.
-- `R2_CORRECTION_REPORT.md`, `R2_REVIEWER_RESPONSE_MATRIX.md` : dernière correction et réponses à la relecture.
-- Les autres fichiers `R2_*` à la racine documentent les tests, la reproduction, les décisions méthodologiques et les modifications.
+Read the current compiled manuscript in [MALIN_Journal.pdf](MALIN_Journal.pdf).
 
-## Organisation
+## Sources
 
-- `reports/` : rapports antérieurs regroupés par thème ; voir [l’index](reports/INDEX.md).
-- `analysis/` : analyses documentaires et preuves intermédiaires.
-- `supplementary/` : documents scientifiques complémentaires.
-- `r2_corrections/` : prototype corrigé, résultats, sauvegarde avant R2 et dossier S1/S2 destiné à une diffusion autorisée.
-- `r2_corrections/deliverables/` : copie de livraison nommée R2, identique au PDF principal au moment du rangement.
-- `recovery/`, `peer_review_cycles/`, `independent_review_26p/` : historiques de récupération et de relecture, conservés.
-- `extracted_figures/` : illustrations examinées ; leur présence ne vaut pas autorisation de reproduction.
-- `build/` : scripts, dépendances et fichiers générés. `build/main.pdf` est une sortie technique de compilation.
-- `submission/` : documents de préparation à la soumission.
+- `main.tex` — Main document
+- `sections/` — Manuscript sections
+- `figures/` — TikZ diagrams
+- `references.bib` — Bibliography
+- `build/compile.ps1` — Compilation script
 
-## Recompiler
+## Compilation
 
-Depuis ce dossier, dans PowerShell : `./build/compile.ps1`.
-Le script utilise MiKTeX et met à jour **MALIN_Journal.pdf**, seul PDF principal à la racine.
+Use PowerShell with MiKTeX, pdfLaTeX, BibTeX and the required LaTeX packages, including the `elsarticle-num` bibliography style:
 
-## État réel
+```powershell
+./build/compile.ps1
+```
 
-L’article reste une **Review méthodologique ciblée et provisoire**. Les 40 assertions déterministes concernent un exemple original et ses mutations ; le recalcul indépendant porte sur 278 artefacts, dont 225 conformes au schéma strict et 278 acceptés par le modèle historique. Ces résultats ne valident pas une chaîne de production complète ni les bénéfices pédagogiques ou l’accessibilité des adaptations.
+If MiKTeX is not detected, supply `-TexBin "path/to/miktex/bin/x64"`.
 
-Les auteurs doivent encore confirmer les déclarations, la validation humaine et les modalités autorisées de diffusion. Les textes anciens conservés dans les historiques décrivent leurs versions respectives ; ils ne remplacent pas les rapports R2 courants.
+The script writes the final PDF to the repository root. Supporting materials cited in the manuscript are maintained separately.
 
-Le rangement n’a modifié ni le manuscrit, ni ses résultats, ni les PDF documentaires d’origine. Aucun fichier de preuve n’a été supprimé. Les anciens chemins et les sauvegardes sont répertoriés dans `reports/organization/`.
-
-
-Dernière correction du17novembre2026 : voir `final_reviewer_corrections/SCIENTIFIC_REVISION_REPORT.md` et `REMAINING_HUMAN_ACTIONS.md`. Les53 échecs sont expliqués, les tests ciblés passent et S1/S2 sont préparés localement. La diffusion, les déclarations et le résumé graphique restent à valider par les auteurs.
+This manuscript is developed collaboratively within the MALIN research project.

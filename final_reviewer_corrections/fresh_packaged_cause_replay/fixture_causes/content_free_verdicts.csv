@@ -1,5 +1,0 @@
-identity,version,strict_schema,pinned_model,failure_causes
-CM1_2019:4ad75c2b88f196f7fa2572f78c021bdd0d36f83566376c1c83a8d4bab1460c24,v1,True,True,
-CM1_2019:6847deee9b37c6a3c7572e6af6cf6413a204c0bd7891ef4f499de339432dc080,v1,False,True,extra:reducedLineSpacing
-CM1_2019:03500d5eedc15074c0381716a82c2138a5104ac58ec811dc6dfd52de1d852565,unknown-version,False,False,extra:example;extra:hint;extra:instruction;extra:statement;missing:phases;rule:const
-CE2_2019:4ad75c2b88f196f7fa2572f78c021bdd0d36f83566376c1c83a8d4bab1460c24,v1,True,True,
