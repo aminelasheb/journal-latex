@@ -169,3 +169,28 @@ Exact technical specification:
 ```latex
 Full validation yields 53 root \texttt{anyOf} errors. Error trees also include deliberately nonmatching version/type branches; S2 separates these from applicable-branch diagnostics. The latter contain 313 validation-error nodes and 328 offending/missing-key occurrences, not 328 distinct bodies. For the display properties, observed occurrences are 252 for \texttt{reducedLineSpacing}, 42 for \texttt{editable}, and 15 each for \texttt{align}/\texttt{height}. An in-memory diagnostic removing only those four names leaves one failing body; additionally renaming the two generator keys leaves none. Original exported bodies are never repaired or overwritten.
 ```
+
+## Extraction workflow configuration concordance
+
+The native-text hybrid experiment, independent text--style service, examined Patty image-based release and observed interface schema are separate evidence objects. Their methodological relation is described in the article; exact implementation-specific configurations retained below define the corresponding input/validation scope. These descriptions do not establish a deployed interchange or an additional execution.
+
+### Configuration record 1
+
+```latex
+\paragraph{Implementation compatibility}
+\label{sec:latestcode}
+The independent text--style extraction service connects multimodal page processing to exercise classification. Its native-text and style-restoration mechanisms differ from the configuration evaluated in the hybrid publication \cite{lasheb2026hybrid}; these differences determine which published results can be assigned to the implementation. The author-shared distribution provides matching extraction source, while exact source versions and distribution concordance are specified in S2. A matched extraction-to-Patty run and reproduction of the published experiment remain unverified.
+
+Native text and typography are recovered with PyMuPDF, whereas the publication describes PDFMiner. The service combines a page-level text--style map with detected illustrations and an annotated page in a request to \texttt{gemini-2.5-flash}. Unlike the published method, its postprocessing repairs generated JSON without implementing sequence-alignment style restoration; its generation call supplies no provider response schema, and an explicit crop-existence validator remains unverified. These differences affect fidelity and consistency checking, so the published scores cannot be assigned to this service without reproduction.
+
+The service requires a JSON list for each requested page before classification and makes classified outputs available for download. Empty lists satisfy this check: page-output completeness does not establish exercise completeness. This extraction-to-classification path does not document a completed continuation into adaptation.
+
+\paragraph{Patty image-based extraction path.}
+The examined Patty release uses image-based extraction: a YOLO detector localizes illustrations, and \texttt{gemini-2.0-flash} receives a prompt and annotated page raster without native-text input. A typed parser validates the resulting French-field exercise array; additional fields are ignored, empty arrays can be valid, and only numbered records continue downstream. This differs materially from native-text anchoring. The interface's English-field version~3/CSV controls and the hybrid paper's text/style channel cannot be attributed to this call path \cite{lasheb2026hybrid,malinplatform}. S2, Extraction implementation details, retains rendering, crop-order and parser-preparation operations.
+```
+
+### Configuration record 2
+
+```latex
+Patty's extraction interface provides a versioned schema with English fields, including \texttt{instruction}, \texttt{labels}, \texttt{statement}, \texttt{hint}, \texttt{example} and \texttt{references} \cite{malinplatform}. Its extraction prompt requests exact copying from a native text table and uses the page image for boundaries and structure. This interface design applies source-text anchoring, while leaving the configuration of individual production runs unspecified; it does not establish that each run used the 2026 paper's configuration.
+```

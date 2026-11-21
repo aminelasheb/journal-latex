@@ -1,6 +1,6 @@
 # Reproduction commands and actual access tiers
 
-Extract MALIN_S1_S2_Rebalanced_Candidate.zip into a fresh directory. Run from that directory. Python3.12.14 was used locally. No source checkout is bundled. No absolute development path is needed: supply explicit paths for authorized inputs. Two isolated environments avoid conflating Pydantic versions.
+Extract MALIN_S1_S2_Extraction_Pedagogy_Candidate.zip into a fresh directory. Run from that directory. Python3.12.14 was used locally. No source checkout is bundled. No absolute development path is needed: supply explicit paths for authorized inputs. Two isolated environments avoid conflating Pydantic versions.
 
 ## Tier1 — entirely original material, standard library only
 `python standalone_checks.py`
@@ -32,7 +32,9 @@ No supplied reproduction demonstrates a matched production extraction→classifi
 tests/fresh_replay.json records local fresh-directory replay:8/8 original utility assertions,40/40 historical-contract assertions plus6/6 content/type edges,7/7 historical-schema fixture expectations. Real archives were recomputed once for the new accounting question, yielding278/225/278. The first edge-test draft removed the fixture's required image marker while keeping images=true and correctly failed the image invariant; the corrected CRLF fixture retains the marker. This fixture construction mistake is not a converter defect. No external independent team execution is claimed.
 
 
-The current local bundle is scientific_depth_rebalancing/MALIN_S1_S2_Rebalanced_Candidate.zip. It retains previous original executable checks/results and adds operational decisions and resource-access evidence. It is separate from the link-readable extraction distribution; this revision does not upload or publicly deposit S1/S2. External access and rights remain author-managed.
+The current local bundle is extraction_pedagogy_revision/MALIN_S1_S2_Extraction_Pedagogy_Candidate.zip. It retains previous original executable checks/results and adds operational decisions and resource-access evidence. It is separate from the link-readable extraction distribution; this revision does not upload or publicly deposit S1/S2. External access and rights remain author-managed.
 
 ## Detailed implementation and verification companion
 S2/MALIN_implementation_and_verification_details.md retains the exact extraction, converter, classifier-input, provider, worker and test/diagnostic specifications summarized in the main article. The section names are the main-text supplementary locators. No executable, fixture, expected result or protected input is changed by this documentation update.
+
+The pedagogical-category concordance in S1 identifies the thesis sections, classification populations and examples used to explain operation/adaptation distinctions. S2 preserves the separate extraction configuration records. These are documentary clarifications, not changed executable tests or results.

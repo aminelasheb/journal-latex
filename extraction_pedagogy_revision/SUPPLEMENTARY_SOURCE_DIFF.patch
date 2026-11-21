@@ -1,0 +1,70 @@
+--- a/supplementary/MALIN_implementation_and_verification_details.md
++++ b/supplementary/MALIN_implementation_and_verification_details.md
+@@ -169,3 +169,28 @@
+ ```latex
+ Full validation yields 53 root \texttt{anyOf} errors. Error trees also include deliberately nonmatching version/type branches; S2 separates these from applicable-branch diagnostics. The latter contain 313 validation-error nodes and 328 offending/missing-key occurrences, not 328 distinct bodies. For the display properties, observed occurrences are 252 for \texttt{reducedLineSpacing}, 42 for \texttt{editable}, and 15 each for \texttt{align}/\texttt{height}. An in-memory diagnostic removing only those four names leaves one failing body; additionally renaming the two generator keys leaves none. Original exported bodies are never repaired or overwritten.
+ ```
++
++## Extraction workflow configuration concordance
++
++The native-text hybrid experiment, independent text--style service, examined Patty image-based release and observed interface schema are separate evidence objects. Their methodological relation is described in the article; exact implementation-specific configurations retained below define the corresponding input/validation scope. These descriptions do not establish a deployed interchange or an additional execution.
++
++### Configuration record 1
++
++```latex
++\paragraph{Implementation compatibility}
++\label{sec:latestcode}
++The independent text--style extraction service connects multimodal page processing to exercise classification. Its native-text and style-restoration mechanisms differ from the configuration evaluated in the hybrid publication \cite{lasheb2026hybrid}; these differences determine which published results can be assigned to the implementation. The author-shared distribution provides matching extraction source, while exact source versions and distribution concordance are specified in S2. A matched extraction-to-Patty run and reproduction of the published experiment remain unverified.
++
++Native text and typography are recovered with PyMuPDF, whereas the publication describes PDFMiner. The service combines a page-level text--style map with detected illustrations and an annotated page in a request to \texttt{gemini-2.5-flash}. Unlike the published method, its postprocessing repairs generated JSON without implementing sequence-alignment style restoration; its generation call supplies no provider response schema, and an explicit crop-existence validator remains unverified. These differences affect fidelity and consistency checking, so the published scores cannot be assigned to this service without reproduction.
++
++The service requires a JSON list for each requested page before classification and makes classified outputs available for download. Empty lists satisfy this check: page-output completeness does not establish exercise completeness. This extraction-to-classification path does not document a completed continuation into adaptation.
++
++\paragraph{Patty image-based extraction path.}
++The examined Patty release uses image-based extraction: a YOLO detector localizes illustrations, and \texttt{gemini-2.0-flash} receives a prompt and annotated page raster without native-text input. A typed parser validates the resulting French-field exercise array; additional fields are ignored, empty arrays can be valid, and only numbered records continue downstream. This differs materially from native-text anchoring. The interface's English-field version~3/CSV controls and the hybrid paper's text/style channel cannot be attributed to this call path \cite{lasheb2026hybrid,malinplatform}. S2, Extraction implementation details, retains rendering, crop-order and parser-preparation operations.
++```
++
++### Configuration record 2
++
++```latex
++Patty's extraction interface provides a versioned schema with English fields, including \texttt{instruction}, \texttt{labels}, \texttt{statement}, \texttt{hint}, \texttt{example} and \texttt{references} \cite{malinplatform}. Its extraction prompt requests exact copying from a native text table and uses the page image for boundaries and structure. This interface design applies source-text anchoring, while leaving the configuration of individual production runs unspecified; it does not establish that each run used the 2026 paper's configuration.
++```
+--- /dev/null
++++ b/supplementary/MALIN_pedagogical_category_concordance.md
+@@ -0,0 +1,15 @@
++# Pedagogical classification: source and example concordance
++
++Primary source: Élise Lincker (2025), Structuration, classification et génération automatiques pour l'accessibilité des manuels scolaires. Existing bibliography key lincker2025thesis; HAL tel-05625126. The supplied full local thesis was used; the HAL landing-page fetch was unavailable. No metadata or new reference was invented. The PDF page is one greater than its printed footer for these passages.
++
++| New explanation | Primary location | Verified content and boundary |
++|---|---|---|
++| Operation versus adaptation | §5.4.1, printed105–107 / PDF106–108 | Distinct annotation axes; no unique operation→adaptation map; common examples do not imply label identity or a deployed sequential classifier. |
++| Nine operation families /16 operations | §5.4.1, printed106 / PDF107; Appendix E, Table E.1, printed211–213 / PDF212–214 | Association, sorting, multiple choice, puzzle, identification, justification, oral, production, transformation. Operation examples and adaptation examples are separate annotation evidence. |
++| Six adaptation superclasses | §4.2.2, printed85–86 / PDF86–87, Figure4.3 | CM, Coche, Echange, RC, Edite, Texte; family definitions are interaction-based. CocheMot/CochePhrase fall under Coche, EditPhrase under Edite; Associe falls under CM. Not six total classes. |
++| Similar blanks, different response demands | §4.2, printed80–81 / PDF81–82, Table4.1 | CM selects on/ont; RC supplies a freely chosen noun phrase, optionally dictated to an adult. The RC task is not a claim that open writing and fixed choice always preserve identical demands. |
++| Supplied-word sentence construction | Appendix D, Table D.1, printed206 / PDF207, Echange row | Reorder supplied words through manipulable items. The paper paraphrases the task and interface without reproducing textbook content or images; preservation obligations are methodological interpretation, not tested outcomes. |
++|36 initial /33 retained adaptation classes | §4.2.1, printed81 / PDF82 | Exclude NonAdaptable, Atypique and EchangeLettre; also exclude multi-label exercises. The thesis's2578/2579 retained-example discrepancy remains explicitly unresolved in the manuscript. |
++|3301 exercises /16 operations | §5.4.1, printed106–107 / PDF107–108 | Distinct four-book operation corpus after exclusion of atypical/multi-operation examples. Not the2566-example/32-class published adaptation experiment and not29-name software routing. |
++
++The examples provide scientific explanation and prior source evidence only. They do not identify a current Patty prompt/control mapping, a new adaptation experiment, expert approval, source rights clearance, or learner-accessibility/learning results. No textbook illustration is redistributed in the supporting package. Existing source versions and access restrictions remain applicable.
+--- a/supplementary/MALIN_reproduction_specification.md
++++ b/supplementary/MALIN_reproduction_specification.md
+@@ -1,6 +1,6 @@
+ # Reproduction commands and actual access tiers
+ 
+-Extract MALIN_S1_S2_Rebalanced_Candidate.zip into a fresh directory. Run from that directory. Python3.12.14 was used locally. No source checkout is bundled. No absolute development path is needed: supply explicit paths for authorized inputs. Two isolated environments avoid conflating Pydantic versions.
++Extract MALIN_S1_S2_Extraction_Pedagogy_Candidate.zip into a fresh directory. Run from that directory. Python3.12.14 was used locally. No source checkout is bundled. No absolute development path is needed: supply explicit paths for authorized inputs. Two isolated environments avoid conflating Pydantic versions.
+ 
+ ## Tier1 — entirely original material, standard library only
+ `python standalone_checks.py`
+@@ -32,7 +32,9 @@
+ tests/fresh_replay.json records local fresh-directory replay:8/8 original utility assertions,40/40 historical-contract assertions plus6/6 content/type edges,7/7 historical-schema fixture expectations. Real archives were recomputed once for the new accounting question, yielding278/225/278. The first edge-test draft removed the fixture's required image marker while keeping images=true and correctly failed the image invariant; the corrected CRLF fixture retains the marker. This fixture construction mistake is not a converter defect. No external independent team execution is claimed.
+ 
+ 
+-The current local bundle is scientific_depth_rebalancing/MALIN_S1_S2_Rebalanced_Candidate.zip. It retains previous original executable checks/results and adds operational decisions and resource-access evidence. It is separate from the link-readable extraction distribution; this revision does not upload or publicly deposit S1/S2. External access and rights remain author-managed.
++The current local bundle is extraction_pedagogy_revision/MALIN_S1_S2_Extraction_Pedagogy_Candidate.zip. It retains previous original executable checks/results and adds operational decisions and resource-access evidence. It is separate from the link-readable extraction distribution; this revision does not upload or publicly deposit S1/S2. External access and rights remain author-managed.
+ 
+ ## Detailed implementation and verification companion
+ S2/MALIN_implementation_and_verification_details.md retains the exact extraction, converter, classifier-input, provider, worker and test/diagnostic specifications summarized in the main article. The section names are the main-text supplementary locators. No executable, fixture, expected result or protected input is changed by this documentation update.
++
++The pedagogical-category concordance in S1 identifies the thesis sections, classification populations and examples used to explain operation/adaptation distinctions. S2 preserves the separate extraction configuration records. These are documentary clarifications, not changed executable tests or results.

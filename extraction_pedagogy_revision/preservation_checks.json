@@ -1,0 +1,20 @@
+{
+  "modified_active_files": [
+    "sections/components.tex",
+    "sections/latest_implementation.tex"
+  ],
+  "exact_change_reconstruction": true,
+  "title_abstract_background_related_work_and_conclusion_byte_identical": true,
+  "all_original_experimental_protocols_and_results_source_byte_identical": true,
+  "all_tables_figures_captions_equations_assets_identical": true,
+  "D1_D8_PFU_source_identical": true,
+  "bibliography_identical_and_same_cited_key_set": true,
+  "all_labels_and_cross_reference_commands_preserved": true,
+  "new_categories_examples_verified_from_local_thesis": true,
+  "thesis_sha256": "784cdd7ae4449be71864aa407d32c1706a4220a6c6b6f9eb90faaae59b8d3ad2",
+  "original_S2_code_fixtures_results_source_manifests_unchanged": true,
+  "rendered_links_checked": 142,
+  "rendered_link_errors": [],
+  "pages": 30,
+  "final_pdf_sha256": "f51df3293f4d7d610240607b7597fe695009655a686506fd972fe2e22207a32f"
+}

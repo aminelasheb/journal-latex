@@ -1,0 +1,12 @@
+{
+  "pdf_sha256": "f51df3293f4d7d610240607b7597fe695009655a686506fd972fe2e22207a32f",
+  "pages": 30,
+  "changed_active_section_files": [
+    "sections/components.tex",
+    "sections/latest_implementation.tex"
+  ],
+  "reverse_patch_check": true,
+  "log_issues": [],
+  "words_outside_12pt_page_boundary": [],
+  "rendered_all_pages": true
+}
