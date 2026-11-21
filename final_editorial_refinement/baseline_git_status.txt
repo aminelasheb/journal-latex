@@ -1,0 +1,6 @@
+ M MALIN_Journal.pdf
+ M build/main.log
+ M build/main.pdf
+ M sections/components.tex
+?? authorial_voice_refinement/
+?? final_editorial_refinement/

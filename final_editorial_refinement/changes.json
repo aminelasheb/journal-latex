@@ -1,0 +1,68 @@
+[
+  {
+    "file": "sections/components.tex",
+    "old": "The reported text fields include instruction, labels, statement, hint, example and references.",
+    "new": "These text fields include instruction, labels, statement, hint, example and references.",
+    "reason": "Remove unnecessary documentary qualification within the already identified published architecture."
+  },
+  {
+    "file": "sections/components.tex",
+    "old": "When native text is unavailable, the reported route uses the visual model for recognition and structuring.",
+    "new": "When native text is unavailable, the image-based route uses the visual model for recognition and structuring.",
+    "reason": "Name the input condition directly; retain the separate fidelity requirement."
+  },
+  {
+    "file": "sections/components.tex",
+    "old": "The thesis starts from 36 adaptation categories and retains 33 after excluding \\texttt{NonAdaptable}, \\texttt{Atypique} and the very rare \\texttt{EchangeLettre} class; multi-label exercises are also excluded from its single-label experiment. Its distinct operation corpus contains 3,301 exercises in 16 classes",
+    "new": "The adaptation taxonomy initially comprises 36 categories, with 33 retained after excluding \\texttt{NonAdaptable}, \\texttt{Atypique} and the very rare \\texttt{EchangeLettre} class; multi-label exercises are also excluded from this single-label experiment. The distinct operation corpus contains 3,301 exercises in 16 classes",
+    "reason": "Lead with the taxonomy and corpus rather than the thesis; preserve every filter, count, citation and distinction from the published32-class study."
+  },
+  {
+    "file": "sections/components.tex",
+    "old": "The examples above make the category a decision between recovered content and generated interaction.",
+    "new": "These examples show why category selection links recovered content to generated interaction.",
+    "reason": "Replace awkward decision-between wording with the same cross-stage relationship."
+  },
+  {
+    "file": "sections/components.tex",
+    "old": "It describes requests, preparation, retrieval, adaptation choices, verification, delivery and feedback.",
+    "new": "The transcription workflow encompasses requests, preparation, retrieval, adaptation choices, verification, delivery and feedback.",
+    "reason": "Make the studied workflow the subject; keep explicit attribution to the2025 study and its participants."
+  },
+  {
+    "file": "sections/components.tex",
+    "old": "The thesis representation uses names such as \\texttt{multipleChoiceInput}, whereas the platform interface uses \\texttt{multipleChoicesInput}. The names belong to distinct representation versions.",
+    "new": "Distinct representation versions use \\texttt{multipleChoiceInput} and, in the platform interface, \\texttt{multipleChoicesInput}.",
+    "reason": "Explain the exact schema-name distinction directly; preserve the requirement for stated versions/conversion rules and avoid claiming a verified converter."
+  },
+  {
+    "file": "sections/components.tex",
+    "old": "rather than inheriting whichever configuration is current at inspection time.",
+    "new": "rather than inheriting whichever configuration is current at retrieval time.",
+    "reason": "Describe record retrieval rather than external inspection; preserve concrete settings/model provenance."
+  },
+  {
+    "file": "sections/evaluation.tex",
+    "old": "These source-reported results do not isolate model architecture under identical prompting.",
+    "new": "These published results do not isolate model architecture under identical prompting.",
+    "reason": "Keep prior-publication status without repetitive source-analysis language."
+  },
+  {
+    "file": "sections/evaluation.tex",
+    "old": "The paper's composite score is",
+    "new": "The extraction comparison uses the composite score",
+    "reason": "Introduce the unchanged equation through its scientific purpose and original comparison."
+  },
+  {
+    "file": "sections/evaluation.tex",
+    "old": "The weights are explicitly described as heuristic",
+    "new": "The weights are heuristic",
+    "reason": "State the same property directly, with the identical supporting citation."
+  },
+  {
+    "file": "sections/evaluation.tex",
+    "old": "The thesis proposes comparing adapted content and reformulated instructions against 918 manually adapted exercises from a CM1 textbook excluded from model training",
+    "new": "A previously proposed evaluation compares adapted content and reformulated instructions against 918 manually adapted exercises from a CM1 textbook excluded from model training",
+    "reason": "Retain previous-proposal status and the exact citation; the following sentence still states that completed results are unavailable."
+  }
+]
