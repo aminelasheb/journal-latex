@@ -1,14 +1,7 @@
 \subsubsection{Human supervision and delivery}
 \label{sec:workflow}
-\paragraph{Implementation scope}
-Patty brings transformation and review into an operator environment comprising an interface, API, worker, persistent records and export renderers \cite{pattyaudit}. Patty supports sandbox authoring and experimentation, while standalone exports provide learner-facing interactions. This organization separates professional preparation and correction from the resource delivered to the learner. The reference version and access conditions are specified in S2 and Data and code availability; classroom use and educational benefit require separate evaluation.
 
-The structural properties of exported exercises are analyzed separately from the platform architecture; their generation configuration and review history are not recorded in the exports.
-
-\paragraph{Architecture and persistence}
-Keeping the selected interaction traceable requires persistence beyond the rendered page. Patty separates the operator interface, processing service and worker, while retaining source files, visual assets and stage records for exercise locations, settings and responses \cite{pattyaudit}. Figure~\ref{fig:architecture}(a) summarizes these responsibilities in the reference release. Traceability depends on retaining the corresponding records with the selected output; the exported bodies alone omit this generation context. S2, Architecture and execution details, specifies the software stack and storage organization.
-
-Source/page mappings, stage settings and selected responses must remain linked to the released resource. S2 specifies the implementation and persistence details.
+Patty separates professional preparation from learner-facing delivery through its operator interface, processing service, worker, persistent records and standalone exports \cite{pattyaudit}. Sandbox authoring supports experimentation; stage records retain source files, assets, exercise locations, settings and responses (Figure~\ref{fig:architecture}(a)). Reproducible delivery requires those records alongside the selected resource. S2 documents the reference architecture; exported bodies omit their generation configuration and review history.
 
 \begin{figure}[htbp]\centering
 {\small\bfseries (a) Processing and review dependencies\par}\smallskip
@@ -23,16 +16,16 @@ Source/page mappings, stage settings and selected responses must remain linked t
 
 
 
-\paragraph{Execution, failures and export selection}
-A completed stage does not alone establish complete exercise recovery.
-
-Export selects a manual edit when present, otherwise the last adjustment or initial response. An unsuccessful selected result is omitted; book export also skips removed exercises. Approval does not gate export in the reference release \cite{pattyaudit}. Consequently, delivery must reconcile expected exercises with selected, rejected, omitted and unresolved outputs. In the proposed release procedure, an educational reviewer records the source identity, selected output revision, protected-field checks, asset state, decision and omission reason before authorizing learner delivery. Any failed or undetermined requirement blocks release under this proposed policy. This is a manual protocol, not an implemented application gate or evidence that all existing exports were reviewed.
-
-The exported bodies retain typed content but omit per-record classification decisions, strategy/model identifiers, prompt/settings revisions, correction history and approval events. Filenames provide page/exercise labels without a source-PDF digest or confirmed import mapping. This characterizes the downloads, rather than all records potentially stored by the application. Reproducible delivery requires the selected body together with source identity, concrete settings and correction/approval provenance.
 
 
 
+Export selects a manual edit, otherwise the last adjustment or initial response; unsuccessful selected results are omitted and removed exercises skipped. Approval is recorded but does not gate export in the reference release \cite{pattyaudit}. Our proposed manual release policy therefore reconciles expected, selected, rejected, omitted and unresolved exercises. A reviewer records source identity, selected revision, protected-field and asset checks, decision and omission reasons; a failed or undetermined requirement blocks release. This proposed policy is separate from the implemented approval controls and supplies no retrospective approval claim.
+
+Exported bodies retain typed content but omit per-record class decisions, strategy/model and prompt/settings versions, correction history and approval events. Filenames give page/exercise labels without a source-PDF digest or confirmed import mapping. These export limitations concern the retained downloads, not all application records. Reproduction requires the selected body together with source identity, settings and review provenance.
 
 
-\paragraph{Reproduction scope}
-A version-defined application, its model assets and settings, and authorized source inputs are required to reproduce processing \cite{pattyaudit}. S2 identifies these resources and separates executable checks from protected inputs. The resource package and its access conditions are specified under Data and code availability.
+
+
+
+
+Reproduction also requires a version-defined application, model assets, settings and authorized inputs \cite{pattyaudit}; S2 and Data and code availability specify access and execution conditions.
