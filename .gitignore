@@ -65,3 +65,10 @@ venv/
 *.key
 credentials*.json
 secrets*.json
+
+# Separate graphical abstract for submission; other local submission material stays ignored.
+!/submission/
+/submission/*
+!/submission/graphical_abstract.tex
+!/submission/graphical_abstract_caption.tex
+!/submission/graphical_abstract.pdf

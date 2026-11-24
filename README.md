@@ -8,6 +8,8 @@ This repository contains the LaTeX sources of our MALIN journal manuscript on AI
 
 Read the current compiled manuscript in [MALIN_Journal.pdf](MALIN_Journal.pdf).
 
+The [graphical abstract](submission/graphical_abstract.pdf) is a separate submission asset; its wrapper and original caption are in `submission/`, with editable TikZ in `figures/graphical_abstract.tikz`.
+
 ## Sources
 
 - `main.tex` — Main document

@@ -74,14 +74,20 @@
 \node[malin/small] at (119.5,24) {Choose an option};
 \node[malin/text,text width=33mm] at (119.5,17.5)
   {She \malinoption{go}\,/\,\malinoption{goes}\\to school every day.};
+% Additional exercises/categories: identical, horizontally aligned black dots.
+% Extraction dots sit below the exercise block, above its page metadata.
+\foreach \xx/\yy in {48.5/12,82.5/9.5,119.5/9.5}{
+  \foreach \offset in {-1.3,0,1.3}{
+    \fill[black] (\xx+\offset,\yy) circle[radius=.22];
+  }
+}
 % Input, possible structured representations, and conceptual output.
 \node[malin/panel,malin/label,minimum width=11mm,minimum height=16mm,
   inner sep=0pt,text width=10mm] at (5.5,36) {PDF};
 \node[malin/small] at (5.5,49) {Textbook};
 \node[malin/panel,malin/label,minimum width=15mm,minimum height=16mm,
   inner sep=0pt,text width=14mm] at (21.5,36) {XML /\\JSON};
-\node[malin/small,text width=18mm] at (21.5,49)
-  {Structured\\representation};
+
 \node[malin/panel,fill=malinblue!75,malin/label,minimum width=16mm,
   minimum height=24mm,inner sep=0pt,text width=15mm] at (150,36)
   {Adapted\\interactive\\textbook};
