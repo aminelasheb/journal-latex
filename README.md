@@ -30,4 +30,6 @@ If MiKTeX is not detected, supply `-TexBin "path/to/miktex/bin/x64"`.
 
 The script writes the final PDF to the repository root. Supporting materials cited in the manuscript are maintained separately.
 
+A reviewer-facing supplementary candidate is prepared locally in `submission/MALIN_S1_S2_Reviewer_Package.zip`. Its README separates self-contained original checks from replay requiring authorized source files or protected exports. This local candidate is not a public deposit or an uploaded submission attachment.
+
 This manuscript is developed collaboratively within the MALIN research project.

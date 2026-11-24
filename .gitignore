@@ -27,6 +27,7 @@
 !/figures/hybrid_extraction.tikz
 !/figures/interface_conversion.tikz
 !/figures/workflow_overview.tikz
+!/figures/accessibility_examples.tikz
 !/build/
 /build/*
 !/build/compile.ps1

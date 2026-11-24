@@ -1,0 +1,44 @@
+% Original conceptual illustrations. No model execution or textbook image.
+\begin{tikzpicture}[x=1mm,y=1mm,
+  font=\sffamily\fontsize{8.5}{10.5}\selectfont,
+  panel/.style={draw=navy!65,rounded corners=2mm,line width=.5pt},
+  txt/.style={align=left,anchor=north west,inner sep=0pt},
+  arr/.style={-{Stealth[length=2mm]},line width=.7pt},
+  field/.style={draw=navy!70,rounded corners=.5mm,fill=white,minimum height=5mm,inner sep=1mm}]
+\useasboundingbox (0,0) rectangle (160,88);
+\node[txt,font=\sffamily\bfseries\fontsize{9}{11}\selectfont] at (3,87) {Original task and access barrier};
+\node[txt,font=\sffamily\bfseries\fontsize{9}{11}\selectfont] at (87,87) {Alternative interaction and retained task};
+
+\draw[panel,fill=lightblue] (0,58) rectangle (73,80);
+\draw[panel,fill=green!6] (84,58) rectangle (160,80);
+\node[txt,text width=67mm] at (3,77) {\textbf{Copy the present-tense verbs.}\\
+  They walk home. She played outside.\\[2pt]
+  Barrier: handwriting/copying demand.};
+\draw[arr] (75,69)--(82,69);
+\node[txt,text width=70mm] at (87,77) {\textbf{Select the present-tense verbs.}\\
+  \fbox{They}\ \fbox{walk}\ \fbox{home.}\\
+  \fbox{She}\ \fbox{played}\ \fbox{outside.}\\[2pt]
+  Retain verb identification and all items.};
+
+\draw[panel,fill=lightblue] (0,30) rectangle (73,53);
+\draw[panel,fill=green!6] (84,30) rectangle (160,53);
+\node[txt,text width=67mm] at (3,50) {\textbf{Write the plural of child.}\\
+  No answers are supplied.\\[2pt]
+  Barrier: handwriting demand.};
+\draw[arr] (75,41.5)--(82,41.5);
+\node[txt,text width=70mm] at (87,50) {\textbf{Type the plural of child.}};
+\node[field,anchor=west,minimum width=35mm] at (87,40.5) {\strut};
+\node[txt,text width=70mm] at (87,35.5) {Retain recall; do not add answer options.};
+
+\draw[panel,fill=lightblue] (0,0) rectangle (73,25);
+\draw[panel,fill=green!6] (84,0) rectangle (160,25);
+\node[txt,text width=67mm] at (3,22) {\textbf{Calculate the total purchase price.}};
+\node[field,anchor=west] at (3,12.5) {Notebook: \$2};
+\node[field,anchor=west] at (36,12.5) {Pencil: \$1};
+\node[txt,text width=67mm] at (3,6.5) {Barrier: prices available only as graphics.};
+\draw[arr] (75,12.5)--(82,12.5);
+\node[txt,text width=70mm] at (87,22) {\textbf{Accessible item--price text}\\
+  Notebook: \$2; pencil: \$1.\\[2pt]
+  Retain the quantities and calculation;\\
+  do not supply the total.};
+\end{tikzpicture}
