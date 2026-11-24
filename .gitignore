@@ -26,6 +26,7 @@
 !/figures/graphical_abstract.tikz
 !/figures/hybrid_extraction.tikz
 !/figures/interface_conversion.tikz
+!/figures/workflow_overview.tikz
 !/build/
 /build/*
 !/build/compile.ps1
