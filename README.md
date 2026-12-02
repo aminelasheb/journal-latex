@@ -1,8 +1,8 @@
-# MALIN — Journal Manuscript
+# AI-Assisted Textbook Adaptation — Journal Manuscript
 
-**MALIN: Preserving Textbook Exercises across Extraction, Classification and Review-Enabled Adaptation**
+**AI-Assisted Textbook Adaptation for Inclusive Education: From Extraction and Classification to Interactive Resources**
 
-This repository contains the LaTeX sources of our MALIN journal manuscript on AI-assisted textbook extraction, exercise classification and interactive adaptation for accessible education.
+Working title, subject to final coauthor approval. This MethodsX Review synthesizes AI-assisted textbook extraction, multimodal exercise classification and interactive adaptation developed within the MALIN research programme. Educational and accessibility research provides the scientific basis for these methods, with professional preparation and review supported by Patty.
 
 ## Manuscript
 
