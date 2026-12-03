@@ -1,7 +1,7 @@
 \subsubsection{Human supervision and delivery}
 \label{sec:workflow}
 
-Patty separates professional preparation from learner-facing delivery through its operator interface, processing service, worker, persistent records and standalone exports \cite{pattyaudit}. Sandbox authoring supports experimentation; stage records retain source files, assets, exercise locations, settings and responses (Figure~\ref{fig:architecture}(a)). Reproducible delivery requires those records alongside the selected resource. S2 documents the reference architecture; exported bodies omit their generation configuration and review history.
+Patty lets professionals inspect and correct an exercise before sharing it with learners \cite{pattyaudit}. They can return to the source exercise, reconsider its adaptation category or revise the generated interaction. This review matters because an interaction may render correctly while changing the expected response. Figure~\ref{fig:architecture}(a) shows where review feeds back into preparation and where the resource is exported.
 
 \begin{figure}[htbp]\centering
 {\small\bfseries (a) Processing and review dependencies\par}\smallskip
@@ -9,23 +9,9 @@ Patty separates professional preparation from learner-facing delivery through it
 \par\medskip
 {\small\bfseries (b) Isolated interface-conversion experiment\par}\smallskip
 \input{figures/interface_conversion.tikz}
-\caption{(a) Processing dependencies in the examined Patty release \cite{pattyaudit}: sandbox inputs may bypass stages; approval is recorded but does not gate export. (b) New isolated converter and sidecar, tested on an original synthetic exercise. The sidecar is necessary for the stated preservation obligations and is not a native Patty import format. Neither panel establishes interchange between the independent extraction service and the deployed platform. Schematic code: OpenAI Codex assistance (version unrecorded).}
+\caption{(a) Processing and review in Patty \cite{pattyaudit}. Sandbox inputs may bypass stages, and export can proceed without recorded approval. (b) Isolated conversion of a synthetic exercise. Exact recovery of selected fields requires separate metadata outside the native Patty representation. The independent converter was tested separately from production integration. TikZ code developed with OpenAI Codex assistance (model version unrecorded).}
 \label{fig:architecture}\end{figure}
 
+For delivery, Patty selects the manual edit when present, otherwise the most recent adjustment or the original generation. It omits unsuccessful selections and removed exercises. The version reviewed here records approval independently of export \cite{pattyaudit}. We therefore propose reconciling all expected exercises with the reviewed versions, explicitly recording omissions and withholding release when a mandatory condition fails or remains undetermined.
 
-
-
-
-
-
-
-Export selects a manual edit, otherwise the last adjustment or initial response; unsuccessful selected results are omitted and removed exercises skipped. Approval is recorded but does not gate export in the reference release \cite{pattyaudit}. Our proposed manual release policy therefore reconciles expected, selected, rejected, omitted and unresolved exercises. A reviewer records source identity, selected revision, protected-field and asset checks, decision and omission reasons; a failed or undetermined requirement blocks release. This proposed policy is separate from the implemented approval controls and supplies no retrospective approval claim.
-
-Exported bodies retain typed content but omit per-record class decisions, strategy and model identifiers, prompt and settings versions, correction history and approval events. Filenames give page/exercise labels without a source-PDF digest or confirmed import mapping. These export limitations concern the retained downloads, not all application records. Reproduction requires the selected body together with source identity, settings and review provenance.
-
-
-
-
-
-
-Reproduction also requires a version-defined application, model assets, settings and authorized inputs \cite{pattyaudit}; S2 and Data and code availability specify access and execution conditions.
+To reproduce a delivery decision, the selected resource needs to be linked to its source, adaptation category, generation settings and review history. Patty keeps stage-level records, whereas the downloaded JSON represents the adapted content and carries no such history. An export filename identifies a page and exercise without confirming the underlying PDF or the import mapping. S2 describes the record selection, versions and inputs needed to reconstruct the processing history \cite{pattyaudit}.

@@ -8,7 +8,7 @@ Working title, subject to final coauthor approval. This MethodsX Review synthesi
 
 Read the current compiled manuscript in [MALIN_Journal.pdf](MALIN_Journal.pdf).
 
-The [graphical abstract](submission/graphical_abstract.pdf) is a separate submission asset; its wrapper and original caption are in `submission/`, with editable TikZ in `figures/graphical_abstract.tikz`.
+The [graphical abstract](submission/graphical_abstract.pdf) is maintained separately for coauthor review. Its wrapper and caption are in `submission/`, with editable TikZ in `figures/graphical_abstract.tikz`. Confirm the asset's eligibility under the publisher's graphical-abstract policy before submission.
 
 ## Sources
 
@@ -30,6 +30,6 @@ If MiKTeX is not detected, supply `-TexBin "path/to/miktex/bin/x64"`.
 
 The script writes the final PDF to the repository root. Supporting materials cited in the manuscript are maintained separately.
 
-A reviewer-facing supplementary candidate is prepared locally in `submission/MALIN_S1_S2_Reviewer_Package.zip`. Its README separates self-contained original checks from replay requiring authorized source files or protected exports. This local candidate is not a public deposit or an uploaded submission attachment.
+The local supplementary package `submission/MALIN_S1_S2_Reviewer_Package.zip` contains the S1 decision and literature records and the S2 verification materials. Its instructions distinguish self-contained checks, source-dependent replay and replay requiring authorized access to protected textbook exports. Distribution requires author clearance.
 
 This manuscript is developed collaboratively within the MALIN research project.

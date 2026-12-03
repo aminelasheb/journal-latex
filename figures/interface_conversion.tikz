@@ -1,9 +1,9 @@
 \begin{tikzpicture}[>=Latex,node distance=8mm,
  box/.style={draw=navy,rounded corners,fill=lightblue,align=center,font=\footnotesize,inner sep=5pt,text width=38mm}]
-\node[box] (src) {Original synthetic exercise\\English semantic fields\\Word bank + image marker};
+\node[box] (src) {French exercise text\\English schema keys\\Word bank + image marker};
 \node[box,right=of src] (map) {Isolated converter\\Explicit mapping\\Reject unsupported input};
-\node[box,right=of map] (dst) {Historical native payload\\+ necessary sidecar\\Source/class/asset context};
+\node[box,right=of map] (dst) {Patty-format record\\+ required sidecar\\Source/class/asset context};
 \draw[->,thick,teal] (src)--(map);
 \draw[->,thick,teal] (map)--(dst);
-\draw[->,navy] (dst.south)--++(0,-8mm)-| node[pos=.5,below,font=\scriptsize]{Envelope round trip: exact selected source fields} (src.south);
+\draw[->,navy] (dst.south)--++(0,-8mm)-| node[pos=.5,below,font=\scriptsize]{Round trip: exact recovery of selected source fields} (src.south);
 \end{tikzpicture}
