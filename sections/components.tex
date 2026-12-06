@@ -54,7 +54,7 @@ Category selection links recovered content to interaction by constraining the re
 Patty associates exercise identity with instruction-related content and its statement, and can initiate adaptation once a category has been assigned \cite{malinplatform}. Original fields should remain recoverable, with predictions distinguished from overrides. Review or abstention is recommended for ambiguous exercises or those involving multiple operations; no validated production threshold is inferred.
 
 
-The reference release routes textual CamemBERT outputs to 29 category names, separately from the published 32-class multimodal fusion \cite{lincker2023classification,pattyaudit}. The classifier in the text--style extraction service also includes ordered answer-bank labels and assembles its inputs differently. S2 specifies the inputs and vocabularies for the two software routes.
+At the adaptation boundary, a category guides the choice of interaction. In the documented Patty release, textual CamemBERT routes exercises to 29 category names \cite{pattyaudit}. The classifier in the text--style extraction service also includes ordered answer-bank labels. S2 details these input and vocabulary choices, with the published 32-class fusion results attributed to their original experiment \cite{lincker2023classification}.
 
 \subsubsection{Adaptation: from category to interactive learning resource}
 \label{sec:adaptation}
@@ -62,7 +62,7 @@ The reference release routes textual CamemBERT outputs to 29 category names, sep
 
 The pedagogical operation defines the task to preserve, while the adaptation category selects its generation strategy. This relationship guides interpretation of the workflow; it does not add an operation-classification stage to Patty. A classified exercise selects a category-specific prompt \cite[Sec.~7.2; PDF pp.~165--167]{lincker2025thesis}; the LLM generates JSON with text and controls such as \texttt{freeTextInput}, \texttt{selectableInput} and \texttt{multipleChoicesInput}. Deterministic rendering produces interactive HTML, and operators can review and correct extraction, classification and adaptation. Their assessment concerns whether the generated learner action retains the task.
 
-The practical aim is to let professionals review a generated interaction instead of reconstructing every exercise manually. This is an implemented preparation capability; reduced preparation time and better learner access remain intended benefits to evaluate.
+Professionals can start with a generated interaction and revise it to fit the task and the learner. Their assessments also inform the development of adaptation strategies (Section~\ref{sec:workflow}).
 
 Choosing a usable interaction also draws on professional knowledge of the learner's access requirements. Our 2025 research on transcription for visually impaired pupils combines shadowing of four experts in two organizations with nine interviews \cite{pacini2025}. It identifies a workflow encompassing requests, preparation, retrieval, adaptation choices, verification, delivery and feedback, with specific review needs for Braille and graphics. The study motivates professional review in MALIN, including decisions about which aspects of the source must remain accessible.
 
