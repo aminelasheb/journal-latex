@@ -9,7 +9,7 @@ Patty is developed collaboratively by researchers, a software engineer and the p
 \par\medskip
 {\small\bfseries (b) Isolated interface-conversion experiment\par}\smallskip
 \input{figures/interface_conversion.tikz}
-\caption{(a) Processing and review in the documented Patty release \cite{pattyaudit}. Sandbox inputs may bypass stages, and export can proceed without recorded approval. (b) Isolated conversion of a synthetic exercise. The isolated converter uses separate metadata outside the native Patty representation to recover selected fields exactly. TikZ code developed with OpenAI Codex assistance (model version unrecorded).}
+\caption{(a) Processing and review in the documented Patty release \cite{pattyaudit}. Sandbox inputs may bypass stages, and export can proceed without recorded approval. (b) Isolated conversion of a synthetic exercise. The isolated converter uses separate metadata outside the native Patty representation to recover selected fields exactly.}
 \label{fig:architecture}\end{figure}
 
 For delivery, the documented release selects the manual edit when present, otherwise the most recent adjustment or the original generation. It omits unsuccessful selections and removed exercises. Approval is recorded independently of export \cite{pattyaudit}. We therefore propose reconciling all expected exercises with the reviewed versions, explicitly recording omissions and withholding release when a mandatory condition fails or remains undetermined.
